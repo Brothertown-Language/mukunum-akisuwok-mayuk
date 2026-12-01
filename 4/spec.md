@@ -46,6 +46,7 @@
 | SC-1 | `my-game/project.godot` declares `config_version=5` and features `("4.7")`; a headless import with the vendored binary completes with exit 0 | behavioral | run the vendored binary headless import/quit probe; parse exit code; grep features line |
 | SC-2 | Template autoloads are wired and the maaacks plugin is enabled | structural | grep `project.godot`: the autoload block carries the AppConfig/SceneLoader/music-controller/UI-sound-controller entries; `editor_plugins/enabled` carries `addons/maaacks_game_template/plugin.cfg` |
 | SC-3 | A template menu scene loads under the vendored binary | behavioral | headless launch probe of a menu scene path |
+| SC-4 | `project.godot` carries a wired main scene: `application/run/main_scene` pointing at an existing in-project scene | structural | grep `project.godot` for the `application/run/main_scene` line; verify the referenced scene exists under `my-game/` |
 
 ## 5. Dependencies
 
@@ -59,7 +60,7 @@
 
 | Requirement | Success criteria |
 |---|---|
-| R-1 | SC-1 |
+| R-1 | SC-1, SC-4 |
 | R-2 | SC-2, SC-3 |
 
 ## 7. Documentation Sources
@@ -76,6 +77,7 @@
 - SC-1: headless import/quit probe — minutes; skipping it leaves a `my-game/` that "exists" but whose portability claim is unevidenced — the baseline's entire purpose as the landing project.
 - SC-2: grep set only — minutes; skipping it ships an unwired template (autoloads or plugin flag unverified) that surfaces as a dead launch, not as an import error.
 - SC-3: one launch probe — minutes; skipping it ships a menu layer that may dead-end the game at first use.
+- SC-4: one grep + existence check — minutes; skipping it leaves the project's launch wiring unevidenced — the entry point every launch target (probe, launcher #9, port #11) stages from.
 
 ## 9. Edge Cases
 
@@ -83,10 +85,10 @@
 |---|---|---|
 | Template assets/features the 4.7 importer rejects | the import reports the failure; the baseline converts or replaces the mechanism — never suppresses the import error | R-1 zero-fail bar |
 | maaacks install wizard requires editor interaction | the wizard's state is set via its settings keys (the reviewed `project.godot` carries `disable_install_*` keys as the working reference) | R-2 upstream-install procedure |
-| A template control path fails to load under 4.7 (removed control API) | the launch probe surfaces it; the failing path is converted per 2.x docs — never suppressed | SC-3 probe + 2026-12-01 template review |
+| A template control path fails to load under 4.7 (removed control API) | the launch probe surfaces it; the failing path is converted per the 2.x control-API docs with behavior preserved | SC-3 probe + the §7 reviewed template wiring (2026-11-30) |
 
 ## 10. Completion gate
 
-Every success criterion (SC-1 … SC-3) passes before the deliverable is complete; partial implementation is not permitted.
+Every success criterion (SC-1 … SC-4) passes before the deliverable is complete; partial implementation is not permitted.
 
 🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)

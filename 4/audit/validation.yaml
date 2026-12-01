@@ -34,3 +34,18 @@ spec:
     repo_boundary_containment: "PASS (scope + home)"
     findings: []
     outcome: "zero findings - renumbering consistency (traceability both directions, completion gate SC-1..SC-6, edge-row references) verified clean; terminal cycle"
+  - round: 4
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbf952f7ffeJT92xQc0qE50iJ)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "recompose revision (baseline part)"
+    findings:
+      - class: "traceability both directions / decomposition"
+        location: "§3 R-1 'wired main scene' conjunct"
+        ground: "no SC observed the conjunct - SC-1 checks config/features/import, SC-2 autoloads, SC-3 launches a menu scene path, not the project main scene; R-1→SC-1 mapping hollow for that conjunct"
+        remediation: "new SC-4 (structural): project.godot carries application/run/main_scene pointing at an existing in-project scene; §6 R-1→SC-1, SC-4; §8 SC-4 cost line; §10 range SC-1..SC-4"
+      - class: "internal contradiction (cross-reference sufficiency)"
+        location: "§9 row 3 resolution 'SC-3 probe + 2026-12-01 template review'"
+        ground: "the spec's own §7 dates the template reviews 2026-11-30; no record supports a 2026-12-01 template review"
+        remediation: "row resolution corrected to the supported citations (SC-3 probe + §7 reviewed wiring, 2026-11-30)"
