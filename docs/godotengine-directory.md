@@ -1,0 +1,64 @@
+# Vendored Godot environment — `.godotengine/` (editor binary) and `.tools/gdmcp/` (CLI)
+
+Provisioned by [`scripts/provision-godot.sh`](../scripts/provision-godot.sh) — idempotent: run it any time; with a same-version, healthy artifact present it changes nothing; with one absent or mismatched it restores it. Both artifact directories are gitignored — fresh clones provision with one command.
+
+## Vendored editor binary
+
+| File | Size (approx) | Description |
+|------|---------------|-------------|
+| `.godotengine/Godot_v4.7-stable_linux.x86_64` | ~140 MB | Linux editor binary executable |
+
+Download source (pinned): `https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_linux.x86_64.zip` — verified live 2026-12-01 (HTTP 200).
+
+### Version pinning
+
+The project is pinned to **Godot 4.7-stable**, a tri-point rule — any one surface drifting is visible against the other two:
+
+1. Binary filename encodes the version: `Godot_v4.7-stable_*`
+2. The engine project's `project.godot` declares target features: `config/features = ["4.7"]` (the project lands under #4/#9's `my-game/`)
+3. This doc (update this file when the pin moves)
+
+The provisioning script refuses anything that does not report 4.7-stable (`--version` must start `4.7.stable`).
+
+### Updating the binary
+
+1. Download the new binary from [godotengine.org/download](https://godotengine.org/download)
+2. Update the pinned version in `scripts/provision-godot.sh` (`GODOT_VER`, filename, URL) and this doc's tables
+3. Update any scripts that reference the binary path if the filename changes
+4. Compatibility retest — run the launcher (#9) and the test harness (#3) against the new version; some APIs may change between versions
+
+### Failure path
+
+A failed download exits nonzero, names the URL and the manual step (download the zip manually, extract `Godot_v4.7-stable_linux.x86_64`, place it at `.godotengine/Godot_v4.7-stable_linux.x86_64`, `chmod +x`), and never leaves a half-extracted artifact (temp-dir extract + atomic rename into place).
+
+## gdmcp CLI (Godot MCP Native companion)
+
+| File | Size (approx) | Description |
+|------|---------------|-------------|
+| `.tools/gdmcp/bin/gdmcp` | ~3 MB | CLI binary, pinned **v1.0.8** (matches the `godot_mcp` plugin version #9 vendors) |
+
+Download source (pinned): `https://github.com/yurineko73/Godot-MCP-Native/releases/download/v1.0.8/gdmcp-1.0.8-x86_64-unknown-linux-gnu.zip` — verified live 2026-12-01 (HTTP 200). Invoke as `.tools/gdmcp/bin/gdmcp` (absolute or PATH-prefixed), never via system PATH. `gdmcp --version` reports `gdmcp 1.0.8`.
+
+### gdmcp-primary rule
+
+The `gdmcp` CLI is the agent's **primary interaction path** with the Godot project (developer ruling, 2026-11-30). The opencode.jsonc carries **no godot `mcp` entry** of any type — the in-editor `godot_mcp` plugin serves this CLI; the remote-URL MCP transport raced the engine's start/stop lifecycle and was ruled out.
+
+### Fallback
+
+If the pinned CLI release is unreachable, download manually from the upstream "CLI Tools" tab on the Godot-MCP-Native releases page and place the binary at `.tools/gdmcp/bin/gdmcp`, `chmod +x` — this fallback is the provisioning script's own documented error path.
+
+## Why vendored?
+
+- **Reproducibility**: same editor/CLI versions across all machines and CI environments
+- **Offline work**: no per-clone download after the first provisioning
+- **Stability**: pinned stable releases, never rolling builds
+
+## Gitignore status
+
+`.godotengine/` and `.tools/` are gitignored (repo `.gitignore`): the binary is too large for version control, and both artifacts are re-downloadable through the pinned channels — deleting either and re-running the provision script restores it (verified by #8's SC-2 instrument).
+
+## Future appendix
+
+#9 (engine launcher + `godot_mcp` plugin integration) appends this doc's plugin-security section (`auto_start`, `security_level`, `rate_limit` with rationale) — the doc is #8's deliverable; the plugin section is #9's.
+
+🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)
