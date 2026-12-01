@@ -1,0 +1,19 @@
+issue: "mukunum-akisuwok-mayuk#1"
+loop: "spec-validation (fresh-context dispatches; spec card rule 7)"
+rounds:
+  - round: 1
+    date: "2026-11-30"
+    dispatch: "ses_dd02ee099ffeRjIB3u1nLEjmEs — fresh-context general subagent, read-only"
+    verdict: "FAIL"
+    findings:
+      - class: "self-containment violation — superseded text surviving alongside its replacement (remote-summary surface)"
+        evidence: "remote issue body carried two stale 'private' fragments (Scope paragraph, abridged SC-1 row) contradicting R-1/SC-1 and the developer order 2026-11-30 'the repo needs to be public'; live state verified public"
+        remediation: "in-place body revision via gh issue edit deleting both fragments; no comment-route corrections"
+    local_spec_pass_note: "all instruments passed against the local spec.md; the FAIL rested solely on the remote summary"
+  - round: 2
+    date: "2026-11-30"
+    dispatch: "ses_dd02a487effeaVzJctePOF7l8Z — fresh-context general subagent, read-only"
+    verdict: "PASS"
+    findings: []
+grounds: "remediation verified real (both stale fragments deleted; residual 'private' text only in the true 'templates remain private' context, live-verified); SC-1/SC-2 on live gh api (public, bilingual-tagline description, collaborator and team matrices byte-identical to both templates); SC-3..SC-8 marker greps on the store artifact; citation spot-checks at exact lines on a regenerated pdftotext -layout extraction (micu- L3534, micuwôk/micuwôkansh L3544-3545, kipunum- L3265 / kipunumuwôk L3268, mukunum- paradigm L3733-3737 incl. imp mukunumsh, word-finder micuwôkansh L6214); '30+ attested members' measured 33 distinct *-wôk NI entries; single-repo containment confirmed"
+model_provenance: "both validation dispatches executed on GLM-5.3-Flash (ollama-cloud) via OpenCode general subagents"
