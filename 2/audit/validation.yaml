@@ -42,3 +42,11 @@ recomposition:
         location: "#8 §5 Dependencies, '#9 (sibling part)' row"
         ground: "Status column carried a dash — each entry carries satisfied or pending, decided at write time"
         remediation: "set to satisfied (sibling spec filed; 'not a blocker' relationship text preserved)"
+  - round: 2
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcdd19d16ffe3nbjNuSHHw1Swv)"
+    scope: "umbrella #2 + parts #8, #9 — re-validation after round-1 remediation"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    findings: []
+    outcome: "zero findings - remediated Status row verified, remediated instruments carried into parts without regression, seams consistent; terminal cycle"
