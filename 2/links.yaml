@@ -1,1 +1,5 @@
-links: []
+links:
+- number: 8
+  type: sub-issue
+- number: 9
+  type: sub-issue
