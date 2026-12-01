@@ -30,3 +30,15 @@ spec:
     repo_boundary_containment: "PASS (scope + home)"
     findings: []
     outcome: "zero findings - both round-2 remediations verified genuine, new-defect scan clean; terminal cycle"
+recomposition:
+  - round: 1
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcdd2a5ceffeTphF5TMz6TcNBm)"
+    scope: "umbrella #2 + parts #8, #9 (developer-ordered split, 2026-12-01; judged under the recomposition protocol)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "layout non-conformance"
+        location: "#8 §5 Dependencies, '#9 (sibling part)' row"
+        ground: "Status column carried a dash — each entry carries satisfied or pending, decided at write time"
+        remediation: "set to satisfied (sibling spec filed; 'not a blocker' relationship text preserved)"

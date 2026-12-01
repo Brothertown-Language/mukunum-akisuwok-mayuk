@@ -56,7 +56,7 @@
 | godotengine.org/download | binary download source for R-1 | satisfied (download URL documented in the sibling's `docs/godotengine-directory.md`, read live 2026-11-30) |
 | `yurineko73/Godot-MCP-Native` releases | gdmcp CLI download channel for R-2 — URL template `releases/download/v{version}/gdmcp-{version}-{target}.zip`, target `x86_64-unknown-linux-gnu` | satisfied (template recorded in the sibling's `my-game/addons/godot_mcp/cli_release.json`, read live 2026-11-30) |
 | `catacomb-paws` repo (read-only sibling) | reviewed reference implementation for the vendoring pattern | satisfied |
-| #9 (sibling part) | consumes this part's binary path and CLI pin; not a blocker for this part | — |
+| #9 (sibling part) | consumes this part's binary path and CLI pin; not a blocker for this part | satisfied |
 
 ## 6. Traceability
 
