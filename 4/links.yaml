@@ -1,1 +1,3 @@
-links: []
+links:
+- number: 11
+  type: sub-issue
