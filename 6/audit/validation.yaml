@@ -145,3 +145,37 @@ spec:
     repo_boundary_containment: "PASS (scope + home)"
     findings: []
     outcome: "zero findings - all counts, tier taxonomy, provenance attributions, and V2 mechanics verified live; terminal cycle"
+  - round: 11
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (plan validation dispatch 1, ses_dce052d6fffeCaQ5wSHhd7rIAc)"
+    target: plan
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "unreal instrument"
+        location: "plan §3 item 8 — non-director identity verification command"
+        ground: "opencode v2.2.0 has no 'agent' subcommand; 'opencode agent list' prints generic help and exits 0 — a silent no-op that would pass while verifying nothing. 'opencode debug agents' is the real catalog command (verified: lists built-in 'general', mode subagent)"
+        remediation: "item 8 identity-verification command corrected to 'opencode debug agents'"
+  - round: 12
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (plan validation dispatch 2, ses_dce00901fffeoiqKwMtOouxDHo)"
+    target: plan
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "untestable item with factual misstatement as ground (item 3 RED)"
+        location: "plan §3 item 3 — RED/GREEN"
+        ground: "the RED claimed scripts fail on empty state; the eight source scripts read in full show all exit 0 on empty/quiet state (five silently: validate-assets, validate-commit, validate-push, log-agent, session-stop) and contain no traps; the real carried-state gaps are (a) missing informative empty-state output required by R-3 and (b) the loggers' SESSION_LOG_DIR='docs/session-logs' sibling-layout store not retargeted to the R-1-mandated .agents/session-log/"
+        remediation: "item 3 RED/GREEN/instrument rewritten around the verified gaps: informative output block for the five silent scripts plus the .agents/session-log/ store retarget"
+      - class: "structure non-conformance (loop-state marker inside the plan body)"
+        location: "plan §1 Goal — spec reference carrying 'validation loop terminal PASS, round 10'"
+        ground: "the validation record owns measured loop history ('never a second copy of the verdict and never inside the plan body'); the plan's own §7 restates the boundary; the marker was additionally an unsettled claim at re-validation time"
+        remediation: "spec identified by path only; loop-state wording removed"
+  - round: 13
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (plan validation dispatch 3, ses_dcdfabeb3ffeN3Inz7zb3MyJgP)"
+    target: plan
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    findings: []
+    outcome: "zero findings — plan validated terminal; one imprecision (probe-clone gitignore cleanliness) examined and non-reportable under the finding bar; two revision cycles total, under the count trigger"
