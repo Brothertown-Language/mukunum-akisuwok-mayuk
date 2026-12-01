@@ -1,0 +1,481 @@
+// Studio layer registration — repo game-studio agent layer (issue 6).
+// V2-native: 11 working-tier roles (subagents), top-level studio-* skill deny,
+// instructions solely the ./AGENTS.md pointer. Read-at-need rules are carried
+// under .agents/rules/ — linked from the role files, never glob-injected.
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "./AGENTS.md"
+  ],
+  "permissions": [
+    {
+      "action": "skill",
+      "resource": "studio-*",
+      "effect": "deny"
+    }
+  ],
+  "agents": {
+    "art-director": {
+      "description": "Art direction: visual style, asset pipeline oversight, and art production quality. Its studio cards: studio-asset-audit, studio-design-system.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/art-director.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-asset-audit",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-design-system",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "audio-director": {
+      "description": "Audio direction: music, sound design, and the audio production pipeline for the game. Its studio cards: studio-team-audio.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/audio-director.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-audio",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "creative-director": {
+      "description": "Creative direction: the game's creative vision, concept quality, and its design quality bar. Its studio cards: studio-brainstorm, studio-design-system, studio-design-review, studio-start, studio-project-stage-detect, studio-team-ui.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/creative-director.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-brainstorm",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-design-review",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-design-system",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-project-stage-detect",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-start",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-ui",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "game-designer": {
+      "description": "Game design: mechanics, systems, and content design that stay fun and feasible. Its studio cards: studio-balance-check, studio-map-systems, studio-prototype, studio-scope-check, studio-brainstorm, studio-design-review, studio-team-combat, studio-team-level.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/game-designer.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-balance-check",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-brainstorm",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-design-review",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-map-systems",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-prototype",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-scope-check",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-combat",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-level",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "lead-programmer": {
+      "description": "Programming leadership: implementation planning, code quality, and cross-team technical coordination. Its studio cards: studio-code-review, studio-bug-report, studio-hotfix, studio-gate-check, studio-estimate, studio-tech-debt, studio-architecture-decision.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/lead-programmer.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-architecture-decision",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-bug-report",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-code-review",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-estimate",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-gate-check",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-hotfix",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-tech-debt",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "localization-lead": {
+      "description": "Localization leadership: string extraction, translation readiness, and localized release quality. Its studio cards: studio-localize.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/localization-lead.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-localize",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "narrative-director": {
+      "description": "Narrative direction: story, world lore, dialogue, and narrative content quality. Its studio cards: studio-team-narrative.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/narrative-director.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-narrative",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "producer": {
+      "description": "Production leadership: sprint planning, milestone tracking, and cross-team coordination. Its studio cards: studio-sprint-plan, studio-estimate, studio-milestone-review, studio-scope-check, studio-retrospective, studio-changelog, studio-onboard, studio-start, studio-project-stage-detect, studio-team-polish.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/producer.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-changelog",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-estimate",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-milestone-review",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-onboard",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-project-stage-detect",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-retrospective",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-scope-check",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-sprint-plan",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-start",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-polish",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "qa-lead": {
+      "description": "Quality leadership: test strategy, gate validation, and defect management. Its studio cards: studio-gate-check, studio-bug-report, studio-playtest-report, studio-hotfix, studio-perf-profile.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/qa-lead.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-bug-report",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-gate-check",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-hotfix",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-perf-profile",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-playtest-report",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "release-manager": {
+      "description": "Release leadership: release readiness, launch execution, and post-launch patching. Its studio cards: studio-release-checklist, studio-launch-checklist, studio-patch-notes, studio-changelog, studio-hotfix, studio-team-release.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/release-manager.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-changelog",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-hotfix",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-launch-checklist",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-patch-notes",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-release-checklist",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-team-release",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "technical-director": {
+      "description": "Technical direction: architecture, engine integration, and technical standards. Its studio cards: studio-architecture-decision, studio-tech-debt, studio-code-review, studio-setup-engine, studio-reverse-document, studio-perf-profile, studio-gate-check, studio-bug-report.",
+      "mode": "subagent",
+      "system": "{file:./.agents/agents/technical-director.md}",
+      "permissions": [
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-architecture-decision",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-bug-report",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-code-review",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-gate-check",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-perf-profile",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-reverse-document",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-setup-engine",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "studio-tech-debt",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    }
+  }
+}
