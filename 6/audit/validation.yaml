@@ -34,3 +34,114 @@ spec:
     repo_boundary_containment: "PASS (scope + home)"
     findings: []
     outcome: "zero findings - verbatim-restored quote with marked disclosure verified; counts consistent across all sections; include-entry checks stand; terminal cycle"
+  - round: 4
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 1)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "layout non-conformance (duplicated SC-9 table row)"
+        location: "§4 SC table"
+        ground: "verbatim duplicate SC-9 row broke the one-row-per-criterion structure"
+        remediation: "duplicate row removed"
+      - class: "traceability (requirement element with no observing criterion)"
+        location: "R-2(a) description mandate vs SC-2"
+        ground: "the description content mandate (function domain + matched cards) was observed by no instrument"
+        remediation: "R-2(a) description wording made decidable and SC-2 extended to observe it"
+      - class: "incapable instrument (prohibited-key enumeration narrower than the requirement)"
+        location: "SC-2 vs R-2(a) 'no other V1-era fields'"
+        ground: "grep set omitted doc-named legacy permission/tools and the reviewed file's V1 deny arrays"
+        remediation: "prohibited-key set extended and the V2 permissions rule-array shape pinned"
+      - class: "incapable instrument / ambiguous"
+        location: "SC-4 instrument"
+        ground: "content grep fires on a compliant content-preserving tree; criterion and instrument disagree over file vs content matching"
+        remediation: "SC-4 reworked to file/directory NAME pattern matching, content references explicitly out of scope"
+      - class: "incapable instrument (content character unobserved)"
+        location: "SC-6 'thin pointer/build guidance'"
+        ground: "existence and link-resolution instruments cannot observe content character"
+        remediation: "SC-6 and R-6 reworked to a three-block content inventory, decidable by extraction"
+  - round: 5
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 2)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "gap analysis (visibility invariant not achieved by the wiring)"
+        location: "R-2 / KD-3"
+        ground: "cards denied only from primaries and directors; built-in and deck file-agents would see all 37 studio cards; the config skills entry also proved dead weight since .agents/skills is an auto-discovered source"
+        remediation: "top-level studio-* skill deny closes studio cards for every non-director identity (R-2(c)); dead skills entry removed from R-2; SC-7 extended to a non-director identity probe"
+      - class: "traceability (stated clause never tested)"
+        location: "R-6 director-linkage clause vs SC-9"
+        ground: "global reachability does not observe per-director linkage or the link-source restriction"
+        remediation: "SC-9 extended: source-restricted coverage and >=1 specialist link per registered director role file"
+      - class: "traceability / ambiguous (struct clause asserted, unpinned, unverified)"
+        location: "R-1 session-log/doc clause"
+        ground: "no instrument observed the structure and its referent in this repo was unpinned"
+        remediation: "adapted log/doc structure pinned to .agents/session-log/ and .agents/docs/ (R-1) with SC-1 assertions"
+  - round: 6
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 3)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "stated-requirement coverage gap"
+        location: "R-3 'documented invocation' prong vs SC-3"
+        ground: "script execution cannot observe documentation; no other SC touches it"
+        remediation: "prong dropped from R-3 — nothing developer-stated requires it; R-3 reduced to callable standalone + non-fatal zero state, fully covered by SC-3"
+      - class: "incapable instrument (prose-drift mode unobserved)"
+        location: "R-4 generalization and R-6 link-form prongs vs SC-9/SC-2"
+        ground: "reference checks saw only markdown links; prose references to the sibling surfaces passed"
+        remediation: "SC-9 gains the fixed sibling-literal grep covering prose mentions"
+      - class: "layout non-conformance (tradeoffs unnamed)"
+        location: "§1 KD-1, KD-6, KD-7"
+        ground: "the structure standard mandates each key design decision name its tradeoff"
+        remediation: "tradeoffs named for all three decisions"
+  - round: 7
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 4)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "self-containment violation (criterion parameter lives outside the artifact)"
+        location: "SC-8 'verification checklist'"
+        ground: "the fixed negative deck-card's identity pointed at a nonexistent artifact"
+        remediation: "the negative probe named in-spec (email-management, a deck governance card no director allowlist admits)"
+      - class: "blast radius (ambient rules injection unaccounted, contradicting the stated context constraint)"
+        location: "R-2(b) instructions rules glob"
+        ground: "the rules glob eagerly injects the carried ruleset (~17.5 KB) into every session for every identity; the spec's other context costs were all counted precisely"
+        remediation: "ruleset demoted to read-at-need (R-2(b) sole AGENTS.md pointer; SC-2 instructions-exactness check; R-6/SC-9 rules reachability; KD-3 tradeoff recorded)"
+  - round: 8
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 5)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument (committed writes invisible)"
+        location: "SC-5"
+        ground: "git status observes only uncommitted state; the deck boundary could be violated and committed before the check ran"
+        remediation: "SC-5 instrument extended to the working branch's diff against its base"
+      - class: "incapable instrument (literal pattern under-covered)"
+        location: "SC-9 sibling-literal set"
+        ground: "'my-game/' misses the bare 'my-game' form present in the carried documentation set"
+        remediation: "substring form used for both literals"
+      - class: "fabricated claims (source-taxonomy misstatement)"
+        location: "working-tier characterization, §1/KD-2/R-2/§5"
+        ground: "'the reviewed org's director/function-lead tier — exactly 10 roles' contradicted the source's own tier table, which places game-designer in Tier 2"
+        remediation: "the source's own taxonomy adopted: 11 working-tier roles (game-designer added), 28 specialists; all counts updated; tier-table doc-source row added"
+  - round: 9
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 6)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "internal contradiction / factual imprecision (attribution error)"
+        location: "§5 dependency row"
+        ground: "the 17-role cut was attributed to the source's tier table; the cut's ground is the engine-family filter (KD-1) and the table grounds only the 11/28 split (KD-2)"
+        remediation: "attribution corrected in the one line"
+  - round: 10
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (revision-loop dispatch 7)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    findings: []
+    outcome: "zero findings - all counts, tier taxonomy, provenance attributions, and V2 mechanics verified live; terminal cycle"
