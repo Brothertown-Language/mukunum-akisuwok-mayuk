@@ -41,7 +41,7 @@
 |---|---|---|---|
 | SC-1 | A headless runner run completes, produces a report run directory with `results.xml` + HTML report, and its exit code is zero for a passing suite | behavioral | run the runner headlessly against the suite; verify artifacts exist and exit code is 0 |
 | SC-2 | The runner detects failures: a temporarily-injected failing assertion yields a nonzero exit and the failure recorded in the report; after restoration the suite passes again | behavioral | inject a failing assertion in the smoke suite → run → verify nonzero exit + failure entry in `results.xml`; restore → run → zero exit |
-| SC-3 | The smoke suite passes under the runner without injected failures | behavioral | run the runner; zero exit |
+| SC-3 | The smoke suite passes and its coverage includes project load plus at least one core behavior | behavioral | run the runner: zero exit; the report's test list names a project-load test and a core-behavior test |
 | SC-4 | gdUnit4 is vendored at `my-game/addons/gdUnit4/` (plugin.cfg v6.2.0) and enabled in project settings | structural | grep addon path + `project.godot` enabled-plugins for `gdUnit4` |
 
 ## 5. Dependencies

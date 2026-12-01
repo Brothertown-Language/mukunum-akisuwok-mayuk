@@ -1,0 +1,32 @@
+spec:
+  - round: 1
+    date: "2026-11-30"
+    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument"
+        location: "SC-3 / R-3"
+        ground: "the 'starts OpenCode' conjunct had no observing instrument - the pgrep-based check observed only the engine lifecycle"
+        remediation: "instrument extended - launch phase now requires an opencode process observable before the exit check"
+  - round: 2
+    date: "2026-11-30"
+    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument"
+        location: "SC-3 / R-3"
+        ground: "the 'against the repo's game project (my-game/)' conjunct remained unobserved - engine name pgrep cannot distinguish a wrong-project launch"
+        remediation: "instrument now requires the launched engine's process arguments to carry --path <repo>/my-game via pgrep -af"
+      - class: "incapable instrument"
+        location: "R-5 via SC-5/SC-7"
+        ground: "the 'documented repo-local path' conjunct of the gdmcp CLI provisioning had no observing instrument"
+        remediation: "SC-7's environment-doc checklist extended to five items adding the CLI's documented path; traceability R-5 -> SC-5, SC-7"
+  - round: 3
+    date: "2026-11-30"
+    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    findings: []
+    outcome: "zero findings - both round-2 remediations verified genuine, new-defect scan clean; terminal cycle"

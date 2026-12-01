@@ -48,11 +48,11 @@
 |---|---|---|---|
 | SC-1 | The vendored binary exists at `.godotengine/Godot_v4.7-stable_linux.x86_64`, is executable, and reports version 4.7-stable | behavioral | run the binary `--version` and match `4.7-stable` in output |
 | SC-2 | Re-running the provisioning script with the binary present changes it not at all; deleting the binary and re-running restores it executable and version-matched | behavioral | sha256 before/after an idempotent re-run; then delete → re-run → SC-1's instrument passes |
-| SC-3 | The launcher starts editor + OpenCode, and no engine process it spawned survives the launcher's exit | behavioral | launch → `pgrep -f 'Godot_v4.7-stable_linux'` non-empty → exit launcher → same pgrep empty |
+| SC-3 | The launcher starts editor + OpenCode, and no engine process it spawned survives the launcher's exit | behavioral | launch → `pgrep -af 'Godot_v4.7-stable_linux'` lists a process whose arguments carry `--path <repo>/my-game`, engine running, and an `opencode` process observable (`pgrep -f opencode`) → exit launcher → engine pgrep empty |
 | SC-4 | The plugin is vendored, enabled, and its autoload wired | structural | `grep` plugin.cfg present under `my-game/addons/godot_mcp/`; `project.godot` `editor_plugins/enabled` contains `godot_mcp`; `project.godot` autoload section contains `MCPRuntimeProbe` |
 | SC-5 | The `gdmcp` CLI runs and its version matches the vendored plugin's (1.0.8) | behavioral | run the CLI's version affordance; match 1.0.8 |
 | SC-6 | opencode.jsonc contains no godot `mcp` entry | structural | grep opencode.jsonc for a `godot` key inside an `mcp` block — zero matches |
-| SC-7 | The environment doc records all four items (pinning rule, update procedure, security configuration, gdmcp-primary rule) | structural | read the doc; verify each of the four items present |
+| SC-7 | The environment doc records all five items (pinning rule, update procedure, security configuration, gdmcp-primary rule, gdmcp CLI's documented repo-local path) | structural | read the doc; verify each of the five items present |
 
 ## 5. Dependencies
 
@@ -71,7 +71,7 @@
 | R-2 | SC-7 |
 | R-3 | SC-3 |
 | R-4 | SC-4 |
-| R-5 | SC-5 |
+| R-5 | SC-5, SC-7 |
 | R-6 | SC-6 |
 | R-7 | SC-7, SC-5 |
 

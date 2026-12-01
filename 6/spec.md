@@ -4,7 +4,7 @@
 
 **Problem Statement.** The repo carries no game-studio workflow layer: no role/agent definitions, no studio skill cards, no asset/commit/push validation scripts, no session logging. Every session re-establishes studio process ad hoc instead of stepping into a defined one.
 
-**Root Cause / Motivation.** The repo is bare (#1). The sibling review (2026-11-30) found the reviewed repo's `.agents/` tree — a TraftG/opencode-game-studio-inspired architecture (directors → leads → specialists; 36 studio skill cards: setup-engine, gate-check, perf-profile, playtest-report, sprint-plan, …; validator scripts validate-assets/commit/push; session loggers session-start/stop, log-agent, pre-compact, detect-gaps) — and the developer ordered item 7 incorporated.
+**Root Cause / Motivation.** The repo is bare (#1). The sibling review (2026-11-30) found the reviewed repo's `.agents/` tree — a TraftG/opencode-game-studio-inspired architecture (directors → leads → specialists; 37 studio skill cards: setup-engine, gate-check, perf-profile, playtest-report, sprint-plan, …; validator scripts validate-assets/commit/push; session loggers session-start/stop, log-agent, pre-compact, detect-gaps) — and the developer ordered item 7 incorporated. (The review report first stated 36 cards; the live-count verification during validation counted 37 — the tree's count stands.)
 
 **Approach Chosen.** Adapt the reviewed scaffolding to this repo under `.agents/`; register the studio agent roster in this repo's root opencode.jsonc; restrict the roster to this repo's single engine (the reviewed roster's gamemaker-* specialists are engine-mismatched and excluded); carry the studio skill cards with repo-specific references generalized to this repo; adapt validator scripts and session loggers standalone-callable; respect the deck boundary — nothing under `.opencode/` is written.
 
@@ -14,17 +14,17 @@
 - *Write studio registration into the deck's opencode.jsonc (deck mount)* — discarded: deck-consumption boundary — the deck checkout is read-only; studio registrations live in the repo's own root config.
 
 **Key Design Decisions.**
-1. Roster restriction to Godot-relevant roles with the tier structure (directors/leads/specialists) retained: creative-director, producer, game-designer, gameplay programmer, engine programmer, engine-programmer-adjacent QA, art/audio directors, godot-gdscript / godot-shader / godot-specialist, qa-lead/qa-tester, perf-analyst, sound designer, release-manager, devops — the reviewed set minus the gamemaker family.
+1. Roster restriction rule (crisp): the registered roster is the reviewed role set minus the engine-mismatched `gamemaker-*` family; the tier structure (directors → leads → specialists) is retained. Engine-agnostic studio functions (design, QA, art/audio, release, narrative, localization, live-ops) stay in scope — the exclusion list names an engine family, not a judgment case-by-case.
 2. Coexistence rule: this repo's deck (`.opencode/`) remains authoritative for floor-level agent function (hooks, floor, skills); the studio layer is repo-local content registered via the repo-root opencode.jsonc and invoked from studio cards. Studio validators never replace deck hooks.
 3. Skill cards are adapted, not copied blind: repo-specific references (paths, engine version, studio names) generalize to this repo's surfaces. The card *set* is carried; card *content* targets this repo.
 
 **User Intent / Original Prompt.** (all 2026-11-30, this session, verbatim)
 - "review sibling repo `catacomb-paws` for godot tooling for use by the agent for development work. discuss."
-- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 7 per the review's inventory: "Studio scaffolding (.agents/) — TraftG-style game-studio org: 54 subagents, 36 skill cards (setup-engine.md, perf-profile.md, playtest-report.md, gate-check.md…), and hook scripts (validate-assets.sh, validate-commit.sh, validate-push.sh) — engine-adjacent workflow tooling, not Godot-specific".
+- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 7 per the review's inventory: "Studio scaffolding (.agents/) — TraftG-style game-studio org: 54 subagents, 36 skill cards (setup-engine.md, perf-profile.md, playtest-report.md, gate-check.md…), and hook scripts (validate-assets.sh, validate-commit.sh, validate-push.sh) — engine-adjacent workflow tooling, not Godot-specific". (The inventory's 36 stands as quoted; the Root Cause correction above carries the verified live count.)
 
 ## 2. Not Included
 
-- The gamemaker-* specialist roster (eight roles in the reviewed tree) — engine mismatch.
+- The gamemaker-* specialist roster (seven `gamemaker-*` role files in the reviewed tree) — engine mismatch.
 - Any modification under `.opencode/` (deck read-only in this consuming checkout).
 - CI pipelines — none exist; studio validators run at the workflow moment, not in CI.
 - Changes to the founding record or the deck itself.
@@ -42,7 +42,7 @@
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
 | SC-1 | `.agents/` structure present (agents/, skills/, rules/, scripts/ + session-log/doc dirs per the adapted layout) | structural | tree check against R-1's structure |
-| SC-2 | opencode.jsonc parses (jsonc-valid) and every registered agent's definition/instruction file reference resolves to an existing file | structural | parse the jsonc; link-check every file reference in the roster + instructions |
+| SC-2 | opencode.jsonc parses (jsonc-valid); every registered agent's definition/instruction file reference resolves to an existing file; and the instructions array carries the AGENTS.md pointer entry and the rules include entry, whose target directory exists non-empty | structural | parse the jsonc; link-check resolved file references; grep the instructions array for both required include entries; verify the rules include's target directory exists non-empty |
 | SC-3 | Each validator/logger script executes on an empty/quiet state without unhandled failure | behavioral | run each script once (assets/commit/push validators + loggers); observe exit + output |
 | SC-4 | Roster restricted: zero gamemaker-* agent registrations, tier structure visibly retained | structural | grep the roster for gamemaker — zero matches; count tier levels in registered roles |
 | SC-5 | No writes under `.opencode/` attributable to this work | behavioral | git status confined to `.agents/`, repo-root config, docs — `.opencode/` clean |
@@ -51,7 +51,7 @@
 
 | Reference | Relationship | Status |
 |---|---|---|
-| Review of `catacomb-paws/.agents/` | pattern + content source — 36 skill cards, roster files, validator/logger scripts | satisfied (listed + read live 2026-11-30) |
+| Review of `catacomb-paws/.agents/` | pattern + content source — 37 skill cards (counted live 2026-11-30), roster files, validator/logger scripts | satisfied (listed + read live 2026-11-30) |
 | Reviewed opencode.jsonc registration | registration pattern — agent entries (mode/temperature/options/prompt file refs) + `instructions` includes | satisfied (grep live 2026-11-30) |
 | Deck (`.opencode/`) | boundary only — no dependency on deck content; deck remains authoritative for floor functions | satisfied (read-only; boundary recorded) |
 | #2 (dev environment) | the setup-engine/gate-check cards reference the environment's surfaces (binary path, launcher, gdmcp) — sequencing at adaptation time, not a blocker of R-1..R-4 | pending (not blocking) |
@@ -70,7 +70,7 @@
 
 | Source | Type | Location | Verification |
 |---|---|---|---|
-| Reviewed `.agents/` tree | pattern + content source | `catacomb-paws/.agents/` (agents/, skills/, rules/, scripts/, hooks/, docs/) | `ls` live 2026-11-30 (39+ roster files incl. gamemaker-* family; 36 skill cards; validator + logger scripts) |
+| Reviewed `.agents/` tree | pattern + content source | `catacomb-paws/.agents/` (agents/, skills/, rules/, scripts/, hooks/, docs/) | `ls` live 2026-11-30 (7 `gamemaker-*` agent files counted; 37 skill cards counted; validator + logger scripts) |
 | Reviewed README studio claim | framing source | `catacomb-paws/README.md` §AI Agent Architecture | read live 2026-11-30 ("54 coordinated subagents across a 3-tier hierarchy … inspired by TraftG/opencode-game-studio") |
 | Registration pattern | spec source | `catacomb-paws/opencode.jsonc` (agent entries, instructions array, mcp block) | grep live 2026-11-30 |
 | Validator scripts | adapted-script source | `catacomb-paws/.agents/scripts/validate-assets.sh`, `validate-commit.sh`, `validate-push.sh` | listed live 2026-11-30 |

@@ -31,17 +31,17 @@
 
 ## 3. Requirements
 
-- **R-1.** A curated Godot engine reference SHALL exist under `docs/engine-reference/` (structure adapted from the reviewed sibling), with an entrypoint doc present whose internal links resolve.
+- **R-1.** A curated Godot engine reference SHALL exist under `docs/engine-reference/` — an entrypoint doc plus the topic-file set the reviewed sibling's godot subtree carries (VERSION, breaking-changes, current-best-practices, deprecated-apis, modules), each topic doc adapted to this repo's 4.7+ target — and the entrypoint's internal links resolving.
 - **R-2.** An asset acquisition script SHALL exist adapting the reviewed `fetch_assets.sh` mechanics — manifest-driven itch.io downloads, `.env`-sourced token read at runtime (never stored in the repo), per-asset failure tolerance, output-dir argument.
-- **R-3.** An assets-inventory doc SHALL record, for every manifest asset: source, license, and contents (adapted from the reviewed `docs/ASSETS-INVENTORY.md`), and shipped-game assets SHALL carry attribution per the reviewed `my-game/ATTRIBUTION.md` pattern.
+- **R-3.** An asset manifest (the fetch script's input; schema shipped with the deliverable, entries added by later content specs — an empty manifest is valid), an assets-inventory doc, and an attribution discipline SHALL be enforced by a repo-local checker: every manifest entry SHALL carry an inventory row with source/license/contents, and every shipped `my-game/assets/` object SHALL carry an attribution row per the reviewed `my-game/ATTRIBUTION.md` pattern.
 
 ## 4. Success criteria
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | The reference entrypoint exists and every internal link resolves | structural | link check over the entrypoint doc's link set |
+| SC-1 | The entrypoint exists, its internal links resolve, and every required topic doc exists and states the engine-version target it documents | structural | link check over the entrypoint's link set; read each topic doc for its 4.7 target statement |
 | SC-2 | The fetch script completes cleanly without credentials — warns about the missing `.env`, creates its output dir, reports the no-key download path, exits without hanging | behavioral | run the script with `.env` absent; verify warning + output dir created + bounded exit |
-| SC-3 | Every manifest asset carries an inventory row with source + license | structural | compare manifest IDs against inventory rows (grep) |
+| SC-3 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `my-game/assets/` object without an attribution row → run → disagreement verdict; restore |
 | SC-4 | No credential material exists in the repo: the script contains no literal token, and no `.env` is committed | structural | grep the script + repo for token literal / committed `.env` (`.gitignore` carries the exclusion) |
 
 ## 5. Dependencies
@@ -72,9 +72,10 @@
 
 ## 8. Cost Frame
 
-- SC-1: one link sweep — minutes; skipping it ships a reference whose dead links send every future session re-researching.
+- SC-1: one link sweep + a topic-doc read — minutes; skipping it ships a reference whose dead links and stub topics send every future session re-researching.
 - SC-2: one script run — seconds; skipping it leaves an acquisition tool that has never executed (broken-on-first-use risk).
-- SC-3/SC-4: greps — seconds; skipping SC-4 risks a credential leak (the one defect whose cost is unbounded).
+- SC-3: two checker runs — seconds; skipping it ships the inventory/attribution invariant asserted rather than demonstrated.
+- SC-4: greps — seconds; skipping it risks a credential leak (the one defect whose cost is unbounded).
 
 ## 9. Edge Cases
 
@@ -82,8 +83,8 @@
 |---|---|---|
 | `.env` present with a valid token | script downloads manifest assets per-asset-tolerantly; summary lists successes + failures | R-2 |
 | A manifest asset requires purchase/permission | per-asset failure is reported with the manual-download instruction (reviewed behavior); the manifest run completes | R-2 |
-| An asset's license requires attribution strings the inventory lacks | SC-3's comparison fails the deliverable until the row carries the license data | R-3 |
-| The manifest grows (content specs add assets) | inventory rows ride per-acquisition; SC-3's instrument re-runs against the new manifest | R-3 maintenance path |
+| An asset's license requires attribution strings the inventory lacks | the checker's disagreement verdict fails the deliverable until the row carries the license data | R-3 |
+| The manifest grows (content specs add assets) | the checker's agreement verdict re-runs per addition; attribution rows required for shipped assets | R-3 |
 
 ## 10. Completion gate
 

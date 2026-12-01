@@ -1,0 +1,36 @@
+spec:
+  - round: 1
+    date: "2026-11-30"
+    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "fabricated claims (miscount)"
+        location: "§2 not included"
+        ground: "'eight roles in the reviewed tree' - the tree carries seven gamemaker-* role files (counted)"
+        remediation: "corrected to seven, matching the counted tree"
+      - class: "fabricated claims (miscount)"
+        location: "§1 problem statement + §7 doc-source row"
+        ground: "'36 studio skill cards' - the sibling skills/ tree contains 37 .md cards (counted live during validation)"
+        remediation: "corrected to 37 in both locations with a Root-Cause disclosure noting the review report's 36 vs the counted 37"
+      - class: "incapable instrument"
+        location: "R-2 instructions clause / SC-2"
+        ground: "presence of the required include entries (AGENTS.md pointer, rules include) was unobservable - link-checking referenced files passes when the entries are absent entirely, and the rules include is a glob no single-file link check resolves"
+        remediation: "SC-2 adds presence greps for both required include entries plus a non-empty target-directory check"
+  - round: 2
+    date: "2026-11-30"
+    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "fabricated claims (provenance corruption)"
+        location: "§1 user intent, item-7 row"
+        ground: "the round-1 remediation replaced the review inventory's verbatim quote with a corrected-count paraphrase while the row kept its 'verbatim' label - count corrections were right, provenance handling was not"
+        remediation: "original verbatim quote restored (its 36 stands as a quote); the live-count correction stays parked in the Root-Cause disclosure outside the quote"
+  - round: 3
+    date: "2026-11-30"
+    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    findings: []
+    outcome: "zero findings - verbatim-restored quote with marked disclosure verified; counts consistent across all sections; include-entry checks stand; terminal cycle"

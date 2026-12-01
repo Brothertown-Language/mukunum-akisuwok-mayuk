@@ -44,10 +44,11 @@
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
 | SC-1 | `my-game/project.godot` declares `config_version=5` and features `("4.7")`; a headless import with the vendored binary completes with exit 0 | behavioral | run the vendored binary headless import/quit probe; parse exit code; grep features line |
-| SC-2 | Template autoloads are wired and a template menu scene loads | structural + behavioral | grep `project.godot` autoloads for AppConfig/SceneLoader/music/UI-sound entries; headless launch probe of a menu scene |
+| SC-2 | Template autoloads are wired and the maaacks plugin is enabled | structural | grep `project.godot`: the autoload block carries the AppConfig/SceneLoader/music-controller/UI-sound-controller entries; `editor_plugins/enabled` carries `addons/maaacks_game_template/plugin.cfg` |
 | SC-3 | Zero-fail import and no GDScript 1.x-only surface remains in ported scripts | structural | import logs (no fail entries); scan ported `.gd` files for 1.x-only tokens (`yield `, `onready `, `export(` in the 1.x form, 1.x-only `Array()`/`Dictionary()` API calls) via a scripted scan |
 | SC-4 | The core loop executes: level load → die pickup → challenge completion, driven by the automated harness | behavioral | run the 4.7+ harness driver against the ported project; completion with the loop-state assertions passing |
-| SC-5 | The main scene loads and reaches first render under the vendored binary | behavioral | headless launch probe with timeout + quit-after-load path |
+| SC-5 | The main scene loads and the game loop reaches steady running state without script errors under the vendored binary | behavioral | headless launch probe with timeout: scene load completes and the loop runs clean to the probe's quit point |
+| SC-6 | A template menu scene loads under the vendored binary | behavioral | headless launch probe of a menu scene path |
 
 ## 5. Dependencies
 
@@ -63,7 +64,7 @@
 | Requirement | Success criteria |
 |---|---|
 | R-1 | SC-1 |
-| R-2 | SC-2 |
+| R-2 | SC-2, SC-6 |
 | R-3 | SC-3 |
 | R-4 | SC-4, SC-5 |
 | R-5 | SC-4 |
@@ -82,8 +83,9 @@
 ## 8. Cost Frame
 
 - SC-1/SC-3/SC-5: headless import/scan/probe runs — minutes each; skipping any leaves a project that "exists" but whose portability claim is unevidenced — the port's entire purpose.
-- SC-2: grep + one launch probe — minutes; skipping it ships a menu layer that may dead-end the game at first render.
+- SC-2: grep set only — minutes; skipping it ships an unwired template (autoloads or plugin flag unverified) that surfaces as a dead launch, not as an import error.
 - SC-4: one harness run — minutes; skipping it means the port's parity claim rests on unverified hope — the founding record's engine-port deliverable fails its own staging promise.
+- SC-6: one launch probe — minutes; skipping it ships a menu layer that may dead-end the game at first use.
 
 ## 9. Edge Cases
 
@@ -97,6 +99,6 @@
 
 ## 10. Completion gate
 
-Every success criterion (SC-1 … SC-5) passes before the deliverable is complete; partial implementation is not permitted.
+Every success criterion (SC-1 … SC-6) passes before the deliverable is complete; partial implementation is not permitted.
 
 🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)
