@@ -45,7 +45,7 @@
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
 | SC-1 | Store coverage is complete and bidirectional | structural | scripted check: every `.issues/{N}/` folder in the store has a row in the table; every number referenced in `ROADMAP.md` resolves to an existing store record |
-| SC-2 | Ordering follows dependency grounds | structural | scripted precedence check over the doc's rows: #4 precedes #9 and #11; #3 precedes #11; #8 precedes #9, #3, #11 (the grounds stated in the records' dependency tables) |
+| SC-2 | Ordering follows dependency grounds | structural | scripted precedence check over the doc's rows: #4 precedes #9, #3, #11; #8 precedes #9; #3 precedes #11 — the pair set the records' dependency tables state directly (the #2 umbrella's binary chain appears as a cited prose note, not an instrument pair) |
 | SC-3 | Staging lines present with governing-record citations; no invented tickets | structural | grep `ROADMAP.md` for the Mohegan-content staging line citing #1's R-5/R-7/R-8 and the export-presets/itch lines; SC-1's bidirectional check covers the no-invention half |
 | SC-4 | Evergreen rule present; no snapshot dating | structural | grep `ROADMAP.md` for the "Updating this roadmap" section carrying the source-of-truth and update-in-flow statements; grep for absence of whole-document as-of/snapshot markers |
 
