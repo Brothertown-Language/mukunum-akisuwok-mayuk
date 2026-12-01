@@ -1,0 +1,19 @@
+spec:
+  - round: 1
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbf952f7ffeJT92xQc0qE50iJ)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument (class 5) / cross-reference sufficiency"
+        location: "§4 SC-2 pair set"
+        ground: "the instrument checked five pairs while the records' dependency tables state more directly (11 names #8, 4 names #8, 3 names #2, 9 names the #2 umbrella) - R-2 verified only on a subset"
+        remediation: "instrument widened to the complete directly-stated pair set: 4 precedes 9/3/11; 8 precedes 9/11/4; 3 precedes 11; 2 precedes 3 (umbrella row placed before #3 with its closure note)"
+      - class: "traceability both directions / decomposition"
+        location: "§3 R-1 row-fidelity conjuncts"
+        ground: "no SC observed the 'description drawn from its record' or 'state matching the recorded state' conjuncts - SC-1 checked only coverage and number resolution"
+        remediation: "new SC-5 (structural): scripted per-row compare of state string vs recorded status/labels and description vs record title/§1 gist; §6 R-1→SC-1, SC-5; §8 SC-5 cost line; §10 range SC-1..SC-5"
+      - class: "ambiguous criterion (class 4) / incapable instrument (class 5)"
+        location: "§3/§4 R-3 and SC-3 staging-line set"
+        ground: "the governing-record set did not resolve which staging lines are required - #1's staging sentence seeds an audio-pipeline track the instrument never grepped; a roadmap omitting it passed SC-3 under either reading"
+        remediation: "R-3 enumerates exactly four staging lines (Mohegan content, audio pipeline, export presets, itch publishing) each with its citation; SC-3's instrument greps each named line"
