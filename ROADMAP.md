@@ -1,19 +1,36 @@
 # Mukunum Akisuwok Mayuk — project roadmap
 
-The Modern Mohegan numbers maze. This document is the standing view of the project's staged work, derived from the repository's issue store (`.issues/`): every ticket's number, work, state, and ordering ground below is extracted from its store record. Sequencing is dependency-informed — the grounds cite the records that state them. Delivered tickets (closed state) are listed first because their work no longer gates anything; pending tickets follow in dependency order; #2 is the environment umbrella, open until its last part (#9) closes.
+The Modern Mohegan numbers maze. This document is the project's roadmap — a derived, evergreen view of the issue store (`.issues/`): where the project has been, what comes next and in what order, and what's deliberately not spec'd yet. Change the store first; this document follows.
 
-| # | Work | State | Ordering ground |
+**Where this is headed:** the maze runs on Godot 4.7+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, and this roadmap itself; what remains is a short, dependency-ordered ladder — stand up the game project on the template scaffold, wire the loader and test harness around it, port the 3.x maze code onto that base until the core loop runs verified — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
+
+## Delivered
+
+Closed tickets — their work no longer gates anything:
+
+| # | Work | State |
+|---|---|---|
+| 1 | Project identity and language-content governance — the Modern Mohegan numbers maze (mukunum-akisuwok-mayuk) | closed |
+| 6 | Game-studio agent scaffolding (.agents/) | closed |
+| 8 | Godot 4.7-stable binary + gdmcp CLI provisioning (part of #2) | closed (none) |
+| 12 | Project ROADMAP.md — evergreen staged-work sequence document | closed (documentation) |
+
+The founding governance record is in place; the game-studio agent layer (roles, skill cards, validators) is installed; any fresh clone provisions the vendored Godot 4.7-stable binary and the `gdmcp` CLI with one idempotent script; and the roadmap — this document — is itself delivered.
+
+## Pending — next in sequence
+
+Open tickets, ordered by what they need from each other (the reasons cite each record's own dependency table):
+
+| # | Work | State | Why here |
 |---|---|---|---|
-| 1 | Project identity and language-content governance — the Modern Mohegan numbers maze (mukunum-akisuwok-mayuk) | closed | prerequisite for #4, #11, #12 — cited by their §5 tables (delivered: closed) |
-| 6 | Game-studio agent scaffolding (.agents/) | closed | no recorded prerequisite (delivered: closed) |
-| 8 | Godot 4.7-stable binary + gdmcp CLI provisioning (part of #2) | closed (none) | prerequisite #4, #9, #11 — cited by #4 §5, #9 §5, #11 §5 (delivered: closed) |
-| 2 | Godot 4.7-stable dev environment — vendored binary, engine-lifecycle launcher, gdmcp agent control path | open (needs-approval) | prerequisite for #3 — cited by #3 §5 (umbrella over parts #8, #9; closes when both close, per its own record) |
-| 4 | Godot 4.7+ project baseline — my-game/ skeleton + maaacks template scaffold | open (needs-approval) | prerequisite #8, #1 — own §5 table; prerequisite for #3, #9, #11, #12 — cited by their §5 tables |
-| 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | open (needs-approval) | depends on #4, #8 — own §5 table |
-| 3 | gdUnit4 headless test harness | open (needs-approval) | depends on #2, #4 — own §5 table |
-| 11 | Cherokee Numbers Maze — Godot 3.x→4.7+ code port | open (needs-approval) | depends on #4, #3, #8, #1 — own §5 table |
-| 5 | Engine reference and asset acquisition plumbing | open (needs-approval) | no recorded prerequisite (its own record marks the #4 row not needed for this deliverable) |
-| 12 | Project ROADMAP.md — evergreen staged-work sequence document | open (needs-approval, documentation) | this document's spec — depends on #1, #4, #11 — cited by its own §5 content-source rows |
+| 2 | Godot 4.7-stable dev environment — vendored binary, engine-lifecycle launcher, gdmcp agent control path | open (needs-approval) | the environment umbrella; it closes when its parts close — #8 delivered, #9 last (its own record) |
+| 4 | Godot 4.7+ project baseline — my-game/ skeleton + maaacks template scaffold | open (needs-approval) | first needed: grounds in its own §5 — the delivered binary (#8) and the founding record (#1); everything game-facing stages from it — #9, #3, #11 (their §5 tables) |
+| 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | open (needs-approval) | targets #4's `my-game/` and drives #8's binary — own §5 table |
+| 3 | gdUnit4 headless test harness | open (needs-approval) | drives #8's binary inside #4's project — own §5 table |
+| 11 | Cherokee Numbers Maze — Godot 3.x→4.7+ code port | open (needs-approval) | lands into #4's baseline, verified by #3's harness, runs on #8's binary — own §5 table |
+| 5 | Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference #15; asset acquisition plumbing #14) | open (needs-approval) | umbrella; closes when its parts close — grounded in #1's content-gate context (its own §5) |
+| 14 | Asset acquisition plumbing — manifest-driven itch.io fetch + inventory/attribution checker (part of #5) | open (needs-approval) | #5's acquisition part — own §5 table (its #4 row marked not needed for this deliverable) |
+| 15 | Curated Godot engine reference (part of #5) | open (needs-approval) | #5's reference part — own §5 table |
 
 ## Not yet spec'd
 
@@ -33,5 +50,3 @@ This document must stay current, and it is designed to:
 - Adding a ticket, changing a state, converting a staging line into a spec, or closing work: change the store first, then change the matching row here in the same change — re-running the extraction is the update mechanic, not a separate audit.
 
 Nothing here authorizes the sequenced work's implementation; the tickets and the pipeline own that.
-
-
