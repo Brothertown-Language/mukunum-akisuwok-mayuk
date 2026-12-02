@@ -4,7 +4,7 @@
 
 **Problem Statement.** Asset sources, licenses, and attribution have no pipeline in this repo: acquisition would be per-asset ad-hoc work, and shipped assets would risk shipping unattributed — repeating per-session research and risking unattributed shipped content.
 
-**Root Cause / Motivation.** Issue #5 originally carried this plumbing bundled with the curated engine reference under one ticket; a 2026-12-01 spec review judged the bundle roadmap-fat — its SC set partitioned into two disjoint verifiable sets over disjoint surfaces sharing no seam — and the developer ordered the split ("need splitting or refactoring into multiple specs"). This part carries the acquisition plumbing: the reviewed mechanics (sibling `catacomb-paws`, reviewed live 2026-11-30 — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `my-game/ATTRIBUTION.md`), adopted as this repo's own pipeline. The engine reference is the sibling part's deliverable (#5).
+**Root Cause / Motivation.** Issue #5 originally carried this plumbing bundled with the curated engine reference under one ticket; a 2026-12-01 spec review judged the bundle roadmap-fat — its SC set partitioned into two disjoint verifiable sets over disjoint surfaces sharing no seam — and the developer ordered the split ("need splitting or refactoring into multiple specs"). This part carries the acquisition plumbing: the reviewed mechanics (sibling `catacomb-paws`, reviewed live 2026-11-30 — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `mukunum-akisuwok-mayuk/ATTRIBUTION.md`), adopted as this repo's own pipeline. The engine reference is the sibling part's deliverable (#5).
 
 **Approach Chosen.** Stand up the manifest-driven acquisition pipeline: an asset manifest (schema shipped with the deliverable; entries added by later content specs — an empty manifest is valid), a manifest-driven itch.io fetch script adapting the reviewed mechanics, an assets-inventory doc, an attribution discipline, and a repo-local checker enforcing manifest↔inventory↔attribution agreement. No third-party assets are downloaded by this deliverable — plumbing only; acquisition executes when a content spec needs its assets.
 
@@ -16,7 +16,7 @@
 **Key Design Decisions.**
 1. The fetch script reads its token from `.env` at runtime only if present, stays failure-tolerant per asset (a failed download never aborts the manifest run), and takes its output dir as an argument — adapted from the reviewed mechanics where verified (`.env` load, per-asset failure tolerance, output-dir argument), with this deliverable's NEW manifest input construct (the reviewed source hard-codes its five downloads — §7 carries the exact source facts) and its per-asset manual-download note emission (the reviewed source emits one hard-coded keyed note block; per-asset emission is this part's adaptation). Trade-off: behavior carried where verified, and the carried-vs-new boundary stated on both sides rather than claimed.
 2. The no-key run is a clean, accounted completion — not the reviewed source's abort: live execution of the reviewed script (2026-12-01) evidenced warn-then-abort at the unguarded token dereference under `set -euo pipefail` (exit 1 before any summary); this part's script deliberately diverges — with `.env` absent it emits the missing-credential warning, then completes the manifest run reporting every asset's no-key status with its destination path and the manual-download note (the reviewed summary pattern), exiting 0. Trade-off: the run never downloads without credentials, and an unattended no-key invocation is an accounted state, not an error.
-3. The inventory is maintained at acquisition time: every manifest asset gets a source/license/contents row, and shipped (`my-game/`) assets carry attribution — enforced by the checker, not by memory. Trade-off: a seeded disagreement must be remediated before the checker passes again — the discipline is mechanical, not aspirational.
+3. The inventory is maintained at acquisition time: every manifest asset gets a source/license/contents row, and shipped (`mukunum-akisuwok-mayuk/`) assets carry attribution — enforced by the checker, not by memory. Trade-off: a seeded disagreement must be remediated before the checker passes again — the discipline is mechanical, not aspirational.
 4. No third-party assets are downloaded by this deliverable — the manifest ships before its first execution. Trade-off: the pipeline is verified to the no-credential/no-key path and the checker's agreement behavior; first real acquisition is a later flow's demo.
 
 **User Intent / Original Prompt.** (verbatim, dated)
@@ -35,14 +35,14 @@
 ## 3. Requirements
 
 - **R-1.** An asset acquisition script SHALL exist adapting the reviewed `fetch_assets.sh` mechanics — manifest-driven itch.io downloads, `.env`-sourced token read at runtime (never stored in the repo), per-asset failure tolerance, output-dir argument.
-- **R-2.** An asset manifest (the fetch script's input; schema shipped with the deliverable, entries added by later content specs — an empty manifest is valid), an assets-inventory doc, and an attribution discipline SHALL be enforced by a repo-local checker: every manifest entry SHALL carry an inventory row with source/license/contents, and every shipped `my-game/assets/` object SHALL carry an attribution row per the reviewed `my-game/ATTRIBUTION.md` pattern.
+- **R-2.** An asset manifest (the fetch script's input; schema shipped with the deliverable, entries added by later content specs — an empty manifest is valid), an assets-inventory doc, and an attribution discipline SHALL be enforced by a repo-local checker: every manifest entry SHALL carry an inventory row with source/license/contents, and every shipped `mukunum-akisuwok-mayuk/assets/` object SHALL carry an attribution row per the reviewed `mukunum-akisuwok-mayuk/ATTRIBUTION.md` pattern.
 
 ## 4. Success criteria
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
 | SC-1 | With `.env` absent, the script warns about the missing credentials, completes the manifest run without aborting, reports every manifest asset's no-key status with its destination path and the manual-download note, creates its output dir, and exits 0 in bounded time | behavioral | run the script with `.env` absent over a scratch-copied manifest fixture carrying at least two schema-valid entries (the delivered manifest stays entry-free per R-2; the fixture is scratch, never committed); assert warning emitted, exit code 0, output dir exists, and the per-asset summary names every fixture asset with its destination path, its no-key status, and the manual-download note |
-| SC-2 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `my-game/assets/` object without an attribution row → run → disagreement verdict; restore |
+| SC-2 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `mukunum-akisuwok-mayuk/assets/` object without an attribution row → run → disagreement verdict; restore |
 | SC-3 | No credential material exists in the repo: the script contains no literal token, and no `.env` is committed | structural | grep the script + repo for token literal / committed `.env` (`.gitignore` carries the exclusion) |
 
 ## 5. Dependencies
@@ -50,9 +50,9 @@
 | Reference | Relationship | Status |
 |---|---|---|
 | #5 (umbrella, recomposed) | this spec is its acquisition part — seams recorded there | satisfied |
-| Review of `catacomb-paws` reference plumbing | pattern source — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `my-game/ATTRIBUTION.md` | satisfied (read live 2026-11-30) |
+| Review of `catacomb-paws` reference plumbing | pattern source — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `mukunum-akisuwok-mayuk/ATTRIBUTION.md` | satisfied (read live 2026-11-30) |
 | itch.io API | the fetch script's download endpoint (`api/1/authors/{author}/items/{id}/download`) | satisfied (endpoint + failure-tolerance behavior read in `fetch_assets.sh`, live 2026-11-30) |
-| #4 (game project baseline) | final shipping home of assets (`my-game/assets/`) — not needed for this deliverable | pending (not blocking) |
+| #4 (game project baseline) | final shipping home of assets (`mukunum-akisuwok-mayuk/assets/`) — not needed for this deliverable | pending (not blocking) |
 
 ## 6. Traceability
 

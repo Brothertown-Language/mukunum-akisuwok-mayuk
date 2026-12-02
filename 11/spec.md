@@ -6,7 +6,7 @@
 
 **Root Cause / Motivation.** The repo is the home of the Modern Mohegan numbers maze game; the developer ordered "add spec to upgrade code for godot 4.7+" — the existing maze code must move to the 4.7+ line this repo's environment targets, and the existing code is the starting asset (levels, dice logic, maze generation, UI, audio wiring). A 2026-12-01 scope review of #4 judged its bundled scope roadmap-fat; the developer ordered the split with the original revised as the first spec in the sequence, making the port a standalone spec.
 
-**Approach Chosen.** Port the 3.x codebase into the `my-game/` baseline (#4): GDScript 1.x scripts ported to GDScript 2.x, `.tscn` scenes and resources imported clean under 4.7+, autoloads rewired onto the baseline's template autoload layer. Verification runs under the vendored 4.7-stable binary through an automated core-loop driver adapted from the source repo's scratch-harness pattern, as part of the gdUnit harness surface (#3).
+**Approach Chosen.** Port the 3.x codebase into the `mukunum-akisuwok-mayuk/` baseline (#4): GDScript 1.x scripts ported to GDScript 2.x, `.tscn` scenes and resources imported clean under 4.7+, autoloads rewired onto the baseline's template autoload layer. Verification runs under the vendored 4.7-stable binary through an automated core-loop driver adapted from the source repo's scratch-harness pattern, as part of the gdUnit harness surface (#3).
 
 **Alternatives Considered & Why Discarded.**
 - *Upgrade `NumbersMaze.godot` in place* — discarded: a spec's scope covers exactly one repository and is filed in that store; the in-place route is that sibling repo's store. This repo needs its own 4.7+ codebase; the sibling stays a read-only reference (§2/Dependencies). An in-place sibling upgrade, if ever ordered, is a spec in that repo's store.
@@ -15,7 +15,7 @@
 - *Port standalone, not riding the baseline's template autoload layer* — discarded: the developer ordered the template incorporated (`#4`'s review item 5) and the reviewed wiring shows the UI layer riding it; a second autoload topology in one repo duplicates maintenance for no stated gain.
 
 **Key Design Decisions.**
-1. The port lands in `my-game/` riding #4's maaacks template autoload layer (AppConfig/SceneLoader/music/UI-sound controllers): the 3.x-native wiring is rewired to it. Trade-off: one-time port cost, recurring menu/scene-loader benefit.
+1. The port lands in `mukunum-akisuwok-mayuk/` riding #4's maaacks template autoload layer (AppConfig/SceneLoader/music/UI-sound controllers): the 3.x-native wiring is rewired to it. Trade-off: one-time port cost, recurring menu/scene-loader benefit.
 2. The language content stays Cherokee during the port (placeholder-neutral). Mohegan content replacement is governed by the founding record's gates — entry-canon rule (#1 R-5), consultation register (#1 R-7), tribal-property gate (#1 R-8) — a separate later spec. Trade-off: game parity is verified against the existing content; content work follows on a verified base.
 3. Port verification is the automated core-loop driver (the source repo's documented scratch-harness pattern — a level with dice, exercising the loop, exiting on success), not manual playthrough. Trade-off: driver authoring cost bought for an instrument-reproducible behavior claim.
 
@@ -27,7 +27,7 @@
 
 ## 2. Not Included
 
-- The `my-game/` baseline and maaacks template scaffold itself — #4's scope; one spec per deliverable (the 2026-12-01 split). The port builds on it (Dependencies).
+- The `mukunum-akisuwok-mayuk/` baseline and maaacks template scaffold itself — #4's scope; one spec per deliverable (the 2026-12-01 split). The port builds on it (Dependencies).
 - Mohegan language-content replacement (word/audio) — governed by founding record #1's R-5 (entry-canon rule), R-7 (consultation register), R-8 (tribal-property gate); a later spec stages it on this verified base.
 - Export presets (android/html5/tv — the 3.x source carries `export_presets*.cfg`) — desktop runtime only here.
 - itch publishing — later release work.
@@ -36,7 +36,7 @@
 
 ## 3. Requirements
 
-- **R-1.** The Cherokee Numbers Maze codebase SHALL be upgraded into this repo as Godot 4.7+ code: every GDScript ported to GDScript 2.x, all scenes/resources importing with zero failures, and the game's autoloads and main scene wired in `my-game/project.godot`.
+- **R-1.** The Cherokee Numbers Maze codebase SHALL be upgraded into this repo as Godot 4.7+ code: every GDScript ported to GDScript 2.x, all scenes/resources importing with zero failures, and the game's autoloads and main scene wired in `mukunum-akisuwok-mayuk/project.godot`.
 - **R-2.** The ported game SHALL run under the vendored 4.7-stable binary with its documented core loop executing: maze traversal, die pickup matching the level's challenge, exploding collected dice, and challenge completion advancing to a larger level (the source README's loop description).
 - **R-3.** Port verification SHALL be automated: the source repo's scratch-harness pattern (`misc/TestScene.tscn`, a level-with-dice driver that exercises the loop and exits) SHALL have a 4.7+ equivalent driving the core behaviors as part of the gdUnit harness and test scene surface (#3).
 
@@ -52,7 +52,7 @@
 
 | Reference | Relationship | Status |
 |---|---|---|
-| #4 (project baseline) | `my-game/` project + template autoload layer the port lands into and rewires onto | pending (awaiting approval; the developer's sequence order files this port as the next-needed spec after it) |
+| #4 (project baseline) | `mukunum-akisuwok-mayuk/` project + template autoload layer the port lands into and rewires onto | pending (awaiting approval; the developer's sequence order files this port as the next-needed spec after it) |
 | #3 (test harness) | gdUnit surface carries the port's automated verification (R-3/SC-2) | pending (awaiting approval) |
 | #8 (binary + CLI provisioning) | vendored 4.7-stable binary the probes and driver run under | satisfied (delivered: version-verified 4.7.stable.official.5b4e0cb0f per merged PR #10, 2026-12-01) |
 | Source repo `NumbersMaze.godot` (read-only sibling) | the 3.x codebase being upgraded — scripts/scenes/resources/autoloads | satisfied (read live 2026-11-30: `config_version=4`, GDScript 1.x class registry, main scene `main/Main.tscn`, scratch harness `misc/TestScene.tscn`) |

@@ -20,7 +20,7 @@
 
 **User Intent / Original Prompt.** (all 2026-11-30, this session, verbatim)
 - "review sibling repo `catacomb-paws` for godot tooling for use by the agent for development work. discuss."
-- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 4 per the review's inventory: "gdUnit4 — unit test framework with stock runtest.sh/runtest.cmd headless-capable runners; smoke test exists (my-game/test/SplashTest.gd); enabled; my-game/reports/report_1…report_6 hold HTML + results.xml — evidence the headless test loop was actually run ~6 times".
+- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 4 per the review's inventory: "gdUnit4 — unit test framework with stock runtest.sh/runtest.cmd headless-capable runners; smoke test exists (mukunum-akisuwok-mayuk/test/SplashTest.gd); enabled; mukunum-akisuwok-mayuk/reports/report_1…report_6 hold HTML + results.xml — evidence the headless test loop was actually run ~6 times".
 
 ## 2. Not Included
 
@@ -31,7 +31,7 @@
 
 ## 3. Requirements
 
-- **R-1.** gdUnit4 v6.2.0 SHALL be vendored at `my-game/addons/gdUnit4/` and enabled in the project's `editor_plugins/enabled`.
+- **R-1.** gdUnit4 v6.2.0 SHALL be vendored at `mukunum-akisuwok-mayuk/addons/gdUnit4/` and enabled in the project's `editor_plugins/enabled`.
 - **R-2.** A headless runner entry (the addon's `runtest.sh` wired per upstream usage) SHALL invoke the vendored 4.7-stable binary (#2) in headless mode against the project's test suite, SHALL reflect the suite outcome in its exit code (zero = all pass, nonzero = any failure), and SHALL emit XML + HTML reports under the `reports/` convention (numbered run directories carrying `results.xml` and the HTML report).
 - **R-3.** An initial smoke suite SHALL exist (GDScript test suites in the project's test directory) exercising project load and at least one core behavior, passing under the vendored binary.
 
@@ -42,14 +42,14 @@
 | SC-1 | A headless runner run completes, produces a report run directory with `results.xml` + HTML report, and its exit code is zero for a passing suite | behavioral | run the runner headlessly against the suite; verify artifacts exist and exit code is 0 |
 | SC-2 | The runner detects failures: a temporarily-injected failing assertion yields a nonzero exit and the failure recorded in the report; after restoration the suite passes again | behavioral | inject a failing assertion in the smoke suite → run → verify nonzero exit + failure entry in `results.xml`; restore → run → zero exit |
 | SC-3 | The smoke suite passes and its coverage includes project load plus at least one core behavior | behavioral | run the runner: zero exit; the report's test list names a project-load test and a core-behavior test |
-| SC-4 | gdUnit4 is vendored at `my-game/addons/gdUnit4/` (plugin.cfg v6.2.0) and enabled in project settings | structural | grep addon path + `project.godot` enabled-plugins for `gdUnit4` |
+| SC-4 | gdUnit4 is vendored at `mukunum-akisuwok-mayuk/addons/gdUnit4/` (plugin.cfg v6.2.0) and enabled in project settings | structural | grep addon path + `project.godot` enabled-plugins for `gdUnit4` |
 
 ## 5. Dependencies
 
 | Reference | Relationship | Status |
 |---|---|---|
 | #2 (dev environment) | vendored 4.7-stable binary the runner drives | pending (#2 files first in sequence at implementation) |
-| #4 (game project baseline) | `my-game/addons/` + project.godot the harness lives in | pending (#4 files in sequence with this spec; the addon enablement instruments both) |
+| #4 (game project baseline) | `mukunum-akisuwok-mayuk/addons/` + project.godot the harness lives in | pending (#4 files in sequence with this spec; the addon enablement instruments both) |
 | gdUnit4 upstream (Mike Schulze) | framework source — vendored copy reviewed in `catacomb-paws/my-game/addons/gdUnit4/` (v6.2.0, runtest.sh/runtest.cmd present) | satisfied |
 
 ## 6. Traceability
