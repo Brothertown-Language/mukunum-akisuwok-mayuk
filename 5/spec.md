@@ -1,4 +1,4 @@
-# [SPEC] Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference part; asset acquisition plumbing #14)
+# [SPEC] Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference #15; asset acquisition plumbing #14)
 
 ## 1. Intent and Executive Summary
 
@@ -6,7 +6,7 @@
 
 **Root Cause / Motivation.** The 2026-12-01 developer review ordered the restructuring ("review all open specs for specs which are more roadmap like and need splitting or refactoring into multiple specs"): this record is accordingly recomposed into an umbrella — the reference part and the plumbing part now live in part specs, and this umbrella records the distribution, the seams between the parts, and the re-evaluation's grounds. The original incorporation order itself bundled the two groups ("add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]") — the split executes the delegated judgment on the observed partition, the same structural failure this store's #2 recomposition had already witnessed.
 
-**Approach Chosen.** Umbrella over two parts, with no requirements of its own: the reference part — the curated Godot engine reference (see Parts); the plumbing part — **#14**, the asset acquisition pipeline. The original reviewed toolset shape (sibling `catacomb-paws`, reviewed live 2026-11-30) is unchanged — only its distribution across specs moved.
+**Approach Chosen.** Umbrella over two parts, with no requirements of its own: **#15** — the curated Godot engine reference (docs artifact; link-check instrument); **#14** — the asset acquisition pipeline (script, manifest, inventory, attribution, checker). The original reviewed toolset shape (sibling `catacomb-paws`, reviewed live 2026-11-30) is unchanged — only its distribution across specs moved.
 
 **Alternatives Considered & Why Discarded.**
 - *Keep #5 as one spec* — discarded on the 2026-12-01 order; the observed failure is structural: two disjoint verifiable sets over disjoint surfaces, the store's third instance of the pattern (after #2 and #4).
@@ -51,7 +51,7 @@
 
 ## 6. Re-evaluation grounds
 
-The restructuring was developer-ordered (2026-12-01: "review all open specs for specs which are more roadmap like and need splitting or refactoring into multiple specs and updating the roadmap file for"). The review examined every open spec in the store against the observed-split factors (disjoint verifiable SC sets over disjoint surfaces; internally-sequenced stages; union-of-separate-directives provenance): #2 (already umbrella), #3, #4, #9, #11, #12 read focused — #5 read as the bundle-fat instance. The reference part's spec is the pre-split artifact's R-1/SC-1 content pending its own renumbering at the next store reconciliation; the plumbing part is #14. The prior spec's validation history is carried by the part specs' remediated instruments.
+The restructuring was developer-ordered (2026-12-01: "review all open specs for specs which are more roadmap like and need splitting or refactoring into multiple specs and updating the roadmap file for"). The review examined every open spec in the store against the observed-split factors (disjoint verifiable SC sets over disjoint surfaces; internally-sequenced stages; union-of-separate-directives provenance): #2 (already umbrella), #3, #4, #9, #11, #12 read focused — #5 read as the bundle-fat instance. The parts now stand as their own specs: #15 (reference) and #14 (plumbing). The pre-split instrument content carries into the parts' remediated instruments.
 
 ## 7. Closure order
 

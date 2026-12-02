@@ -1,8 +1,9 @@
-title: '[SPEC] Engine reference and asset acquisition plumbing'
+title: '[SPEC] Engine reference and asset acquisition plumbing — umbrella over recomposed
+  parts (engine reference #15; asset acquisition plumbing #14)'
 status: open
 labels:
 - needs-approval
 body: ''
 created_at: '2026-12-01T04:36:54+00:00'
-updated_at: '2026-12-01T04:36:56+00:00'
+updated_at: '2026-12-02T01:15:52+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/5
