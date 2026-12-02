@@ -1,11 +1,19 @@
 
-  - round: 3
+  - round: 4
     date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcb9c08c1ffeMDp4L0eU2CDctp)"
+    reviewer: "fresh-context subagent (ses_dcb98e8d5ffe3vBRCg6m88s4Ey)"
     verdict: FAIL
     repo_boundary_containment: "PASS (scope + home)"
     findings:
-      - class: "gap analysis / problem fit (instrument-coverage mechanism)"
-        location: "§4 SC-1 - content substance unobserved"
-        ground: "the instrument set verified existence/link/version-target only - a stub topic doc passed the gate while the stated problem (re-research avoidance via documented engine facts) stayed unsolved; §8's own stub-harm line named the shipped defect the stated instrument cannot detect"
-        remediation: "SC-1 extended: per topic doc, outline coverage over the reviewed counterpart's substance areas (adaptation and renaming allowed) with prose under every outlined area - stubs fail; no count threshold"
+      - class: "cross-reference sufficiency"
+        location: "the 4.7+ pin - load-bearing, uncited"
+        ground: "the version pin grounds approach/KDD-2/R-1/SC-1/§9 yet §7 sourced it nowhere; the store grounds it (#8 delivered version-verified binary per PR #10; #4 R-1 features line)"
+        remediation: "§7 row added citing #8's delivered evidence and #4's features line, read live 2026-12-01"
+      - class: "cross-reference sufficiency"
+        location: "§9 edge 2 resolution"
+        ground: "resolution cell cited 'R-1 currency statements' - no such clause in R-1; the actual guard rides KDD-2 whose stated trigger did not cover the row's own trigger"
+        remediation: "resolution rewritten to the actual guard: dated-entry discipline + the sweep interval disclosed as the staleness window, per KDD-2"
+      - class: "layout non-conformance (class 9)"
+        location: "§2 'Any game content creation.'"
+        ground: "bare subject with no one-line rationale - the section's per-entry mandatory content"
+        remediation: "rationale added (no reviewed requirement calls for it)"

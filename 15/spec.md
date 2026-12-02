@@ -27,7 +27,7 @@
 - The asset-acquisition plumbing — sibling part #14; one spec per deliverable (the 2026-12-01 split).
 - The unity/unreal/gamemaker engine-reference subtrees — engine-mismatched for this repo.
 - The tribal-property permission gate on Mohegan content — founding record #1 R-8 governs it; this part documents engine facts only.
-- Any game content creation.
+- Any game content creation — no reviewed requirement calls for it (the incorporation items name tooling and content-gated specs, not content).
 - The incorporation inventory's `asset-download-guide` and `docs/AGENTS.md` surfaces — the split's requirement set carries neither (the guide's substance rides #14's script summary; the repo's agent documentation lives in the root AGENTS.md and the #6-delivered `.agents/` scaffolding). A future need re-files either.
 
 ## 3. Requirements
@@ -60,6 +60,7 @@
 |---|---|---|---|
 | Reviewed reference structure | structure source | `catacomb-paws/docs/engine-reference/` | `ls` live 2026-11-30 (`README.md` + gamemaker/godot/unity/unreal) |
 | Founding record | content-gate context — the tribal-property gate governing the §2 exclusion | `mukunum-akisuwok-mayuk#1` R-8 | read live 2026-11-30 (verified in the pre-split parent's §7; the citation carries into this part's §2) |
+| #8 environment provisioning | the 4.7+ pin the reference documents — the delivered, version-verified binary | #8 delivered: `4.7.stable.official.5b4e0cb0f` per merged PR #10; #4 R-1 features `PackedStringArray("4.7")` | read live 2026-12-01 (PR #10 evidence carried in #4's and #11's §5 records) |
 
 ## 8. Cost Frame
 
@@ -70,7 +71,7 @@
 | Condition | Expected behavior | Resolution |
 |---|---|---|
 | The environment's pinned version changes (an #8 upgrade) | the topic docs' version statements are swept and updated in the same flow; a stale version statement is SC-1's own failure mode | R-1's version-target statements |
-| An upstream Godot deprecation lands between reference updates | the deprecated-apis topic doc records the deprecation with its source date; the sweep-on-change flow updates the doc (the doc's currency is the sweep's, not a per-read guarantee) | R-1 currency statements |
+| An upstream Godot deprecation lands between reference updates | deprecation entries in the reference carry upstream provenance dates; a mid-window upstream deprecation is caught by the next sweep — the doc's staleness window is the sweep interval, disclosed by the design decision, never pretended current | KDD-2's sweep-on-change flow and dated-entry discipline |
 
 ## 10. Completion gate
 
