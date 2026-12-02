@@ -55,3 +55,17 @@ spec:
         location: "§4 SC-4 instrument"
         ground: "R-4 requires three rule elements but the instrument grepped only two - the doc = derived view clause was unnamed and unobserved"
         remediation: "instrument now greps for all three R-4 rule elements verbatim"
+  - round: 5
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbe870d3ffeTVn0dRKsTKQWhR)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "ambiguous criterion (class 4, feasibility residual)"
+        location: "§3 R-2 / §4 SC-2(iii) — pair-unconstrained rows"
+        ground: "for #5 and #6 no store §5 row states an ordering pair - the doc could neither cite a satisfying row nor invent a ground; the strict reading made R-2/SC-2 jointly unsatisfiable, the lenient reading unadopted in the text"
+        remediation: "R-2's ground semantics split: pair-bearing rows cite the record rows stating their pairs; pair-unconstrained rows state the no-recorded-prerequisite fact; SC-2 (iii-a)/(iii-b)/(iii-c) instrument each side"
+      - class: "incapable instrument (class 5) / gap analysis"
+        location: "§4 SC-1 negative side"
+        ground: "surjective checks only - a non-numbered main-table row presenting future work as a ticket (R-3's prohibition) or a duplicated filing row escaped every instrument"
+        remediation: "SC-1 now bijective: the table parses row-by-row, every data row resolving to a distinct store filing number; both violation classes are the detectable itself"
