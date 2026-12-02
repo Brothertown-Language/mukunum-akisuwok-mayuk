@@ -1,93 +1,60 @@
-# [SPEC] Engine reference and asset acquisition plumbing
+# [SPEC] Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference part; asset acquisition plumbing #14)
 
 ## 1. Intent and Executive Summary
 
-**Problem Statement.** No curated engine reference and no asset-acquisition plumbing exist in this repo: engine facts would be re-researched every session, and asset sources, licenses, and attribution have no inventory — repeating per-session research and risking unattributed shipped assets.
+**Problem Statement.** The spec this record originally carried — the engine reference and the asset acquisition plumbing as one artifact — crossed concerns: its success-criterion set partitioned into two disjoint verifiable sets over disjoint surfaces sharing no seam (the reference's link-check instrument over `docs/engine-reference/` vs the plumbing's script-run, checker-run, and credential-grep instruments), and an either/or problem statement ("no curated engine reference and no asset-acquisition plumbing") stated two separate defects.
 
-**Root Cause / Motivation.** The repo is bare (#1). The sibling review (2026-11-30) found the reviewed repo's `docs/engine-reference/` (curated engine reference with a Godot subtree), a manifest-driven itch.io asset-fetch script (`scripts/fetch_assets.sh`: `.env`-sourced token, per-asset failure tolerance, output-dir argument), an assets-inventory doc (per-asset source/license/contents rows), and ATTRIBUTION discipline — and the developer ordered item 8 incorporated.
+**Root Cause / Motivation.** The 2026-12-01 developer review ordered the restructuring ("review all open specs for specs which are more roadmap like and need splitting or refactoring into multiple specs"): this record is accordingly recomposed into an umbrella — the reference part and the plumbing part now live in part specs, and this umbrella records the distribution, the seams between the parts, and the re-evaluation's grounds. The original incorporation order itself bundled the two groups ("add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]") — the split executes the delegated judgment on the observed partition, the same structural failure this store's #2 recomposition had already witnessed.
 
-**Approach Chosen.** Adapt the reviewed structure: seed `docs/engine-reference/` with a Godot-only curated reference (this repo targets a single engine — the unity/unreal/gamemaker subtrees are not carried); adapt the fetch-script mechanics to this repo's asset manifest; adopt the inventory + ATTRIBUTION doc patterns.
+**Approach Chosen.** Umbrella over two parts, with no requirements of its own: the reference part — the curated Godot engine reference (see Parts); the plumbing part — **#14**, the asset acquisition pipeline. The original reviewed toolset shape (sibling `catacomb-paws`, reviewed live 2026-11-30) is unchanged — only its distribution across specs moved.
 
 **Alternatives Considered & Why Discarded.**
-- *Carry all four engine subtrees (godot/unity/unreal/gamemaker) as reviewed* — discarded: this repo's work is Godot-only; dead subtrees are maintenance weight with no consumer in this repo's spec set.
-- *No manifest; ad-hoc per-asset downloads* — discarded: the reviewed repo's working inventory proves the manifest discipline's value (license tracking + reproducible acquisition); ad-hoc work is what produced the inventory's corrective doc in the first place.
-- *Token stored in repo config for CI convenience* — discarded: no secrets in output/code/commits (floor); the reviewed script's `.env`-at-runtime pattern keeps the token user-side and out of the store.
+- *Keep #5 as one spec* — discarded on the 2026-12-01 order; the observed failure is structural: two disjoint verifiable sets over disjoint surfaces, the store's third instance of the pattern (after #2 and #4).
+- *Three-way split (reference; fetch script; manifest/inventory/attribution)* — discarded: fetch script, manifest, inventory, and attribution form one pipeline whose checker enforces the manifest↔inventory↔attribution agreement — separating them duplicates the checker's seam without separating concerns further.
 
 **Key Design Decisions.**
-1. The fetch script reads its token from `.env` at runtime only if present, stays failure-tolerant per asset (a failed download never aborts the manifest run), and takes its output dir as an argument — mirroring the reviewed mechanics verbatim where reviewed behavior was verified.
-2. The inventory is maintained at acquisition time: every manifest asset gets a source/license/contents row, and shipped (`my-game/`) assets carry attribution — the license-hygiene bar the founding record's content gates ride beside (tribal-property gate #1 R-8 governs Mohegan content separately).
-3. No third-party assets are downloaded by this deliverable — plumbing only; content acquisition stages with the content specs that need it. Trade-off: the manifest ships before its first execution.
+1. The part count is two, split on the natural fault line the instruments reveal: documentation-content artifacts (reference docs; link/read instruments) vs acquisition tooling (script/checker/greps). Trade-off: two numbers to shepherd; bought for independently verifiable, independently deliverable parts.
+2. The umbrella carries no requirements of its own — every requirement lives in exactly one part spec; the umbrella's content is parts, seams, and grounds only. Trade-off: a reader follows the sibling references for requirements — the part bodies are self-sufficient.
+3. **Authorization consequence (recorded per the recomposition protocol):** implementation/PR authorization carried for the pre-split scope was none — the ticket sat at the approval gate — so nothing was void; the parts proceed only under the authorization the developer states for them.
 
-**User Intent / Original Prompt.** (all 2026-11-30, this session, verbatim)
-- "review sibling repo `catacomb-paws` for godot tooling for use by the agent for development work. discuss."
-- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 8 per the review's inventory: "Engine reference + asset plumbing — docs/engine-reference/godot/ (curated; unity/unreal/gamemaker siblings exist), docs/AGENTS.md, ASSETS-INVENTORY.md, asset-download-guide, scripts/fetch_assets.sh".
+**User Intent / Original Prompt.** (verbatim, dated)
+- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" (2026-11-30)
+- "review all open specs for specs which are more roadmap like and need splitting or refactoring into multiple specs and updating the roadmap file for" (2026-12-01 — the restructuring order this record executes)
 
 ## 2. Not Included
 
-- Downloading any third-party assets now — the manifest and plumbing ship; acquisition executes when a content spec needs its assets.
-- The unity/unreal/gamemaker engine-reference subtrees — engine-mismatched for this repo.
-- The tribal-property permission gate on Mohegan content — founding record #1 R-8 governs it; this spec's license plumbing is for third-party engine/asset material.
+- No requirements live in this umbrella — every requirement lives in a part spec; this record states the distribution and seams only.
+- The tribal-property permission gate on Mohegan content — founding record #1 R-8 governs it; the plumbing part's license discipline is for third-party engine/asset material.
 - Any game content creation.
 
-## 3. Requirements
+## 3. Parts
 
-- **R-1.** A curated Godot engine reference SHALL exist under `docs/engine-reference/` — an entrypoint doc plus the topic-file set the reviewed sibling's godot subtree carries (VERSION, breaking-changes, current-best-practices, deprecated-apis, modules), each topic doc adapted to this repo's 4.7+ target — and the entrypoint's internal links resolving.
-- **R-2.** An asset acquisition script SHALL exist adapting the reviewed `fetch_assets.sh` mechanics — manifest-driven itch.io downloads, `.env`-sourced token read at runtime (never stored in the repo), per-asset failure tolerance, output-dir argument.
-- **R-3.** An asset manifest (the fetch script's input; schema shipped with the deliverable, entries added by later content specs — an empty manifest is valid), an assets-inventory doc, and an attribution discipline SHALL be enforced by a repo-local checker: every manifest entry SHALL carry an inventory row with source/license/contents, and every shipped `my-game/assets/` object SHALL carry an attribution row per the reviewed `my-game/ATTRIBUTION.md` pattern.
-
-## 4. Success criteria
-
-| ID | Criterion | Class | Instrument |
+| Part | Spec | Deliverables | Verification surface |
 |---|---|---|---|
-| SC-1 | The entrypoint exists, its internal links resolve, and every required topic doc exists and states the engine-version target it documents | structural | link check over the entrypoint's link set; read each topic doc for its 4.7 target statement |
-| SC-2 | The fetch script completes cleanly without credentials — warns about the missing `.env`, creates its output dir, reports the no-key download path, exits without hanging | behavioral | run the script with `.env` absent; verify warning + output dir created + bounded exit |
-| SC-3 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `my-game/assets/` object without an attribution row → run → disagreement verdict; restore |
-| SC-4 | No credential material exists in the repo: the script contains no literal token, and no `.env` is committed | structural | grep the script + repo for token literal / committed `.env` (`.gitignore` carries the exclusion) |
+| Part 1 | Engine reference (carried by the next part filing's split — this umbrella records its spec as the reference part itself pending its own renumbering) | curated Godot engine reference under `docs/engine-reference/` (entrypoint + topic set: VERSION, breaking-changes, current-best-practices, deprecated-apis, modules) | link check + topic-doc reads |
+| Part 2 | #14 — Asset acquisition plumbing | fetch script (`.env`-sourced, per-asset tolerant), manifest schema, inventory doc, attribution discipline, repo-local checker | script run, checker runs, greps |
+
+## 4. Seams
+
+1. **No shared seam between the parts' instruments** — the split's own ground: the reference part's surface (`docs/engine-reference/`) and instruments (link check, topic reads) never touch the plumbing part's surface and instruments. The parts share only the umbrella's provenance.
+2. **Attribution vs reference content:** the plumbing part's attribution discipline covers third-party engine/asset material; the reference part's docs are original curation citing upstream sources — the two content classes stay in their parts.
+3. **Content-gate boundary:** Mohegan content (founding record #1 R-5/R-7/R-8) is outside both parts; the reference part documents engine facts, and the plumbing part enforces third-party attribution only.
 
 ## 5. Dependencies
 
 | Reference | Relationship | Status |
 |---|---|---|
-| Review of `catacomb-paws` reference plumbing | pattern source — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `docs/engine-reference/`, `my-game/ATTRIBUTION.md` | satisfied (read live 2026-11-30) |
-| itch.io API | the fetch script's download endpoint (`api/1/authors/{author}/items/{id}/download`) | satisfied (endpoint + failure-tolerance behavior read in `fetch_assets.sh`, live 2026-11-30) |
-| #4 (game project baseline) | final shipping home of assets (`my-game/assets/`) — not needed for this deliverable | pending (not blocking) |
+| #14 (Part 2) | acquisition pipeline deliverables — closes by its own delivered work | pending |
+| Reference part (Part 1) | reference deliverables — closes by its own delivered work | pending |
+| Review of `catacomb-paws` | reviewed pattern both parts carry | satisfied |
+| #1 (founding record) | content-gate context (R-8) both parts respect | satisfied (closed) |
 
-## 6. Traceability
+## 6. Re-evaluation grounds
 
-| Requirement | Success criteria |
-|---|---|
-| R-1 | SC-1 |
-| R-2 | SC-2, SC-4 |
-| R-3 | SC-3 |
+The restructuring was developer-ordered (2026-12-01: "review all open specs for specs which are more roadmap like and need splitting or refactoring into multiple specs and updating the roadmap file for"). The review examined every open spec in the store against the observed-split factors (disjoint verifiable SC sets over disjoint surfaces; internally-sequenced stages; union-of-separate-directives provenance): #2 (already umbrella), #3, #4, #9, #11, #12 read focused — #5 read as the bundle-fat instance. The reference part's spec is the pre-split artifact's R-1/SC-1 content pending its own renumbering at the next store reconciliation; the plumbing part is #14. The prior spec's validation history is carried by the part specs' remediated instruments.
 
-## 7. Documentation Sources
+## 7. Closure order
 
-| Source | Type | Location | Verification |
-|---|---|---|---|
-| Reviewed fetch script | mechanics source | `catacomb-paws/scripts/fetch_assets.sh` | read live 2026-11-30: `.env` load, five-asset manifest loop, per-asset `|| true`, output-dir arg, no-key path |
-| Reviewed inventory | pattern source | `catacomb-paws/docs/ASSETS-INVENTORY.md` | read live 2026-11-30 (source/license/contents rows; manual-download-note pattern) |
-| Reviewed reference structure | structure source | `catacomb-paws/docs/engine-reference/` | `ls` live 2026-11-30 (`README.md` + gamemaker/godot/unity/unreal) |
-| Attribution pattern | pattern source | `catacomb-paws/my-game/ATTRIBUTION.md` | listed live 2026-11-30 |
-| Founding record | content-gate context | `mukunum-akisuwok-mayuk#1` R-8 | read live 2026-11-30 |
-
-## 8. Cost Frame
-
-- SC-1: one link sweep + a topic-doc read — minutes; skipping it ships a reference whose dead links and stub topics send every future session re-researching.
-- SC-2: one script run — seconds; skipping it leaves an acquisition tool that has never executed (broken-on-first-use risk).
-- SC-3: two checker runs — seconds; skipping it ships the inventory/attribution invariant asserted rather than demonstrated.
-- SC-4: greps — seconds; skipping it risks a credential leak (the one defect whose cost is unbounded).
-
-## 9. Edge Cases
-
-| Condition | Expected behavior | Resolution |
-|---|---|---|
-| `.env` present with a valid token | script downloads manifest assets per-asset-tolerantly; summary lists successes + failures | R-2 |
-| A manifest asset requires purchase/permission | per-asset failure is reported with the manual-download instruction (reviewed behavior); the manifest run completes | R-2 |
-| An asset's license requires attribution strings the inventory lacks | the checker's disagreement verdict fails the deliverable until the row carries the license data | R-3 |
-| The manifest grows (content specs add assets) | the checker's agreement verdict re-runs per addition; attribution rows required for shipped assets | R-3 |
-
-## 10. Completion gate
-
-Every success criterion (SC-1 … SC-4) passes before the deliverable is complete; partial implementation is not permitted.
+Each part closes by its own delivered work or triage verdict; this umbrella closes only after both parts have closed, as a verdict-backed closure recording the redistribution.
 
 🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)
