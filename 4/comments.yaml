@@ -1,1 +1,8 @@
-comments: []
+comments:
+- type: stakeholder
+  body: 'stakeholder notice issued 2026-12-01 (remote comment): recomposition of this
+    ticket into #4 (baseline, revised in place, first needed spec in sequence) + #11
+    (port, sub-issue); no implementation/PR authorization carried for the pre-split
+    scope - nothing to void; both specs validated PASS and awaiting developer authorization
+    before plan'
+  timestamp: '2026-12-02T00:28:22+00:00'
