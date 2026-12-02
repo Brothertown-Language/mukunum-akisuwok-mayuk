@@ -1,24 +1,10 @@
-spec:
-  - round: 1
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcac8dad7ffetiCQvUswH5UQZJ)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    findings:
-      - class: "ambiguous criterion (class 4) / incapable instrument (class 5)"
-        location: "§4 SC-1 exclusion enumeration"
-        ground: "the definitional-mention exclusion enumerated five surfaces while the record carries three more bare mentions outside it (KDD-5, SC-2 cell, edge row) - a literal scripted sweep cannot reach zero without unrecorded judgment; the sweep universe was pinned two conflicting ways (instrument vs criterion)"
-        remediation: "SC-1's universe pinned to exactly the five governed records plus ROADMAP.md - this record defined outside (its subject is the retired name)"
-      - class: "incapable instrument (class 5) / gap analysis"
-        location: "§3/§4 R-2 'semantics preserved'"
-        ground: "no instrument in the set could detect the corruption shape - the validators evidenced it live: the mechanical rename renamed bare sibling-context references into false facts (4 line 9, 3 line 23 verbatim-quote rewrite, 14 lines 7/38/53), all passing the lexical SC-1/SC-2"
-        remediation: "new SC-5: scripted sentence-level sweep flagging our-name co-occurring with review-sourcing language and WITHOUT the sibling slug (the corruption shape); R-2 gains the attribution clause; the corruption instances remediated (restored to sibling attribution)"
-  - round: 2
-    date: "2026-12-01"
-    reviewer: "own-agent instrument-precision pass (pre-dispatch)"
+
+  - round: 3
+    date: "2026-12-02"
+    reviewer: "own-agent instrument-precision pass (pre-merge extraction)"
     verdict: AMENDED
     findings:
-      - class: "instrument precision"
-        location: "§4 SC-5 first wording"
-        ground: "the co-occurrence rule flagged #9's legitimate sentence (cites the sibling as the reviewed source AND names our landing folder) - the discriminator was missing"
-        remediation: "rule refined: flag = our-name plus review-sourcing word WITHOUT the catacomb-paws slug (sibling-named sentences legitimate); SC-2's extras boundary opened to attribution restorations of exactly that shape"
+      - class: "instrument scoping (self-referential gap)"
+        location: "§4 SC-1 roadmap sweep"
+        ground: "SC-4 mandates #18's own ROADMAP row derive from its title - a title naming the retired placeholder - so SC-1's un-prefixed grep over ROADMAP.md would flag the mandated row; the instrument needed the definitional exclusion for its own deliverable"
+        remediation: "SC-1's exclusion extended to the title-derived #18 filing row (the row exists to name the retirement); sibling citations remain excluded"
