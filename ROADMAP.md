@@ -13,9 +13,10 @@ Closed tickets — their work no longer gates anything:
 | 1 | Project identity and language-content governance — the Modern Mohegan numbers maze (mukunum-akisuwok-mayuk) | closed |
 | 6 | Game-studio agent scaffolding (.agents/) | closed |
 | 8 | Godot 4.7-stable binary + gdmcp CLI provisioning (part of #2) | closed (none) |
+| 2 | Godot 4.7-stable dev environment — vendored binary, engine-lifecycle launcher, gdmcp agent control path | closed (none) |
 | 12 | Project ROADMAP.md — evergreen staged-work sequence document | closed (documentation) |
 
-The founding governance record is in place; the game-studio agent layer (roles, skill cards, validators) is installed; any fresh clone provisions the vendored Godot 4.7-stable binary and the `gdmcp` CLI with one idempotent script; and the roadmap — this document — is itself delivered.
+The founding governance record is in place; the game-studio agent layer (roles, skill cards, validators) is installed; any fresh clone provisions the vendored Godot 4.7-stable binary and the `gdmcp` CLI with one idempotent script; the roadmap — this document — is itself delivered; and the #2 environment umbrella was closed by developer instruction (its coordination content lives in the delivered #8 record and environment doc, and #9's own record — its history stays in the store).
 
 ## Pending — next in sequence
 
@@ -23,7 +24,6 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 
 | # | Work | State | Why here |
 |---|---|---|---|
-| 2 | Godot 4.7-stable dev environment — vendored binary, engine-lifecycle launcher, gdmcp agent control path | open (needs-approval) | the environment umbrella; it closes when its parts close — #8 delivered, #9 last (its own record) |
 | 4 | Godot 4.7+ project baseline — my-game/ skeleton + maaacks template scaffold | open (needs-approval) | first needed: grounds in its own §5 — the delivered binary (#8) and the founding record (#1); everything game-facing stages from it — #9, #3, #11 (their §5 tables) |
 | 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | open (needs-approval) | targets #4's `my-game/` and drives #8's binary — own §5 table |
 | 3 | gdUnit4 headless test harness | open (needs-approval) | drives #8's binary inside #4's project — own §5 table |
