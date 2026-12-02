@@ -38,7 +38,7 @@
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | The entrypoint exists, its internal links resolve, and every required topic doc exists and states the engine-version target it documents | structural | link check over the entrypoint's link set; read each topic doc for its 4.7 target statement |
+| SC-1 | The entrypoint exists, its internal links resolve, and every required topic doc exists, states the engine-version target it documents, and carries its topic's substance — its outline covering each substance area of its reviewed counterpart (adaptation allowed, renaming allowed) with prose under every outlined area — a stub (an outlined area with no content) fails | structural | link check over the entrypoint's link set; read each topic doc for its 4.7 target statement; per topic doc, check its outline covers the reviewed counterpart's substance areas and that every outlined area carries prose (the sibling's docs are the outline source: VERSION, breaking-changes, current-best-practices, deprecated-apis, modules — the modules doc per its reviewed subsystem set) |
 
 ## 5. Dependencies
 
@@ -63,7 +63,7 @@
 
 ## 8. Cost Frame
 
-- SC-1: one link sweep + a topic-doc read — minutes; skipping it ships a reference whose dead links and stub topics send every future session re-researching — the reference's entire purpose unevidenced.
+- SC-1: one link sweep + per-topic read (outline coverage + prose presence over the reviewed counterpart's outline) — minutes; skipping it ships a reference whose dead links and stub topics send every future session re-researching — the reference's entire purpose unevidenced.
 
 ## 9. Edge Cases
 

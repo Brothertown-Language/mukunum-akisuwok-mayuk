@@ -1,19 +1,11 @@
-spec:
-  - round: 1
+
+  - round: 3
     date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcbad36c0ffelrg2zJPpkoESrc)"
-    verdict: PASS
-    repo_boundary_containment: "PASS (scope + home)"
-    scope: "part spec (reference part of the #5 recomposition)"
-    findings: []
-    outcome: "zero findings - terminal at dispatch"
-  - round: 2
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcb9ffeb6ffeWNOJqLaNenhMHS)"
+    reviewer: "fresh-context subagent (ses_dcb9c08c1ffeMDp4L0eU2CDctp)"
     verdict: FAIL
     repo_boundary_containment: "PASS (scope + home)"
     findings:
-      - class: "layout non-conformance (class 9) / cross-reference sufficiency"
-        location: "§7 documentation-sources row set"
-        ground: "§2's tribal-property exclusion cites #1 R-8 with no matching §7 row, while the carried #1 §2 'staging authority' row supports no citing claim anywhere in the body - the row set mis-mapped against the body's citations"
-        remediation: "pending"
+      - class: "gap analysis / problem fit (instrument-coverage mechanism)"
+        location: "§4 SC-1 - content substance unobserved"
+        ground: "the instrument set verified existence/link/version-target only - a stub topic doc passed the gate while the stated problem (re-research avoidance via documented engine facts) stayed unsolved; §8's own stub-harm line named the shipped defect the stated instrument cannot detect"
+        remediation: "SC-1 extended: per topic doc, outline coverage over the reviewed counterpart's substance areas (adaptation and renaming allowed) with prose under every outlined area - stubs fail; no count threshold"
