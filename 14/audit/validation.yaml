@@ -1,61 +1,13 @@
+
 spec:
-  - round: 1
+  - round: 6
     date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcbad36c0ffelrg2zJPpkoESrc)"
+    reviewer: "fresh-context subagent (ses_dcac8dad7ffetiCQvUswH5UQZJ)"
     verdict: FAIL
     repo_boundary_containment: "PASS (scope + home)"
-    scope: "part spec (plumbing part of the #5 recomposition)"
+    scope: "post-rename amendment revision"
     findings:
-      - class: "incapable instrument (class 5)"
-        location: "§4 SC-1 instrument"
-        ground: "instrument verified 'warning + output dir + bounded exit' while the criterion's 'completes cleanly' and 'reports the no-key download path' conjuncts were unobserved; live execution of the reviewed source evidenced the warn-then-abort path (exit 1 at the unguarded token dereference under set -euo pipefail) satisfying the instrument while failing the criterion"
-        remediation: "criterion rewritten to the observable decisive contract: warning + manifest run completes without aborting + per-asset no-key summary naming destination paths + manual-download note + exit 0 bounded; KDD-2 records the deliberate divergence from the reviewed abort; §7 records the live-execution evidence"
-      - class: "ambiguous criterion (class 4)"
-        location: "§4 SC-1 'reports the no-key download path'"
-        ground: "two readings (announce the no-key condition vs print the destination path) plus the KDD-1 'exact reviewed behavior' tension - the spec resolved neither"
-        remediation: "criterion states both explicitly; KDD-2 resolves the tension by naming the divergence"
-  - round: 2
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcba97dcbffetXURBbFoWsuyAq)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    findings:
-      - class: "incapable instrument (class 5)"
-        location: "§4 SC-1 instrument"
-        ground: "the rewritten criterion's 'manual-download note' facet was unasserted - a summary with paths and status but no note passed the instrument while violating the criterion (the sibling's no-key run re-executed live, matching KDD-2's characterization)"
-        remediation: "instrument's summary assertion extended to require the manual-download note"
-  - round: 3
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcba787dbffeo87Bp20Bc56Pea)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    findings:
-      - class: "cross-reference sufficiency / fabricated claims"
-        location: "§7 row 1 verification text"
-        ground: "claimed a read-live 'five-asset manifest loop' - the reviewed source carries five hard-coded sequential downloads, no manifest construct; the manifest is this deliverable's new mechanic"
-        remediation: "row corrected to the source facts; KDD-1 rewritten to state the carried-vs-new boundary on both sides"
-      - class: "cross-reference sufficiency / fabricated claims"
-        location: "§9 row 2 '(reviewed behavior)' provenance"
-        ground: "the reviewed manual-download note is a single hard-coded keyed block, never per-asset; per-asset emission is this deliverable's contract"
-        remediation: "provenance corrected - the per-asset note named as this part's design, the reviewed note's shape stated"
-  - round: 4
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcba3bcf6ffeFqoilpDwObPM1l)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    findings:
-      - class: "layout non-conformance / traceability both directions"
-        location: "§2 - the incorporation inventory's two unclaimed surfaces"
-        ground: "asset-download-guide and docs/AGENTS.md are named in the quoted item-8 inventory but neither carried by a requirement nor excluded with rationale - the exclusion set failed its own 'names every exclusion' bar"
-        remediation: "both surfaces excluded with rationale on #14 (the guide's substance folded into the script's per-asset summary guidance; the agents-docs surface lives in the root AGENTS.md + #6 scaffolding) and mirrored on #15"
-      - class: "incapable instrument (class 5)"
-        location: "§4 SC-1 instrument"
-        ground: "over the delivered entry-free manifest the per-asset report assertion was vacuously satisfiable - no fixture declared, so 'names every manifest asset' asserted nothing"
-        remediation: "instrument now runs over a scratch-copied fixture carrying at least two schema-valid entries (delivered manifest stays entry-free; fixture never committed); per-asset assertions read against the fixture"
-  - round: 5
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcb9ffeb6ffeWNOJqLaNenhMHS)"
-    verdict: PASS
-    repo_boundary_containment: "PASS (scope + home)"
-    findings: []
-    outcome: "zero findings - fixture-scoped instrument non-vacuous; exclusions grounded; terminal cycle"
+      - class: "factual error + internal contradiction (fabricated-reviewed-source flavor; rename-introduced, three instances)"
+        location: "§1 root-cause mechanics list, §3 R-2 pattern cite, §5 pattern-source row"
+        ground: "each cited a reviewed pattern source at a path inside this repo where no reviewed file exists - the reviewed attribution pattern is catacomb-paws/my-game/ATTRIBUTION.md; the lists simultaneously named sibling and this-repo paths"
+        remediation: "all three restored to sibling attribution (catacomb-paws/ prefixes); this-repo surface renames (DD-3, SC-2, §5 shipping home) were correct and retained"

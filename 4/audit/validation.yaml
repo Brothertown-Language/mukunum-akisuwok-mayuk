@@ -1,59 +1,13 @@
+
 spec:
-  - round: 1
-    date: "2026-11-30"
-    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    findings:
-      - class: "layout non-conformance"
-        location: "SC-2 class column"
-        ground: "class read 'structural + behavioral' - outside the two-value class vocabulary"
-        remediation: "SC-2 split: grep-only structural row for autoload+plugin-enabled, new behavioral SC-6 for the menu-scene probe"
-      - class: "incapable instrument"
-        location: "R-2 'plugin enabled' conjunct"
-        ground: "no SC observed the enabled-plugins flag; autoloads and a menu probe could pass with the flag unset"
-        remediation: "SC-2's instrument now greps editor_plugins/enabled for the maaacks plugin entry"
-      - class: "incapable instrument"
-        location: "SC-5"
-        ground: "criterion asserted 'reaches first render' but a headless probe observes no rendered frames"
-        remediation: "criterion reworded to the observable: main scene loads and the game loop reaches steady running state without script errors"
-  - round: 2
-    date: "2026-11-30"
-    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    findings:
-      - class: "layout non-conformance"
-        location: "§8 cost frame"
-        ground: "cost frame not propagated to the renumbered SC set - stale SC-2 line described the pre-split instrument, SC-6 absent from the per-SC statement"
-        remediation: "§8 rewritten: SC-2 carries its grep-only rationale, SC-6 gets its own launch-probe line"
-  - round: 3
-    date: "2026-11-30"
-    reviewer: "fresh-context subagent (ses_dd01ac0f5ffe2j0oqUIH3EA4EL)"
-    verdict: PASS
-    repo_boundary_containment: "PASS (scope + home)"
-    findings: []
-    outcome: "zero findings - renumbering consistency (traceability both directions, completion gate SC-1..SC-6, edge-row references) verified clean; terminal cycle"
-  - round: 4
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcbf952f7ffeJT92xQc0qE50iJ)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    scope: "recompose revision (baseline part)"
-    findings:
-      - class: "traceability both directions / decomposition"
-        location: "§3 R-1 'wired main scene' conjunct"
-        ground: "no SC observed the conjunct - SC-1 checks config/features/import, SC-2 autoloads, SC-3 launches a menu scene path, not the project main scene; R-1→SC-1 mapping hollow for that conjunct"
-        remediation: "new SC-4 (structural): project.godot carries application/run/main_scene pointing at an existing in-project scene; §6 R-1→SC-1, SC-4; §8 SC-4 cost line; §10 range SC-1..SC-4"
-      - class: "internal contradiction (cross-reference sufficiency)"
-        location: "§9 row 3 resolution 'SC-3 probe + 2026-12-01 template review'"
-        ground: "the spec's own §7 dates the template reviews 2026-11-30; no record supports a 2026-12-01 template review"
-        remediation: "row resolution corrected to the supported citations (SC-3 probe + §7 reviewed wiring, 2026-11-30)"
   - round: 5
     date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcbf4d7e5ffe74xr9KYCIBVpE4)"
-    verdict: PASS
+    reviewer: "fresh-context subagent (ses_dcac8dad7ffetiCQvUswH5UQZJ)"
+    verdict: FAIL
     repo_boundary_containment: "PASS (scope + home)"
-    scope: "recompose revision (baseline part, post -remediation)"
-    findings: []
-    outcome: "zero findings - SC-4 observes the main-scene conjunct; §9 citation corrected; terminal cycle for the revised artifact"
+    scope: "post-rename amendment revision"
+    findings:
+      - class: "internal contradiction / factual error (rename-introduced semantic non-preservation)"
+        location: "§1 Approach gloss"
+        ground: "the mirroring source asserted as the reviewed sibling's layout under the standing name - the sibling's folder is catacomb-paws/my-game/ (its own DD-1 states it); two statements of the mirrored structure name different folders"
+        remediation: "gloss restored to sibling attribution (catacomb-paws/my-game/) with the mirror claim intact"
