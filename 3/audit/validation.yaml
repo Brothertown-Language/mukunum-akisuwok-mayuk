@@ -1,17 +1,5 @@
 
-  - round: 3
-    date: "2026-12-02"
-    reviewer: "fresh-context subagent (ses_dcabec79effeoqAbWGHzLS9cCB)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    scope: "post-rename amendment revision, round 2"
-    findings:
-      - class: "cross-reference sufficiency / internal contradiction (stale superseded reference)"
-        location: "§8 cost frame line 75"
-        ground: "a fourth pre-split port reference 'the port work (#4)' survived the round-2 remediation that corrected three sites - the artifact contradicts itself (the port is #11 per its own §5 and the current #4 DD-4)"
-        remediation: "reference corrected to #11"
-      - class: "cross-reference sufficiency (cites a source that does not support it) + stale dependency status"
-        location: "§1 line 9, §3 R-2, §5 row - the vendored binary routed to the #2 umbrella"
-        ground: "#2 is closed and carries no requirements; the binary's deliverable is #8's (closed-delivered, version-verified per PR #10); every sibling record routes to #8-direct - #3 alone routed to #2 with pending status"
-        remediation: "§1 and R-2 citations re-routed to #8; the §5 row replaced with the #8 satisfied/delivered row matching the sibling records' pattern"
- 
+      - class: "cross-reference sufficiency (additional instances, same pre-split-shape)"
+        location: "§1 problem statement, §1 KDD-1, §3 R-2 - further #2 routes beyond the two named"
+        ground: "the round-3 findings named §1:9/R-2:35/§5; the remediation pass found the same stale shape at §1:5 ('environment baseline (#2)') and KDD-1:17 and corrected all of them together"
+        remediation: "all binary routes re-pointed to the delivered #8; the problem-statement environment citation re-worded to the delivered state"
