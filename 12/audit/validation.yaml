@@ -17,3 +17,21 @@ spec:
         location: "§3/§4 R-3 and SC-3 staging-line set"
         ground: "the governing-record set did not resolve which staging lines are required - #1's staging sentence seeds an audio-pipeline track the instrument never grepped; a roadmap omitting it passed SC-3 under either reading"
         remediation: "R-3 enumerates exactly four staging lines (Mohegan content, audio pipeline, export presets, itch publishing) each with its citation; SC-3's instrument greps each named line"
+  - round: 2
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbf4d7e5ffe74xr9KYCIBVpE4)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument (class 5) / cross-reference sufficiency"
+        location: "§4 SC-2 pair set (still a hand-held subset)"
+        ground: "the four cited tables state ten ticket-level pairs; the instrument listed eight, missing (1,4) and (1,11) whose exclusion had no stated rule - completeness claimed but not delivered"
+        remediation: "instrument redefined as an exhaustive sweep: every store record's §5 ticket-reference row minus the records' own non-prerequisite markers (membership Part phrasing, non-block marks, cross-reference rows) - completeness by construction; ground-citation validity check added for R-2's ground conjunct"
+      - class: "incapable instrument (class 5) / gap analysis"
+        location: "§4 SC-3 negative side"
+        ground: "R-3's exclusive bound ('exactly four') had no instrument observing it - a fifth invented staging line passed every SC"
+        remediation: "SC-3 gains a line census of the bounded staging section: entry count equals four, each entry parses to one of the named lines"
+      - class: "incapable instrument (class 5)"
+        location: "§4 SC-2, R-2's ground-stating conjunct"
+        ground: "no instrument observed that the doc states each ordering ground and that each stated ground is record-sourced"
+        remediation: "SC-2 (iii): every doc row's ground citation must resolve to a real §5 row of the cited record stating that pair"

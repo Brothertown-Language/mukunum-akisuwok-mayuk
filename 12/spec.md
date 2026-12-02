@@ -36,8 +36,8 @@
 ## 3. Requirements
 
 - **R-1.** `ROADMAP.md` SHALL exist at the repo root documenting the staged work sequence from the issue store: every store filing (open or closed) has a row carrying its number, a one-line description drawn from its record, and its pipeline state matching the recorded state.
-- **R-2.** The sequence SHALL be dependency-informed: rows order by their records' dependency tables — a prerequisite precedes its dependent — and each ordering's ground is stated from those records, never invented.
-- **R-3.** Not-yet-spec'd future tracks SHALL appear as staging lines — exactly: Mohegan language-content replacement (citing #1's R-5/R-7/R-8 gates), the audio-pipeline workstream (citing #1's staging sentence), export presets, and itch publishing (each citing the #4/#11 exclusion records that name them) — never as tickets.
+- **R-2.** The sequence SHALL be dependency-informed: rows order by the prerequisite relationships stated in their records' dependency tables — every prerequisite precedes its dependent — and each row's ground is stated from those records by citation, never invented.
+- **R-3.** Not-yet-spec'd future tracks SHALL appear as staging lines in a bounded staging section — exactly: Mohegan language-content replacement (citing #1's R-5/R-7/R-8 gates), the audio-pipeline workstream (citing #1's staging sentence), export presets, and itch publishing (citing the #4/#11 exclusion records that name them) — never as tickets, and no other staging line beyond the four.
 - **R-4.** The document SHALL be evergreen: an "Updating this roadmap" maintenance rule is embedded (store = source of truth; the doc = derived view; ticket-state-changing workflows update affected rows in the same flow), with no whole-document snapshot dating.
 
 ## 4. Success criteria
@@ -45,9 +45,9 @@
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
 | SC-1 | Store coverage is complete and bidirectional | structural | scripted check: every `.issues/{N}/` folder in the store has a row in the table; every number referenced in `ROADMAP.md` resolves to an existing store record |
-| SC-2 | Ordering follows dependency grounds | structural | scripted precedence check over the doc's rows for the complete directly-stated pair set: #4 precedes #9, #3, #11; #8 precedes #9, #11, #4; #3 precedes #11; #2 precedes #3 — each pair taken from a record's own dependency table (the #2 umbrella row sits before #3, its closure note stating it closes when its last part, #9, closes) |
+| SC-2 | Ordering follows dependency grounds, complete and record-sourced | structural | scripted: (i) completeness sweep — every store record's §5 row whose Reference cell names a bare same-store `#N` ticket and whose Relationship cell carries none of the store's own non-prerequisite markers (membership "Part 1"/"Part 2" phrasing; non-block marks "not a blocker"/"not blocking"/"not needed"; cross-reference rows naming a different `#N`) yields the pair (prerequisite, owning record); (ii) every swept pair's precedence holds in the doc's row order; (iii) every doc row's ordering-ground citation resolves to a real §5 row of the cited record stating that pair (no invented grounds) |
 | SC-5 | Row fidelity: each row's pipeline state matches its record; its description is drawn from its record | structural | scripted per-row compare: the row's state string equals the record's recorded status/label-derived state; the description is the record's title (minus the [SPEC] prefix) or a substring of its §1 problem statement |
-| SC-3 | The four named staging lines present with governing-record citations; no invented tickets | structural | grep `ROADMAP.md` for each named staging line (Mohegan content citing R-5/R-7/R-8; audio pipeline citing #1's staging sentence; export presets and itch publishing citing the #4/#11 exclusions); SC-1's bidirectional check covers the no-invention half |
+| SC-3 | The four named staging lines present with governing-record citations; the staging set is exactly the four | structural | scripted: (i) every staging-section entry carries one of the four named citations; (ii) line census of the bounded staging section: the entry count equals four and each entry parses to one of the named lines — no invented or omitted track |
 | SC-4 | Evergreen rule present; no snapshot dating | structural | grep `ROADMAP.md` for the "Updating this roadmap" section carrying the source-of-truth and update-in-flow statements; grep for absence of whole-document as-of/snapshot markers |
 
 ## 5. Dependencies
