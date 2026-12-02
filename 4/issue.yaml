@@ -2,8 +2,10 @@ title: '[SPEC] Godot 4.7+ project baseline — mukunum-akisuwok-mayuk/ skeleton 
   template scaffold'
 status: open
 labels:
+- spec-validated
+- implemented
 - needs-approval
 body: ''
 created_at: '2026-12-01T04:36:32+00:00'
-updated_at: '2026-12-02T05:23:04+00:00'
+updated_at: '2026-12-02T23:53:07+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/4

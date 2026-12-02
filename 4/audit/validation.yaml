@@ -19,3 +19,23 @@ spec:
     scope: "post-remediation re-validation of the round-5 gloss repair"
     findings: []
     grounds: "zero-finding round - remediation verified in place (both mirrored-layout statements name the sibling catacomb-paws/my-game/ and no superseded literal survives), and the reviewer's live fact-checks corroborated the artifact - sibling layout and project.godot wiring inspected, vendored binary version executed as 4.7.stable.official.5b4e0cb0f, PR #10 merge state checked via the live API, and store cross-references (1, 2, 3, 8, 9, 11, 18) read directly"
+
+  - round: 7
+    date: "2026-12-02"
+    reviewer: "fresh-context subagent (ses_dc6d48110ffeQFHE5HoiFKE2rT)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "post-implementation verification of the #4 baseline deliverable vs SC-1..SC-4"
+    grounds: "SC-1..SC-4 each independently executed PASS (import exit 0, launch exit 0, grep sets hold, vendor copy provenance = upstream stock v1.4.8, zero PartySession refs)"
+    findings:
+      - class: "content defect (duplicate scene UID)"
+        location: "mukunum-akisuwok-mayuk/scenes/menus/main_menu/main_menu.tscn"
+        ground: "in-project scene shares uid://byvydukidk6i2 with the vendored examples main menu - import emits a UID-duplicate warning; remediation: regenerate the in-project uid"
+  - round: 8
+    date: "2026-12-02"
+    reviewer: "fresh-context subagent (ses_dc6d39277ffevL59LbUuRLstsK)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "re-validation after round-7 UID-duplicate remediation (commit 05bc2a0)"
+    findings: []
+    grounds: "commit 05bc2a0 regenerated the in-project main menu uid to uid://q4base1menu0, unique among all gd_scene declarations in the tree (0 duplicates); fresh rm -rf .godot headless import exited 0 with no duplicate/error lines; headless main_menu.tscn launch probe exited 0 with no errors; SC-1..SC-4 structural greps all hold. Round-7 finding confirmed resolved."
