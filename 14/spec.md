@@ -39,7 +39,7 @@
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | With `.env` absent, the script warns about the missing credentials, completes the manifest run without aborting, reports every manifest asset's no-key status with its destination path and the manual-download note, creates its output dir, and exits 0 in bounded time | behavioral | run the script with `.env` absent; assert warning emitted, exit code 0, output dir exists, and the per-asset summary names every manifest asset with its destination path and no-key status |
+| SC-1 | With `.env` absent, the script warns about the missing credentials, completes the manifest run without aborting, reports every manifest asset's no-key status with its destination path and the manual-download note, creates its output dir, and exits 0 in bounded time | behavioral | run the script with `.env` absent; assert warning emitted, exit code 0, output dir exists, and the per-asset summary names every manifest asset with its destination path, its no-key status, and the manual-download note |
 | SC-2 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `my-game/assets/` object without an attribution row → run → disagreement verdict; restore |
 | SC-3 | No credential material exists in the repo: the script contains no literal token, and no `.env` is committed | structural | grep the script + repo for token literal / committed `.env` (`.gitignore` carries the exclusion) |
 

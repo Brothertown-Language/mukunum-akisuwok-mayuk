@@ -13,3 +13,13 @@ spec:
         location: "§4 SC-1 'reports the no-key download path'"
         ground: "two readings (announce the no-key condition vs print the destination path) plus the with-KDD-1 'exact reviewed behavior' tension — the spec resolved neither"
         remediation: "criterion states both explicitly (the summary names each asset's destination path AND its no-key status AND the manual-download note), and KDD-2 resolves the 'exact reviewed behavior' tension by naming the divergence"
+  - round: 2
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcba97dcbffetXURBbFoWsuyAq)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument (class 5)"
+        location: "§4 SC-1 instrument"
+        ground: "the rewritten criterion's 'manual-download note' facet was unasserted - a summary with paths and status but no note passed the instrument while violating the criterion (the sibling's no-key run re-executed live, matching KDD-2's characterization)"
+        remediation: "instrument's summary assertion extended to require the manual-download note"
