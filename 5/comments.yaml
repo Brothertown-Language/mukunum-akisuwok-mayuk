@@ -1,1 +1,6 @@
-comments: []
+comments:
+- type: stakeholder
+  body: 'stakeholder notice issued 2026-12-01 (remote comment): recomposition of #5
+    into umbrella + parts #15 (reference) and #14 (plumbing); nothing to void (no
+    carried authorization); all validated PASS; roadmap file updates in the same flow'
+  timestamp: '2026-12-02T01:46:19+00:00'
