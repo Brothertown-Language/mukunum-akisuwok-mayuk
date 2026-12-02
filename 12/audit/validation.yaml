@@ -1,12 +1,12 @@
 
-  - round: 8
+  - round: 9
     date: "2026-12-01"
-    reviewer: "implementation-discovery amendment (own-agent, ROADMAP.md suite re-run)"
+    reviewer: "developer-directed revision (own-agent)"
     verdict: AMENDED
     repo_boundary_containment: "PASS (scope + home)"
     findings:
-      - class: "incapable instrument (class 5) - discovered at deliverable update time"
-        location: "§4 SC-2(i) membership marker scan cell scope"
-        ground: "the pinned scan checked the Relationship cell only; the umbrellas' part rows carry their 'Part 1'/'Part 2' markers in the Reference cell, so #5's membership rows leaked in as bogus prerequisite pairs ((14,5),(15,5)) during the evergreen update's suite re-run"
-        remediation: "membership marker scan widened to both Reference and Relationship cells; re-run clean (16 pairs, zero violations; order 1,6,8,2,4,9,3,11,5,14,15,12 satisfies all)"
-    outcome: "spec amendment recorded; loop resumed at implementation"
+      - class: "developer content directive (input to the deliverable's artifact)"
+        location: "R-1 / SC-1 / SC-2 / SC-5 - section structure"
+        ground: "developer: the completed tickets belong in a separate section from the pending tickets, and the document does not read like a real roadmap - the single-table shape did not carry the delivered/pending separation, and grounds read internal-first"
+        remediation: "R-1 amended to the two-section shape (Delivered = closed-state rows; Pending = open-state rows) with a narrative orientation paragraph; SC-1 gains the section-headings check + cross-table bijection; SC-2's precedence reads document order across both tables, ground column renamed Why here (the record-resolving citation duty unchanged); SC-5 gains section-membership consistency"
+    outcome: "spec amendment recorded; deliverable restructured and re-verified in this cycle"
