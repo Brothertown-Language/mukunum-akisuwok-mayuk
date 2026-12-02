@@ -12,25 +12,25 @@ Implement issue #12's spec: create the repo-root `ROADMAP.md` — the evergreen,
 
 ## 3. Items — one item per success criterion
 
-### Item 1 — ticket table coverage and bijectivity (SC-1)
+### Item 1 — ticket table coverage and bijectivity across both sections (SC-1)
 
-- **Deliverable:** `ROADMAP.md` skeleton at the repo root: the H1 (project identity from #1: "Mukunum Akisuwok Mayuk — the Modern Mohegan numbers maze"), a one-paragraph intro naming the store as the extracted source, and the complete `Sequenced work` ticket table with exactly one row per store filing — numbers 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, each row's first cells carrying the number and a title-derived description.
+- **Deliverable:** `ROADMAP.md` structured as a roadmap: title, narrative orientation paragraph ("Where this is headed"), then the `## Delivered` section (closed-state rows) and the `## Pending` section (open-state rows) — together carrying exactly one row per store filing (numbers 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 14, 15 at the current extraction), no extra rows, no duplicated numbers.
 - **RED:** against the current tree, the coverage/bijectivity check fails: the file does not exist (root verified), so the "every folder has a row" and row-by-row resolution checks both fail.
 - **GREEN:** write the skeleton + table with all ten rows, one per folder, no extra rows, no duplicated numbers.
 - **Tier marks:** no test files authored; the instrument class is a scripted fact check (file-parse + store-compare). Scratch observation is not recorded anywhere.
 - **Instrument:** the SC-1 script — parse the table's data rows; assert set(rows) == set(store folders); assert every row's number cell resolves to a distinct existing store record; grep every number referenced anywhere in the file against the store.
 
-### Item 2 — row fidelity: state + description derivations (SC-5)
+### Item 2 — row fidelity: state + description derivations, section membership (SC-5)
 
-- **Deliverable:** each table row's state and description cells finalized in the pinned derivations: state cell = the record's `issue.yaml` `status` value bare when its `labels` list is empty, else `status (label1, label2)` from that record's `labels` field in order, read live per record (e.g., #1 → `closed`; #2 → `open (needs-approval)`; #12 → the derivation of its live labels list, `open (needs-approval, documentation)`); description cell = the record's title minus the `[SPEC] ` prefix, or a substring of its §1 Problem Statement.
+- **Deliverable:** each row's state and description cells finalized in the pinned derivations — state cell = the record's `issue.yaml` `status` value bare when its `labels` list is empty, else `status (label1, label2)` read live per record — and each row placed in the section its state assigns (Delivered ↔ closed; Pending ↔ open); description cell = the record's title minus the `[SPEC] ` prefix, or a substring of its §1 Problem Statement.
 - **RED:** with item 1's table in the working tree, the pinned per-row compare fails: state cells are not yet in the pinned derivation format.
 - **GREEN:** set each row's state and description cells exactly per the derivations from the live `issue.yaml` and title reads.
 - **Tier marks:** no test files; scripted fact check.
 - **Instrument:** the SC-5 script — for every row, re-read the record's `issue.yaml`, rebuild the derived state string, compare; assert every description matches its record's title (prefix-stripped) or a §1 Problem Statement substring.
 
-### Item 3 — dependency-informed order with record-sourced grounds (SC-2)
+### Item 3 — dependency-informed order with record-sourced grounds, across both sections (SC-2)
 
-- **Deliverable:** the table's row order fixed and an ordering-ground cell added per row: rows land as 1, 6, 8 (delivered), then 2 (umbrella — closes when its parts close; #8 delivered, #9 below), then 4, 9, 3, 11, then the pair-free 5, then 12 ("this document's spec" — last). Ground rule, one principle for all rows: each ground cites, for every pair it bears, the record-and-section row that states that pair — its own record's §5 where the row is the dependent (e.g., #9's ground cites #9 §5 rows for #4 and #8; #4's ground cites #4 §5 rows for #8 and #1 *and* the dependent records' §5 rows for (4,3), (4,9), (4,11), (4,12) — #4 bears pairs in both roles and its ground cites both sides); each pair-free row (#5, #6) carries the `no recorded prerequisite` marker. Narrative context (an umbrella's closure semantics, group membership) rides the row text or the section narrative, never the citation contract.
+- **Deliverable:** the pending section's row order fixed and a `Why here` cell added per pending row (and delivered rows grouped first), one principle for all rows: each Why-here cites, for every pair it bears, the record-and-section row that states that pair — its own record's §5 where the row is the dependent; the dependent records' §5 where it is the prerequisite; pair-free rows carry the `no recorded prerequisite` marker. Narrative context rides the row text or the section prose, never the citation contract. Order: Delivered (1, 6, 8) first, then Pending in dependency order (2, 4, 9, 3, 11, 5, 14, 15; 12 last).
 - **RED:** with the table in place, the sweep + precedence check fails if run against a row order that violates any swept pair — and the ground-citation validity check fails because grounds are absent; both assert against the intermediate state.
 - **GREEN:** order the rows to satisfy every swept pair (the swept pair set from the pinned reading: (2,3), (4,3), (8,4), (1,4), (4,9), (8,9), (4,11), (3,11), (8,11), (1,11), (1,12), (4,12), (11,12) — the stated order satisfies all thirteen) and populate ground cells strictly from record citations.
 - **Tier marks:** no test files; scripted fact check.

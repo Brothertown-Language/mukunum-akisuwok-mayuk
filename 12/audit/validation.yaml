@@ -1,12 +1,10 @@
 
-  - round: 9
+  - round: 10
     date: "2026-12-01"
-    reviewer: "developer-directed revision (own-agent)"
+    reviewer: "own-agent instrument-precision pass (pre-verify)"
     verdict: AMENDED
-    repo_boundary_containment: "PASS (scope + home)"
     findings:
-      - class: "developer content directive (input to the deliverable's artifact)"
-        location: "R-1 / SC-1 / SC-2 / SC-5 - section structure"
-        ground: "developer: the completed tickets belong in a separate section from the pending tickets, and the document does not read like a real roadmap - the single-table shape did not carry the delivered/pending separation, and grounds read internal-first"
-        remediation: "R-1 amended to the two-section shape (Delivered = closed-state rows; Pending = open-state rows) with a narrative orientation paragraph; SC-1 gains the section-headings check + cross-table bijection; SC-2's precedence reads document order across both tables, ground column renamed Why here (the record-resolving citation duty unchanged); SC-5 gains section-membership consistency"
-    outcome: "spec amendment recorded; deliverable restructured and re-verified in this cycle"
+      - class: "instrument-text precision"
+        location: "§4 SC-2(iii-b) marker scope"
+        ground: "the marker duty phrased per-pair-free-row while Delivered rows carry no Why-here cell in the sectioned shape"
+        remediation: "marker scoping corrected to pair-free Pending rows; Delivered rows ground by the section's closure premise"
