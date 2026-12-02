@@ -69,3 +69,22 @@ spec:
         location: "§4 SC-1 negative side"
         ground: "surjective checks only - a non-numbered main-table row presenting future work as a ticket (R-3's prohibition) or a duplicated filing row escaped every instrument"
         remediation: "SC-1 now bijective: the table parses row-by-row, every data row resolving to a distinct store filing number; both violation classes are the detectable itself"
+  - round: 6
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbe20050ffekgFB4uJkoWFkWU)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "ambiguous criterion (class 4)"
+        location: "§4 SC-2(i) third sweep marker"
+        ground: "the cross-reference marker's reading was unfixed: alpha/beta/gamma readings yield different pair sets and the beta reading forms a 2↔3 cycle making SC-2(ii) unsatisfiable; scan scope (relationship cell only) and same-store reference point unstated"
+        remediation: "reading pinned: reference cell names a bare same-store #N; the cross-reference marker scans the Relationship cell only (never the Status cell) for a bare same-store #N other than the Reference cell's own"
+      - class: "ambiguous criterion (class 4)"
+        location: "§4 SC-5 state compare"
+        ground: "the recorded-state derivation was unstated - status-only, status-plus-labels, and delivered/pending mappings each yield mutually exclusive satisfying strings for the same records"
+        remediation: "derivation pinned to the record's issue.yaml status and labels fields in a fixed format - status alone when the labels list is empty, status (labels joined), otherwise - no other state vocabulary; delivered/pending stays group framing, never the state string"
+    reevaluation:
+      count_trigger: "fired at revision 5 (rounds 1-6, six dispatches, five revisions)"
+      examined: "repo boundaries; separation of concerns; atomic decomposition; fatness; intent wording/reachability"
+      outcome: "Sound"
+      grounds: "single-repo scope held every round; four unbundled concerns; SC set atomic; one-doc deliverable not over-fat; intent stated, reachable, unchanged; the defect stream is instrument-wording precision on the same two SCs with each fix deterministic and all substantive families clean since round 4 - structure stands, loop resumes in place"
