@@ -24,13 +24,14 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 
 | # | Work | State | Why here |
 |---|---|---|---|
-| 4 | Godot 4.7+ project baseline — my-game/ skeleton + maaacks template scaffold | open (needs-approval) | first needed: grounds in its own §5 — the delivered binary (#8) and the founding record (#1); everything game-facing stages from it — #9, #3, #11 (their §5 tables) |
-| 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | open (needs-approval) | targets #4's `my-game/` and drives #8's binary — own §5 table |
+| 4 | Godot 4.7+ project baseline — mukunum-akisuwok-mayuk/ skeleton + maaacks template scaffold | open (needs-approval) | first needed: grounds in its own §5 — the delivered binary (#8) and the founding record (#1); everything game-facing stages from it — #9, #3, #11 (their §5 tables) |
+| 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | open (needs-approval) | targets #4's `mukunum-akisuwok-mayuk/` and drives #8's binary — own §5 table |
 | 3 | gdUnit4 headless test harness | open (needs-approval) | drives #8's binary inside #4's project — own §5 table |
 | 11 | Cherokee Numbers Maze — Godot 3.x→4.7+ code port | open (needs-approval) | lands into #4's baseline, verified by #3's harness, runs on #8's binary — own §5 table |
 | 5 | Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference #15; asset acquisition plumbing #14) | open (needs-approval) | umbrella; closes when its parts close — grounded in #1's content-gate context (its own §5) |
 | 14 | Asset acquisition plumbing — manifest-driven itch.io fetch + inventory/attribution checker (part of #5) | open (needs-approval) | #5's acquisition part — own §5 table (its #4 row marked not needed for this deliverable) |
 | 15 | Curated Godot engine reference (part of #5) | open (needs-approval) | #5's reference part — own §5 table |
+| 18 | Game-folder naming default — rename my-game to the game's name across this repo's surfaces | open (needs-approval) | the standing naming contract for the surfaces above — its §5 names the five open records it amends (#4, #9, #3, #11, #14) with the satisfied grounds (#1 identity, #12 extraction rule, #2/#6/#8 historical) — own §5 table |
 
 ## Not yet spec'd
 
