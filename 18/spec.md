@@ -38,16 +38,17 @@
 ## 3. Requirements
 
 - **R-1.** The project's game folder SHALL be named `mukunum-akisuwok-mayuk/` — reflecting the game's canonical name — and this naming SHALL be the standing default for the project's game-facing surfaces in this repo; generic placeholder names (`my-game` et al.) SHALL NOT name game surfaces.
-- **R-2.** Every referencing live surface in this root repo SHALL carry the standing name, amended in place with recorded semantics preserved — the five open path-contract records (#4, #9, #3, #11, #14: path references, titles where they name the folder, instrument wordings: the launcher's `--path` target, the harness's addons location, the port's landing project, the acquisition output home) and `ROADMAP.md`'s extracted rows.
+- **R-2.** Every referencing live surface in this root repo SHALL carry the standing name, amended in place with recorded semantics preserved — the five open path-contract records (#4, #9, #3, #11, #14: path references, titles where they name the folder, instrument wordings: the launcher's `--path` target, the harness's addons location, the port's landing project, the acquisition output home) and `ROADMAP.md`'s extracted rows. Semantics are preserved by attribution: reviewed-source sentences name the sibling; this repo's surfaces carry the standing name — no sentence may co-occur the standing name with review-sourcing language.
 
 ## 4. Success criteria
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | Zero live references to the placeholder name across the governed open records and the roadmap; the standing name present at every instrument site | structural | scripted sweep: grep `my-game` across the open records' `spec.md` files and `ROADMAP.md`, excluding (a) `catacomb-paws/`-prefixed sibling citations and (b) this record's own definitional mentions of the retired name (its title, problem statement, alternatives, verbatim intent quotes, and this R-1's exclusion clause name the placeholder in order to retire it) — zero live references; grep `mukunum-akisuwok-mayuk/` at each previously-`my-game` instrument site (#4 project root, #9 `--path`, #3 addons, #11 landing, #14 output home) — present |
+| SC-1 | Zero live references to the placeholder name across the governed records and the roadmap; the standing name present at every instrument site | structural | scripted sweep over exactly the five governed records (#4, #9, #3, #11, #14) plus `ROADMAP.md` — this record is definitionally outside (its subject is the retired name): grep `my-game` excluding `catacomb-paws/`-prefixed sibling citations — zero; grep `mukunum-akisuwok-mayuk/` at each previously-`my-game` instrument site (#4 project root, #9 `--path`, #3 addons, #11 landing, #14 output home) — present |
 | SC-2 | Sibling citations preserved: every `catacomb-paws/my-game/` occurrence captured pre-rename survives the rename unchanged in count and content; the set may grow by exactly one line — the #4 layout-mirror sentence's requalification (its historical `my-game/` mention becomes `catacomb-paws/my-game/`-prefixed so the retired name carries its citation context) | structural | scripted compare: the sibling-prefixed occurrence set (file, line, text) captured pre-rename equals the set post-rename, and the post-set minus the captured set is empty or exactly the #4 DD-1 requalification line |
 | SC-3 | Closed records untouched: #2, #6, #8 records' `spec.md` content byte-identical to pre-rename | structural | recorded pre-rename copies compared byte-exact post-rename (byte-exactness is legitimate here: identity/preservation of unamended history is the stated requirement) |
 | SC-4 | The roadmap extraction is current: every amended record's `ROADMAP.md` row derives from its amended title, per #12's derivation rule | structural | scripted: each retitled/amended record's row equals its title minus the `[SPEC] ` prefix (#4's retitled row; #18's own filing row) |
+| SC-5 | No corrupted sibling-attribution: no sentence in the governed records co-occurs the standing name with review-sourcing language — reviewed sources name the sibling only | structural | scripted sentence-level sweep: across #4, #9, #3, #11, #14 — split on sentence boundaries; flag any sentence containing `mukunum-akisuwok-mayuk/` AND any of (`reviewed`, `review evidence`, `pattern source`, `review inventory`, `reviewed pattern`) — zero (each flag is the corruption shape R-2's attribution clause names); `catacomb-paws/`-prefixed sentences pass |
 
 ## 5. Dependencies
 
@@ -63,7 +64,7 @@
 | Requirement | Success criteria |
 |---|---|
 | R-1 | SC-1 |
-| R-2 | SC-1, SC-2, SC-3, SC-4 |
+| R-2 | SC-1, SC-2, SC-3, SC-4, SC-5 |
 
 ## 7. Documentation Sources
 
@@ -81,6 +82,7 @@
 - SC-2: one scripted compare — seconds; skipping it risks silently rewriting the sibling citations that anchor the review provenance.
 - SC-3: one byte compare — seconds; skipping it lets history get rewritten (the one defect whose cost is silent confusion later).
 - SC-4: one scripted per-row check — seconds; skipping it leaves the roadmap rows stale against their amended titles.
+- SC-5: one scripted sentence sweep — seconds; skipping it lets a "reviewed" sentence assert our name over the sibling's files — a fabricated provenance claim the lexical greps all pass.
 
 ## 9. Edge Cases
 
@@ -93,6 +95,6 @@
 
 ## 10. Completion gate
 
-Every success criterion (SC-1 … SC-4) passes before the deliverable is complete; partial implementation is not permitted.
+Every success criterion (SC-1 … SC-5) passes before the deliverable is complete; partial implementation is not permitted.
 
 🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)

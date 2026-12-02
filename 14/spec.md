@@ -4,7 +4,7 @@
 
 **Problem Statement.** Asset sources, licenses, and attribution have no pipeline in this repo: acquisition would be per-asset ad-hoc work, and shipped assets would risk shipping unattributed — repeating per-session research and risking unattributed shipped content.
 
-**Root Cause / Motivation.** Issue #5 originally carried this plumbing bundled with the curated engine reference under one ticket; a 2026-12-01 spec review judged the bundle roadmap-fat — its SC set partitioned into two disjoint verifiable sets over disjoint surfaces sharing no seam — and the developer ordered the split ("need splitting or refactoring into multiple specs"). This part carries the acquisition plumbing: the reviewed mechanics (sibling `catacomb-paws`, reviewed live 2026-11-30 — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `mukunum-akisuwok-mayuk/ATTRIBUTION.md`), adopted as this repo's own pipeline. The engine reference is the sibling part's deliverable (#5).
+**Root Cause / Motivation.** Issue #5 originally carried this plumbing bundled with the curated engine reference under one ticket; a 2026-12-01 spec review judged the bundle roadmap-fat — its SC set partitioned into two disjoint verifiable sets over disjoint surfaces sharing no seam — and the developer ordered the split ("need splitting or refactoring into multiple specs"). This part carries the acquisition plumbing: the reviewed mechanics (sibling `catacomb-paws`, reviewed live 2026-11-30 — its `catacomb-paws/scripts/fetch_assets.sh`, `catacomb-paws/docs/ASSETS-INVENTORY.md`, `catacomb-paws/my-game/ATTRIBUTION.md`), whose patterns are adopted as this repo's own pipeline. The engine reference is the sibling part's deliverable (#5).
 
 **Approach Chosen.** Stand up the manifest-driven acquisition pipeline: an asset manifest (schema shipped with the deliverable; entries added by later content specs — an empty manifest is valid), a manifest-driven itch.io fetch script adapting the reviewed mechanics, an assets-inventory doc, an attribution discipline, and a repo-local checker enforcing manifest↔inventory↔attribution agreement. No third-party assets are downloaded by this deliverable — plumbing only; acquisition executes when a content spec needs its assets.
 
@@ -35,7 +35,7 @@
 ## 3. Requirements
 
 - **R-1.** An asset acquisition script SHALL exist adapting the reviewed `fetch_assets.sh` mechanics — manifest-driven itch.io downloads, `.env`-sourced token read at runtime (never stored in the repo), per-asset failure tolerance, output-dir argument.
-- **R-2.** An asset manifest (the fetch script's input; schema shipped with the deliverable, entries added by later content specs — an empty manifest is valid), an assets-inventory doc, and an attribution discipline SHALL be enforced by a repo-local checker: every manifest entry SHALL carry an inventory row with source/license/contents, and every shipped `mukunum-akisuwok-mayuk/assets/` object SHALL carry an attribution row per the reviewed `mukunum-akisuwok-mayuk/ATTRIBUTION.md` pattern.
+- **R-2.** An asset manifest (the fetch script's input; schema shipped with the deliverable, entries added by later content specs — an empty manifest is valid), an assets-inventory doc, and an attribution discipline SHALL be enforced by a repo-local checker: every manifest entry SHALL carry an inventory row with source/license/contents, and every shipped `mukunum-akisuwok-mayuk/assets/` object SHALL carry an attribution row per the reviewed sibling pattern (`catacomb-paws/my-game/ATTRIBUTION.md`).
 
 ## 4. Success criteria
 
@@ -50,7 +50,7 @@
 | Reference | Relationship | Status |
 |---|---|---|
 | #5 (umbrella, recomposed) | this spec is its acquisition part — seams recorded there | satisfied |
-| Review of `catacomb-paws` reference plumbing | pattern source — `scripts/fetch_assets.sh`, `docs/ASSETS-INVENTORY.md`, `mukunum-akisuwok-mayuk/ATTRIBUTION.md` | satisfied (read live 2026-11-30) |
+| Review of `catacomb-paws` reference plumbing | pattern source — its `catacomb-paws/scripts/fetch_assets.sh`, `catacomb-paws/docs/ASSETS-INVENTORY.md`, `catacomb-paws/my-game/ATTRIBUTION.md` — sibling-cited | satisfied (read live 2026-11-30) |
 | itch.io API | the fetch script's download endpoint (`api/1/authors/{author}/items/{id}/download`) | satisfied (endpoint + failure-tolerance behavior read in `fetch_assets.sh`, live 2026-11-30) |
 | #4 (game project baseline) | final shipping home of assets (`mukunum-akisuwok-mayuk/assets/`) — not needed for this deliverable | pending (not blocking) |
 

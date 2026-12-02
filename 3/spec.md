@@ -2,7 +2,7 @@
 
 ## 1. Intent and Executive Summary
 
-**Problem Statement.** No GDScript test harness exists in this repo. The Godot 3.x→4.7+ code upgrade (#4) needs a verification instrument the agent can run headlessly, and the environment baseline (#2) needs a runnable check surface for delivered code.
+**Problem Statement.** No GDScript test harness exists in this repo. The Cherokee Numbers Maze code port (#11) needs a verification instrument the agent can run headlessly, and the environment baseline (#2) needs a runnable check surface for delivered code.
 
 **Root Cause / Motivation.** The repo is bare (founding record #1); the review of sibling `catacomb-paws` (2026-11-30) found a proven, working harness — gdUnit4 v6.2.0 with a headless runner and six recorded test-report runs (report_1…report_6, results.xml + HTML) — and the developer ordered its incorporation as review item 4.
 
@@ -11,7 +11,7 @@
 **Alternatives Considered & Why Discarded.**
 - *GUT (Godot Unit Testing)* — discarded: the reviewed, working reference in this developer's own game repo is gdUnit4; switching frameworks abandons the proven reference for no stated gain.
 - *gdUnit4 via Node.js/companion runner variants* — discarded with the same ground: the reviewed setup is the addon + its own `runtest.sh` wired to the vendored binary; that is the shape being carried.
-- *No automated tests; manual verification only* — discarded: the port work (#4) is behavior-critical; an untestable upgrade cannot demonstrate R-4/#4 outcomes, and the developer's directive incorporates item 4 outright.
+- *No automated tests; manual verification only* — discarded: the port work (#11) is behavior-critical; an untestable upgrade cannot demonstrate the port's R-2 outcomes, and the developer's directive incorporates item 4 outright.
 
 **Key Design Decisions.**
 1. The runner drives the vendored binary (#2) — no second engine install. Trade-off: the harness depends on the environment spec's binary provisioning being in place first.
@@ -20,13 +20,13 @@
 
 **User Intent / Original Prompt.** (all 2026-11-30, this session, verbatim)
 - "review sibling repo `catacomb-paws` for godot tooling for use by the agent for development work. discuss."
-- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 4 per the review's inventory: "gdUnit4 — unit test framework with stock runtest.sh/runtest.cmd headless-capable runners; smoke test exists (mukunum-akisuwok-mayuk/test/SplashTest.gd); enabled; mukunum-akisuwok-mayuk/reports/report_1…report_6 hold HTML + results.xml — evidence the headless test loop was actually run ~6 times".
+- "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" — item 4 per the review's inventory: "gdUnit4 — unit test framework with stock runtest.sh/runtest.cmd headless-capable runners; smoke test exists (catacomb-paws/my-game/test/SplashTest.gd); enabled; catacomb-paws/my-game/reports/report_1…report_6 hold HTML + results.xml — evidence the headless test loop was actually run ~6 times".
 
 ## 2. Not Included
 
 - Depth of game-logic test coverage — staged with the implementation specs that own those behaviors (this spec delivers the instrument, not the coverage program).
 - CI pipeline integration — no CI exists in this repo; integration is a later surface if one arrives.
-- The port work itself (#4) — this spec is its verification instrument, not its executor.
+- The port work itself (#11) — this spec is its verification instrument, not its executor.
 - Any game content or scenes beyond the smoke suite's own minimal fixtures.
 
 ## 3. Requirements
