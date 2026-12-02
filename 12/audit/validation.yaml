@@ -1,10 +1,16 @@
 
-  - round: 10
+  - round: 11
     date: "2026-12-01"
-    reviewer: "own-agent instrument-precision pass (pre-verify)"
-    verdict: AMENDED
+    reviewer: "fresh-context verify dispatch (ses_dcb208646ffeIPZT6Tp6a1Xuv8)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "post-restructure verify"
     findings:
-      - class: "instrument-text precision"
-        location: "§4 SC-2(iii-b) marker scope"
-        ground: "the marker duty phrased per-pair-free-row while Delivered rows carry no Why-here cell in the sectioned shape"
-        remediation: "marker scoping corrected to pair-free Pending rows; Delivered rows ground by the section's closure premise"
+      - class: "ground-contract reading-dependence (structure)"
+        location: "§4 SC-2(iii) / deliverable rows 2 and 4"
+        ground: "the ground rule never pinned where each pair's citation lives - row 2 missing either a pair citation or the marker under competing readings; row 4's own-side pairs (8,4),(1,4) uncited (only the prerequisite-side tables named)"
+        remediation: "single-sourcing pinned: each pair's citation rides its dependent row's cell; row 4's cell gains its own-§5 side (the delivered binary #8 and the founding record #1); row 2's narrative stands under the pinned reading (its pair cited at row 3)"
+      - class: "reading-dependent ground rule (structure)"
+        location: "plan item 3 prerequisite-side citations"
+        ground: "rows 3/5/11 lacked prerequisite-side cites under the both-directions reading while satisfying the dependent-side reading - the contract was not pinned to one reading"
+        remediation: "single-sourcing pinned in the spec; plan item 3 aligned"
