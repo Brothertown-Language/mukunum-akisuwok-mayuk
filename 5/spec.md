@@ -31,7 +31,7 @@
 
 | Part | Spec | Deliverables | Verification surface |
 |---|---|---|---|
-| Part 1 | Engine reference (carried by the next part filing's split — this umbrella records its spec as the reference part itself pending its own renumbering) | curated Godot engine reference under `docs/engine-reference/` (entrypoint + topic set: VERSION, breaking-changes, current-best-practices, deprecated-apis, modules) | link check + topic-doc reads |
+| Part 1 | #15 — Curated Godot engine reference | curated Godot engine reference under `docs/engine-reference/` (entrypoint + topic set: VERSION, breaking-changes, current-best-practices, deprecated-apis, modules) | link check + topic-doc reads |
 | Part 2 | #14 — Asset acquisition plumbing | fetch script (`.env`-sourced, per-asset tolerant), manifest schema, inventory doc, attribution discipline, repo-local checker | script run, checker runs, greps |
 
 ## 4. Seams
@@ -44,8 +44,8 @@
 
 | Reference | Relationship | Status |
 |---|---|---|
+| #15 (Part 1) | reference deliverables — closes by its own delivered work | pending |
 | #14 (Part 2) | acquisition pipeline deliverables — closes by its own delivered work | pending |
-| Reference part (Part 1) | reference deliverables — closes by its own delivered work | pending |
 | Review of `catacomb-paws` | reviewed pattern both parts carry | satisfied |
 | #1 (founding record) | content-gate context (R-8) both parts respect | satisfied (closed) |
 
