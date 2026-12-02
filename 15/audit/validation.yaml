@@ -1,0 +1,19 @@
+spec:
+  - round: 1
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbad36c0ffelrg2zJPpkoESrc)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "part spec (reference part of the #5 recomposition)"
+    findings: []
+    outcome: "zero findings - terminal at dispatch"
+  - round: 2
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcb9ffeb6ffeWNOJqLaNenhMHS)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "layout non-conformance (class 9) / cross-reference sufficiency"
+        location: "§7 documentation-sources row set"
+        ground: "§2's tribal-property exclusion cites #1 R-8 with no matching §7 row, while the carried #1 §2 'staging authority' row supports no citing claim anywhere in the body - the row set mis-mapped against the body's citations"
+        remediation: "pending"

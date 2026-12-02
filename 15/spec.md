@@ -59,7 +59,7 @@
 | Source | Type | Location | Verification |
 |---|---|---|---|
 | Reviewed reference structure | structure source | `catacomb-paws/docs/engine-reference/` | `ls` live 2026-11-30 (`README.md` + gamemaker/godot/unity/unreal) |
-| Founding record | staging authority | `mukunum-akisuwok-mayuk#1` §2 | read live 2026-11-30 |
+| Founding record | content-gate context — the tribal-property gate governing the §2 exclusion | `mukunum-akisuwok-mayuk#1` R-8 | read live 2026-11-30 (verified in the pre-split parent's §7; the citation carries into this part's §2) |
 
 ## 8. Cost Frame
 
