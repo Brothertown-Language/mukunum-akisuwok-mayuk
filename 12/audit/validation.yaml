@@ -45,3 +45,13 @@ spec:
         location: "§4 SC-3 instrument (i)"
         ground: "instrument tested 'one of the four named citations' per entry while R-3 assigns each line its own citation - a cross-wired pairing (audio line citing the gates) passed both (i) and the census"
         remediation: "instrument (i) now checks each entry against its own R-3-assigned citation - no cross-wired pairing"
+  - round: 4
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbeb08e8ffeEpCR6mlNJ6ksXC)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument (class 5)"
+        location: "§4 SC-4 instrument"
+        ground: "R-4 requires three rule elements but the instrument grepped only two - the doc = derived view clause was unnamed and unobserved"
+        remediation: "instrument now greps for all three R-4 rule elements verbatim"
