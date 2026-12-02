@@ -49,3 +49,11 @@ spec:
         location: "§9 row 3 resolution 'SC-3 probe + 2026-12-01 template review'"
         ground: "the spec's own §7 dates the template reviews 2026-11-30; no record supports a 2026-12-01 template review"
         remediation: "row resolution corrected to the supported citations (SC-3 probe + §7 reviewed wiring, 2026-11-30)"
+  - round: 5
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbf4d7e5ffe74xr9KYCIBVpE4)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "recompose revision (baseline part, post -remediation)"
+    findings: []
+    outcome: "zero findings - SC-4 observes the main-scene conjunct; §9 citation corrected; terminal cycle for the revised artifact"
