@@ -35,3 +35,13 @@ spec:
         location: "§4 SC-2, R-2's ground-stating conjunct"
         ground: "no instrument observed that the doc states each ordering ground and that each stated ground is record-sourced"
         remediation: "SC-2 (iii): every doc row's ground citation must resolve to a real §5 row of the cited record stating that pair"
+  - round: 3
+    date: "2026-12-01"
+    reviewer: "fresh-context subagent (ses_dcbef00deffePe7h2S7E7VHB4f)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    findings:
+      - class: "incapable instrument (class 5)"
+        location: "§4 SC-3 instrument (i)"
+        ground: "instrument tested 'one of the four named citations' per entry while R-3 assigns each line its own citation - a cross-wired pairing (audio line citing the gates) passed both (i) and the census"
+        remediation: "instrument (i) now checks each entry against its own R-3-assigned citation - no cross-wired pairing"
