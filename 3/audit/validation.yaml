@@ -1,5 +1,16 @@
 
-      - class: "cross-reference sufficiency (additional instances, same pre-split-shape)"
-        location: "§1 problem statement, §1 KDD-1, §3 R-2 - further #2 routes beyond the two named"
-        ground: "the round-3 findings named §1:9/R-2:35/§5; the remediation pass found the same stale shape at §1:5 ('environment baseline (#2)') and KDD-1:17 and corrected all of them together"
-        remediation: "all binary routes re-pointed to the delivered #8; the problem-statement environment citation re-worded to the delivered state"
+  - round: 4
+    date: "2026-12-02"
+    reviewer: "fresh-context subagent (ses_dcab2658cffe3EJ35d3Gaxlxij)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "post-remediation re-validation, #3 only"
+    findings:
+      - class: "cross-reference sufficiency (stale port citation; the round-3 F1 remediation did not land)"
+        location: "§8 cost frame line 75"
+        ground: "the port work cited as #4 - the round-3 remediation script asserted out before its file write, so none of that pass's replacements (including this F1 fix) landed; the audit entry above recorded it as applied in error"
+        remediation: "§8 port citation corrected to #11 this round; the interrupted round-3 write is recorded here for the audit trail"
+      - class: "cross-reference sufficiency (stale binary route, missed instance)"
+        location: "§9 edge case line 82"
+        ground: "the missing-binary error row names #2's provisioning path while every other binary route points to the delivered #8 (umbrella #2 carries no deliverables; its own record names the #8-provisioned binary)"
+        remediation: "§9 edge case re-pointed to #8's provisioning path"

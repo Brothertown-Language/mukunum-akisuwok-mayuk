@@ -72,14 +72,14 @@
 
 ## 8. Cost Frame
 
-- SC-1/SC-3/SC-4: one headless run + greps — minutes; skipping them leaves the port work (#4) without its regression instrument — every behavior change ships unverified.
+- SC-1/SC-3/SC-4: one headless run + greps — minutes; skipping them leaves the port work (#11) without its regression instrument — every behavior change ships unverified.
 - SC-2: two instrumented runs — minutes; skipping it leaves a runner that "completes" while quietly reporting failures as success — the exact defect an upgrade port cannot afford.
 
 ## 9. Edge Cases
 
 | Condition | Expected behavior | Resolution |
 |---|---|---|
-| Vendored binary absent (environment not yet provisioned) | runner exits with a clear missing-binary error naming #2's provisioning path, never a hang | R-2's binary precondition |
+| Vendored binary absent (environment not yet provisioned) | runner exits with a clear missing-binary error naming #8's provisioning path, never a hang | R-2's binary precondition |
 | A test suite itself hangs | the runner entry is invoked under the agent's timeout convention; reports state last-known progress | instrument discipline (agent-run) |
 | Suite passes but report artifacts missing | SC-1 fails the deliverable (artifacts are part of the criterion, not optional output) | SC-1 |
 | gdUnit4 upstream releases a newer version | version is pinned at 6.2.0 here (matching the reviewed working setup); upgrades are deliberate, separately verified | R-1 pin |
