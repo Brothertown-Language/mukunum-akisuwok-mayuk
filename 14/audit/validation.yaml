@@ -1,15 +1,15 @@
 
-  - round: 3
+  - round: 4
     date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcba787dbffeo87Bp20Bc56Pea)"
+    reviewer: "fresh-context subagent (ses_dcba3bcf6ffeFqoilpDwObPM1l)"
     verdict: FAIL
     repo_boundary_containment: "PASS (scope + home)"
     findings:
-      - class: "cross-reference sufficiency / fabricated claims"
-        location: "§7 row 1 verification text"
-        ground: "claimed a read-live 'five-asset manifest loop' - the reviewed source carries five hard-coded sequential downloads, no manifest construct; the manifest is this deliverable's new mechanic"
-        remediation: "row corrected to the source facts; KDD-1 rewritten to state the carried-vs-new boundary on both sides"
-      - class: "cross-reference sufficiency / fabricated claims"
-        location: "§9 row 2 '(reviewed behavior)' provenance"
-        ground: "the reviewed manual-download note is a single hard-coded keyed block, never per-asset; per-asset emission is this deliverable's contract"
-        remediation: "provenance corrected - the per-asset note named as this part's design, the reviewed note's shape stated"
+      - class: "layout non-conformance / traceability both directions"
+        location: "§2 - the incorporation inventory's two unclaimed surfaces"
+        ground: "asset-download-guide and docs/AGENTS.md are named in the quoted item-8 inventory but neither carried by a requirement nor excluded with rationale - the exclusion set failed its own 'names every exclusion' bar"
+        remediation: "both surfaces excluded with rationale on #14 (the guide's substance folded into the script's per-asset summary guidance; the agents-docs surface lives in the root AGENTS.md + #6 scaffolding) and mirrored on #15"
+      - class: "incapable instrument (class 5)"
+        location: "§4 SC-1 instrument"
+        ground: "over the delivered entry-free manifest the per-asset report assertion was vacuously satisfiable - no fixture declared, so 'names every manifest asset' asserted nothing"
+        remediation: "instrument now runs over a scratch-copied fixture carrying at least two schema-valid entries (delivered manifest stays entry-free; fixture never committed); per-asset assertions read against the fixture"

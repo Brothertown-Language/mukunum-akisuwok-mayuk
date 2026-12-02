@@ -28,6 +28,7 @@
 - The unity/unreal/gamemaker engine-reference subtrees — engine-mismatched for this repo.
 - The tribal-property permission gate on Mohegan content — founding record #1 R-8 governs it; this part documents engine facts only.
 - Any game content creation.
+- The incorporation inventory's `asset-download-guide` and `docs/AGENTS.md` surfaces — the split's requirement set carries neither (the guide's substance rides #14's script summary; the repo's agent documentation lives in the root AGENTS.md and the #6-delivered `.agents/` scaffolding). A future need re-files either.
 
 ## 3. Requirements
 

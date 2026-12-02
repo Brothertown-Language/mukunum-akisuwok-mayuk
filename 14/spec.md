@@ -29,6 +29,8 @@
 - Downloading any third-party assets now — the manifest and plumbing ship; acquisition executes when a content spec needs its assets.
 - The tribal-property permission gate on Mohegan content — founding record #1 R-8 governs it; this part's license plumbing is for third-party engine/asset material.
 - Any game content creation.
+- The incorporation inventory's `asset-download-guide` surface — its substance is the per-asset manual-download guidance the fetch script's no-key/failed-asset summary emits (KDD-1/SC-1); a standalone guide surface is not carried.
+- The incorporation inventory's `docs/AGENTS.md` surface — no requirement in this split's set carries it; the repo's agent documentation lives in the root AGENTS.md and the #6-delivered `.agents/` scaffolding. A future need re-files it.
 
 ## 3. Requirements
 
@@ -39,7 +41,7 @@
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | With `.env` absent, the script warns about the missing credentials, completes the manifest run without aborting, reports every manifest asset's no-key status with its destination path and the manual-download note, creates its output dir, and exits 0 in bounded time | behavioral | run the script with `.env` absent; assert warning emitted, exit code 0, output dir exists, and the per-asset summary names every manifest asset with its destination path, its no-key status, and the manual-download note |
+| SC-1 | With `.env` absent, the script warns about the missing credentials, completes the manifest run without aborting, reports every manifest asset's no-key status with its destination path and the manual-download note, creates its output dir, and exits 0 in bounded time | behavioral | run the script with `.env` absent over a scratch-copied manifest fixture carrying at least two schema-valid entries (the delivered manifest stays entry-free per R-2; the fixture is scratch, never committed); assert warning emitted, exit code 0, output dir exists, and the per-asset summary names every fixture asset with its destination path, its no-key status, and the manual-download note |
 | SC-2 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `my-game/assets/` object without an attribution row → run → disagreement verdict; restore |
 | SC-3 | No credential material exists in the repo: the script contains no literal token, and no `.env` is committed | structural | grep the script + repo for token literal / committed `.env` (`.gitignore` carries the exclusion) |
 
