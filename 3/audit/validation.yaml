@@ -1,17 +1,17 @@
 
-spec:
-  - round: 2
-    date: "2026-12-01"
-    reviewer: "fresh-context subagent (ses_dcac8dad7ffetiCQvUswH5UQZJ)"
+  - round: 3
+    date: "2026-12-02"
+    reviewer: "fresh-context subagent (ses_dcabec79effeoqAbWGHzLS9cCB)"
     verdict: FAIL
     repo_boundary_containment: "PASS (scope + home)"
-    scope: "post-rename amendment revision"
+    scope: "post-rename amendment revision, round 2"
     findings:
-      - class: "factual error + internal contradiction + self-containment (rename-introduced)"
-        location: "§1 verbatim review-inventory quote"
-        ground: "the dated verbatim quote was rewritten by the mechanical rename - the reviewed smoke test and report runs live at catacomb-paws/my-game/ (its own §7 rows record them); the renamed quote asserted absent files"
-        remediation: "quote restored verbatim to the sibling paths (catacomb-paws/my-game/test/SplashTest.gd, catacomb-paws/my-game/reports/)"
-      - class: "internal contradiction / cross-reference staleness (pre-dating the rename)"
-        location: "§1/§2 port references to #4 and 'R-4/#4'"
-        ground: "superseded pre-split references surviving alongside the post-split state (the port is #11; #4 is the baseline)"
-        remediation: "references corrected to #11 in the same revision"
+      - class: "cross-reference sufficiency / internal contradiction (stale superseded reference)"
+        location: "§8 cost frame line 75"
+        ground: "a fourth pre-split port reference 'the port work (#4)' survived the round-2 remediation that corrected three sites - the artifact contradicts itself (the port is #11 per its own §5 and the current #4 DD-4)"
+        remediation: "reference corrected to #11"
+      - class: "cross-reference sufficiency (cites a source that does not support it) + stale dependency status"
+        location: "§1 line 9, §3 R-2, §5 row - the vendored binary routed to the #2 umbrella"
+        ground: "#2 is closed and carries no requirements; the binary's deliverable is #8's (closed-delivered, version-verified per PR #10); every sibling record routes to #8-direct - #3 alone routed to #2 with pending status"
+        remediation: "§1 and R-2 citations re-routed to #8; the §5 row replaced with the #8 satisfied/delivered row matching the sibling records' pattern"
+ 
