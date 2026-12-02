@@ -54,9 +54,9 @@
 
 | Reference | Relationship | Status |
 |---|---|---|
-| Issue store (`.issues/{N}/` records) | the content source the doc extracts from — every row's number, description, and state | satisfied (read live 2026-12-01) |
-| #1 (founding record) | identity/context block + the gated staging lines R-3 cites | satisfied (closed; cited live 2026-12-01: R-5 entry-canon, R-7 consultation register, R-8 tribal-property gate) |
-| #4 + #11 (the 2026-12-01 split sequence) | the sequence's ground pattern the ordering narrative rides | satisfied (read live 2026-12-01: #4 revised as first-needed spec, #11 its sub-issue port) |
+| Issue store (`.issues/{N}/` records) | the content source the doc extracts from — every row's number, description, and state; consumed at authoring and update time, never implementation-blocking | satisfied (not blocking; read live 2026-12-01) |
+| #1 (founding record) | identity/context block + the gated staging lines R-3 cites; consumed at authoring, never implementation-blocking | satisfied (not blocking; closed; cited live 2026-12-01: R-5 entry-canon, R-7 consultation register, R-8 tribal-property gate) |
+| #4 + #11 (the 2026-12-01 split sequence) | the sequence's ground pattern the ordering narrative rides; consumed at authoring and update time, never implementation-blocking | satisfied (not blocking; read live 2026-12-01: #4 revised as first-needed spec, #11 its sub-issue port) |
 
 ## 6. Traceability
 
