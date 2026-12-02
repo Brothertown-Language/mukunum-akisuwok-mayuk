@@ -14,9 +14,10 @@
 - *Token stored in repo config for CI convenience* — discarded: no secrets in output/code/commits (floor); the reviewed script's `.env`-at-runtime pattern keeps the token user-side and out of the store.
 
 **Key Design Decisions.**
-1. The fetch script reads its token from `.env` at runtime only if present, stays failure-tolerant per asset (a failed download never aborts the manifest run), and takes its output dir as an argument — mirroring the reviewed mechanics verbatim where reviewed behavior was verified. Trade-off: exact reviewed behavior carried, including its manual-download-note pattern.
-2. The inventory is maintained at acquisition time: every manifest asset gets a source/license/contents row, and shipped (`my-game/`) assets carry attribution — enforced by the checker, not by memory. Trade-off: a seeded disagreement must be remediated before the checker passes again — the discipline is mechanical, not aspirational.
-3. No third-party assets are downloaded by this deliverable — the manifest ships before its first execution. Trade-off: the pipeline is verified to the no-credential/no-key path and the checker's agreement behavior; first real acquisition is a later flow's demo.
+1. The fetch script reads its token from `.env` at runtime only if present, stays failure-tolerant per asset (a failed download never aborts the manifest run), and takes its output dir as an argument — mirroring the reviewed mechanics verbatim where reviewed behavior was verified, with-token. Trade-off: exact reviewed behavior carried, including its manual-download-note pattern.
+2. The no-key run is a clean, accounted completion — not the reviewed source's abort: live execution of the reviewed script (2026-12-01) evidenced warn-then-abort at the unguarded token dereference under `set -euo pipefail` (exit 1 before any summary); this part's script deliberately diverges — with `.env` absent it emits the missing-credential warning, then completes the manifest run reporting every asset's no-key status with its destination path and the manual-download note (the reviewed summary pattern), exiting 0. Trade-off: the run never downloads without credentials, and an unattended no-key invocation is an accounted state, not an error.
+3. The inventory is maintained at acquisition time: every manifest asset gets a source/license/contents row, and shipped (`my-game/`) assets carry attribution — enforced by the checker, not by memory. Trade-off: a seeded disagreement must be remediated before the checker passes again — the discipline is mechanical, not aspirational.
+4. No third-party assets are downloaded by this deliverable — the manifest ships before its first execution. Trade-off: the pipeline is verified to the no-credential/no-key path and the checker's agreement behavior; first real acquisition is a later flow's demo.
 
 **User Intent / Original Prompt.** (verbatim, dated)
 - "add specs to incorporate items 1, 2, 3, 4, 5, 7, and 8 [group/split as appropriate]" (2026-11-30 — item 8's inventory: "Engine reference + asset plumbing — docs/engine-reference/godot/ (curated…), docs/AGENTS.md, ASSETS-INVENTORY.md, asset-download-guide, scripts/fetch_assets.sh")
@@ -38,7 +39,7 @@
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | The fetch script completes cleanly without credentials — warns about the missing `.env`, creates its output dir, reports the no-key download path, exits without hanging | behavioral | run the script with `.env` absent; verify warning + output dir created + bounded exit |
+| SC-1 | With `.env` absent, the script warns about the missing credentials, completes the manifest run without aborting, reports every manifest asset's no-key status with its destination path and the manual-download note, creates its output dir, and exits 0 in bounded time | behavioral | run the script with `.env` absent; assert warning emitted, exit code 0, output dir exists, and the per-asset summary names every manifest asset with its destination path and no-key status |
 | SC-2 | The manifest–inventory/inventory–attribution checker reports agreement on the delivered manifest state and detects a seeded disagreement | behavioral | run the checker: agreement verdict on the delivered manifest; add a manifest entry without an inventory row → run → disagreement verdict; restore → agreement; seed a shipped `my-game/assets/` object without an attribution row → run → disagreement verdict; restore |
 | SC-3 | No credential material exists in the repo: the script contains no literal token, and no `.env` is committed | structural | grep the script + repo for token literal / committed `.env` (`.gitignore` carries the exclusion) |
 
@@ -62,7 +63,7 @@
 
 | Source | Type | Location | Verification |
 |---|---|---|---|
-| Reviewed fetch script | mechanics source | `catacomb-paws/scripts/fetch_assets.sh` | read live 2026-11-30: `.env` load, five-asset manifest loop, per-asset `|| true`, output-dir arg, no-key path |
+| Reviewed fetch script | mechanics source | `catacomb-paws/scripts/fetch_assets.sh` | read live 2026-11-30: `.env` load, five-asset manifest loop, per-asset `|| true`, output-dir arg; executed live 2026-12-01 (no-key path): `WARNING: .env not found` then abort at the unguarded token dereference under `set -euo pipefail`, exit 1 — the abort is the reviewed defect this part's KDD-2 deliberately diverges from |
 | Reviewed inventory | pattern source | `catacomb-paws/docs/ASSETS-INVENTORY.md` | read live 2026-11-30 (source/license/contents rows; manual-download-note pattern) |
 | Attribution pattern | pattern source | `catacomb-paws/my-game/ATTRIBUTION.md` | listed live 2026-11-30 |
 | itch.io API | download endpoint | `api/1/authors/{author}/items/{id}/download` | read live 2026-11-30 in the reviewed script's request shape |
