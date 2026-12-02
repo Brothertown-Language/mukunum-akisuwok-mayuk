@@ -15,7 +15,7 @@
 
 **Key Design Decisions.**
 1. Godot-only subtree: the reference documents the one engine this repo targets; foreign-engine subtrees stay unreferenced. Trade-off: if a second engine were ever adopted, a separate part adds its subtree — no premature generality carried.
-2. Every topic doc states the engine version it documents (4.7+), so a reader can tell which facts are current without opening the environment records. Trade-off: a version bump in the environment triggers a reference sweep — deliberate currency overhead.
+2. Every topic doc states the engine version it documents (4.7+), so a reader can tell which facts are current without opening the environment records; entries carrying upstream-facing claims are original curation citing upstream sources (KDD-3), and a version bump in the environment triggers a reference sweep. Trade-off: the sweep interval is the disclosed staleness window — currency is maintained at sweep events, not per read.
 3. The reference is original curation citing upstream sources, not a copy of vendor docs — the attribution discipline covering third-party material rides the sibling part's plumbing (#14), and the reference's own citations name upstream origins. Trade-off: curation cost, bought for a surface the repo can maintain.
 
 **User Intent / Original Prompt.** (verbatim, dated)
@@ -71,7 +71,7 @@
 | Condition | Expected behavior | Resolution |
 |---|---|---|
 | The environment's pinned version changes (an #8 upgrade) | the topic docs' version statements are swept and updated in the same flow; a stale version statement is SC-1's own failure mode | R-1's version-target statements |
-| An upstream Godot deprecation lands between reference updates | deprecation entries in the reference carry upstream provenance dates; a mid-window upstream deprecation is caught by the next sweep — the doc's staleness window is the sweep interval, disclosed by the design decision, never pretended current | KDD-2's sweep-on-change flow and dated-entry discipline |
+| An upstream Godot deprecation lands between reference updates | deprecation entries in the reference carry their upstream citations per KDD-3 (original curation citing upstream sources), and the environment-version-bump sweep per KDD-2's trade-off covers the dated topic docs; between sweeps, staleness is the disclosed trade-off — the sweep interval is the window, never pretended current | KDD-3's upstream-citation discipline; KDD-2's sweep trade-off; this row's own disclosure |
 
 ## 10. Completion gate
 
