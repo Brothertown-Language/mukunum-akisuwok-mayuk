@@ -6,3 +6,10 @@ spec:
     repo_boundary_containment: "PASS (scope + home)"
     findings: []
     outcome: "zero findings - terminal cycle"
+  - round: 2
+    date: "2026-12-03"
+    revision_scoping:
+      trigger: "P1 point selection per the rolling workflow contract (docs/migration/roadmap.md; delivered #24 design of record, PR #25) — the #11 port record revises into P1's ticket (the developer's split-order precedent from #4, recorded as #24 Key Design Decision 2); developer request 'setup specs for: P1 — ingest + conversion spine' (2026-12-03) selects the point"
+      verdict: whole-artifact
+      consumer_enumeration: "every section consumes the superseded full-port scope: the title names the port, not the phase; §1's intent/approach carry the full-port R-1..R-3 shape; §3's requirements and §4's SC-1..SC-3 scope the whole port (core loop, harness driver — relocated to the roadmap's P3/P5 lines); §5's dependency rows predicate on the pre-roadmap sequence; §7's documentation sources predate the roadmap and the delivered baseline states; §8/§9/§10 ride the superseded SC set — no targeted-delta enumeration closes because the rewrite redistributes the port scope across the roadmap's phase graph rather than amending in-place passages; the P2-P5 scope ownership now lives in docs/migration/roadmap.md, cited, not restated"
+      disposition: "whole-spec rewrite in place: title, intent, requirements, SCs, dependencies, documentation sources, cost frame, edge cases restated to the P1 slice; superseded full-port content deleted in the same action — no pointers, no revision-history block; the store record and remote tracker reconcile in the same workflow after the validation dispatch"
