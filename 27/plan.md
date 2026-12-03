@@ -35,8 +35,8 @@ Each item is atomic — one concern, independently verifiable, committable, reve
 
 ### Item 3 — Scene node migration
 
-- **Deliverable**: `mukunum-akisuwok-mayuk/levels/Tiles1.tscn`'s map node becomes `type="TileMapLayer"` (the 3.x-only node rows it carries drop; the node name and the `tile_set` binding stay), and `mukunum-akisuwok-mayuk/levels/LevelMap.tscn`'s instance drops the dead node-level `collision_mask = 0` row (the intent carried by item 2; the `cell_quadrant_size = 32` row stays — a live TileMapLayer member).
-- **RED**: the scan's scene classes carry findings — `--migration-scan --fail-on tilemap-scene-rows,node-collision-rows,deprecated-scene-rows` exits 1 (the typed row, the dead mask row, and the 3.x-only scene rows are in the baseline).
+- **Deliverable**: `mukunum-akisuwok-mayuk/levels/Tiles1.tscn`'s map node becomes `type="TileMapLayer"` (the 3.x-only node rows it carries drop; the node name and the `tile_set` binding stay), and `mukunum-akisuwok-mayuk/levels/LevelMap.tscn`'s instance drops the dead node-level `collision_mask = 0` row (the intent carried by item 2) and the dead 3.x-era `cell_quadrant_size` override (the member name died at the engine's 4.2→4.3 rename — the research card's recorded API fact; the row is inert in the delivered corpus, so dropping it preserves the delivered state exactly, and no rename substitutes for it: the spec carries no criterion naming a quadrant rendering value).
+- **RED**: the scan's scene classes carry findings — `--migration-scan --fail-on tilemap-scene-rows,node-collision-rows,deprecated-scene-rows` exits 1 (the typed row, the dead mask row, and the 3.x-only scene rows — including the dead quadrant override — are in the baseline).
 - **GREEN**: both scenes re-pointed; those scene classes zero; a headless resource import reloads the project clean.
 - **Tier marks**: no test file authored; instrument classes = fact check (the scan) + a headless import run (the `godot` card's `--headless --import`, exit 0).
 - **Instrument**: `python3 scripts/check_p1_spine.py --migration-scan --fail-on tilemap-scene-rows,node-collision-rows,deprecated-scene-rows` exits 0, and the vendored binary's `--headless --import` over the project directory exits 0.
@@ -76,7 +76,7 @@ Each item is atomic — one concern, independently verifiable, committable, reve
 ### Item 8 — Map-API members onto the TileSet's tile_size
 
 - **Deliverable**: the surviving `.cell_size` reads the spec's R-3 names resolve through the TileSet's `tile_size`: the PathFinder construction input feeds `map.tile_set.tile_size`, and the backdrop sizing rides the same source; no deprecated-exclusive member read remains on the migrated map variables.
-- **RED**: the scan's member class reports the reads — `--migration-scan --fail-on deprecated-members` exits 1 (the :138 and backdrop reads are in the baseline; the offset-site reads died with item 6).
+- **RED**: the scan's member class reports the reads — `--migration-scan --fail-on deprecated-members` exits 1 (the PathFinder-construction read and the backdrop-sizing reads the spec's R-3 names are in the baseline; the offset-site reads died with item 6).
 - **GREEN**: the reads resolve through `tile_set.tile_size`; the class zero.
 - **Tier marks**: no test file authored; instrument class = fact check. (The runtime-fatality fix this item performs is exercised by item 10's driver run — the paint flow executes then.)
 - **Instrument**: `python3 scripts/check_p1_spine.py --migration-scan --fail-on deprecated-members` exits 0.

@@ -76,3 +76,18 @@ plan:
         remediation: "item 6's tier note corrected: the portal centering rides item 10's behavioral half; the waypoint deletion verifies structurally via this item's scan class"
     remediation_outcomes: "also verified clean by the reviewer: item 6's R-3-letter constructor-contract reading judged consistent (not divergence); coverage, other ordering, instruments, scope, atomicity/grain, instrument-nature, surface coverage, safety, structure all clean"
     outcome: "both findings remediated in place; re-validation dispatch follows"
+  - round: 2
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc34e77ccffeZMCeNu0wIEwZRn)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home; the engine probe ran in scratch, no repo edit)"
+    scope: "round-2 plan re-validation (both round-1 remediations verified against live corpus + engine; residual sweep; full defect-class judgment)"
+    remediation_outcomes: "both round-1 remediations verified genuinely fixed (the class split live-verified at its positions; item 6's tier note matching the spec's SC-5 split); two new findings surfaced"
+    findings:
+      - class: "fabricated claims (misstated engine state) / internal inconsistency"
+        ground: "item 3's deliverable kept the cell_quadrant_size = 32 row as 'a live TileMapLayer member' — false on the vendored 4.7 engine (class dump: no cell_quadrant_size on either class; rendering_quadrant_size is the 4.2→4.3 rename, the research card's recorded API fact); the kept row would be a dead 3.x-era row on the migrated instance — the exact shape item 3's deprecated-scene-rows class defines — contradicting its own GREEN 'scene classes zero'"
+        remediation: "the disposition corrected: the migrated instance drops the dead cell_quadrant_size override alongside the dead mask row (inert in the delivered corpus, so the drop preserves the delivered state exactly; no rename substitutes — the spec carries no criterion naming a quadrant rendering value); the RED parenthetical names the quadrant override in the baseline"
+      - class: "structure non-conformance (RED field content)"
+        ground: "item 8's RED stated a line number (':138') — the plan-structure standard's RED rule: RED states what fails, never line numbers or exact code; the sole deviation across the plan's eleven RED fields"
+        remediation: "item 8's RED reworded pin-free: 'the PathFinder-construction read and the backdrop-sizing reads the spec's R-3 names are in the baseline; the offset-site reads died with item 6'"
+    outcome: "both findings remediated in place; re-validation dispatch follows"
