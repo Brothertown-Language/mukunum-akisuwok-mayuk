@@ -1,8 +1,8 @@
 title: '[SPEC] gdUnit4 headless test harness'
-status: open
+status: closed
 labels:
-- needs-approval
+- delivered
 body: ''
 created_at: '2026-12-01T04:36:13+00:00'
-updated_at: '2026-12-01T04:36:14+00:00'
+updated_at: '2026-12-03T03:58:13+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/3
