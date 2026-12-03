@@ -22,7 +22,7 @@ Implement the P1 conversion spine the validated spec (`.issues/11/spec.md`, SC-1
 - **Instrument**: run `python3 scripts/check_p1_spine.py --census` post-write — the recorded pre-landing FAIL is the artifact.
 
 **Item 2 — corpus landing (SC-1).**
-- **Deliverable**: the 3.x game-content corpus copied into `mukunum-akisuwok-mayuk/` with internal layout preserved: the census directories (`assets`, `audio`, `enemies`, `fonts`, `gamepad`, `graphics`, `levels`, `main`, `misc`, `nodes`, `player`, `scripts`, `text`, `themes`, `ui`) plus root game files (`NumbersMaze.gd`, `default_bus_layout.tres`, `default_env.tres`, `icon.png`) and their `.import` sidecars (the card's documented reimport-flow input); publish/export scaffolding (android/, html5/, gradle/, docs/, tmp/, VCS metadata) excluded per spec §2. The sibling is copied FROM, never written TO.
+- **Deliverable**: the 3.x game-content corpus copied into `mukunum-akisuwok-mayuk/` with internal layout preserved: the census directories (`assets`, `audio`, `enemies`, `fonts`, `gamepad`, `graphics`, `levels`, `main`, `misc`, `nodes`, `player`, `scripts`, `text`, `themes`, `ui`) plus every root game file the recorded census counts — `NumbersMaze.gd`, `default_bus_layout.tres`, `default_env.tres`, `world_environment.tres`, `icon.png` (+ its `.import` sidecar) — and the corpus's `.import` sidecars (the card's documented reimport-flow input); publish/export scaffolding (android/, html5/, gradle/, docs/, tmp/, VCS metadata) excluded per spec §2. The sibling is copied FROM, never written TO. The recorded census is the exhaustive inventory basis; the prose list names the root files, the census recording governs.
 - **RED**: Item 1's recorded census FAIL output (missing corpus directories).
 - **GREEN**: the census compare passes (per-directory counts equal the recorded census; exclusions applied); the sibling's porcelain output still equals the recorded baseline (nothing added/modified/deleted on tracked paths).
 - **Tier marks**: no test files authored; instrument class = fact check (the committed runner).
@@ -33,14 +33,14 @@ Implement the P1 conversion spine the validated spec (`.issues/11/spec.md`, SC-1
 - **RED**: the discovery evidence files do not exist at the store record (decidable pre-run).
 - **GREEN**: the three evidence files exist and carry the commands' outputs; the discovery facts (loadability answers, the converter's input-serialization mapping incl. deadzone behavior, the post-conversion scene-format header state) are stated in `scratch-import-loadability.txt` — recorded before the landing conversion (spec DD-3's decision 3).
 - **Tier marks**: no test files authored; instrument class = recorded dispatch evidence.
-- **Instrument**: the evidence files' presence + the commands' exit codes as captured; the header-state observation feeds Item 6's conditional.
+- **Instrument**: the evidence files' presence + the commands' exit codes as captured; the header-state observation feeds Item 7's conditional.
 
 **Item 4 — landing conversion run (SC-5, second half).**
 - **Deliverable**: the official converter's token migration applied to the landed corpus: `--validate-conversion-3to4` on the landing project (its file listing inspected — corpus-only expected; any addon/template collateral recorded before proceeding), then `--convert-3to4`; evidence at `.issues/11/evidence/converter-validate-landing.txt` + `converter-convert-landing.txt`.
 - **RED**: the landing-tree conversion evidence is absent; the landed corpus still carries 3.x-only serialization tokens (the scratch discovery's converted-output diff demonstrates what the landing tree should gain — e.g. `map_to_world`→`map_to_local`-class renames absent pre-run).
 - **GREEN**: both landing-run evidence files recorded; the validate listing inspected and recorded (corpus-only, or a collateral finding that halts the convert for the recorded disposition before any conversion proceeds); the landing corpus converted.
 - **Tier marks**: no test files authored; instrument class = recorded dispatch evidence.
-- **Instrument**: the evidence presence + exit-code capture; the conversion diff observable by the residue mode's class tokens (Item 7's check).
+- **Instrument**: the evidence presence + exit-code capture; the conversion diff observable by the residue mode's class tokens (Item 8's check).
 
 **Item 5 — settings migration merge (SC-3).**
 - **Deliverable**: `mukunum-akisuwok-mayuk/project.godot` gains the migrated game configuration per the recorded mapping table at `.issues/11/evidence/settings-mapping.md` — every migrated row carries source key → landing key/value → basis (converter-auto per the research card's rename families: window sizes→viewport/override keys, `use_vsync`→`vsync_mode` with the value mapped 0, environment defaults→`defaults/*`, bus layout; manual per trap row 8: stretch value `"2d"`→`"canvas_items"`, fullscreen bool→`display/window/size/mode` enum at the parity value the table records (the 4.x `Fullscreen` equivalent of the source's bool — the choice and its basis recorded, never silent), pixel-snap keys→`rendering/2d/snap/snap_2d_transforms_to_pixel` + `snap_2d_vertices_to_pixel` with the per-key assignment and any no-equivalent dropouts recorded in the table; `vsync_via_compositor` and the GLES2-fallback key dropped; 3.x-only keys with no 4.x row recorded as dropped); `importer_defaults` reconciled to the 4.7 importer's current option names (stale keys reconciled per the import run's observations, each reconciliation recorded); `[application]` presentational rows carried (boot splash, icon, quit-on-go-back), `config/name` stays the baseline's (recorded as baseline-owned, not migrated). The `[autoload]` block is deliberately not touched by this item — R-6's registration owns that surface at Item 10.
@@ -52,7 +52,7 @@ Implement the P1 conversion spine the validated spec (`.issues/11/spec.md`, SC-1
 **Item 6 — input-map migration merge (SC-4).**
 - **Deliverable**: `mukunum-akisuwok-mayuk/project.godot`'s `[input]` section set to the converter-migrated serialization (the converted scratch's `[input]` merged; the source's declared deadzone values carried — if the converter's output reset them to 4.x defaults, the merge applies the source's 0.5 values per the recorded table, the trap's fix shape); the 3.x→4.x event-serialization mapping (property renames + key-code recodes, e.g. arrow `scancode` values→4.x `keycode` constants) recorded in `settings-mapping.md` as the compare basis.
 - **RED**: `python3 scripts/check_p1_spine.py --input-map` FAILs pre-merge (zero game actions on the landing project).
-- **GREEN**: the input mode passes with the spec's enforcing assertions: the recorded 3.x→4.x serialization mapping applied to the SOURCE side, then per-action event-set equality between the source-mapped events and the landing block's migrated events (event types, joypad button/axis identifiers, key codes under the recorded mapping), order-insensitive within an action's event array; per-action deadzone compare against the source (0.5 throughout); the action-name set equal to the source's 24. The landing-vs-scratch-converted section equality rides as an additional transcription check, never as a substitute.
+- **GREEN**: the input mode passes with the spec's enforcing assertions: the recorded 3.x→4.x serialization mapping applied to the SOURCE side, then per-action event-set equality between the source-mapped events and the landing block's migrated events (event types, joypad button/axis identifiers, key codes under the recorded mapping), order-insensitive within an action's event array; per-action deadzone compare against the source (0.5 throughout); the action-name set equal to the source's 24; the serialization-token scan — zero 3.x-only event property tokens (e.g. `scancode`) remaining in the migrated section. The landing-vs-scratch-converted section equality rides as an additional transcription check, never as a substitute.
 - **Tier marks**: no test files authored; instrument class = fact check.
 - **Instrument**: `python3 scripts/check_p1_spine.py --input-map` exit 0.
 
@@ -120,7 +120,7 @@ Implement the P1 conversion spine the validated spec (`.issues/11/spec.md`, SC-1
 | 2 | SC-1 |
 | 3 | SC-5 (discovery run) |
 | 4 | SC-5 (conversion run) |
-| 5 | SC-3 (settings mapping; R-6's registration entries) |
+| 5 | SC-3 (settings mapping) |
 | 6 | SC-4 |
 | 7 | SC-9 |
 | 8 | SC-6 |

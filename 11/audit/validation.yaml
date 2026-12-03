@@ -84,3 +84,23 @@ plan:
         ground: "Item 6's landing-equals-scratch-snapshot compare degraded the spec's SC-4 instrument — the source-side mapped-event-set equality (the assertion that catches converter-side substitution) was absent"
         remediation: "Item 6's GREEN restated to the spec's enforcing assertions: recorded mapping applied to the source side, per-action event-set equality, deadzone compare, 24-action set; the snapshot equality demoted to a transcription check"
     outcome: "remediated in place; runner mode list gains --autoloads; re-validation dispatch follows"
+  - round: 2
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc5826103ffedfPPJBZP4t23Vc)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "plan re-validation round 2 (full read; round-1 remediation verification incl. diff-level confirmation; live spot-checks incl. census re-run and the checker RED re-executed)"
+    findings:
+      - class: "internal inconsistency (residual of round-1 finding 1)"
+        ground: "§5 traceability row 5 still claimed Item 5 carries R-6's registration entries — the item body excludes the block"
+        remediation: "cell restated to SC-3 (settings mapping)"
+      - class: "internal inconsistency / factual cross-reference error"
+        ground: "two stale item pointers: Item 3's instrument said the header-state feeds Item 6's conditional (it is Item 7's); Item 4's instrument said the residue mode is Item 7's check (it is Item 8's)"
+        remediation: "both pointers corrected"
+      - class: "incomplete derivation / internal inconsistency"
+        ground: "the landing enumeration omitted the census-counted root file world_environment.tres (the sibling's census: 3 root .tres — default_bus_layout, default_env, world_environment — plus 8 fonts/, 1 themes/, 2 ui/ = 14); the closed root list and the census-compare GREEN could not both hold"
+        remediation: "Item 2's root list gains world_environment.tres and defers exhaustivity to the recorded census (the inventory basis); verified the sibling's .tres set live"
+      - class: "approach divergence / instrument-nature mismatch (residual aspect of round-1 finding 3)"
+        ground: "Item 6's assertions lacked the SC-4 serialization-token-scan conjunct (no scancode token remaining)"
+        remediation: "token scan added as an explicit Item 6 assertion"
+    outcome: "all four remediated in place; re-validation dispatch follows"
