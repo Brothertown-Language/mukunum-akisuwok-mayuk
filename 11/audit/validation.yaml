@@ -13,3 +13,37 @@ spec:
       verdict: whole-artifact
       consumer_enumeration: "every section consumes the superseded full-port scope: the title names the port, not the phase; §1's intent/approach carry the full-port R-1..R-3 shape; §3's requirements and §4's SC-1..SC-3 scope the whole port (core loop, harness driver — relocated to the roadmap's P3/P5 lines); §5's dependency rows predicate on the pre-roadmap sequence; §7's documentation sources predate the roadmap and the delivered baseline states; §8/§9/§10 ride the superseded SC set — no targeted-delta enumeration closes because the rewrite redistributes the port scope across the roadmap's phase graph rather than amending in-place passages; the P2-P5 scope ownership now lives in docs/migration/roadmap.md, cited, not restated"
       disposition: "whole-spec rewrite in place: title, intent, requirements, SCs, dependencies, documentation sources, cost frame, edge cases restated to the P1 slice; superseded full-port content deleted in the same action — no pointers, no revision-history block; the store record and remote tracker reconcile in the same workflow after the validation dispatch"
+  - round: 3
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc5a3f7b9ffe6Bl56xasTGJu2x)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "initial revised-spec validation (full-artifact read; fabricated-claims spot-checks against live trees, store, remote tracker; scoping verdict verified)"
+    findings:
+      - class: "fabricated claims / internal contradiction"
+        ground: "#18 closure claim in §5, §7 store-states row, and SC-8 — .issues/18/issue.yaml is status open (never closed; deliverable merged PR #19)"
+        remediation: "claims restated to the open state: §5 row, §7 row, SC-8 enumeration — the extraction reads store states as-is"
+      - class: "cross-reference sufficiency"
+        ground: "§5/§7 research-card rows attributed deadzone facts to the card; the card carries no deadzone fact — the fact's source is the source project.godot row"
+        remediation: "both rows restate the card's supported basis (input-serialization stays; deadzone dropped)"
+      - class: "gap analysis"
+        ground: "R-5's re-save-upgraded conjunct tested by no criterion — SC-2's zero-fail import observes loading only"
+        remediation: "SC-9 added (scripted format-header scan: zero format=2 in the landing corpus); R-5 maps SC-2 + SC-9; cost-frame line added"
+      - class: "gap analysis / ambiguous criterion"
+        ground: "SC-4's count+deadzone compare could not observe event-binding substitution (the exact failure R-4 guards); criterion text and edge case scoped the weaker reading"
+        remediation: "SC-4 restated to per-action mapped-event-set equality (typed identifiers, key codes under the recorded 3.x→4.x mapping) + deadzone compare; edge case restated"
+      - class: "gap analysis"
+        ground: "SC-1's porcelain-empty pass bar unreachable against the source repo's preexisting untracked residue (.issues/, .opencode/ predating the filing)"
+        remediation: "instrument restated to a baseline captured at filing (no added/modified/deleted tracked paths); the residue covered by a new edge-case row (out of scope, never cleaned)"
+    outcome: "all five findings remediated in place; re-validation dispatch follows"
+  - round: 4
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc59db310ffeiXPyJ7vF52xIYO)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "re-validation round 2 (full-artifact read; round-1 remediation verification; representative live re-checks incl. merged PR states)"
+    findings:
+      - class: "fabricated claims / internal contradiction (residual instance of round-3 finding 1)"
+        ground: "§7 documentation-sources row carried the ticket-state label '(closed)' beside #18 spec — the record is open; the sibling rows' parentheticals are ticket-state labels, so the residual label misstates the record"
+        remediation: "state label restated to '(open)' — consistent with §5, §7 store-states row, and SC-8"
+    outcome: "round-3 findings 2-5 verified genuinely fixed (no rewording evasions); finding 1's residual instance remediated; re-validation dispatch follows"

@@ -55,14 +55,15 @@
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | The game-content corpus is landed: every census directory of §7 exists under `mukunum-akisuwok-mayuk/` and per-directory file-class counts equal the source census (recorded this filing, exclusions per §2); the source repo is byte-unchanged | structural | scripted census compare: per-directory `.gd`/`.tscn`/`.tres` counts and content-asset counts, source-census file vs. landing tree; `git -C ../NumbersMaze.godot status --porcelain` empty |
+| SC-1 | The game-content corpus is landed: every census directory of §7 exists under `mukunum-akisuwok-mayuk/` and per-directory file-class counts equal the source census (recorded this filing, exclusions per §2); the source repo's tracked content is untouched | structural | scripted census compare: per-directory `.gd`/`.tscn`/`.tres` counts and content-asset counts, source-census file vs. landing tree; `git -C ../NumbersMaze.godot status --porcelain` output equals a baseline captured at this filing (pre-existing untracked residue only — `.issues/`, `.opencode/` — no added, modified, or deleted tracked paths) |
 | SC-2 | The landing project imports with zero failures under the vendored binary | behavioral | run `.godotengine/Godot_v4.7-stable_linux.x86_64 --headless --import --path mukunum-akisuwok-mayuk` with output captured; exit 0 and no `ERROR`/`FAIL` entries naming corpus paths in the captured log |
 | SC-3 | The migrated `project.godot` carries the recorded settings mappings: converter-auto rows present where the source declared them; the manual mappings applied (`canvas_items` stretch value, mode-enum value per the recorded table, `rendering/2d/snap/*` keys); the dropped keys absent; no migrated row on a 3.x-only key | structural | scripted parse of `mukunum-akisuwok-mayuk/project.godot` against the recorded mapping table (evidence file): each mapped row's key+value checked; `grep` for `vsync_via_compositor`, `fallback_to_gles2`, value `"2d"` under stretch — zero |
-| SC-4 | The migrated input map equals the source's declared set: all 24 action names, no `scancode` token, per-action event counts and deadzone values equal the source's (0.5 throughout) | structural | scripted compare of the `[input]` section: source `project.godot` vs. migrated `mukunum-akisuwok-mayuk/project.godot` — action-name set, serialization-token scan, per-action event/deadzone value compare |
+| SC-4 | The migrated input map equals the source's declared set: all 24 action names, no `scancode` token, per-action event bindings and deadzone values equal the source's (0.5 throughout) under the 3.x→4.x serialization mapping | structural | scripted compare of the `[input]` section: source `project.godot` vs. migrated `mukunum-akisuwok-mayuk/project.godot` — action-name set; serialization-token scan; the recorded 3.x→4.x event-serialization mapping applied to the source side, then per-action event-set equality (event types, joypad button/axis identifiers, key codes under the recorded mapping), order-insensitive within an action's event array; per-action deadzone value compare |
 | SC-5 | The converter ran: the validate dry-run and both conversion runs executed under the vendored binary, with outputs recorded | behavioral | evidence files at the ticket's store record (`evidence/`) carry the `--validate-conversion-3to4` listing and the `--convert-3to4` run outputs (discovery + landing runs); scripted presence + command-flag check |
 | SC-6 | The residue scan is recorded and enumerates the later-phase-owned classes it found: TileMap usage, node-level collision layer/mask, shape `extents`, `angle_to_point`, 2-arg `apply_impulse`, `MODE_CHARACTER`, `to_json`/`parse_json`, setget residue, DynamicFont/Theme resources (including the 12k-line menu theme) | structural | scripted check on the recorded scan report (evidence file): each enumerated class present with its finding count (or a stated zero), and the report names itself as the P2–P4 name-fix checklist |
-| SC-7 | The autoload registration probe passes: the project boots headlessly with all nine project autoloads (`MCPRuntimeProbe`, the four template autoloads, the four game autoloads) present at the scene-tree root in declaration order | behavioral | run `scripts/run-tests.sh`; the registration-probe suite test asserts root children carrying the nine autoload names in the project's declaration order (template + MCP layer first, then `dieTracker`, `consts`, `numberAudio`, `PackedScenes`) |
-| SC-8 | The derived views match the store: migration-roadmap progress markers and P1 ticket cell consistent (`P0 delivered`/#24, `P1 selected`/#11), root `ROADMAP.md` rows extracted (title-derived work lines, delivered rows for the merged #4/#9/#3/#18/#24), and the derivation checker green | structural | scripted marker/table parse against `.issues/*/issue.yaml` states + `python3 scripts/check_migration_doc.py` exits 0 across all modes |
+| SC-7 | The autoload registration probe passes: the project boots headlessly with all nine project autoloads (`MCPRuntimeProbe`, the four template autoloads, the four game autoloads) present at the scene-tree root in declaration order, and the boot reaches the template entry scene without script errors | behavioral | run `scripts/run-tests.sh` with engine output captured: the registration-probe suite test asserts root children carrying the nine autoload names in the project's declaration order (template + MCP layer first, then `dieTracker`, `consts`, `numberAudio`, `PackedScenes`); a scripted scan of the captured engine output for `SCRIPT ERROR`/`Parse Error` lines returns zero |
+| SC-8 | The derived views match the store: migration-roadmap progress markers and P1 ticket cell consistent (`P0 delivered`/#24, `P1 selected`/#11), root `ROADMAP.md` rows extracted (title-derived work lines; delivered rows for the merged #4/#9/#3/#24; open rows carrying their live label states, #18 and #11 included) and the derivation checker green | structural | scripted marker/table parse against `.issues/*/issue.yaml` states + `python3 scripts/check_migration_doc.py` exits 0 across all modes |
+| SC-9 | The converted corpus carries no 3.x scene-format headers: every `.tscn`/`.tres` under the landing tree's corpus declares a current scene/resource format (3 or 4, the 4.7 compat shim forms), none left at 3.x's `format=2` | structural | scripted header scan over the landing tree's corpus `.tscn`/`.tres` files: parse each file's header line; zero occurrences of `format=2` |
 
 ## 5. Dependencies
 
@@ -73,11 +74,11 @@
 | #3 (gdUnit harness, delivered) | the test surface carrying the P1 registration probe (`scripts/run-tests.sh` headless path) | satisfied (closed, PR #22 merged 2026-12-03) |
 | #8 (binary + CLI provisioning, delivered) | the vendored 4.7-stable binary every probe and converter run executes under | satisfied (`.godotengine/Godot_v4.7-stable_linux.x86_64` present, verified live 2026-12-03) |
 | #9 (launcher + godot_mcp, delivered) | the `MCPRuntimeProbe` autoload the registration order asserts | satisfied (closed, PR #21 merged 2026-12-03) |
-| #18 (game-folder naming default, closed) | the standing `mukunum-akisuwok-mayuk/` name the landing locations inherit | satisfied (closed; name live on the landing tree) |
+| #18 (game-folder naming default, open) | the standing `mukunum-akisuwok-mayuk/` name the landing locations inherit | satisfied (name live on the landing tree; deliverable merged as PR #19 2026-12-02 — ticket state open pending its post-merge closure, extracted as-is by SC-8) |
 | #23 ([BITROT] TileMap deprecation) | the witnessed deprecation the modernization mandate resolves; P2 owns the `TileMapLayer` migration — P1's record scan feeds its checklist | satisfied as evidence (open ticket; closes per its promotion path through the spec'd migration) |
 | #12 (root ROADMAP derivation rule, delivered) | the extraction rule SC-8's `ROADMAP.md` rows derive under | satisfied (closed) |
 | Source repo `NumbersMaze.godot` (read-only sibling) | the 3.x corpus being ingested — 38 `.gd`, 29 `.tscn`, 14 `.tres` game files + content assets | satisfied (read live 2026-12-03) |
-| `.issues/research-cards/godot-3to4-migration-20261202.yaml` | the conversion-facts dossier: converter behavior and proven skips, manual settings map, import/scene-format facts, deadzone/serialization facts | satisfied (store-synced 2026-12-02; re-read live 2026-12-03) |
+| `.issues/research-cards/godot-3to4-migration-20261202.yaml` | the conversion-facts dossier: converter behavior and proven skips, manual settings map, import/scene-format facts, input-serialization facts | satisfied (store-synced 2026-12-02; re-read live 2026-12-03) |
 
 ## 6. Traceability
 
@@ -87,7 +88,7 @@
 | R-2 | SC-5 |
 | R-3 | SC-3 |
 | R-4 | SC-4 |
-| R-5 | SC-2 |
+| R-5 | SC-2, SC-9 |
 | R-6 | SC-7 |
 | R-7 | SC-3, SC-4, SC-6 |
 | R-8 | SC-8 |
@@ -97,10 +98,10 @@
 | Source | Type | Location | Verification |
 |---|---|---|---|
 | Migration roadmap | P1 scope/seams/exit lines; the selection mechanic; trap row 8; ownership map (entry P1, autoloads P1); modernization mandate; progress-marker contract | `docs/migration/roadmap.md` | read live 2026-12-03 |
-| Migration research card | converter CLI behavior (`--validate-conversion-3to4`/`--convert-3to4`, what it provably skips), manual settings map, input-serialization facts, import/scene-format facts, deadzone facts, TileMap/TileSet loadability gap | `.issues/research-cards/godot-3to4-migration-20261202.yaml` | store-synced 2026-12-02; read live 2026-12-03 |
+| Migration research card | converter CLI behavior (`--validate-conversion-3to4`/`--convert-3to4`, what it provably skips), manual settings map, input-serialization facts, import/scene-format facts, TileMap/TileSet loadability gap | `.issues/research-cards/godot-3to4-migration-20261202.yaml` | store-synced 2026-12-02; read live 2026-12-03 |
 | #24 spec (delivered) | the rolling workflow contract; the #11-revises-into-P1 mechanic; "one point = one spec" session sizing | `.issues/24/spec.md` | read live 2026-12-03 |
-| #11 spec, prior form | the revision's source content: original port requirements/exclusions and their redistribution | `.issues/11/spec.md` (round-1 form) | read live 2026-12-03 (backup preserved in the ticket's audit trail) |
-| #18 spec (closed) | the naming contract the landing locations inherit | `.issues/18/spec.md` | read live 2026-12-03 |
+| #11 spec, prior form | the revision's source content: original port requirements/exclusions and their redistribution | `.issues/11/spec.md` (round-1 form, in the issues-data store branch's history) | read live 2026-12-03 |
+| #18 spec (open) | the naming contract the landing locations inherit | `.issues/18/spec.md` | read live 2026-12-03 |
 | Source project configuration | `config_version=4`; the four game autoloads in declaration order; 24 declared input actions (deadzone 0.5); settings rows incl. the trap-row-8 manual set; stretch `"2d"`; fullscreen bool; pixel-snap keys; GLES2 fallback; default gravity 200 | `~/git/NumbersMaze.godot/project.godot` | read live 2026-12-03 |
 | Source corpus census | game-content inventory: 38 `.gd` (root 1, audio 2, enemies 2, levels 1, main 3, misc 1, nodes 8, player 2, scripts 11, ui 7), 29 game `.tscn` (incl. `levels/Tiles1.tscn`, `main/Main.tscn`, `misc/TestScene.tscn`), 14 `.tres`, asset files (996 png, 195 ogg, 31 svg, 2 ttf, 2 wav), root `default_bus_layout.tres`/`default_env.tres`/`icon.png` | `~/git/NumbersMaze.godot` (exclusions: android/, html5/, gradle/, docs/, tmp/, .import metadata) | census executed live 2026-12-03 |
 | Source README | the 3.x engine constraint ("never a Godot 4.x editor"), core-loop description, scratch-harness invocation | `~/git/NumbersMaze.godot/README.md` | read live 2026-12-03 |
@@ -109,7 +110,7 @@
 | #3 spec (delivered) | harness surface: runtest path, report convention, zero-exit contract | `.issues/3/spec.md` | read live 2026-12-03 |
 | Repo runner scripts | the documented headless execution surfaces: import pass + runtest invocation + vendored binary path | `scripts/run-tests.sh`, `launch.sh` | read live 2026-12-03 |
 | [BITROT] #23 | the TileMap deprecation record; P2's promotion path | `.issues/23/issue.yaml` | read live 2026-12-03 |
-| Store ticket states | the closure facts SC-8's extraction re-derives (#3/#4/#8/#9/#18/#24 closed; #11/#5/#14/#15/#23 open per `issue.yaml`) | `.issues/*/issue.yaml` | read live 2026-12-03 |
+| Store ticket states | the closure facts SC-8's extraction re-derives (#3/#4/#8/#9/#24 closed; #11/#5/#14/#15/#18/#23 open per `issue.yaml`) | `.issues/*/issue.yaml` | read live 2026-12-03 |
 
 ## 8. Cost Frame
 
@@ -118,6 +119,7 @@
 - SC-5/SC-6: recorded converter runs + a scripted scan — the discovery run is the ticket's memory; skipping recording leaves P2–P4 to re-derive the residue from scratch, the exact re-derivation the roadmap's workflow contract exists to prevent.
 - SC-7: one suite run — minutes; skipping it defers the template/game autoload interaction to P4, where the roadmap warns it must already be known.
 - SC-8: one checker run + one extraction pass — minutes; skipping it repeats the derivation rot already witnessed on trunk (stale closure rows; the checker's delivery-static P0 clause failing against a closed #24).
+- SC-9: one scripted header scan — minutes; skipping it takes loading-for-upgraded (the compat shim loads 3.x headers forever) as evidence the format upgrade happened — P2's TileSet work would then design against unconverted resource serialization.
 
 ## 9. Edge Cases
 
@@ -129,11 +131,12 @@
 | The converted corpus carries assets the converter renames inside scene text (node properties, fonts) | the converter's rename map applies; anything it provably skips lands in the residue scan — never a silent partial rename | R-2, R-7 + SC-6 |
 | Template autoloads and game autoloads interact at registration order (e.g. an AppConfig-consumer initializing before its template dependency) | the registration probe boots the real project headlessly and fails on script errors or order violations — the interaction surfaces at P1, per the roadmap's own invariant | R-6 + SC-7 |
 | A game autoload script errors only at main-menu boot (template scene, not a game scene) | the probe boots the template entry scene (P1's `run/main_scene`), so registration-time execution of the four game autoload scripts is exercised — an error there is P1's defect to record and fix | R-6 + SC-7 |
-| The input map's migrated serialization re-numbers or re-orders event bindings | the SC-4 compare is by action: name set, event count, and deadzone values — order within an action's event array is not game behavior; value drift is | R-4 + SC-4 |
+| The input map's migrated serialization re-numbers or re-orders event bindings | the SC-4 compare is by action: the recorded 3.x→4.x serialization mapping applied to the source side, then per-action event-set equality and deadzone values — order within an action's event array is not game behavior; a substituted or re-numbered event is | R-4 + SC-4 |
+| The source repo carries pre-existing untracked residue (observed live 2026-12-03: `?.issues/`, `?.opencode/` — untracked, predating this spec) | the SC-1 instrument compares against a baseline captured at this filing: equal post-landing output proves nothing was touched; the residue itself is outside this spec's scope and is never cleaned from the source repo | R-1 + SC-1 |
 | The checker's P0 clause refuses a closed deliverable state (observed on trunk 2026-12-03 post-#25) | the implementation cycle generalizes the clause to marker↔state consistency (selected↔open, delivered↔closed) before running SC-8 — the drift repair the extraction contract prescribes | R-8 + SC-8 |
 
 ## 10. Completion gate
 
-Every success criterion (SC-1 … SC-8) passes before the deliverable is complete; partial implementation is not permitted.
+Every success criterion (SC-1 … SC-9) passes before the deliverable is complete; partial implementation is not permitted.
 
 🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)
