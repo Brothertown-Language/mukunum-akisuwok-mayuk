@@ -112,3 +112,14 @@ plan:
     scope: "plan re-validation round 3 (full read; all four round-2 remediation sites verified incl. a live census re-run; every cross-item pointer and traceability cell swept; residual-instance discipline applied)"
     findings: []
     outcome: "zero findings — terminal cycle; coverage both directions clean (SC-1..SC-9 covered by items 1-12, no orphans); ordering honest with no cycles; instruments runnable and nature-matched; the scratch-provenance candidate divergence judged immaterial with grounds recorded"
+plan:
+  - round: 4
+    date: "2026-12-03"
+    reviewer: "session re-evaluation pass (implement card rule 4 - mid-cycle blocker; not a fresh-context dispatch)"
+    verdict: AMENDED
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "mid-cycle blocker re-evaluation: the sanctioned baseline suite run pruned the tracked reports/report_1 (gdUnit4 GdUnitTestSessionRunner.cleanup_report_history() - the harness deletes older report_N dirs past its history threshold after every run; report_1's deletion observed live in the working tree, restored via git restore)"
+    grounds: "the plan's Item 10 premise 'the report directory commits (repo reports-tracking precedent)' collides with the harness's own report-history lifecycle: every suite run prunes prior report_N dirs including tracked committed content, so committing report dirs converts every future suite run into uncommitted deletions of previously committed evidence"
+    amendment: "Item 10's deliverable amended: report directories are not committed (transient harness-managed artifacts, grounds recorded in the item); evidence for SC-7 = the captured engine output + exit code at the store record; before each item commit, harness-pruned tracked report dirs are git restored so no report churn enters the cycle's commits"
+    spec_re_evaluation: "reasoned no-revision verdict: the spec's SC-7 instrument ('run scripts/run-tests.sh with engine output captured... recorded at evidence') never requires committing report directories - the spec needs no amendment"
+    friction_relayed: "repo-hygiene question outside this ticket's SC set, for the developer's completion report: tracked dirs under mukunum-akisuwok-mayuk/reports/ churn on every suite run (the harness prunes them) - the #3-era committing precedent meets a self-defeating lifecycle"
