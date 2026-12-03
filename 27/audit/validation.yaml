@@ -76,18 +76,6 @@ plan:
         remediation: "item 6's tier note corrected: the portal centering rides item 10's behavioral half; the waypoint deletion verifies structurally via this item's scan class"
     remediation_outcomes: "also verified clean by the reviewer: item 6's R-3-letter constructor-contract reading judged consistent (not divergence); coverage, other ordering, instruments, scope, atomicity/grain, instrument-nature, surface coverage, safety, structure all clean"
     outcome: "both findings remediated in place; re-validation dispatch follows"
-  - round: 3
-    date: "2026-12-03"
-    reviewer: "fresh-context subagent (ses_dc3469046ffeYcs6ELgwgE0VOP)"
-    verdict: FAIL
-    repo_boundary_containment: "PASS (scope + home)"
-    scope: "round-3 plan re-validation (both round-2 remediations verified against the research card, the live scenes, and a plan-wide RED-field sweep; residual sweep; full defect-class judgment; live derivation checks on the 24-id claim and the nine-site decomposition)"
-    remediation_outcomes: "both round-2 remediations verified genuinely fixed (the quadrant disposition grounded in the research card's recorded rename fact with zero spec quadrant mentions anywhere; all eleven RED fields pin-free — plan-wide zero matches); one new finding surfaced"
-    findings:
-      - class: "internal inconsistency / incomplete derivation (cross-reference insufficiency: the stated construction sources do not carry the required content)"
-        ground: "item 1's baseline expectation table claimed construction from 'the P1 residue scan's inventory and the spec's named sites' — neither source carries the deprecated-scene-rows baseline (the residue scan records no property-row entries; the spec names no per-row site or count), yet item 3's RED requires the three live scene rows in the baseline (Tiles1.tscn's typed-node cell_size/format rows and the map instance's dead quadrant override) and its GREEN requires those classes zero — an implementer building the table from the two named sources alone hits a report mismatch the stated sources cannot resolve"
-        remediation: "the table's provenance restated: the scan's own live pre-migration inventory of the corpus at this cycle's start anchors the table (its three deprecated-scene-rows entries named), with the P1 residue scan's counts and the spec's named sites as the recorded cross-checks for the classes they carry; item 1's GREEN scoped the same way"
-    outcome: "the one finding remediated in place; re-validation dispatch follows"
   - round: 2
     date: "2026-12-03"
     reviewer: "fresh-context subagent (ses_dc34e77ccffeZMCeNu0wIEwZRn)"
@@ -103,3 +91,24 @@ plan:
         ground: "item 8's RED stated a line number (':138') — the plan-structure standard's RED rule: RED states what fails, never line numbers or exact code; the sole deviation across the plan's eleven RED fields"
         remediation: "item 8's RED reworded pin-free: 'the PathFinder-construction read and the backdrop-sizing reads the spec's R-3 names are in the baseline; the offset-site reads died with item 6'"
     outcome: "both findings remediated in place; re-validation dispatch follows"
+  - round: 3
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc3469046ffeYcs6ELgwgE0VOP)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "round-3 plan re-validation (both round-2 remediations verified against the research card, the live scenes, and a plan-wide RED-field sweep; residual sweep; full defect-class judgment; live derivation checks on the 24-id claim and the nine-site decomposition)"
+    remediation_outcomes: "both round-2 remediations verified genuinely fixed (the quadrant disposition grounded in the research card's recorded rename fact with zero spec quadrant mentions anywhere; all eleven RED fields pin-free — plan-wide zero matches); one new finding surfaced"
+    findings:
+      - class: "internal inconsistency / incomplete derivation (cross-reference insufficiency: the stated construction sources do not carry the required content)"
+        ground: "item 1's baseline expectation table claimed construction from 'the P1 residue scan's inventory and the spec's named sites' — neither source carries the deprecated-scene-rows baseline (the residue scan records no property-row entries; the spec names no per-row site or count), yet item 3's RED requires the three live scene rows in the baseline (Tiles1.tscn's typed-node cell_size/format rows and the map instance's dead quadrant override) and its GREEN requires those classes zero — an implementer building the table from the two named sources alone hits a report mismatch the stated sources cannot resolve"
+        remediation: "the table's provenance restated: the scan's own live pre-migration inventory of the corpus at this cycle's start anchors the table (its three deprecated-scene-rows entries named), with the P1 residue scan's counts and the spec's named sites as the recorded cross-checks for the classes they carry; item 1's GREEN scoped the same way"
+    outcome: "the one finding remediated in place; re-validation dispatch follows"
+  - round: 4
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc33ed1e8ffeVPMqoO9MsfGp0t)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home; read-only sibling respected)"
+    scope: "round-4 plan re-validation (the round-3 remediation verified against the live tree and every recorded fact source; residual-instance sweep across all prior rounds' forms; full defect-class judgment)"
+    remediation_outcomes: "the round-3 remediation verified genuinely fixed — the baseline table's derivation is now complete (the three named scene-row entries resolve from the scan's own live inventory; the residue-scan counts, spec-named sites, and P4 exclusion all cross-check satisfiable against recorded facts: the 9-line/13-token delta reconciled via multi-token declaration lines, the themes row literally real at menu-theme.tres:9629)"
+    findings: []
+    outcome: "zero findings — coverage holds both directions (SC-1:1,3,7,8; SC-2:5,9; SC-3:8,9,10; SC-4:10; SC-5:6,10; SC-6:4; SC-7:2,3; SC-8:11; all 11 items traced); ordering 1→11 explicit, no cycles, every RED's precondition verified against the live corpus at its position; every instrument runnable at its item's completion; instrument-nature matches (behavioral SCs on the gdUnit driver/probe, file-fact SCs on the scripted scans); scope inside the spec's affected set; structure conforms; safety holds (feature branch, per-item revertability, the read-only sibling bound); plan passes validation — the loop is closed"
