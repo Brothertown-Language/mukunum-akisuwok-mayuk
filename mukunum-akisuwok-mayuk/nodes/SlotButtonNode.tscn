@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-64.tres" id="1"]
+[ext_resource type="Script" path="res://nodes/SlotButtonNode.gd" id="2"]
+
+[node name="slot_1" type="Button"]
+offset_left = 122.0
+offset_right = 655.0
+offset_bottom = 108.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1")
+disabled = true
+text = "Empty Game Slot"
+script = ExtResource("2")
+__meta__ = {
+"_edit_use_anchors_": false
+}

@@ -42,7 +42,7 @@ cycle.
 | Point | Work | Ticket |
 |---|---|---|
 | P0 | this roadmap document (design of record) | #24 |
-| P1 | ingest + conversion spine | none yet (the #11 record revises into this point's ticket at selection) |
+| P1 | ingest + conversion spine | #11 (the port record, revised into this ticket at selection 2026-12-03) |
 | P2 | level spine — TileSet rebuild + TileMapLayer migration | none yet |
 | P3 | physics + gameplay core loop | none yet |
 | P4 | presentation + template wiring | none yet |
@@ -199,12 +199,12 @@ Markers re-derive from the store on every loop transition (`scripts/check_migrat
 
 | Point | Marker | Ticket | Derived |
 |---|---|---|---|
-| P0 | selected | #24 | 2026-12-02 |
-| P1 | not selected | — | 2026-12-02 |
-| P2 | not selected | — | 2026-12-02 |
-| P3 | not selected | — | 2026-12-02 |
-| P4 | not selected | — | 2026-12-02 |
-| P5 | not selected | — | 2026-12-02 |
+| P0 | delivered | #24 | 2026-12-03 |
+| P1 | selected | #11 | 2026-12-03 |
+| P2 | not selected | — | 2026-12-03 |
+| P3 | not selected | — | 2026-12-03 |
+| P4 | not selected | — | 2026-12-03 |
+| P5 | not selected | — | 2026-12-03 |
 
 ## Updating this roadmap
 

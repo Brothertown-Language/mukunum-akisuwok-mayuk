@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/menus/BaseMenu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/backdrops/backdrop.tscn" id="2"]
+[ext_resource type="Theme" path="res://themes/menu-theme.tres" id="3"]
+[ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://audio/Music.tscn" id="5"]
+
+[node name="BaseMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3")
+script = ExtResource("1")
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="backdrop" parent="." instance=ExtResource("2")]
+
+[node name="_SoundFx" parent="." instance=ExtResource("4")]
+
+[node name="_Music" parent="." instance=ExtResource("5")]

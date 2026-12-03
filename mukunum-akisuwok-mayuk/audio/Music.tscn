@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://main/Music.gd" id="1"]
+
+[node name="Music" type="Node"]
+script = ExtResource("1")
+
+[node name="Channel_1" type="AudioStreamPlayer" parent="."]
+bus = "Music"
+
+[connection signal="finished" from="Channel_1" to="." method="_on_Channel_1_finished"]
