@@ -1,0 +1,13 @@
+residue report written: /home/muksihs/git/mukunum-akisuwok-mayuk/.issues/11/evidence/residue-scan.md
+--------------------------------------------------------------------------
+  PASS  class 'TileMap usage' enumerated (13 finding(s))
+  PASS  class 'node-level collision layer/mask (TileMap node rows)' enumerated (1 finding(s))
+  PASS  class 'shape extents' enumerated (2 finding(s))
+  PASS  class 'angle_to_point' enumerated (2 finding(s))
+  PASS  class 'apply_impulse call sites' enumerated (1 finding(s))
+  PASS  class 'MODE_CHARACTER' enumerated (2 finding(s))
+  PASS  class 'to_json / parse_json' enumerated (0 finding(s))
+  PASS  class 'setget residue' enumerated (0 finding(s))
+  PASS  class 'DynamicFont / 3.x font resources' enumerated (2 finding(s))
+  PASS  class '3.x Theme resources' enumerated (1 finding(s))
+residue: exit 0
