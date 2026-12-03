@@ -1,0 +1,1457 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+Starting checking if project conversion can be done.
+Checking for conversion - 1/203 file - "icon.png.import" with size - 0 KB
+ERROR: "res://icon.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 2/203 file - "world_environment.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 3/203 file - "default_env.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(3), ProceduralSky -> Sky  -  LINE """ [sub_resource type="ProceduralSky" id=1] """
+Checking for conversion - 4/203 file - "default_bus_layout.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 5/203 file - "NumbersMaze.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 6/203 file - "project.godot" with size - 13 KB
+    Checking file took      0.001 ms.
+		Line(251), window/size/width -> window/size/viewport_width  -  LINE """ window/size/width=1920 """
+		Line(252), window/size/height -> window/size/viewport_height  -  LINE """ window/size/height=1080 """
+		Line(254), window/size/test_width -> window/size/window_width_override  -  LINE """ window/size/test_width=1920 """
+		Line(255), window/size/test_height -> window/size/window_height_override  -  LINE """ window/size/test_height=1080 """
+		Line(257), window/vsync/use_vsync -> window/vsync/vsync_mode  -  LINE """ window/vsync/use_vsync=false """
+		Line(439), environment/default_clear_color -> environment/defaults/default_clear_color  -  LINE """ environment/default_clear_color=Color( 0, 0, 0, 1 ) """
+		Line(440), environment/default_environment -> environment/defaults/default_environment  -  LINE """ environment/default_environment="res://default_env.tres" """
+		Line(347), 16777231 -> 4194319  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), 16777233 -> 4194321  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), 16777232 -> 4194320  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), 16777234 -> 4194322  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), 16777221 -> 4194309  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), 16777217 -> 4194305  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(345), "button_index":14 -> "button_index":13  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":14,"pressure":0.0,"pressed":false,"script":null) """
+		Line(352), "button_index":15 -> "button_index":14  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":15,"pressure":0.0,"pressed":false,"script":null) """
+		Line(359), "button_index":12 -> "button_index":11  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":12,"pressure":0.0,"pressed":false,"script":null) """
+		Line(366), "button_index":13 -> "button_index":12  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":13,"pressure":0.0,"pressed":false,"script":null) """
+		Line(373), "button_index":0 -> "button_index":0  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":0,"pressure":0.0,"pressed":false,"script":null) """
+		Line(381), "button_index":2 -> "button_index":2  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":2,"pressure":0.0,"pressed":false,"script":null) """
+		Line(387), "button_index":3 -> "button_index":3  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":3,"pressure":0.0,"pressed":false,"script":null) """
+		Line(393), "button_index":1 -> "button_index":1  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":1,"pressure":0.0,"pressed":false,"script":null) """
+		Line(399), "button_index":10 -> "button_index":4  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":10,"pressure":0.0,"pressed":false,"script":null) """
+		Line(405), "button_index":11 -> "button_index":6  -  LINE """ "events": [ Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":11,"pressure":0.0,"pressed":false,"script":null) """
+		Line(347), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(347), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(347), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(347), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(347), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(347), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777231,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(354), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777233,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(361), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777232,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(368), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777234,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(374), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":32,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(374), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":32,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(374), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":32,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(374), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":32,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(374), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":32,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(374), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":32,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(375), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777221,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(376), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":70,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(376), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":70,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(376), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":70,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(376), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":70,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(376), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":70,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(376), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":70,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(382), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":68,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(382), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":68,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(382), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":68,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(382), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":68,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(382), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":68,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(382), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":68,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(388), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":83,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(388), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":83,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(388), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":83,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(388), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":83,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(388), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":83,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(388), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":83,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(394), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":65,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(394), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":65,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(394), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":65,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(394), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":65,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(394), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":65,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(394), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":65,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), ,"alt": -> ,"alt_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), ,"shift": -> ,"shift_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), ,"control": -> ,"ctrl_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), ,"meta": -> ,"meta_pressed":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), ,"scancode": -> ,"keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(400), ,"physical_scancode": -> ,"physical_keycode":  -  LINE """ , Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":16777217,"physical_scancode":0,"unicode":0,"echo":false,"script":null) """
+		Line(410), ,"alt": -> ,"alt_pressed":  -  LINE """ "events": [ Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"button_mask":0,"position":Vector2( 0, 0 ),"global_position":Vector2( 0, 0 ),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"doubleclick":false,"script":null) """
+		Line(410), ,"shift": -> ,"shift_pressed":  -  LINE """ "events": [ Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"button_mask":0,"position":Vector2( 0, 0 ),"global_position":Vector2( 0, 0 ),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"doubleclick":false,"script":null) """
+		Line(410), ,"control": -> ,"ctrl_pressed":  -  LINE """ "events": [ Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"button_mask":0,"position":Vector2( 0, 0 ),"global_position":Vector2( 0, 0 ),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"doubleclick":false,"script":null) """
+		Line(410), ,"meta": -> ,"meta_pressed":  -  LINE """ "events": [ Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"button_mask":0,"position":Vector2( 0, 0 ),"global_position":Vector2( 0, 0 ),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"doubleclick":false,"script":null) """
+		Line(410), ,"doubleclick": -> ,"double_click":  -  LINE """ "events": [ Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"button_mask":0,"position":Vector2( 0, 0 ),"global_position":Vector2( 0, 0 ),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"doubleclick":false,"script":null) """
+Checking for conversion - 7/203 file - "audio/SoundFx.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 8/203 file - "audio/SoundFx.gd" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ var sfx:SoundFx = PackedScenes.SoundFx.instance() """  =====>  """ var sfx:SoundFx = PackedScenes.SoundFx.instantiate() """
+		Line (1) - FULL LINES - """ sfx.connect("finished", sfx, "queue_free") """  =====>  """ sfx.connect("finished", Callable(sfx, "queue_free")) """
+Checking for conversion - 9/203 file - "audio/NumberAudio.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 10/203 file - "audio/NumberAudio.gd" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ if list.empty(): """  =====>  """ if list.is_empty(): """
+		Line (1) - FULL LINES - """ if list.empty(): """  =====>  """ if list.is_empty(): """
+Checking for conversion - 11/203 file - "audio/Music.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 12/203 file - "audio/Audio.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 13/203 file - "audio/effects/fireball2.wav.import" with size - 0 KB
+ERROR: "res://audio/effects/fireball2.wav.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 14/203 file - "audio/effects/pick_up.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/pick_up.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 15/203 file - "audio/effects/fireball2.mp3.import" with size - 0 KB
+ERROR: "res://audio/effects/fireball2.mp3.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 16/203 file - "audio/effects/ding.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/ding.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 17/203 file - "audio/effects/plink.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/plink.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 18/203 file - "audio/effects/growl.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/growl.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 19/203 file - "audio/effects/level_finished.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/level_finished.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 20/203 file - "audio/effects/explode.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/explode.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 21/203 file - "audio/effects/fireball-ended.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/fireball-ended.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 22/203 file - "audio/effects/drop_it.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/drop_it.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 23/203 file - "audio/effects/fireball1.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/fireball1.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 24/203 file - "audio/effects/explodemini.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/explodemini.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 25/203 file - "audio/effects/box_moved.ogg.import" with size - 0 KB
+ERROR: "res://audio/effects/box_moved.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 26/203 file - "audio/music-startmenu/George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg.import" with size - 0 KB
+ERROR: "res://audio/music-startmenu/George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 27/203 file - "audio/music/AlexBeroza_-_No_M_s_Secretos_2.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/AlexBeroza_-_No_M_s_Secretos_2.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 28/203 file - "audio/music/DoKashiteru_-_Yiourgh.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/DoKashiteru_-_Yiourgh.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 29/203 file - "audio/music/duncan_beattie_-_sevenhundredbeats.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/duncan_beattie_-_sevenhundredbeats.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 30/203 file - "audio/music/AlexBeroza_-_No_M_s_Secretos.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/AlexBeroza_-_No_M_s_Secretos.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 31/203 file - "audio/music/Pitx_-_Black_Rainbow.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/Pitx_-_Black_Rainbow.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 32/203 file - "audio/music/spinmeister_-_Intergalactic_Journey.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/spinmeister_-_Intergalactic_Journey.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 33/203 file - "audio/music/volfoniq_-_Spatial_Cafeine_Dub.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/volfoniq_-_Spatial_Cafeine_Dub.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 34/203 file - "audio/music/spinmeister_-_Techno_Twang.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/spinmeister_-_Techno_Twang.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 35/203 file - "audio/music/Psykick_-_Over_Here.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/Psykick_-_Over_Here.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 36/203 file - "audio/music/airtone_-_tokyoStreet_1.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/airtone_-_tokyoStreet_1.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 37/203 file - "audio/music/DoKashiteru_-_ditto_ditto_.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/DoKashiteru_-_ditto_ditto_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 38/203 file - "audio/music/scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.ogg.import" with size - 0 KB
+ERROR: "res://audio/music/scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 39/203 file - "audio/numbers/18.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/18.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 40/203 file - "audio/numbers/14.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/14.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 41/203 file - "audio/numbers/40.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/40.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 42/203 file - "audio/numbers/90_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/90_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 43/203 file - "audio/numbers/50.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/50.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 44/203 file - "audio/numbers/13.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/13.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 45/203 file - "audio/numbers/700.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/700.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 46/203 file - "audio/numbers/6.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/6.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 47/203 file - "audio/numbers/600.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/600.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 48/203 file - "audio/numbers/60.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/60.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 49/203 file - "audio/numbers/500.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/500.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 50/203 file - "audio/numbers/50_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/50_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 51/203 file - "audio/numbers/400.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/400.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 52/203 file - "audio/numbers/1.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/1.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 53/203 file - "audio/numbers/11.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/11.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 54/203 file - "audio/numbers/300.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/300.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 55/203 file - "audio/numbers/5.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/5.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 56/203 file - "audio/numbers/20_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/20_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 57/203 file - "audio/numbers/200.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/200.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 58/203 file - "audio/numbers/60_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/60_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 59/203 file - "audio/numbers/0.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/0.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 60/203 file - "audio/numbers/12.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/12.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 61/203 file - "audio/numbers/100.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/100.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 62/203 file - "audio/numbers/17.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/17.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 63/203 file - "audio/numbers/3.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/3.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 64/203 file - "audio/numbers/30.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/30.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 65/203 file - "audio/numbers/20.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/20.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 66/203 file - "audio/numbers/70.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/70.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 67/203 file - "audio/numbers/2.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/2.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 68/203 file - "audio/numbers/70_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/70_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 69/203 file - "audio/numbers/80_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/80_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 70/203 file - "audio/numbers/15.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/15.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 71/203 file - "audio/numbers/80.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/80.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 72/203 file - "audio/numbers/30_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/30_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 73/203 file - "audio/numbers/90.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/90.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 74/203 file - "audio/numbers/16.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/16.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 75/203 file - "audio/numbers/10.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/10.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 76/203 file - "audio/numbers/800.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/800.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 77/203 file - "audio/numbers/19.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/19.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 78/203 file - "audio/numbers/8.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/8.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 79/203 file - "audio/numbers/4.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/4.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 80/203 file - "audio/numbers/7.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/7.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 81/203 file - "audio/numbers/40_.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/40_.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 82/203 file - "audio/numbers/900.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/900.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 83/203 file - "audio/numbers/9.ogg.import" with size - 0 KB
+ERROR: "res://audio/numbers/9.ogg.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 84/203 file - "enemies/EnemySparklingFireball.tscn" with size - 2 KB
+    Checking file took      0.002 ms.
+		Line(5), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/enemies/sparkling-fireball.png" type="Texture" id=3] """
+		Line(15), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(69), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" parent="." index="0"] """
+		Line(65), contacts_reported -> max_contacts_reported  -  LINE """ contacts_reported = 1 """
+		Line(21), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 3 ), """
+		Line(22), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1 ), """
+		Line(33), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.1, 0.3, 0.32, 2.65, 2.66, 2.87 ), """
+		Line(34), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ), """
+		Line(45), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 2.88 ), """
+		Line(46), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1 ), """
+		Line(57), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0.1, 0.3, 2.65 ), """
+		Line(58), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+Checking for conversion - 85/203 file - "enemies/EnemySparklingFireball.gd" with size - 2 KB
+    Checking file took      0.001 ms.
+		Line(32), Physics2DDirectBodyState -> PhysicsDirectBodyState2D  -  LINE """ #func _integrate_forces(state: Physics2DDirectBodyState) -> void: """
+		Line(69), deg2rad -> deg_to_rad  -  LINE """ var direction:Vector2 = Vector2.DOWN.rotated(deg2rad(angle)) """
+		Line (1) - FULL LINES - """ if not world_path.empty(): """  =====>  """ if not world_path.is_empty(): """
+		Line (1) - FULL LINES - """ if world_path.empty(): """  =====>  """ if world_path.is_empty(): """
+		Line (1) - FULL LINES - """ var explosion:DieExplosionNode = DieExplosion.instance() """  =====>  """ var explosion:DieExplosionNode = DieExplosion.instantiate() """
+Checking for conversion - 86/203 file - "enemies/EnemyBase.tscn" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(11), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+		Line(27), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(33), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(39), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(45), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(51), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(57), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(63), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+		Line(69), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 64 ) """
+Checking for conversion - 87/203 file - "enemies/EnemyBase.gd" with size - 1 KB
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+    Checking file took      0.001 ms.
+		Line(7), Sprite -> Sprite2D  -  LINE """ onready var sprite = $Sprite """
+		Line (1) - FULL LINES - """ var world_path:PoolVector2Array = PoolVector2Array() setget set_world_path """  =====>  """ var world_path:PoolVector2Array = PoolVector2Array(): set = set_world_path """
+		Line(5), export -> @export  -  LINE """ @export var hit_points:int = 1 """
+		Line(17), export -> @export  -  LINE """ @export var impulse_scale:float=1.0 """
+		Line(14), PoolVector2Array -> PackedVector2Array  -  LINE """ var world_path:PoolVector2Array = PoolVector2Array(): set = set_world_path """
+		Line(62), PoolVector2Array -> PackedVector2Array  -  LINE """ func set_world_path(value:PoolVector2Array): """
+Checking for conversion - 88/203 file - "fonts/CherokeeHandone-64-outlined.tres" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [sub_resource type="DynamicFontData" id=1] """
+Checking for conversion - 89/203 file - "fonts/CherokeeHandone-96-outlined.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [ext_resource path="res://fonts/data/CherokeeHandone-data.tres" type="DynamicFontData" id=1] """
+Checking for conversion - 90/203 file - "fonts/CherokeeHandone-96.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [ext_resource path="res://fonts/data/CherokeeHandone-data.tres" type="DynamicFontData" id=1] """
+Checking for conversion - 91/203 file - "fonts/CherokeeHandone-64.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [sub_resource type="DynamicFontData" id=1] """
+Checking for conversion - 92/203 file - "fonts/CherokeeHandone-128-outlined.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [ext_resource path="res://fonts/data/CherokeeHandone-data.tres" type="DynamicFontData" id=1] """
+Checking for conversion - 93/203 file - "fonts/CherokeeHandone-48.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [ext_resource path="res://fonts/data/CherokeeHandone-data.tres" type="DynamicFontData" id=1] """
+Checking for conversion - 94/203 file - "fonts/CherokeeHandone-128.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFont -> FontFile  -  LINE """ [gd_resource type="DynamicFont" load_steps=2 format=2] """
+		Line(3), DynamicFontData -> FontFile  -  LINE """ [ext_resource path="res://fonts/data/CherokeeHandone-data.tres" type="DynamicFontData" id=1] """
+Checking for conversion - 95/203 file - "fonts/data/CherokeeHandone-data.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(1), DynamicFontData -> FontFile  -  LINE """ [gd_resource type="DynamicFontData" format=2] """
+Checking for conversion - 96/203 file - "graphics/dice/d3.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d3.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 97/203 file - "graphics/dice/d2.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d2.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 98/203 file - "graphics/dice/d80.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d80.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 99/203 file - "graphics/dice/d1.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d1.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 100/203 file - "graphics/dice/d20.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d20.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 101/203 file - "graphics/dice/d5.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d5.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 102/203 file - "graphics/dice/d4.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d4.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 103/203 file - "graphics/dice/d6.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d6.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 104/203 file - "graphics/dice/d300.png.import" with size - 0 KB
+ERROR: "res://graphics/dice/d300.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 105/203 file - "graphics/enemies/sparkling-fireball.png.import" with size - 0 KB
+ERROR: "res://graphics/enemies/sparkling-fireball.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 106/203 file - "graphics/explosions/explosion 1.png.import" with size - 0 KB
+ERROR: "res://graphics/explosions/explosion 1.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 107/203 file - "graphics/fireballs/explosion-column-4.png.import" with size - 0 KB
+ERROR: "res://graphics/fireballs/explosion-column-4.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 108/203 file - "graphics/fireballs/fireball sheet.png.import" with size - 0 KB
+ERROR: "res://graphics/fireballs/fireball sheet.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 109/203 file - "graphics/floor-tiles/wall.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/wall.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 110/203 file - "graphics/floor-tiles/floor-portal.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/floor-portal.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 111/203 file - "graphics/floor-tiles/floor4.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/floor4.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 112/203 file - "graphics/floor-tiles/floor3.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/floor3.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 113/203 file - "graphics/floor-tiles/floor2.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/floor2.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 114/203 file - "graphics/floor-tiles/floor1.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/floor1.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 115/203 file - "graphics/floor-tiles/floor0.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/floor0.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 116/203 file - "graphics/floor-tiles/128x128/wall.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/wall.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 117/203 file - "graphics/floor-tiles/128x128/floor-portal.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/floor-portal.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 118/203 file - "graphics/floor-tiles/128x128/floor4.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/floor4.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 119/203 file - "graphics/floor-tiles/128x128/floor3.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/floor3.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 120/203 file - "graphics/floor-tiles/128x128/floor2.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/floor2.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 121/203 file - "graphics/floor-tiles/128x128/floor1.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/floor1.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 122/203 file - "graphics/floor-tiles/128x128/floor0.png.import" with size - 0 KB
+ERROR: "res://graphics/floor-tiles/128x128/floor0.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 123/203 file - "graphics/misc/floor-portal.png.import" with size - 0 KB
+ERROR: "res://graphics/misc/floor-portal.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 124/203 file - "graphics/on-screen-controls/shadedDark/shadedDark27.png.import" with size - 0 KB
+ERROR: "res://graphics/on-screen-controls/shadedDark/shadedDark27.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 125/203 file - "graphics/on-screen-controls/shadedDark/shadedDark24.png.import" with size - 0 KB
+ERROR: "res://graphics/on-screen-controls/shadedDark/shadedDark24.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 126/203 file - "graphics/on-screen-controls/shadedDark/shadedDark45.png.import" with size - 0 KB
+ERROR: "res://graphics/on-screen-controls/shadedDark/shadedDark45.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 127/203 file - "graphics/on-screen-controls/shadedDark/shadedDark25.png.import" with size - 0 KB
+ERROR: "res://graphics/on-screen-controls/shadedDark/shadedDark25.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 128/203 file - "graphics/on-screen-controls/shadedDark/shadedDark26.png.import" with size - 0 KB
+ERROR: "res://graphics/on-screen-controls/shadedDark/shadedDark26.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 129/203 file - "graphics/player/nn-02-ch003.png.import" with size - 0 KB
+ERROR: "res://graphics/player/nn-02-ch003.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 130/203 file - "graphics/player/nn-01-ch003-384x384.png.import" with size - 0 KB
+ERROR: "res://graphics/player/nn-01-ch003-384x384.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 131/203 file - "graphics/player/nn-01-ch003-352x352.png.import" with size - 0 KB
+ERROR: "res://graphics/player/nn-01-ch003-352x352.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 132/203 file - "graphics/splash/logo.png.import" with size - 0 KB
+ERROR: "res://graphics/splash/logo.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 133/203 file - "graphics/tilesets/test-tiles2.png.import" with size - 0 KB
+ERROR: "res://graphics/tilesets/test-tiles2.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 134/203 file - "graphics/tilesets/test-tiles.png.import" with size - 0 KB
+ERROR: "res://graphics/tilesets/test-tiles.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 135/203 file - "graphics/tilesets/tiles-3.png.import" with size - 0 KB
+ERROR: "res://graphics/tilesets/tiles-3.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 136/203 file - "levels/LevelMap.gd" with size - 6 KB
+    Checking file took      0.005 ms.
+		Line(76), Path -> Path3D  -  LINE """ print("Path: "+str(path[0])+" ... "+str(path[-1])) """
+		Line (1) - FULL LINES - """ var currentChallenge:int=0 setget setCurrentChallenge """  =====>  """ var currentChallenge:int=0: set = setCurrentChallenge """
+		Line (1) - FULL LINES - """ var warpin:WarpInAreaDetect = warpin_ps.instance() """  =====>  """ var warpin:WarpInAreaDetect = warpin_ps.instantiate() """
+		Line (1) - FULL LINES - """ var die:DieNode = die_ps.instance() """  =====>  """ var die:DieNode = die_ps.instantiate() """
+		Line (1) - FULL LINES - """ if name.strip_edges().empty(): """  =====>  """ if name.strip_edges().is_empty(): """
+		Line (1) - FULL LINES - """ if randomPortals.empty(): """  =====>  """ if randomPortals.is_empty(): """
+		Line (1) - FULL LINES - """ world_portal = map.map_to_world(portal) # top left corner """  =====>  """ world_portal = map.map_to_local(portal) # top left corner """
+		Line (1) - FULL LINES - """ if challenges.challengeList.empty(): """  =====>  """ if challenges.challengeList.is_empty(): """
+		Line (1) - FULL LINES - """ var portal:Node2D=portal_ps.instance() """  =====>  """ var portal:Node2D=portal_ps.instantiate() """
+		Line (1) - FULL LINES - """ portal.connect("player_in_portal", self, "next_level") """  =====>  """ portal.connect("player_in_portal", Callable(self, "next_level")) """
+		Line (1) - FULL LINES - """ var node:EnemySparklingFireball = EnemySparklingFireball.instance() """  =====>  """ var node:EnemySparklingFireball = EnemySparklingFireball.instantiate() """
+		Line (1) - FULL LINES - """ node.connect("need_new_path", self, "portal_path_set") """  =====>  """ node.connect("need_new_path", Callable(self, "portal_path_set")) """
+		Line(179), rect_global_position -> global_position  -  LINE """ backdrop.rect_global_position=Vector2.ZERO#(64,64) """
+		Line(180), rect_size -> size  -  LINE """ backdrop.rect_size.x=map.cell_size.x*mg.width """
+		Line(181), rect_size -> size  -  LINE """ backdrop.rect_size.y=map.cell_size.y*mg.height """
+		Line(183), rect_size -> size  -  LINE """ size=Vector2(backdrop.rect_size.x, backdrop.rect_size.y) """
+Checking for conversion - 137/203 file - "levels/LevelMap.tscn" with size - 1 KB
+    Checking file took      0.001 ms.
+Checking for conversion - 138/203 file - "levels/Tiles1.tscn" with size - 19 KB
+    Checking file took      0.012 ms.
+		Line(3), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/tilesets/tiles-3.png" type="Texture" id=1] """
+		Line(6), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 0, 0, 16, 0, 16, 16, 0, 16 ) """
+		Line(9), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 128, 16, 112, 16, 112, 0, 128, 0, 128, 0 ) """
+		Line(12), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 112, 16, 112, 16, 128, 0, 128, 0, 128 ) """
+		Line(15), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 128, 112, 112, 128, 112, 128, 128, 128, 128 ) """
+		Line(18), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 0, 0, 128, 0, 128, 16, 0, 16 ) """
+		Line(21), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 112, 0, 112, 16, 112, 16, 128, 0, 128 ) """
+		Line(24), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 112, 112, 112, 128, 112, 128, 128, 112, 128 ) """
+		Line(27), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 128, 0, 128, 0, 0 ) """
+		Line(30), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 0, 128, 0, 128, 128, 112, 128, 112, 0 ) """
+		Line(33), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 16, 128, 0, 128, 0, 0, 128, 0, 128, 128, 112, 128, 112, 16, 16, 16 ) """
+		Line(36), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 112, 128, 112, 128, 128, 0, 128 ) """
+		Line(39), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 0, 128, 0, 128, 16, 128, 16, 112, 16 ) """
+		Line(42), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 128, 0, 128, 16, 16, 16, 16, 112, 128, 112, 128, 128, 0, 128 ) """
+		Line(45), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 112, 112, 112, 112, 0, 128, 0, 128, 128, 0, 128 ) """
+		Line(48), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 128, 0, 128, 128, 0, 128 ) """
+		Line(51), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 16, 0, 16 ) """
+		Line(54), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 0, 128, 0, 128, 128, 112, 128 ) """
+		Line(57), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 112, 16, 112, 16, 128, 0, 128 ) """
+		Line(60), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 128, 0, 128, 128, 112, 128, 112, 16, 0, 16 ) """
+		Line(63), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 112, 16, 112, 16, 128, 0, 128 ) """
+		Line(66), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 16, 0, 16 ) """
+		Line(69), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 0, 128, 0, 128, 16, 112, 16 ) """
+		Line(72), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 112, 128, 112, 128, 128, 0, 128 ) """
+		Line(75), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 128, 0, 128, 16, 0, 16, 0, 0 ) """
+		Line(78), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 112, 128, 112, 128, 128, 0, 128 ) """
+		Line(81), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 16, 0, 16 ) """
+		Line(84), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 0, 128, 0, 128, 128, 0, 128, 0, 112, 112, 112 ) """
+		Line(87), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 128, 0, 128, 128, 0, 128, 0, 112, 112, 112, 112, 16, 0, 16 ) """
+		Line(90), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 0, 0, 16, 0, 16, 128, 0, 128 ) """
+		Line(93), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 0, 128, 0, 128, 16, 112, 16, 112, 0 ) """
+		Line(96), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 112, 128, 112, 128, 128, 112, 128 ) """
+		Line(99), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 16, 128, 0, 128, 0, 0, 128, 0, 128, 16, 16, 16 ) """
+		Line(102), PoolVector2Array -> PackedVector2Array  -  LINE """ points = PoolVector2Array( 112, 112, 128, 112, 128, 128, 112, 128 ) """
+Checking for conversion - 139/203 file - "main/Main.tscn" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(10), pause_mode -> process_mode  -  LINE """ pause_mode = 2 """
+		Line(17), drag_margin_h_enabled -> drag_horizontal_enabled  -  LINE """ drag_margin_h_enabled = true """
+		Line(18), drag_margin_v_enabled -> drag_vertical_enabled  -  LINE """ drag_margin_v_enabled = true """
+		Line(19), smoothing_enabled -> position_smoothing_enabled  -  LINE """ smoothing_enabled = true """
+		Line(20), drag_margin_left -> drag_left_margin  -  LINE """ drag_margin_left = 0.7 """
+		Line(21), drag_margin_top -> drag_top_margin  -  LINE """ drag_margin_top = 0.7 """
+		Line(22), drag_margin_right -> drag_right_margin  -  LINE """ drag_margin_right = 0.7 """
+		Line(23), drag_margin_bottom -> drag_bottom_margin  -  LINE """ drag_margin_bottom = 0.7 """
+		Line(26), pause_mode -> process_mode  -  LINE """ pause_mode = 1 """
+Checking for conversion - 140/203 file - "main/Music.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(20), pause_mode -> process_mode  -  LINE """ if channel.pause_mode: """
+		Line(21), pause_mode -> process_mode  -  LINE """ channel.pause_mode=false """
+Checking for conversion - 141/203 file - "main/Main.gd" with size - 6 KB
+    Checking file took      0.004 ms.
+		Line (1) - FULL LINES - """ ev.pressed=false """  =====>  """ ev.button_pressed=false """
+		Line (1) - FULL LINES - """ yield(get_tree(),"idle_frame") """  =====>  """ await get_tree().idle_frame """
+		Line (1) - FULL LINES - """ ev.pressed=true """  =====>  """ ev.button_pressed=true """
+		Line (1) - FULL LINES - """ Input.connect("joy_connection_changed", self, "joy_connection_changed") """  =====>  """ Input.connect("joy_connection_changed", Callable(self, "joy_connection_changed")) """
+		Line (1) - FULL LINES - """ playerHud.connect("quit_level", self, "quit_level") """  =====>  """ playerHud.connect("quit_level", Callable(self, "quit_level")) """
+		Line (1) - FULL LINES - """ playerHud.connect("resume_level", self, "resume_level") """  =====>  """ playerHud.connect("resume_level", Callable(self, "resume_level")) """
+		Line (1) - FULL LINES - """ if mapping.empty(): """  =====>  """ if mapping.is_empty(): """
+		Line (1) - FULL LINES - """ #		var fader:FadeOutIn = FadeOutIn.instance() """  =====>  """ #		var fader:FadeOutIn = FadeOutIn.instantiate() """
+		Line (1) - FULL LINES - """ #		fader.connect("transition_mid", self, "ui_clear") """  =====>  """ #		fader.connect("transition_mid", Callable(self, "ui_clear")) """
+		Line (1) - FULL LINES - """ var menu = scene.instance() """  =====>  """ var menu = scene.instantiate() """
+		Line (1) - FULL LINES - """ var fader:FadeOutIn = FadeOutIn.instance() """  =====>  """ var fader:FadeOutIn = FadeOutIn.instantiate() """
+		Line (1) - FULL LINES - """ fader.connect("transition_mid", self, "__show", [menu]) """  =====>  """ fader.connect("transition_mid", Callable(self, "__show").bind(menu)) """
+		Line (1) - FULL LINES - """ menu.connect("main_menu", self, "main_menu") """  =====>  """ menu.connect("main_menu", Callable(self, "main_menu")) """
+		Line (1) - FULL LINES - """ menu.connect("play_game", self, "play_game") """  =====>  """ menu.connect("play_game", Callable(self, "play_game")) """
+		Line (1) - FULL LINES - """ menu.connect("options", self, "options") """  =====>  """ menu.connect("options", Callable(self, "options")) """
+		Line (1) - FULL LINES - """ menu.connect("how_to_play", self, "how_to_play") """  =====>  """ menu.connect("how_to_play", Callable(self, "how_to_play")) """
+		Line (1) - FULL LINES - """ menu.connect("about", self, "about") """  =====>  """ menu.connect("about", Callable(self, "about")) """
+		Line (1) - FULL LINES - """ menu.connect("quit", self, "quit") """  =====>  """ menu.connect("quit", Callable(self, "quit")) """
+		Line (1) - FULL LINES - """ menu.connect("start_level", self, "start_level") """  =====>  """ menu.connect("start_level", Callable(self, "start_level")) """
+		Line (1) - FULL LINES - """ oMenu.connect("master_volume", self, "set_master_volume") """  =====>  """ oMenu.connect("master_volume", Callable(self, "set_master_volume")) """
+		Line (1) - FULL LINES - """ oMenu.connect("fx_volume", self, "set_fx_volume") """  =====>  """ oMenu.connect("fx_volume", Callable(self, "set_fx_volume")) """
+		Line (1) - FULL LINES - """ oMenu.connect("music_volume", self, "set_music_volume") """  =====>  """ oMenu.connect("music_volume", Callable(self, "set_music_volume")) """
+		Line(55), iterations_per_second -> physics_ticks_per_second  -  LINE """ print("Physic iterations/second: "+str(Engine.iterations_per_second)) """
+		Line(81), scancode -> keycode  -  LINE """ event.scancode = KEY_PERIODCENTERED # TV Controller "enter" """
+Checking for conversion - 142/203 file - "main/World.gd" with size - 2 KB
+    Checking file took      0.002 ms.
+		Line (1) - FULL LINES - """ var fader:FadeOutIn = FadeOutIn.instance() """  =====>  """ var fader:FadeOutIn = FadeOutIn.instantiate() """
+		Line (1) - FULL LINES - """ fader.connect("transition_mid", self, "__load_level1") """  =====>  """ fader.connect("transition_mid", Callable(self, "__load_level1")) """
+		Line (1) - FULL LINES - """ fader.connect("transition_end", self, "__load_level2") """  =====>  """ fader.connect("transition_end", Callable(self, "__load_level2")) """
+		Line (1) - FULL LINES - """ map = levelMap_ps.instance() """  =====>  """ map = levelMap_ps.instantiate() """
+		Line (1) - FULL LINES - """ yield(map, "ready") """  =====>  """ await map.ready """
+		Line (1) - FULL LINES - """ player = player_ps.instance() """  =====>  """ player = player_ps.instantiate() """
+		Line (1) - FULL LINES - """ yield(player, "ready") """  =====>  """ await player.ready """
+		Line (1) - FULL LINES - """ map.connect("challenge_changed", self, "_on_LevelMap_challenge_changed") """  =====>  """ map.connect("challenge_changed", Callable(self, "_on_LevelMap_challenge_changed")) """
+		Line (1) - FULL LINES - """ map.connect("score_add", self, "_on_LevelMap_score_add") """  =====>  """ map.connect("score_add", Callable(self, "_on_LevelMap_score_add")) """
+		Line (1) - FULL LINES - """ map.connect("next_level", self, "next_level") """  =====>  """ map.connect("next_level", Callable(self, "next_level")) """
+		Line(83), smoothing_enabled -> position_smoothing_enabled  -  LINE """ camera.smoothing_enabled=false """
+		Line(94), smoothing_enabled -> position_smoothing_enabled  -  LINE """ camera.smoothing_enabled=true """
+Checking for conversion - 143/203 file - "misc/TestScene.tscn" with size - 0 KB
+    Checking file took      0.001 ms.
+Checking for conversion - 144/203 file - "misc/TestScene.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ var marker = die_ps.instance() """  =====>  """ var marker = die_ps.instantiate() """
+Checking for conversion - 145/203 file - "misc/TestMarker.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(3), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/misc/floor-portal.png" type="Texture" id=1] """
+		Line(7), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+Checking for conversion - 146/203 file - "nodes/FloorPortal.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(4), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/floor-tiles/floor-portal.png" type="Texture" id=2] """
+		Line(12), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+Checking for conversion - 147/203 file - "nodes/FadeOutIn.gd" with size - 0 KB
+    Checking file took      0.001 ms.
+Checking for conversion - 148/203 file - "nodes/WarpInAreaDetect.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 149/203 file - "nodes/SlotButtonNode.tscn" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line(3), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-64.tres" type="DynamicFont" id=1] """
+		Line(7), margin_left -> offset_left  -  LINE """ margin_left = 122.0 """
+		Line(8), margin_right -> offset_right  -  LINE """ margin_right = 655.0 """
+		Line(9), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 108.0 """
+		Line(11), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 1 ) """
+Checking for conversion - 150/203 file - "nodes/SlotButtonNode.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 151/203 file - "nodes/PackedScenes.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+Checking for conversion - 152/203 file - "nodes/WarpInAreaDetect.tscn" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(12), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(18), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(24), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(30), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(36), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(42), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(48), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+		Line(54), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 128 ) """
+Checking for conversion - 153/203 file - "nodes/FloorPortal.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 154/203 file - "nodes/FadeOutIn.tscn" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(36), pause_mode -> process_mode  -  LINE """ pause_mode = 2 """
+		Line(15), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0.25 ), """
+		Line(16), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(29), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.25, 0.5 ), """
+		Line(30), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+Checking for conversion - 155/203 file - "nodes/DieNode.tscn" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(4), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/dice/d1.png" type="Texture" id=2] """
+		Line(24), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+		Line(19), contacts_reported -> max_contacts_reported  -  LINE """ contacts_reported = 16 """
+		Line(34), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 16 ) """
+		Line(39), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 16 ) """
+		Line(44), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 16 ) """
+		Line(49), cast_to -> target_position  -  LINE """ cast_to = Vector2( 0, 16 ) """
+Checking for conversion - 156/203 file - "nodes/DieNode.gd" with size - 4 KB
+    Checking file took      0.004 ms.
+		Line(7), Sprite -> Sprite2D  -  LINE """ onready var sprite:Sprite = $Sprite """
+		Line(74), Texture -> Texture2D  -  LINE """ var texture:Texture = load(d_path.replace("{n}", str(value))) """
+		Line(44), coral -> CORAL  -  LINE """ colors.append(Color.coral) """
+		Line(45), lightsalmon -> LIGHT_SALMON  -  LINE """ colors.append(Color.lightsalmon) """
+		Line(46), palegoldenrod -> PALE_GOLDENROD  -  LINE """ colors.append(Color.palegoldenrod) """
+		Line(47), lightgreen -> LIGHT_GREEN  -  LINE """ colors.append(Color.lightgreen) """
+		Line(48), mediumaquamarine -> MEDIUM_AQUAMARINE  -  LINE """ colors.append(Color.mediumaquamarine) """
+		Line(49), turquoise -> TURQUOISE  -  LINE """ colors.append(Color.turquoise) """
+		Line(50), powderblue -> POWDER_BLUE  -  LINE """ colors.append(Color.powderblue) """
+		Line(51), skyblue -> SKY_BLUE  -  LINE """ colors.append(Color.skyblue) """
+		Line(52), violet -> VIOLET  -  LINE """ colors.append(Color.violet) """
+		Line (1) - FULL LINES - """ var value:int=1 setget setValue, getValue """  =====>  """ var value:int=1: get = getValue, set = setValue """
+		Line (1) - FULL LINES - """ var joint:DampedSpringJoint2D = null setget setJoint """  =====>  """ var joint:DampedSpringJoint2D = null: set = setJoint """
+		Line (1) - FULL LINES - """ var explosion:DieExplosionNode = ExplosionNode.instance() """  =====>  """ var explosion:DieExplosionNode = ExplosionNode.instantiate() """
+Checking for conversion - 157/203 file - "nodes/DieExplosionAnimationPlayer.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 158/203 file - "nodes/DieExplosion.tscn" with size - 3 KB
+    Checking file took      0.003 ms.
+		Line(3), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/explosions/explosion 1.png" type="Texture" id=1] """
+		Line(13), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(75), Sprite -> Sprite2D  -  LINE """ tracks/5/path = NodePath("Sprite:modulate") """
+		Line(97), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+		Line(19), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.14, 0.26, 0.4, 0.54, 0.68, 0.8, 0.94, 1.08, 1.2, 1.34, 1.48, 1.6, 1.74, 1.88, 2 ), """
+		Line(20), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), """
+		Line(31), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 2.144 ), """
+		Line(32), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(45), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.14, 0.26, 0.4, 0.54, 0.68, 0.8, 0.94, 1.2, 1.34, 1.48, 1.74 ), """
+		Line(46), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), """
+		Line(57), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.26, 0.8, 1.2, 1.34, 1.6 ), """
+		Line(58), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ), """
+		Line(69), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 1.74 ), """
+		Line(70), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1 ), """
+		Line(81), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 1.206, 2.01 ), """
+		Line(82), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+Checking for conversion - 159/203 file - "nodes/DieExplosion.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 160/203 file - "nodes/PackedScenes.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 161/203 file - "player/Player.tscn" with size - 5 KB
+    Checking file took      0.003 ms.
+		Line(3), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/player/nn-01-ch003-384x384.png" type="Texture" id=1] """
+		Line(17), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(33), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(48), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(64), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(79), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(96), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(113), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(130), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(148), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+		Line(23), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.083, 0.166 ), """
+		Line(24), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+		Line(39), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(40), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(54), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(55), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(70), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(71), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(85), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(86), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(102), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.083, 0.166 ), """
+		Line(103), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+		Line(119), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.083, 0.166 ), """
+		Line(120), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+		Line(136), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.083, 0.166 ), """
+		Line(137), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+Checking for conversion - 162/203 file - "player/PlayerFireball.tscn" with size - 6 KB
+    Checking file took      0.004 ms.
+		Line(4), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/fireballs/fireball sheet.png" type="Texture" id=2] """
+		Line(20), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(32), Sprite -> Sprite2D  -  LINE """ tracks/1/path = NodePath("Sprite:visible") """
+		Line(94), Sprite -> Sprite2D  -  LINE """ tracks/6/path = NodePath("Sprite:position") """
+		Line(106), Sprite -> Sprite2D  -  LINE """ tracks/7/path = NodePath("Sprite:modulate") """
+		Line(122), Sprite -> Sprite2D  -  LINE """ tracks/0/path = NodePath("Sprite:frame") """
+		Line(148), Sprite -> Sprite2D  -  LINE """ tracks/2/path = NodePath("Sprite:visible") """
+		Line(172), Sprite -> Sprite2D  -  LINE """ tracks/4/path = NodePath("Sprite:position") """
+		Line(227), Sprite -> Sprite2D  -  LINE """ [node name="Sprite" type="Sprite" parent="."] """
+		Line(213), contacts_reported -> max_contacts_reported  -  LINE """ contacts_reported = 4 """
+		Line(26), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.0666667, 0.133333 ), """
+		Line(27), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+		Line(38), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.201 ), """
+		Line(39), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1 ), """
+		Line(50), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0.268 ), """
+		Line(51), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(64), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(65), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(76), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.266667, 0.268 ), """
+		Line(77), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+		Line(88), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(89), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(100), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(101), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(112), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.133333, 0.2 ), """
+		Line(113), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1 ), """
+		Line(128), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0, 0.0666667, 0.133333, 0.2, 0.266667, 0.333333, 0.4, 0.466667, 0.533334, 0.6 ), """
+		Line(129), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ), """
+		Line(140), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0.666667 ), """
+		Line(141), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(154), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(155), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(166), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(167), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(178), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(179), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(190), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(191), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+		Line(202), PoolRealArray -> PackedFloat32Array  -  LINE """ "times": PoolRealArray( 0 ), """
+		Line(203), PoolRealArray -> PackedFloat32Array  -  LINE """ "transitions": PoolRealArray( 1 ), """
+Checking for conversion - 163/203 file - "player/PlayerFireball.gd" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ .queue_free() """  =====>  """ super.queue_free() """
+Checking for conversion - 164/203 file - "player/Player.gd" with size - 5 KB
+    Checking file took      0.004 ms.
+		Line(13), Sprite -> Sprite2D  -  LINE """ onready var sprite:Sprite = $Sprite """
+		Line(53), Physics2DDirectBodyState -> PhysicsDirectBodyState2D  -  LINE """ func _integrate_forces(state:Physics2DDirectBodyState): """
+		Line(172), rad2deg -> rad_to_deg  -  LINE """ var a = wrapf(rad2deg(impulse.angle()), 0, 360) """
+		Line (1) - FULL LINES - """ var fireball:PlayerFireballNode = FireballNode.instance() """  =====>  """ var fireball:PlayerFireballNode = FireballNode.instantiate() """
+		Line (1) - FULL LINES - """ fireball.apply_impulse(Vector2.ZERO, impulse*1000) """  =====>  """ fireball.apply_impulse(impulse*1000, Vector2.ZERO) """
+		Line (1) - FULL LINES - """ if not items.empty(): """  =====>  """ if not items.is_empty(): """
+Checking for conversion - 165/203 file - "scripts/Utils.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(38), linear2db -> linear_to_db  -  LINE """ var volume_db:float = linear2db(float(clamp(volume, 0, 100))/100.0) """
+		Line (1) - FULL LINES - """ while not list.empty(): """  =====>  """ while not list.is_empty(): """
+Checking for conversion - 166/203 file - "scripts/ChallengeAudioText.gd" with size - 1 KB
+    Checking file took      0.002 ms.
+		Line (1) - FULL LINES - """ if written.empty(): """  =====>  """ if written.is_empty(): """
+Checking for conversion - 167/203 file - "scripts/Consts.gd" with size - 0 KB
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+    Checking file took      0.000 ms.
+		Line (1) - FULL LINES - """ if name.strip_edges().empty(): """  =====>  """ if name.strip_edges().is_empty(): """
+		Line(9), export -> @export  -  LINE """ @export var path: = "res://audio/effects" """
+Checking for conversion - 168/203 file - "scripts/classes/GameSettingsClass.gd" with size - 1 KB
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+    Checking file took      0.000 ms.
+		Line (1) - FULL LINES - """ f.store_line(to_json(self._dictionary())) """  =====>  """ f.store_line(JSON.new().stringify(self._dictionary())) """
+		Line (1) - FULL LINES - """ var json = parse_json(f.get_line()) """  =====>  """ var test_json_conv = JSON.new()	test_json_conv.parse(f.get_line())	var json = test_json_conv.get_data() """
+		Line(5), export -> @export  -  LINE """ @export var folder:String = "user://" """
+Checking for conversion - 169/203 file - "scripts/classes/AboutTextClass.gd" with size - 0 KB
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+    Checking file took      0.001 ms.
+		Line(5), export -> @export  -  LINE """ @export var folder:String = "res://text" """
+Checking for conversion - 170/203 file - "scripts/classes/HowToPlayText.gd" with size - 0 KB
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+    Checking file took      0.001 ms.
+		Line(5), export -> @export  -  LINE """ @export var folder:String = "res://text" """
+Checking for conversion - 171/203 file - "scripts/classes/GameSlot.gd" with size - 1 KB
+ERROR: PCRE2 Error: unknown substring
+   at: sub (modules/regex/regex.cpp:352)
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ f.store_line(to_json(self._dictionary())) """  =====>  """ f.store_line(JSON.new().stringify(self._dictionary())) """
+		Line (1) - FULL LINES - """ var json = parse_json(f.get_line()) """  =====>  """ var test_json_conv = JSON.new()	test_json_conv.parse(f.get_line())	var json = test_json_conv.get_data() """
+		Line(5), export -> @export  -  LINE """ @export var folder:String = "user://" """
+Checking for conversion - 172/203 file - "scripts/dice/DieTracker.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(6), pause_mode -> process_mode  -  LINE """ pause_mode = 2 """
+Checking for conversion - 173/203 file - "scripts/dice/DieTracker.gd" with size - 3 KB
+    Checking file took      0.003 ms.
+		Line (1) - FULL LINES - """ var remaining:int = 0 setget setRemaining """  =====>  """ var remaining:int = 0: set = setRemaining """
+		Line (1) - FULL LINES - """ var chained_explosion_count:int = 0 setget set_chained_explosion_count """  =====>  """ var chained_explosion_count:int = 0: set = set_chained_explosion_count """
+		Line (1) - FULL LINES - """ timer.connect("timeout", self, "on_Timer_timeout") """  =====>  """ timer.connect("timeout", Callable(self, "on_Timer_timeout")) """
+		Line (1) - FULL LINES - """ if pending_die_faces.empty(): """  =====>  """ if pending_die_faces.is_empty(): """
+		Line (1) - FULL LINES - """ return (not chained_explosions.empty()) and chained_explosion_count==0 """  =====>  """ return (not chained_explosions.is_empty()) and chained_explosion_count==0 """
+Checking for conversion - 174/203 file - "scripts/dice/Challenges.gd" with size - 3 KB
+    Checking file took      0.002 ms.
+Checking for conversion - 175/203 file - "scripts/maze/PathFinder.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line(49), world_to_map -> local_to_map  -  LINE """ for tile_point in get_path(map.world_to_map(world_start), map.world_to_map(world_end)): """
+		Line (1) - FULL LINES - """ var way_point:Vector2 = map.map_to_world(tile_point) """  =====>  """ var way_point:Vector2 = map.map_to_local(tile_point) """
+		Line(42), PoolVector2Array -> PackedVector2Array  -  LINE """ func get_path(start:Vector2, end:Vector2)->PoolVector2Array: """
+		Line(47), PoolVector2Array -> PackedVector2Array  -  LINE """ func get_world_path(map:TileMap, world_start:Vector2, world_end:Vector2)->PoolVector2Array: """
+		Line(48), PoolVector2Array -> PackedVector2Array  -  LINE """ var points:PoolVector2Array = PoolVector2Array() """
+Checking for conversion - 176/203 file - "scripts/maze/MazeGenerator.gd" with size - 4 KB
+    Checking file took      0.003 ms.
+		Line (1) - FULL LINES - """ if not neighbors.empty(): """  =====>  """ if not neighbors.is_empty(): """
+		Line (1) - FULL LINES - """ if stack.empty(): """  =====>  """ if stack.is_empty(): """
+Checking for conversion - 177/203 file - "text/imgs/shadedDark36.png.import" with size - 0 KB
+ERROR: "res://text/imgs/shadedDark36.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 178/203 file - "text/imgs/shadedDark38.png.import" with size - 0 KB
+ERROR: "res://text/imgs/shadedDark38.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 179/203 file - "text/imgs/shadedDark39.png.import" with size - 0 KB
+ERROR: "res://text/imgs/shadedDark39.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 180/203 file - "text/imgs/shadedDark45-double-flipped.png.import" with size - 0 KB
+ERROR: "res://text/imgs/shadedDark45-double-flipped.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 181/203 file - "text/imgs/shadedDark45.png.import" with size - 0 KB
+ERROR: "res://text/imgs/shadedDark45.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 182/203 file - "text/imgs/shadedDark43.png.import" with size - 0 KB
+ERROR: "res://text/imgs/shadedDark43.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 183/203 file - "themes/menu-theme.tres" with size - 6786 KB
+    Checking file took      0.000 ms.
+	ERROR: File has exceeded the maximum size allowed  - 4096 KB.
+Checking for conversion - 184/203 file - "ui/9patch/Blocks_01_128x128_Alt_04_003x.png.import" with size - 0 KB
+ERROR: "res://ui/9patch/Blocks_01_128x128_Alt_04_003x.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 185/203 file - "ui/9patch/Blocks_01_128x128_Alt_04_002x.png.import" with size - 0 KB
+ERROR: "res://ui/9patch/Blocks_01_128x128_Alt_04_002x.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 186/203 file - "ui/backdrops/background-1.png.import" with size - 0 KB
+ERROR: "res://ui/backdrops/background-1.png.import", is not supported!
+   at: validate_conversion (editor/project_upgrade/project_converter_3_to_4.cpp:607)
+Checking for conversion - 187/203 file - "ui/backdrops/backdrop.tscn" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line(3), Texture -> Texture2D  -  LINE """ [ext_resource path="res://ui/backdrops/background-1.png" type="Texture" id=1] """
+Checking for conversion - 188/203 file - "ui/hud/PlayerHud.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ size = OS.get_screen_size() """  =====>  """ size = DisplayServer.screen_get_size() """
+Checking for conversion - 189/203 file - "ui/hud/PlayerHud.tscn" with size - 9 KB
+    Checking file took      0.007 ms.
+		Line(6), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-128-outlined.tres" type="DynamicFont" id=4] """
+		Line(7), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-64-outlined.tres" type="DynamicFont" id=5] """
+		Line(9), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-96-outlined.tres" type="DynamicFont" id=7] """
+		Line(10), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-48.tres" type="DynamicFont" id=8] """
+		Line(11), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" type="Texture" id=9] """
+		Line(12), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" type="Texture" id=10] """
+		Line(13), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" type="Texture" id=11] """
+		Line(14), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" type="Texture" id=12] """
+		Line(15), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" type="Texture" id=13] """
+		Line(44), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(45), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 3.0 """
+		Line(48), margin_top -> offset_top  -  LINE """ margin_top = 7.0 """
+		Line(49), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(50), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 89.0 """
+		Line(53), margin_top -> offset_top  -  LINE """ margin_top = 10.0 """
+		Line(54), margin_right -> offset_right  -  LINE """ margin_right = 8.0 """
+		Line(55), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 72.0 """
+		Line(61), margin_left -> offset_left  -  LINE """ margin_left = 726.0 """
+		Line(62), margin_right -> offset_right  -  LINE """ margin_right = 1193.0 """
+		Line(63), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 82.0 """
+		Line(69), margin_left -> offset_left  -  LINE """ margin_left = 1912.0 """
+		Line(70), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(71), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 82.0 """
+		Line(75), margin_top -> offset_top  -  LINE """ margin_top = 93.0 """
+		Line(76), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(77), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 579.0 """
+		Line(81), margin_top -> offset_top  -  LINE """ margin_top = 1007.0 """
+		Line(82), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(83), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1069.0 """
+		Line(87), margin_left -> offset_left  -  LINE """ margin_left = 908.0 """
+		Line(88), margin_right -> offset_right  -  LINE """ margin_right = 1012.0 """
+		Line(89), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 62.0 """
+		Line(95), margin_top -> offset_top  -  LINE """ margin_top = 1073.0 """
+		Line(96), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(97), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1076.0 """
+		Line(103), margin_top -> offset_top  -  LINE """ margin_top = 1080.0 """
+		Line(104), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(105), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1080.0 """
+		Line(109), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(110), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(116), margin_right -> offset_right  -  LINE """ margin_right = 81.0 """
+		Line(117), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(122), margin_left -> offset_left  -  LINE """ margin_left = 85.0 """
+		Line(123), margin_right -> offset_right  -  LINE """ margin_right = 165.0 """
+		Line(124), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(131), margin_left -> offset_left  -  LINE """ margin_left = 169.0 """
+		Line(132), margin_top -> offset_top  -  LINE """ margin_top = 10.0 """
+		Line(133), margin_right -> offset_right  -  LINE """ margin_right = 409.0 """
+		Line(134), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(142), margin_left -> offset_left  -  LINE """ margin_left = 413.0 """
+		Line(143), margin_right -> offset_right  -  LINE """ margin_right = 494.0 """
+		Line(144), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(149), margin_left -> offset_left  -  LINE """ margin_left = 498.0 """
+		Line(150), margin_right -> offset_right  -  LINE """ margin_right = 578.0 """
+		Line(151), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(156), margin_left -> offset_left  -  LINE """ margin_left = 582.0 """
+		Line(157), margin_right -> offset_right  -  LINE """ margin_right = 662.0 """
+		Line(158), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(163), margin_left -> offset_left  -  LINE """ margin_left = 666.0 """
+		Line(164), margin_right -> offset_right  -  LINE """ margin_right = 746.0 """
+		Line(165), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(170), margin_left -> offset_left  -  LINE """ margin_left = 750.0 """
+		Line(171), margin_right -> offset_right  -  LINE """ margin_right = 830.0 """
+		Line(172), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(176), margin_left -> offset_left  -  LINE """ margin_left = 834.0 """
+		Line(177), margin_top -> offset_top  -  LINE """ margin_top = 10.0 """
+		Line(178), margin_right -> offset_right  -  LINE """ margin_right = 958.0 """
+		Line(179), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(188), margin_left -> offset_left  -  LINE """ margin_left = 962.0 """
+		Line(189), margin_right -> offset_right  -  LINE """ margin_right = 1043.0 """
+		Line(190), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(195), margin_left -> offset_left  -  LINE """ margin_left = 1047.0 """
+		Line(196), margin_right -> offset_right  -  LINE """ margin_right = 1127.0 """
+		Line(197), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(201), margin_left -> offset_left  -  LINE """ margin_left = 1131.0 """
+		Line(202), margin_top -> offset_top  -  LINE """ margin_top = 10.0 """
+		Line(203), margin_right -> offset_right  -  LINE """ margin_right = 1221.0 """
+		Line(204), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(213), margin_left -> offset_left  -  LINE """ margin_left = 1225.0 """
+		Line(214), margin_right -> offset_right  -  LINE """ margin_right = 1306.0 """
+		Line(215), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(220), margin_left -> offset_left  -  LINE """ margin_left = 1310.0 """
+		Line(221), margin_right -> offset_right  -  LINE """ margin_right = 1390.0 """
+		Line(222), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(226), margin_left -> offset_left  -  LINE """ margin_left = 1394.0 """
+		Line(227), margin_top -> offset_top  -  LINE """ margin_top = 10.0 """
+		Line(228), margin_right -> offset_right  -  LINE """ margin_right = 1546.0 """
+		Line(229), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(238), margin_left -> offset_left  -  LINE """ margin_left = 1550.0 """
+		Line(239), margin_right -> offset_right  -  LINE """ margin_right = 1631.0 """
+		Line(240), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(245), margin_left -> offset_left  -  LINE """ margin_left = 1635.0 """
+		Line(246), margin_right -> offset_right  -  LINE """ margin_right = 1715.0 """
+		Line(247), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(251), margin_left -> offset_left  -  LINE """ margin_left = 1719.0 """
+		Line(252), margin_top -> offset_top  -  LINE """ margin_top = 10.0 """
+		Line(253), margin_right -> offset_right  -  LINE """ margin_right = 1834.0 """
+		Line(254), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(263), margin_left -> offset_left  -  LINE """ margin_left = 1838.0 """
+		Line(264), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(265), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(285), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(286), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1080.0 """
+		Line(299), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(303), margin_left -> offset_left  -  LINE """ margin_left = 693.0 """
+		Line(304), margin_top -> offset_top  -  LINE """ margin_top = 150.0 """
+		Line(305), margin_right -> offset_right  -  LINE """ margin_right = 1227.0 """
+		Line(306), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 325.0 """
+		Line(314), margin_top -> offset_top  -  LINE """ margin_top = 329.0 """
+		Line(315), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(316), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 329.0 """
+		Line(320), margin_left -> offset_left  -  LINE """ margin_left = 767.0 """
+		Line(321), margin_top -> offset_top  -  LINE """ margin_top = 480.0 """
+		Line(322), margin_right -> offset_right  -  LINE """ margin_right = 1152.0 """
+		Line(323), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 594.0 """
+		Line(329), margin_left -> offset_left  -  LINE """ margin_left = 844.0 """
+		Line(330), margin_top -> offset_top  -  LINE """ margin_top = 631.0 """
+		Line(331), margin_right -> offset_right  -  LINE """ margin_right = 1075.0 """
+		Line(332), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 745.0 """
+		Line(338), margin_top -> offset_top  -  LINE """ margin_top = 782.0 """
+		Line(339), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(340), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 782.0 """
+		Line(344), margin_top -> offset_top  -  LINE """ margin_top = 933.0 """
+		Line(345), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(346), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 933.0 """
+		Line(57), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_outline_modulate = Color( 0, 0, 0, 1 ) """
+		Line(58), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 5 ) """
+		Line(65), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 7 ) """
+		Line(91), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 5 ) """
+		Line(136), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(137), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 8 ) """
+		Line(181), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(182), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 8 ) """
+		Line(206), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(207), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 8 ) """
+		Line(231), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(232), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 8 ) """
+		Line(256), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(257), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 8 ) """
+		Line(309), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 4 ) """
+		Line(310), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/normal = ExtResource( 3 ) """
+Checking for conversion - 190/203 file - "ui/hud/PlayerHud-StyleBoxFlat.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 191/203 file - "ui/menus/OptionsMenu.tscn" with size - 9 KB
+    Checking file took      0.006 ms.
+		Line(6), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-128.tres" type="DynamicFont" id=4] """
+		Line(7), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-64.tres" type="DynamicFont" id=5] """
+		Line(8), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" type="Texture" id=6] """
+		Line(9), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" type="Texture" id=7] """
+		Line(10), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" type="Texture" id=8] """
+		Line(11), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" type="Texture" id=9] """
+		Line(12), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" type="Texture" id=10] """
+		Line(32), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(33), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 92.0 """
+		Line(37), margin_left -> offset_left  -  LINE """ margin_left = 711.0 """
+		Line(38), margin_top -> offset_top  -  LINE """ margin_top = 96.0 """
+		Line(39), margin_right -> offset_right  -  LINE """ margin_right = 1209.0 """
+		Line(40), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 271.0 """
+		Line(47), margin_top -> offset_top  -  LINE """ margin_top = 275.0 """
+		Line(48), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(49), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 367.0 """
+		Line(53), margin_top -> offset_top  -  LINE """ margin_top = 371.0 """
+		Line(54), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(55), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 485.0 """
+		Line(58), margin_right -> offset_right  -  LINE """ margin_right = 35.0 """
+		Line(59), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(64), margin_left -> offset_left  -  LINE """ margin_left = 39.0 """
+		Line(65), margin_right -> offset_right  -  LINE """ margin_right = 758.0 """
+		Line(66), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(72), margin_left -> offset_left  -  LINE """ margin_left = 762.0 """
+		Line(73), margin_right -> offset_right  -  LINE """ margin_right = 798.0 """
+		Line(74), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(79), margin_left -> offset_left  -  LINE """ margin_left = 802.0 """
+		Line(80), margin_right -> offset_right  -  LINE """ margin_right = 1880.0 """
+		Line(81), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(92), margin_left -> offset_left  -  LINE """ margin_left = 1884.0 """
+		Line(93), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(94), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(99), margin_top -> offset_top  -  LINE """ margin_top = 489.0 """
+		Line(100), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(101), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 512.0 """
+		Line(106), margin_top -> offset_top  -  LINE """ margin_top = 516.0 """
+		Line(107), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(108), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 630.0 """
+		Line(111), margin_right -> offset_right  -  LINE """ margin_right = 35.0 """
+		Line(112), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(117), margin_left -> offset_left  -  LINE """ margin_left = 39.0 """
+		Line(118), margin_right -> offset_right  -  LINE """ margin_right = 758.0 """
+		Line(119), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(125), margin_left -> offset_left  -  LINE """ margin_left = 762.0 """
+		Line(126), margin_right -> offset_right  -  LINE """ margin_right = 798.0 """
+		Line(127), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(132), margin_left -> offset_left  -  LINE """ margin_left = 802.0 """
+		Line(133), margin_right -> offset_right  -  LINE """ margin_right = 1880.0 """
+		Line(134), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(145), margin_left -> offset_left  -  LINE """ margin_left = 1884.0 """
+		Line(146), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(147), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(152), margin_top -> offset_top  -  LINE """ margin_top = 634.0 """
+		Line(153), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(154), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 658.0 """
+		Line(159), margin_top -> offset_top  -  LINE """ margin_top = 662.0 """
+		Line(160), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(161), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 776.0 """
+		Line(164), margin_right -> offset_right  -  LINE """ margin_right = 35.0 """
+		Line(165), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(170), margin_left -> offset_left  -  LINE """ margin_left = 39.0 """
+		Line(171), margin_right -> offset_right  -  LINE """ margin_right = 758.0 """
+		Line(172), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(178), margin_left -> offset_left  -  LINE """ margin_left = 762.0 """
+		Line(179), margin_right -> offset_right  -  LINE """ margin_right = 798.0 """
+		Line(180), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(185), margin_left -> offset_left  -  LINE """ margin_left = 802.0 """
+		Line(186), margin_right -> offset_right  -  LINE """ margin_right = 1880.0 """
+		Line(187), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(198), margin_left -> offset_left  -  LINE """ margin_left = 1884.0 """
+		Line(199), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(200), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 114.0 """
+		Line(205), margin_top -> offset_top  -  LINE """ margin_top = 780.0 """
+		Line(206), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(207), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 803.0 """
+		Line(212), margin_top -> offset_top  -  LINE """ margin_top = 807.0 """
+		Line(213), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(214), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 899.0 """
+		Line(218), margin_top -> offset_top  -  LINE """ margin_top = 903.0 """
+		Line(219), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(220), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 983.0 """
+		Line(226), margin_right -> offset_right  -  LINE """ margin_right = 246.0 """
+		Line(227), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(232), margin_left -> offset_left  -  LINE """ margin_left = 250.0 """
+		Line(233), margin_right -> offset_right  -  LINE """ margin_right = 330.0 """
+		Line(234), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(241), margin_left -> offset_left  -  LINE """ margin_left = 334.0 """
+		Line(242), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(243), margin_right -> offset_right  -  LINE """ margin_right = 454.0 """
+		Line(244), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(252), margin_left -> offset_left  -  LINE """ margin_left = 458.0 """
+		Line(253), margin_right -> offset_right  -  LINE """ margin_right = 704.0 """
+		Line(254), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(259), margin_left -> offset_left  -  LINE """ margin_left = 708.0 """
+		Line(260), margin_right -> offset_right  -  LINE """ margin_right = 788.0 """
+		Line(261), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(266), margin_left -> offset_left  -  LINE """ margin_left = 792.0 """
+		Line(267), margin_right -> offset_right  -  LINE """ margin_right = 872.0 """
+		Line(268), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(273), margin_left -> offset_left  -  LINE """ margin_left = 876.0 """
+		Line(274), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(275), margin_right -> offset_right  -  LINE """ margin_right = 1058.0 """
+		Line(276), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(285), margin_left -> offset_left  -  LINE """ margin_left = 1062.0 """
+		Line(286), margin_right -> offset_right  -  LINE """ margin_right = 1308.0 """
+		Line(287), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(292), margin_left -> offset_left  -  LINE """ margin_left = 1312.0 """
+		Line(293), margin_right -> offset_right  -  LINE """ margin_right = 1392.0 """
+		Line(294), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(299), margin_left -> offset_left  -  LINE """ margin_left = 1396.0 """
+		Line(300), margin_right -> offset_right  -  LINE """ margin_right = 1476.0 """
+		Line(301), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(305), margin_left -> offset_left  -  LINE """ margin_left = 1480.0 """
+		Line(306), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(307), margin_right -> offset_right  -  LINE """ margin_right = 1669.0 """
+		Line(308), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(317), margin_left -> offset_left  -  LINE """ margin_left = 1673.0 """
+		Line(318), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(319), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(324), margin_top -> offset_top  -  LINE """ margin_top = 987.0 """
+		Line(325), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(326), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1080.0 """
+		Line(42), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 4 ) """
+		Line(43), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/normal = ExtResource( 3 ) """
+		Line(85), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 0 ) """
+		Line(86), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/fg = ExtResource( 3 ) """
+		Line(87), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/bg = SubResource( 1 ) """
+		Line(138), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 0 ) """
+		Line(139), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/fg = ExtResource( 3 ) """
+		Line(140), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/bg = SubResource( 2 ) """
+		Line(191), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 0 ) """
+		Line(192), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/fg = ExtResource( 3 ) """
+		Line(193), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/bg = SubResource( 3 ) """
+		Line(246), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(247), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 5 ) """
+		Line(278), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(279), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 5 ) """
+		Line(310), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(311), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 5 ) """
+Checking for conversion - 192/203 file - "ui/menus/title-bar-style-box.tres" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line(3), Texture -> Texture2D  -  LINE """ [ext_resource path="res://ui/9patch/Blocks_01_128x128_Alt_04_002x.png" type="Texture" id=1] """
+Checking for conversion - 193/203 file - "ui/menus/StartMenu.tscn" with size - 2 KB
+    Checking file took      0.001 ms.
+		Line(4), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-128.tres" type="DynamicFont" id=3] """
+		Line(21), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(22), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 67.0 """
+		Line(26), margin_left -> offset_left  -  LINE """ margin_left = 226.0 """
+		Line(27), margin_top -> offset_top  -  LINE """ margin_top = 71.0 """
+		Line(28), margin_right -> offset_right  -  LINE """ margin_right = 1694.0 """
+		Line(29), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 246.0 """
+		Line(37), margin_top -> offset_top  -  LINE """ margin_top = 250.0 """
+		Line(38), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(39), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 253.0 """
+		Line(44), margin_left -> offset_left  -  LINE """ margin_left = 721.0 """
+		Line(45), margin_top -> offset_top  -  LINE """ margin_top = 355.0 """
+		Line(46), margin_right -> offset_right  -  LINE """ margin_right = 1199.0 """
+		Line(47), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 469.0 """
+		Line(55), margin_left -> offset_left  -  LINE """ margin_left = 784.0 """
+		Line(56), margin_top -> offset_top  -  LINE """ margin_top = 473.0 """
+		Line(57), margin_right -> offset_right  -  LINE """ margin_right = 1135.0 """
+		Line(58), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 587.0 """
+		Line(67), margin_left -> offset_left  -  LINE """ margin_left = 692.0 """
+		Line(68), margin_top -> offset_top  -  LINE """ margin_top = 591.0 """
+		Line(69), margin_right -> offset_right  -  LINE """ margin_right = 1227.0 """
+		Line(70), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 705.0 """
+		Line(79), margin_left -> offset_left  -  LINE """ margin_left = 807.0 """
+		Line(80), margin_top -> offset_top  -  LINE """ margin_top = 709.0 """
+		Line(81), margin_right -> offset_right  -  LINE """ margin_right = 1113.0 """
+		Line(82), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 823.0 """
+		Line(91), margin_left -> offset_left  -  LINE """ margin_left = 844.0 """
+		Line(92), margin_top -> offset_top  -  LINE """ margin_top = 827.0 """
+		Line(93), margin_right -> offset_right  -  LINE """ margin_right = 1075.0 """
+		Line(94), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 941.0 """
+		Line(104), margin_top -> offset_top  -  LINE """ margin_top = 945.0 """
+		Line(105), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(106), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1080.0 """
+		Line(31), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/normal = ExtResource( 1 ) """
+		Line(32), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 3 ) """
+Checking for conversion - 194/203 file - "ui/menus/StartMenu.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+Checking for conversion - 195/203 file - "ui/menus/SelectGameSlot.tscn" with size - 4 KB
+    Checking file took      0.003 ms.
+		Line(5), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-64.tres" type="DynamicFont" id=3] """
+		Line(19), margin_top -> offset_top  -  LINE """ margin_top = 53.0 """
+		Line(20), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(21), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 53.0 """
+		Line(25), margin_top -> offset_top  -  LINE """ margin_top = 111.0 """
+		Line(26), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(27), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 744.0 """
+		Line(35), margin_left -> offset_left  -  LINE """ margin_left = 212.0 """
+		Line(36), margin_right -> offset_right  -  LINE """ margin_right = 745.0 """
+		Line(37), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 633.0 """
+		Line(46), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(47), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(48), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 101.0 """
+		Line(51), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(52), margin_top -> offset_top  -  LINE """ margin_top = 133.0 """
+		Line(53), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(54), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 234.0 """
+		Line(57), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(58), margin_top -> offset_top  -  LINE """ margin_top = 266.0 """
+		Line(59), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(60), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 367.0 """
+		Line(63), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(64), margin_top -> offset_top  -  LINE """ margin_top = 399.0 """
+		Line(65), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(66), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 500.0 """
+		Line(69), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(70), margin_top -> offset_top  -  LINE """ margin_top = 532.0 """
+		Line(71), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(72), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 633.0 """
+		Line(75), margin_left -> offset_left  -  LINE """ margin_left = 1174.0 """
+		Line(76), margin_right -> offset_right  -  LINE """ margin_right = 1707.0 """
+		Line(77), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 633.0 """
+		Line(86), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(87), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(88), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 101.0 """
+		Line(91), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(92), margin_top -> offset_top  -  LINE """ margin_top = 133.0 """
+		Line(93), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(94), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 234.0 """
+		Line(97), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(98), margin_top -> offset_top  -  LINE """ margin_top = 266.0 """
+		Line(99), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(100), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 367.0 """
+		Line(103), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(104), margin_top -> offset_top  -  LINE """ margin_top = 399.0 """
+		Line(105), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(106), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 500.0 """
+		Line(109), margin_left -> offset_left  -  LINE """ margin_left = 0.0 """
+		Line(110), margin_top -> offset_top  -  LINE """ margin_top = 532.0 """
+		Line(111), margin_right -> offset_right  -  LINE """ margin_right = 533.0 """
+		Line(112), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 633.0 """
+		Line(115), margin_top -> offset_top  -  LINE """ margin_top = 802.0 """
+		Line(116), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(117), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 802.0 """
+		Line(124), margin_top -> offset_top  -  LINE """ margin_top = 879.0 """
+		Line(125), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(126), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 948.0 """
+		Line(131), margin_right -> offset_right  -  LINE """ margin_right = 958.0 """
+		Line(132), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(140), margin_left -> offset_left  -  LINE """ margin_left = 962.0 """
+		Line(141), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(142), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 69.0 """
+		Line(150), margin_top -> offset_top  -  LINE """ margin_top = 1026.0 """
+		Line(151), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(152), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1026.0 """
+		Line(40), custom_constants/ -> theme_override_constants/  -  LINE """ custom_constants/separation = 32 """
+		Line(80), custom_constants/ -> theme_override_constants/  -  LINE """ custom_constants/separation = 32 """
+		Line(134), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 3 ) """
+		Line(135), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0.247059, 0.247059, 0.247059, 1 ) """
+		Line(144), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 3 ) """
+		Line(145), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0.247059, 0.247059, 0.247059, 1 ) """
+Checking for conversion - 196/203 file - "ui/menus/SelectGameSlot.gd" with size - 2 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ ._physics_process(delta) """  =====>  """ super._physics_process(delta) """
+Checking for conversion - 197/203 file - "ui/menus/AboutMenu.gd" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ ._physics_process(delta) """  =====>  """ super._physics_process(delta) """
+Checking for conversion - 198/203 file - "ui/menus/HowToPlay.tscn" with size - 5 KB
+    Checking file took      0.004 ms.
+		Line(5), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-64.tres" type="DynamicFont" id=4] """
+		Line(6), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" type="Texture" id=5] """
+		Line(7), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" type="Texture" id=6] """
+		Line(8), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" type="Texture" id=7] """
+		Line(27), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(28), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 3.0 """
+		Line(31), margin_top -> offset_top  -  LINE """ margin_top = 7.0 """
+		Line(32), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(33), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 982.0 """
+		Line(44), margin_right -> offset_right  -  LINE """ margin_right = 1872.0 """
+		Line(45), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1635.0 """
+		Line(53), margin_right -> offset_right  -  LINE """ margin_right = 1872.0 """
+		Line(54), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1635.0 """
+		Line(62), bbcode_text -> text  -  LINE """ bbcode_text = " """
+		Line(112), margin_top -> offset_top  -  LINE """ margin_top = 986.0 """
+		Line(113), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(114), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 989.0 """
+		Line(117), margin_top -> offset_top  -  LINE """ margin_top = 993.0 """
+		Line(118), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(119), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1073.0 """
+		Line(125), margin_right -> offset_right  -  LINE """ margin_right = 371.0 """
+		Line(126), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(131), margin_left -> offset_left  -  LINE """ margin_left = 375.0 """
+		Line(132), margin_right -> offset_right  -  LINE """ margin_right = 455.0 """
+		Line(133), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(140), margin_left -> offset_left  -  LINE """ margin_left = 459.0 """
+		Line(141), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(142), margin_right -> offset_right  -  LINE """ margin_right = 579.0 """
+		Line(143), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(151), margin_left -> offset_left  -  LINE """ margin_left = 583.0 """
+		Line(152), margin_right -> offset_right  -  LINE """ margin_right = 955.0 """
+		Line(153), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(158), margin_left -> offset_left  -  LINE """ margin_left = 959.0 """
+		Line(159), margin_right -> offset_right  -  LINE """ margin_right = 1039.0 """
+		Line(160), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(165), margin_left -> offset_left  -  LINE """ margin_left = 1043.0 """
+		Line(166), margin_right -> offset_right  -  LINE """ margin_right = 1123.0 """
+		Line(167), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(172), margin_left -> offset_left  -  LINE """ margin_left = 1127.0 """
+		Line(173), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(174), margin_right -> offset_right  -  LINE """ margin_right = 1544.0 """
+		Line(175), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(184), margin_left -> offset_left  -  LINE """ margin_left = 1548.0 """
+		Line(185), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(186), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(191), margin_top -> offset_top  -  LINE """ margin_top = 1077.0 """
+		Line(192), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(193), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1080.0 """
+		Line(57), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/focus = SubResource( 1 ) """
+		Line(58), custom_styles/ -> theme_override_styles/  -  LINE """ custom_styles/normal = SubResource( 2 ) """
+		Line(59), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/normal_font = ExtResource( 4 ) """
+		Line(60), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/default_color = Color( 0, 0, 0, 1 ) """
+		Line(145), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 4 ) """
+		Line(146), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(177), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 4 ) """
+		Line(178), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+Checking for conversion - 199/203 file - "ui/menus/BaseMenu.gd" with size - 0 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ size = OS.get_screen_size() """  =====>  """ size = DisplayServer.screen_get_size() """
+		Line (1) - FULL LINES - """ var _x = .connect(sig, target, method, binds, flags) """  =====>  """ var _x = super.connect(sig, Callable(target, method).bind(binds), flags) """
+Checking for conversion - 200/203 file - "ui/menus/BaseMenu.tscn" with size - 0 KB
+    Checking file took      0.000 ms.
+Checking for conversion - 201/203 file - "ui/menus/HowToPlay.gd" with size - 0 KB
+    Checking file took      0.000 ms.
+		Line (1) - FULL LINES - """ ._physics_process(delta) """  =====>  """ super._physics_process(delta) """
+		Line(15), bbcode_text -> text  -  LINE """ text_box.bbcode_text=text.text """
+		Line(17), bbcode_text -> text  -  LINE """ print(text_box.bbcode_text) """
+Checking for conversion - 202/203 file - "ui/menus/AboutMenu.tscn" with size - 4 KB
+    Checking file took      0.003 ms.
+		Line(3), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-64.tres" type="DynamicFont" id=1] """
+		Line(4), DynamicFont -> FontFile  -  LINE """ [ext_resource path="res://fonts/CherokeeHandone-48.tres" type="DynamicFont" id=2] """
+		Line(6), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" type="Texture" id=4] """
+		Line(7), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" type="Texture" id=5] """
+		Line(8), Texture -> Texture2D  -  LINE """ [ext_resource path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" type="Texture" id=6] """
+		Line(24), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(25), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 3.0 """
+		Line(28), margin_top -> offset_top  -  LINE """ margin_top = 7.0 """
+		Line(29), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(30), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 982.0 """
+		Line(41), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(42), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 975.0 """
+		Line(50), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(51), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 59.0 """
+		Line(62), margin_top -> offset_top  -  LINE """ margin_top = 986.0 """
+		Line(63), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(64), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 989.0 """
+		Line(67), margin_top -> offset_top  -  LINE """ margin_top = 993.0 """
+		Line(68), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(69), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1073.0 """
+		Line(75), margin_right -> offset_right  -  LINE """ margin_right = 371.0 """
+		Line(76), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(81), margin_left -> offset_left  -  LINE """ margin_left = 375.0 """
+		Line(82), margin_right -> offset_right  -  LINE """ margin_right = 455.0 """
+		Line(83), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(90), margin_left -> offset_left  -  LINE """ margin_left = 459.0 """
+		Line(91), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(92), margin_right -> offset_right  -  LINE """ margin_right = 579.0 """
+		Line(93), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(101), margin_left -> offset_left  -  LINE """ margin_left = 583.0 """
+		Line(102), margin_right -> offset_right  -  LINE """ margin_right = 955.0 """
+		Line(103), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(108), margin_left -> offset_left  -  LINE """ margin_left = 959.0 """
+		Line(109), margin_right -> offset_right  -  LINE """ margin_right = 1039.0 """
+		Line(110), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(115), margin_left -> offset_left  -  LINE """ margin_left = 1043.0 """
+		Line(116), margin_right -> offset_right  -  LINE """ margin_right = 1123.0 """
+		Line(117), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(122), margin_left -> offset_left  -  LINE """ margin_left = 1127.0 """
+		Line(123), margin_top -> offset_top  -  LINE """ margin_top = 5.0 """
+		Line(124), margin_right -> offset_right  -  LINE """ margin_right = 1544.0 """
+		Line(125), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 74.0 """
+		Line(134), margin_left -> offset_left  -  LINE """ margin_left = 1548.0 """
+		Line(135), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(136), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 80.0 """
+		Line(141), margin_top -> offset_top  -  LINE """ margin_top = 1077.0 """
+		Line(142), margin_right -> offset_right  -  LINE """ margin_right = 1920.0 """
+		Line(143), margin_bottom -> offset_bottom  -  LINE """ margin_bottom = 1080.0 """
+		Line(53), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 2 ) """
+		Line(54), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(95), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 1 ) """
+		Line(96), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+		Line(127), custom_fonts/ -> theme_override_fonts/  -  LINE """ custom_fonts/font = ExtResource( 1 ) """
+		Line(128), custom_colors/ -> theme_override_colors/  -  LINE """ custom_colors/font_color = Color( 0, 0, 0, 1 ) """
+Checking for conversion - 203/203 file - "ui/menus/OptionsMenu.gd" with size - 1 KB
+    Checking file took      0.001 ms.
+		Line (1) - FULL LINES - """ ._physics_process(delta) """  =====>  """ super._physics_process(delta) """
+Checking for valid conversion ended - all files(203), files which would be converted(60), files which would not be converted(143).
+Conversion of all files took      0.532 seconds.
