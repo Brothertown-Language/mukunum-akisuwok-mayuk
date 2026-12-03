@@ -133,12 +133,18 @@ def sc2(issues_root: Path, ticket: int) -> bool:
     text = DOC.read_text(encoding="utf-8")
     markers = parse_markers(text)
     check("marker table present in the doc (>= 6 point rows)", len(markers) >= 6)
-    # P0 must be marked selected under the deliverable ticket, which is open.
+    # P0 points at the deliverable ticket; its marker must match the ticket's
+    # live store state under the evergreen marker vocabulary
+    # (selected<->open, delivered<->closed) — the doc's update contract
+    # re-derives the table at every loop transition, so the clause is
+    # delivery-state agnostic (recorded amendment, ticket #11's cycle).
     p0 = markers.get(0)
-    check("P0 marked selected", p0 is not None and p0[0] == "selected")
     check(f"P0 references store ticket #{ticket}", p0 is not None and p0[1] == ticket)
-    st = store_state(issues_root, ticket)
-    check(f"store #{ticket} exists and is open (selected state consistent)", st is not None and st[0] == "open")
+    st0 = store_state(issues_root, ticket)
+    ok0 = st0 is not None and p0 is not None and (
+        (p0[0] == "selected" and st0[0] == "open") or
+        (p0[0] == "delivered" and st0[0] == "closed"))
+    check("P0 marker consistent with the deliverable ticket's store state (selected<->open, delivered<->closed)", ok0)
     # every selection/delivery marker must point to an existing ticket in a
     # consistent state; 'not selected' rows must claim no ticket.
     inconsistent = 0

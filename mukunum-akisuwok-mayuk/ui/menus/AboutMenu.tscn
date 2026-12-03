@@ -1,0 +1,143 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-64.tres" id="1"]
+[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-48.tres" id="2"]
+[ext_resource type="Script" path="res://ui/menus/AboutMenu.gd" id="3"]
+[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="4"]
+[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="5"]
+[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="6"]
+[ext_resource type="PackedScene" path="res://ui/menus/BaseMenu.tscn" id="8"]
+
+[node name="About" instance=ExtResource("8")]
+script = ExtResource("3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." index="1"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+__meta__ = {
+"_edit_group_": true,
+"_edit_lock_": true,
+"_edit_use_anchors_": false
+}
+
+[node name="VSeparator_3" type="VSeparator" parent="VBoxContainer" index="0"]
+offset_right = 1920.0
+offset_bottom = 3.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" index="1"]
+offset_top = 7.0
+offset_right = 1920.0
+offset_bottom = 982.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+follow_focus = true
+scroll_horizontal_enabled = false
+__meta__ = {
+"_edit_lock_": true,
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ScrollContainer" index="0"]
+offset_right = 1920.0
+offset_bottom = 975.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/ScrollContainer/VBoxContainer" index="0"]
+offset_right = 1920.0
+offset_bottom = 59.0
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+align = 1
+autowrap = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VSeparator_2" type="VSeparator" parent="VBoxContainer" index="2"]
+offset_top = 986.0
+offset_right = 1920.0
+offset_bottom = 989.0
+
+[node name="HBox" type="HBoxContainer" parent="VBoxContainer" index="3"]
+offset_top = 993.0
+offset_right = 1920.0
+offset_bottom = 1073.0
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="HSeparator_1" type="HSeparator" parent="VBoxContainer/HBox" index="0"]
+offset_right = 371.0
+offset_bottom = 80.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.05
+
+[node name="Back Button" type="TextureRect" parent="VBoxContainer/HBox" index="1"]
+offset_left = 375.0
+offset_right = 455.0
+offset_bottom = 80.0
+size_flags_horizontal = 0
+texture = ExtResource("5")
+flip_h = true
+flip_v = true
+
+[node name="Exit" type="Label" parent="VBoxContainer/HBox" index="2"]
+offset_left = 459.0
+offset_top = 5.0
+offset_right = 579.0
+offset_bottom = 74.0
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Exit"
+valign = 1
+
+[node name="HSeparator_3" type="HSeparator" parent="VBoxContainer/HBox" index="3"]
+offset_left = 583.0
+offset_right = 955.0
+offset_bottom = 80.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.05
+
+[node name="Up Button" type="TextureRect" parent="VBoxContainer/HBox" index="4"]
+offset_left = 959.0
+offset_right = 1039.0
+offset_bottom = 80.0
+size_flags_horizontal = 4
+texture = ExtResource("4")
+
+[node name="Down Button" type="TextureRect" parent="VBoxContainer/HBox" index="5"]
+offset_left = 1043.0
+offset_right = 1123.0
+offset_bottom = 80.0
+size_flags_horizontal = 4
+texture = ExtResource("6")
+
+[node name="Scroll" type="Label" parent="VBoxContainer/HBox" index="6"]
+offset_left = 1127.0
+offset_top = 5.0
+offset_right = 1544.0
+offset_bottom = 74.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Scroll up/down"
+align = 1
+valign = 1
+
+[node name="HSeparator_5" type="HSeparator" parent="VBoxContainer/HBox" index="7"]
+offset_left = 1548.0
+offset_right = 1920.0
+offset_bottom = 80.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.05
+
+[node name="VSeparator" type="VSeparator" parent="VBoxContainer" index="4"]
+offset_top = 1077.0
+offset_right = 1920.0
+offset_bottom = 1080.0

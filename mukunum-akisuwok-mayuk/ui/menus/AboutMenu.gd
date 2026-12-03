@@ -1,0 +1,30 @@
+extends BaseMenu
+
+class_name AboutMenu
+
+@onready var scroller:ScrollContainer = $VBoxContainer/ScrollContainer
+@onready var text_box:Label = $VBoxContainer/ScrollContainer/VBoxContainer/Label
+
+var scroll_pos:float = 0
+
+func _ready() -> void:
+	container = $VBoxContainer
+	var text: = AboutTextClass.new()
+	text_box.text=text.text
+	menu_music()
+
+func _physics_process(delta):
+	if Input.is_action_pressed("up"):
+		scroll_pos-=1000*delta
+
+	if Input.is_action_pressed("down"):
+		scroll_pos+=1000*delta
+
+	scroller.scroll_vertical=scroll_pos
+	scroll_pos = clamp(scroll_pos, 0, scroller.scroll_vertical+1)
+	
+	super._physics_process(delta)
+
+func load_text()->void:
+	
+	return

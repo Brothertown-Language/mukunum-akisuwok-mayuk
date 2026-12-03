@@ -1,0 +1,226 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://graphics/player/nn-01-ch003-384x384.png" id="1"]
+[ext_resource type="Script" path="res://player/Player.gd" id="2"]
+[ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="3"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 13.0
+height = 26.0
+
+[sub_resource type="Animation" id="2"]
+resource_name = "east"
+length = 0.25
+loop_mode = 1
+step = 0.083
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083, 0.166),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [12, 13, 14]
+}
+
+[sub_resource type="Animation" id="3"]
+resource_name = "idle-east"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [13]
+}
+
+[sub_resource type="Animation" id="4"]
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [5]
+}
+
+[sub_resource type="Animation" id="5"]
+resource_name = "idle-south"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="6"]
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+
+[sub_resource type="Animation" id="7"]
+length = 0.25
+loop_mode = 1
+step = 0.083
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083, 0.166),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [4, 5, 6]
+}
+
+[sub_resource type="Animation" id="8"]
+length = 0.25
+loop_mode = 1
+step = 0.083
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083, 0.166),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 1, 2]
+}
+
+[sub_resource type="Animation" id="9"]
+length = 0.25
+loop_mode = 1
+step = 0.083
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083, 0.166),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [8, 9, 10]
+}
+
+[node name="Player" type="RigidBody2D"]
+collision_layer = 2
+mode = 2
+mass = 1.6
+script = ExtResource("2")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1")
+hframes = 4
+vframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 1)
+shape = SubResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+playback_process_mode = 0
+anims/east = SubResource("2")
+anims/idle-east = SubResource("3")
+anims/idle-north = SubResource("4")
+anims/idle-south = SubResource("5")
+anims/idle-west = SubResource("6")
+anims/north = SubResource("7")
+anims/south = SubResource("8")
+anims/west = SubResource("9")
+
+[node name="Rays" type="Node2D" parent="."]
+__meta__ = {
+"_edit_group_": true,
+"_edit_lock_": true
+}
+
+[node name="Down_1" type="RayCast2D" parent="Rays"]
+position = Vector2(-16, 0)
+enabled = true
+collision_mask = 4
+
+[node name="Down_2" type="RayCast2D" parent="Rays"]
+position = Vector2(16, 0)
+enabled = true
+collision_mask = 4
+
+[node name="Up_1" type="RayCast2D" parent="Rays"]
+position = Vector2(-16, 0)
+rotation = 3.14159
+enabled = true
+collision_mask = 4
+
+[node name="Up_2" type="RayCast2D" parent="Rays"]
+position = Vector2(16, 0)
+rotation = 3.14159
+enabled = true
+collision_mask = 4
+
+[node name="Right_1" type="RayCast2D" parent="Rays"]
+position = Vector2(0, 16)
+rotation = 4.71239
+enabled = true
+collision_mask = 4
+
+[node name="Right_2" type="RayCast2D" parent="Rays"]
+position = Vector2(0, -16)
+rotation = 4.71239
+enabled = true
+collision_mask = 4
+
+[node name="Left_1" type="RayCast2D" parent="Rays"]
+position = Vector2(0, 16)
+rotation = 1.5708
+enabled = true
+collision_mask = 4
+
+[node name="Left_2" type="RayCast2D" parent="Rays"]
+position = Vector2(0, -16)
+rotation = 1.5708
+enabled = true
+collision_mask = 4
+
+[node name="FireBallTimer" type="Timer" parent="."]
+wait_time = 0.4
+one_shot = true
+
+[node name="SoundFx" parent="." instance=ExtResource("3")]
+
+[connection signal="timeout" from="FireBallTimer" to="." method="_on_FireBallTimer_timeout"]

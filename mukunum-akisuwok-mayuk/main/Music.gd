@@ -1,0 +1,36 @@
+extends Node
+
+class_name Music
+
+var volume_db:float = 0.0
+var list: = Array()
+
+@onready var channel:AudioStreamPlayer = $Channel_1
+var ix: = 0
+var count:int
+
+func _ready() -> void:
+	channel.bus="Music"
+
+func play():
+	count = list.size()
+	if (count<1):
+		print_debug("NO MUSIC TO PLAY")
+		return
+	if channel.process_mode:
+		channel.process_mode = PROCESS_MODE_PAUSABLE
+	if channel.playing:
+		channel.stop()
+	channel.stop()
+	channel.stream=load(list[ix])
+	channel.volume_db=volume_db
+	channel.play()
+	print("Music: "+list[ix])
+	ix = (ix+1)%count
+
+func stop():
+	channel.stop()
+
+func _on_Channel_1_finished():
+	channel.stream = null
+	play()
