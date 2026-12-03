@@ -24,6 +24,7 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 
 | # | Work | State | Why here |
 |---|---|---|---|
+| 24 | Godot 3.x→4.7+ conversion — migration roadmap document (P0) `docs/migration/roadmap.md` | open | current: P0 of the conversion staging below; its delivery starts the roadmap's selection flow — its own §5 |
 | 4 | Godot 4.7+ project baseline — mukunum-akisuwok-mayuk/ skeleton + maaacks template scaffold | open (needs-approval) | first needed: grounds in its own §5 — the delivered binary (#8) and the founding record (#1); everything game-facing stages from it — #9, #3, #11 (their §5 tables) |
 | 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | open (needs-approval) | targets #4's `mukunum-akisuwok-mayuk/` and drives #8's binary — own §5 table |
 | 3 | gdUnit4 headless test harness | open (needs-approval) | drives #8's binary inside #4's project — own §5 table |
@@ -38,6 +39,7 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 Deliberate deferrals, recorded in the store but not yet spec'd — never tickets here:
 
 - Mohegan language-content replacement (word/audio) — gated by the entry-canon rule, the consultation register, and the tribal-property gate (cites: #1 gates R-5/R-7/R-8)
+- The Godot 3.x→4.7+ conversion's later phases — P1–P5 on `docs/migration/roadmap.md` (the migration roadmap's staged points): file at their point selection per the rolling workflow contract (#11 revises into P1's ticket; #23's TileMap deprecation encounter closes via the spec'd migration) (cites: #24 design of record)
 - The audio-pipeline workstream (cites: #1 §2 staging sentence)
 - Export presets (android/html5/tv) (cites: #4/#11 exclusion records)
 - itch publishing (cites: #4/#11 exclusion records)
