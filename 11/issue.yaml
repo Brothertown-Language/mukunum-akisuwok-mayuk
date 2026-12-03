@@ -1,8 +1,10 @@
 title: '[SPEC] Godot 3.x→4.7+ conversion — P1: ingest + conversion spine'
-status: open
+status: closed
 labels:
 - needs-approval
 body: ''
 created_at: '2026-12-01T23:49:54+00:00'
-updated_at: '2026-12-03T05:22:38+00:00'
+updated_at: '2026-12-03T13:53:02+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/11
+closed_at: '2026-12-03T13:53:02+00:00'
+close_reason: completed
