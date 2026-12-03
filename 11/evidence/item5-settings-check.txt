@@ -1,0 +1,56 @@
+--------------------------------------------------------------------------
+  PASS  settings mapping table carries rows
+  PASS  mapping row window/size/viewport_width=1920 carries its recorded value
+  PASS  mapping row window/size/viewport_height=1080 carries its recorded value
+  PASS  mapping row window/size/mode=3 carries its recorded value
+  PASS  mapping row window/size/window_width_override=1920 carries its recorded value
+  PASS  mapping row window/size/window_height_override=1080 carries its recorded value
+  PASS  mapping row window/dpi/allow_hidpi=true carries its recorded value
+  PASS  mapping row window/vsync/vsync_mode=0 carries its recorded value
+  PASS  no migrated row on dropped key 'window/vsync/vsync_via_compositor' (mapping row: dropped)
+  PASS  mapping row window/stretch/mode="canvas_items" carries its recorded value
+  PASS  mapping row window/stretch/aspect="keep" carries its recorded value
+  PASS  no migrated row on dropped key 'quality/driver/fallback_to_gles2' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'quality/intended_usage/framebuffer_allocation' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'quality/intended_usage/framebuffer_allocation.mobile' (mapping row: dropped)
+  PASS  mapping row 2d/snap/snap_2d_vertices_to_pixel=true carries its recorded value
+  PASS  mapping row 2d/snap/snap_2d_transforms_to_pixel=true carries its recorded value
+  PASS  no migrated row on dropped key 'quality/2d/use_transform_snap' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'quality/2d/use_camera_snap' (mapping row: dropped)
+  PASS  mapping row textures/vram_compression/import_etc=true carries its recorded value
+  PASS  mapping row environment/defaults/default_clear_color=Color( 0, 0, 0, 1 ) carries its recorded value
+  PASS  mapping row environment/defaults/default_environment="res://default_env.tres" carries its recorded value
+  PASS  mapping row 2d/default_gravity=200 carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_property_access=true carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_method_access=true carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_cast=true carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_call_argument=true carries its recorded value
+  PASS  mapping row gdscript/warnings/native_method_override=1 carries its recorded value
+  PASS  mapping row pointing/emulate_touch_from_mouse=true carries its recorded value
+  PASS  mapping row config/description="Cherokee Numbers Maze" carries its recorded value
+  PASS  mapping row boot_splash/image="res://graphics/splash/logo.png" carries its recorded value
+  PASS  mapping row boot_splash/minimum_display_time=3 carries its recorded value
+  PASS  mapping row config/quit_on_go_back=false carries its recorded value
+  PASS  mapping row config/icon="res://assets/icons/Android-512x512-alt.png" carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/mode=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/lossy_quality=0.7 carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/normal_map=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/hdr_compression=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:detect_3d/compress_to=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:mipmaps/generate=false carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/hdr_as_srgb=false carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/fix_alpha_border=true carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/premult_alpha=false carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/size_limit=0 carries its recorded value
+  PASS  no migrated row on dropped key 'importer_defaults/texture:compress/bptc_ldr' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/anisotropic' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/filter' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/repeat' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/srgb' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:stream' (mapping row: dropped)
+  PASS  mapping row importer_defaults:ogg_vorbis:loop=false carries its recorded value
+  PASS  mapping row importer_defaults:ogg_vorbis:loop_offset=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:svg/scale=1.0 carries its recorded value
+  PASS  dropped key 'vsync_via_compositor' absent from the landing project file
+  PASS  dropped key 'fallback_to_gles2' absent from the landing project file
+settings: exit 0
