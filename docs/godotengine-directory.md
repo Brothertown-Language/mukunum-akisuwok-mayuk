@@ -57,8 +57,20 @@ If the pinned CLI release is unreachable, download manually from the upstream "C
 
 `.godotengine/` and `.tools/` are gitignored (repo `.gitignore`): the binary is too large for version control, and both artifacts are re-downloadable through the pinned channels — deleting either and re-running the provision script restores it (verified by #8's SC-2 instrument).
 
+## godot_mcp plugin security configuration
+
+The vendored `godot_mcp` plugin (Godot MCP Native v1.0.8, #9) carries these `[mcp]` settings in [`mukunum-akisuwok-mayuk/addons/godot_mcp/plugin.cfg`](../mukunum-akisuwok-mayuk/addons/godot_mcp/plugin.cfg), shipped upstream in that release:
+
+| Key | Value | Rationale |
+|---|---|---|
+| `auto_start` | `true` | The MCP server must come up with the editor session, so the `gdmcp` CLI (the agent's primary interaction path) can connect without a manual enable step each launch cycle — the launcher (#9's `launch.sh`) starts the editor unattended. |
+| `security_level` | `1` | Single-user desktop: the engine is driven locally by the project's one agent session over loopback (`http://127.0.0.1:9080`), never exposed to a shared network. A stricter level would block the local CLI transport; an auth-token setup (upstream's shared-environment recommendation) is unnecessary on a single-occupant host and deliberately not configured. |
+| `rate_limit` | `100` | Upstream default; comfortable headroom above the CLI's request cadence for scene/tool operations, with no denial-of-service exposure on a loopback-only transport. |
+
+Deliberate changes to any of these (for example raising `security_level` for a shared host) are recorded in this section when made.
+
 ## Future appendix
 
-#9 (engine launcher + `godot_mcp` plugin integration) appends this doc's plugin-security section (`auto_start`, `security_level`, `rate_limit` with rationale) — the doc is #8's deliverable; the plugin section is #9's.
+#9 (engine launcher + `godot_mcp` plugin integration) appends this doc's plugin-security section (`auto_start`, `security_level`, `rate_limit` with rationale) — the doc is #8's deliverable; the plugin section is #9's (appended 2026-12-02).
 
 🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)
