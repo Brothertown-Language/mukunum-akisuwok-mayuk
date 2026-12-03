@@ -72,6 +72,7 @@
 | SC-9 | The loop's challenge stage completes: exploded dice chain through the contact path, the summed chain value matches the current challenge, and the tracker advances the challenge (the challenge-advance/score signals fire with the matching values) | behavioral | the gdUnit loop driver; suite exit 0 |
 | SC-10 | The loop's advance stage completes: the exit portal fires the player-in-portal flow, `next_level` writes the GameSlot file with the advanced level/score, and the next level loads | behavioral | the gdUnit loop driver; suite exit 0 (the saved file's JSON content asserted at its `user://` path) |
 | SC-11 | The derived views match the store: the migration roadmap's markers (`P2 delivered`/#27 — the closure drift repaired; `P3 selected`/this ticket), the P3 ticket cell, root `ROADMAP.md` rows (the #27 delivered row, the staging line at P4–P5, this ticket's pending row) and its derived state claims (no `P2 selected` phrase against the closed #27), checker green | structural | the marker/table parse against `.issues/*/issue.yaml` + `python3 scripts/check_migration_doc.py` exits 0 across all modes + a scripted prose-state scan of root `ROADMAP.md` |
+| SC-12 | The live-fatal die-face reshape is repaired at runtime: a directly instantiated DieNode scene's `set_die_face` completes past the former throw site — the script's post-throw-point assignments land: the collider's shape is the script-assigned `RectangleShape2D` sized to the scenario face's texture (the pre-repair throw aborts the script before its `:80` reassignment, leaving the scene-assigned `SubResource` shape — `Vector2(30, 30)` at `DieNode.tscn:9–10`, assigned at `:26` — in place; the scenario face carries a texture size other than 30×30, so the size observation discriminates the pre/post repair states by itself), and the face's modulate branch (`:81–84`, the second assignment the throw skips) lands | behavioral | the gdUnit suite's direct-instance die-spawn scenario (the two post-throw-point landings asserted — no level boot; suite exit 0 through `scripts/run-tests.sh`) |
 
 ## 5. Dependencies
 
@@ -94,7 +95,7 @@
 
 | Requirement | Success criteria |
 |---|---|
-| R-1 | SC-1, SC-2 |
+| R-1 | SC-1, SC-2, SC-12 |
 | R-2 | SC-3 |
 | R-3 | SC-4 |
 | R-4 | SC-5 |
@@ -122,7 +123,8 @@
 | P1 reconciliation record | the parked-provisional rows (the MODE sites "P3 owns the design for both"; the early `remove_at` rename) | `.issues/11/evidence/reconciliation-record.md` | read live 2026-12-03 |
 | [BITROT] #28 record | the witnessed defect (the face-0 null-texture access via `_exit_tree`'s re-render) + its route ("P3 (gameplay: dice behaviors) owns the fix surface — the face-0 render guard and/or the missing d0.png asset") + the impact line (fires in the live game loop too) | the platform tracker record | fetched 2026-12-03 |
 | [BITROT] #23 record | the TileMap deprecation record; its promotion path (the P5 parity gates own the close-out) | `.issues/23/issue.yaml` | read live 2026-12-03 |
-| Both corpora's dice graphics dirs | `d1–d6, d20, d80, d300` present; no `d0.png` in either | the sibling's + this repo's `graphics/dice/` | listed live 2026-12-03 |
+| Both corpora's dice graphics dirs | `d1–d6, d20, d80, d300` present; no `d0.png` in either; the texture sizes (d1–d6 = 30×30; d20/d80 = 36×36; d300 = 48×48 — the SC-12 scenario's discriminating-size basis) | the sibling's + this repo's `graphics/dice/` | listed live 2026-12-03 |
+| The die scene's assigned collider shape | the scene-assigned `SubResource("2")` `RectangleShape2D` at `Vector2(30, 30)` (assigned to the CollisionShape2D at instantiation) — SC-12's pre-repair state ground: the throw aborts the script before its `:80` reassignment, so the scene shape stays in place | `mukunum-akisuwok-mayuk/nodes/DieNode.tscn:9–10, 26` | read live 2026-12-03 (the round-2 remediation's verified ground) |
 | The vendored engine's SceneTree signal probe | `idle_frame` absent (`false`), `process_frame` present (`true`) — the 4.7-stable signal-set fact behind the P4-facing note | the vendored 4.7-stable binary, `extends SceneTree` probe script | probed live 2026-12-03 |
 | Checker live run | the derivation state: "P2: marker 'selected' contradicts store state of #27 (closed)" — the drift R-8 repairs | `scripts/check_migration_doc.py` (all modes) | run live 2026-12-03 |
 | Root ROADMAP.md | the derived rows and state claims (line 5's narrative phrase; the pending table's #27 row; the staging line) | `ROADMAP.md:5,26–37,43` | read live 2026-12-03 |
@@ -132,6 +134,7 @@
 ## 8. Cost Frame
 
 - SC-1/SC-2: one scan class + one driver assert — minutes; skipping them ships a die-spawn path that throws on its first face assignment — the loop's most-hit surface left live-fatal (the same analyzer-tolerated shape #27's cell_size reads showed).
+- SC-12: one direct-instance assert riding the suite — minutes; skipping it leaves the former throw-site's completion demonstrated only as a side effect of SC-2's value assert and SC-3's loop run — the live-fatal class's own repair claim unevidenced at its smallest granularity.
 - SC-3: one suite run with un-stubbed dice — minutes; skipping it leaves #28's promotion unexecuted — every explosion and level exit keeps firing the recorded crash, and the phase's own driver cannot run (dice are its subject).
 - SC-4: one contact scenario — minutes; skipping it leaves the character-mode contract uncarried: the player and fireball spin under collision, the fireball's detonation impulse mis-aims, and the parked comment blocks read as converted work they never did.
 - SC-5: two directional asserts — minutes; skipping the empirical gate ships an inverted steer (the research card's failure shape) in exactly the two surfaces the roadmap names.
@@ -157,6 +160,6 @@
 
 ## 10. Completion gate
 
-Every success criterion (SC-1 … SC-11) passes before the deliverable is complete; partial implementation is not permitted.
+Every success criterion (SC-1 … SC-12) passes before the deliverable is complete; partial implementation is not permitted.
 
 🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)

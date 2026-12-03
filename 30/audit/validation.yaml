@@ -7,3 +7,26 @@ spec:
     scope: "initial spec validation (full-artifact read; live read-only spot-checks against the corpus line anchors, store records, dependency statuses, the derived-view checker's live drift, the PR merge anchors, the dice-asset directories, and the sibling 3.x contrast site; two dated claims taken on citation per the reviewer's closure statement)"
     findings: []
     outcome: "zero-finding terminal cycle — the zero-finding round records: every cited line anchor matched live; the trap/research-card characterizations including the KDD-3 extents mapping; the residue/reconciliation/probe records and all dependency statuses; the #28 route quote verbatim; the checker drift state (exit 1 on the P2 marker divergence, exactly as the artifact states); layout, traceability, decomposition, instrument capability, blast-radius coverage, and repo-boundary containment (both prongs) reviewed clean; the approval gate follows"
+  - round: 2
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc28b298cffe6UNJnTrExgIZmF)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home — both prongs re-verified)"
+    scope: "full-artifact re-validation of the SC-12 revision — the round-2 scoping-verdict verification ran with the dispatch (enumeration complete against the artifact; verdict ground below)"
+    revision_scoping_verdict: "targeted-delta"
+    scoping_analysis: "recorded before the revision: the enumerated within-artifact consumers of the SC set — the §4 table (the touched passage), the §6 traceability's R-1 row, the §8 cost frame, the §10 completion gate's range, the remote body's mirrored SC table; §9's Resolution column cites none of SC-1/SC-2 and §5's SC citations are SC-11-only (verified by read) — the enumeration was complete, the restatement append-plus-local-row-edit requiring no layout restructuring"
+    scoping_verdict_outcome: "held — the enumerated consumer set verified complete (no missed within-artifact consumer, no stale surviving reference outside the delta); the mis-scoped-revision class fired on its touched-passage prong: SC-12's own row failed the standards (finding below)"
+    findings:
+      - class: "fabricated claims (misstated current state) with a cross-reference-sufficiency defect"
+        ground: "SC-12's parenthetical claimed the pre-repair state leaves the shape unset and called it recorded — verified false live: DieNode.tscn assigns a RectangleShape2D SubResource (Vector2(30, 30)) to the CollisionShape2D at instantiation, and the pre-repair throw at DieNode.gd:78 aborts set_die_face BEFORE the script's :80 reassignment — so the pre-repair collider carries the scene-configured shape, not an unset one (the shape-presence assert would false-pass pre-repair); the store-wide grep found no record carrying the unset claim, so the recorded citation dangles"
+        remediation: "SC-12's row restated to the true mechanism — the criterion now grounds its discrimination on the script's post-throw-point landings (the script-assigned texture-sized shape on a scenario face whose texture ≠ 30×30, and the modulate branch the throw also skips); the §7 documentation sources gain the DieNode.tscn row (the pre-repair ground, read live) and the dice-dirs row gains the verified texture sizes; the remote body row mirrored in the same workflow"
+    outcome: "remediated in place; the round-3 re-validation dispatch follows"
+  - round: 3
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc285dd65ffeY1EEmLDlHvrPNa)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home — both prongs re-verified)"
+    scope: "full-artifact re-validation (round 3) — the round-2 remediation verified in place: SC-12's restated mechanism checked against DieNode.gd:70–84 (the throw site :78, the :80 reassignment, the :81–84 modulate branch) and DieNode.tscn:9–10/26; the discriminating-size basis (d20/d80 36×36, d300 48×48 vs the scene stub's 30×30) confirmed against the live asset listing; the scoping-verdict verification re-ran clean"
+    findings: []
+    outcome: "zero-finding terminal cycle — the reviewer's closure: the instrument can genuinely fail pre-repair (the round-2 defect remediated, not reworded); the scoping verdict held (enumeration complete, no stale surviving reference, the remote mirror clean); layout, traceability (R-1…R-8 ↔ SC-1…SC-12, no orphans), decomposition, instrument capability, and repo-boundary containment all clean; the spec waits for the developer's authorization before plan"
+
