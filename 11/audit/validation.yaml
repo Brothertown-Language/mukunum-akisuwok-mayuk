@@ -47,3 +47,14 @@ spec:
         ground: "§7 documentation-sources row carried the ticket-state label '(closed)' beside #18 spec — the record is open; the sibling rows' parentheticals are ticket-state labels, so the residual label misstates the record"
         remediation: "state label restated to '(open)' — consistent with §5, §7 store-states row, and SC-8"
     outcome: "round-3 findings 2-5 verified genuinely fixed (no rewording evasions); finding 1's residual instance remediated; re-validation dispatch follows"
+  - round: 5
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc598018cffeJoJJwepHMOyeDK)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "re-validation round 3 (full-artifact read; all ticket-state claims swept against the store; census re-run; merges verified via the tracker)"
+    findings:
+      - class: "fabricated claims / internal contradiction (same defect family as prior rounds, new location)"
+        ground: "§7 landing-project row head-count 'nine-slot autoload block' — the live mukunum-akisuwok-mayuk/project.godot autoload block carries five entries; nine is the post-P1 state R-6/SC-7 own, misstated inside a live-read row"
+        remediation: "row restated to the live five entries, distinguishing the four game autoloads of R-6 that make nine"
+    outcome: "every other live-state claim in §1/§2/§3/§5/§7/§9 verified consistent with the store and the live trees by the reviewer; remediation applied; re-validation dispatch follows"
