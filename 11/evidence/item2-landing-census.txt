@@ -1,0 +1,61 @@
+--------------------------------------------------------------------------
+  PASS  assets/.blend: source 4 == landing 4
+  PASS  assets/.gif: source 1 == landing 1
+  PASS  assets/.mp3: source 2 == landing 2
+  PASS  assets/.ogg: source 126 == landing 126
+  PASS  assets/.png: source 946 == landing 946
+  PASS  assets/.psd: source 1 == landing 1
+  PASS  assets/.sh: source 3 == landing 3
+  PASS  assets/.svg: source 31 == landing 31
+  PASS  assets/.swf: source 8 == landing 8
+  PASS  assets/.ttf: source 1 == landing 1
+  PASS  assets/.txt: source 5 == landing 5
+  PASS  assets/.url: source 2 == landing 2
+  PASS  assets/.wav: source 1 == landing 1
+  PASS  assets/.xcf: source 10 == landing 10
+  PASS  assets/.zip: source 14 == landing 14
+  PASS  audio/.gd: source 2 == landing 2
+  PASS  audio/.mp3: source 1 == landing 1
+  PASS  audio/.ogg: source 69 == landing 69
+  PASS  audio/.sh: source 2 == landing 2
+  PASS  audio/.tscn: source 4 == landing 4
+  PASS  audio/.txt: source 2 == landing 2
+  PASS  audio/.wav: source 1 == landing 1
+  PASS  enemies/.gd: source 2 == landing 2
+  PASS  enemies/.tscn: source 2 == landing 2
+  PASS  fonts/.tres: source 8 == landing 8
+  PASS  fonts/.ttf: source 1 == landing 1
+  PASS  gamepad/.txt: source 1 == landing 1
+  PASS  graphics/.png: source 40 == landing 40
+  PASS  levels/.gd: source 1 == landing 1
+  PASS  levels/.tscn: source 2 == landing 2
+  PASS  main/.gd: source 3 == landing 3
+  PASS  main/.tscn: source 1 == landing 1
+  PASS  misc/.gd: source 1 == landing 1
+  PASS  misc/.tscn: source 2 == landing 2
+  PASS  nodes/.gd: source 8 == landing 8
+  PASS  nodes/.tscn: source 7 == landing 7
+  PASS  player/.gd: source 2 == landing 2
+  PASS  player/.tscn: source 2 == landing 2
+  PASS  scripts/.gd: source 11 == landing 11
+  PASS  scripts/.log: source 1 == landing 1
+  PASS  scripts/.tscn: source 1 == landing 1
+  PASS  text/.bbcode: source 1 == landing 1
+  PASS  text/.png: source 6 == landing 6
+  PASS  text/.txt: source 6 == landing 6
+  PASS  themes/.tres: source 1 == landing 1
+  PASS  ui/.gd: source 7 == landing 7
+  PASS  ui/.log: source 1 == landing 1
+  PASS  ui/.png: source 3 == landing 3
+  PASS  ui/.tres: source 2 == landing 2
+  PASS  ui/.tscn: source 8 == landing 8
+  PASS  root NumbersMaze.gd: source .gd == landing .gd
+  PASS  root default_bus_layout.tres: source .tres == landing .tres
+  PASS  root default_env.tres: source .tres == landing .tres
+  PASS  root world_environment.tres: source .tres == landing .tres
+  PASS  root icon.png: source .png == landing .png
+census: exit 0
+--------------------------------------------------------------------------
+  PASS  sibling porcelain output equals the filing-time baseline
+  PASS  baseline carries no tracked-path state (untracked residue only)
+porcelain: exit 0
