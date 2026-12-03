@@ -1,0 +1,355 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://audio/SoundFx.gd:11)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "consts" not declared in the current scope.
+          at: GDScript::reload (res://audio/SoundFx.gd:14)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "consts" not declared in the current scope.
+          at: GDScript::reload (res://audio/SoundFx.gd:19)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://audio/SoundFx.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://enemies/EnemySparklingFireball.gd:5)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://enemies/EnemySparklingFireball.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:7)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:8)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:9)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:10)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:45)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:46)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:47)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:48)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:50)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:56)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:59)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:88)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:92)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:95)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:106)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "f" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://levels/LevelMap.gd:106)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:107)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot pass a value of type "int" as "Vector2i".
+          at: GDScript::reload (res://levels/LevelMap.gd:134)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:134)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot pass a value of type "int" as "Vector2i".
+          at: GDScript::reload (res://levels/LevelMap.gd:135)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:135)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:136)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:137)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:158)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot pass a value of type "int" as "Vector2i".
+          at: GDScript::reload (res://levels/LevelMap.gd:161)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:161)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:163)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:165)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Invalid argument for "set_cell()" function: argument 2 should be "Vector2i" but is "int".
+          at: GDScript::reload (res://levels/LevelMap.gd:167)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:191)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:192)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:193)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:195)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "numberAudio" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:216)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "numberAudio" not declared in the current scope.
+          at: GDScript::reload (res://levels/LevelMap.gd:219)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://levels/LevelMap.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:5)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:6)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:7)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:8)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:9)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:10)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Could not parse global class "OptionsMenu" from "res://ui/menus/OptionsMenu.gd".
+          at: GDScript::reload (res://main/Main.gd:148)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Could not parse global class "OptionsMenu" from "res://ui/menus/OptionsMenu.gd".
+          at: GDScript::reload (res://main/Main.gd:149)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "numberAudio" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:162)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://main/Main.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://player/Player.gd:7)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot find member "MODE_CHARACTER" in base "RigidBody2D".
+          at: GDScript::reload (res://player/Player.gd:39)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://player/Player.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/World.gd:7)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/World.gd:8)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/World.gd:9)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://main/World.gd:10)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://main/World.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieNode.gd:5)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieNode.gd:134)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieNode.gd:138)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieNode.gd:140)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieNode.gd:142)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieNode.gd:149)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://nodes/DieNode.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://misc/TestScene.gd:33)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://misc/TestScene.gd:38)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://misc/TestScene.gd:39)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://misc/TestScene.gd:40)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://misc/TestScene.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "dieTracker" not declared in the current scope.
+          at: GDScript::reload (res://nodes/DieExplosion.gd:19)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://nodes/DieExplosion.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://scripts/classes/HowToPlayText.gd:17)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "f" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/classes/HowToPlayText.gd:17)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://scripts/classes/HowToPlayText.gd:22)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://ui/menus/HowToPlay.gd:0)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://ui/menus/HowToPlay.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Variable "fx_volume" has the same name as a previously declared signal.
+          at: GDScript::reload (res://ui/menus/OptionsMenu.gd:10)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://ui/menus/OptionsMenu.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://scripts/classes/AboutTextClass.gd:19)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "f" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/classes/AboutTextClass.gd:19)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://scripts/classes/AboutTextClass.gd:24)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://ui/menus/AboutMenu.gd:0)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://ui/menus/AboutMenu.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+SCRIPT ERROR: Parse Error: Identifier "PackedScenes" not declared in the current scope.
+          at: GDScript::reload (res://player/PlayerFireball.gd:5)
+          GDScript backtrace (most recent call first):
+              [0] _init (res://tools/upgrade_scene_formats.gd:22)
+ERROR: Failed to load script "res://player/PlayerFireball.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _init (res://tools/upgrade_scene_formats.gd:22)
+re-saved 43 corpus resources; failures: 0
