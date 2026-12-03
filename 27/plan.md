@@ -105,9 +105,20 @@ Each item is atomic — one concern, independently verifiable, committable, reve
 - **Tier marks**: no test file authored; instrument class = fact check (the derivation checker's modes).
 - **Instrument**: `python3 scripts/check_migration_doc.py --sc1 --sc2 --sc3 --prose` exits 0 (the mode set the item's GREEN completes).
 
+### Item 12 — AGENTS.md engine-tooling routes (SC-9)
+
+- **Deliverable**: the project root `AGENTS.md`'s "Build and check commands" section gains the four engine-tooling routes the engine directory doc declares: `scripts/provision-godot.sh` (idempotent engine CLI provisioning), `./launch.sh` (the #9 engine launcher), `scripts/run-tests.sh` (the gdUnit4 headless harness), and `.tools/gdmcp/bin/gdmcp` (the gdmcp-primary engine interaction path per the 2026-11-30 developer ruling recorded in `docs/godotengine-directory.md`).
+- **RED**: the checker's `--agents-surface` mode does not exist and the routes are absent from `AGENTS.md` — `python3 scripts/check_migration_doc.py --agents-surface` fails.
+- **GREEN**: the four route lines + the gdmcp-primary statement land in `AGENTS.md`; the mode exits 0.
+- **Tier marks**: no test file authored; instrument class = fact check (the `--agents-surface` grep mode).
+- **Instrument**: `python3 scripts/check_migration_doc.py --agents-surface` exits 0.
+
 ## 4. Dependency order
 
-1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10 → 11, each step's reason:
+1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10 → 11 → 12; item 12 is independent of
+items 1–11 (its surface is the repo root's agent instructions) and may interleave
+at any point; reason for its position: the routes belong on the record before
+any later session's engine work. Each step's reason:
 
 - **Item 1 first**: every later item's RED/GREEN runs the scan's classes; the instrument exists before any class flips.
 - **Item 2 before item 3**: the mask intent is carried into the TileSet physics layer before the dead instance carrier's deletion — parity-first (the spec's mask edge case: any other read of the intent surfaces in the driver run before it can pass).
@@ -137,8 +148,9 @@ No cycles: no item's RED or GREEN depends on a later item.
 | 9 (set_cell re-pointing) | SC-2, SC-3 |
 | 10 (level-spine driver) | SC-3, SC-4, SC-5 |
 | 11 (derived views) | SC-8 |
+| 12 (AGENTS.md engine routes) | SC-9 |
 
-Every SC covered (SC-1: items 1, 3, 7, 8; SC-2: 5, 9; SC-3: 8, 9, 10; SC-4: 10; SC-5: 6, 10; SC-6: 4; SC-7: 2, 3; SC-8: 11); every item traces to at least one SC.
+Every SC covered (SC-1: items 1, 3, 7, 8; SC-2: 5, 9; SC-3: 8, 9, 10; SC-4: 10; SC-5: 6, 10; SC-6: 4; SC-7: 2, 3; SC-8: 11; SC-9: 12); every item traces to at least one SC.
 
 ## 6. Verification summary
 

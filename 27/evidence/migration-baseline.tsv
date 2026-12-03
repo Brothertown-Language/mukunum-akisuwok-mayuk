@@ -1,0 +1,12 @@
+tilemap-scene-rows	1
+map-code-refs	6
+node-collision-rows	1
+deprecated-scene-rows	3
+deprecated-members	5
+layer-arg-setcell	9
+half-cell-offsets	3
+physics-mask	1
+collision-evidence	1
+mapping-evidence	1
+body-sites	2
+code-mapping-match	0

@@ -49,6 +49,7 @@
 - **R-6.** The collision relocation SHALL bake the 3.x `collision_mask = 0` instance-override's intent into the delivered TileSet's physics layer (`physics_layer_0/collision_mask = 0`, the recorded intent basis), and the migrated scenes SHALL carry no node-level collision rows.
 - **R-7.** The P3 seams SHALL be recorded: the probe answer and the tile-id mapping table (the vocabulary a gameplay phase consumes) exist as this ticket's evidence with the P3-facing reads named.
 - **R-8.** At the close of this ticket's implementation cycle, the record's derived-view surfaces SHALL match the store: the migration roadmap's progress markers (`P1 delivered`/#11 — the P1-closure drift repaired in this pass; `P2 selected`/this ticket), the phase graph's P2 ticket cell, root `ROADMAP.md`'s extracted rows (the #11 delivered row, the staging line narrowed to P3–P5, this ticket's pending row) **and its derived state claims** (the narrative's `P1 selected` phrase re-derives as `P1 delivered` with the closed state), with the derivation checker green.
+- **R-9.** The project root `AGENTS.md`'s build/check-commands section SHALL name the four engine-tooling routes the engine directory doc declares (`scripts/provision-godot.sh`, `launch.sh`, `scripts/run-tests.sh`, `.tools/gdmcp/bin/gdmcp` with the gdmcp-primary ruling) so an agent session discovers the mandatory `gdmcp` interaction path at session start rather than from a mid-session developer prompt.
 
 ## 4. Success criteria
 
@@ -62,6 +63,7 @@
 | SC-6 | The collision-body identity probe ran in-engine and its answer is recorded (the docs-gap answer: what node the collision signals report for TileMapLayer cells); the `body is` sites and `main/World.gd`'s reference sit on the recorded answer | structural | the probe's recorded evidence file (the answer node type + the scenario) + a scripted check that the corpus's body-check sites carry the recorded form |
 | SC-7 | The mask-0 intent is relocated: the delivered TileSet's physics layer carries `physics_layer_0/collision_mask = 0`, and the migrated map instances carry no `collision_mask`/`collision_layer` row on the node | structural | scripted parse of the TileSet file and the migrated scene files |
 | SC-8 | The derived views match the store: the migration roadmap's markers (`P1 delivered`/#11 — the closure drift repaired; `P2 selected`/this ticket), the P2 ticket cell, root `ROADMAP.md` rows (the #11 delivered row, the staging line at P3–P5, this ticket's pending row) and its derived state claims (the narrative's `P1 selected` phrase), checker green | structural | the marker/table parse against `.issues/*/issue.yaml` + `python3 scripts/check_migration_doc.py` exits 0 across all modes + a scripted prose-state scan of root `ROADMAP.md` (derived state claims match the store — e.g. no `P1 selected` phrase against the closed #11) |
+| SC-9 | The project root `AGENTS.md`'s build/check-commands section carries the four engine-tooling routes — `scripts/provision-godot.sh`, `launch.sh` (the engine launcher), `scripts/run-tests.sh` (the gdUnit4 harness), and `.tools/gdmcp/bin/gdmcp` with the gdmcp-primary ruling (the agent's primary engine interaction path, from `docs/godotengine-directory.md`) | structural | scripted grep over the root `AGENTS.md` (the checker's `--agents-surface` mode) — all four route names + the gdmcp-primary statement present |
 
 ## 5. Dependencies
 
@@ -90,6 +92,7 @@
 | R-6 | SC-4, SC-7 |
 | R-7 | SC-6, SC-2 |
 | R-8 | SC-8 |
+| R-9 | SC-9 |
 
 ## 7. Documentation Sources
 
@@ -138,3 +141,7 @@
 Every success criterion (SC-1 … SC-8) passes before the deliverable is complete; partial implementation is not permitted.
 
 🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
+
+## Amendments
+
+- 2026-12-03 (developer directive, mid-cycle): R-9/SC-9 added — the project root `AGENTS.md` build/check-commands section must name the four engine-tooling routes (`provision-godot.sh`, `launch.sh`, `run-tests.sh`, `gdmcp` + gdmcp-primary); the gap surfaced when the session discovered the mandatory `gdmcp` interaction path only from a mid-session prompt. Instrument: the checker's scripted `--agents-surface` grep mode.
