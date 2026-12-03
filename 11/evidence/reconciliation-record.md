@@ -27,3 +27,17 @@ Import-side observations recorded with the run outputs: the import's
 exit-teardown lines (495 leaked instances / 10 resources still in use) are
 engine-shutdown accounting — they name no corpus path; the zero-fail bar's
 corpus-path condition holds on both captures.
+
+## Boot-level extension (round 2 — the suite boot parses deeper than import)
+
+The suite's project boot (Item 10's probe) compiles the full dependency load
+the import-level pass could not reach; four more root causes carried the same
+fix classes:
+
+| Site | Fix | Basis |
+|---|---|---|
+| ui/menus/OptionsMenu.gd fx_volume/music_volume vars | renamed fx_volume_bar / music_volume_bar (uses + Main.gd's reads) | same var/signal collision rule as master_volume |
+| scripts/classes/HowToPlayText.gd + AboutTextClass.gd append_file | FileAccess static forms (+ null guard -> the BLANK branch) | same File->FileAccess class |
+| levels/LevelMap.gd load_level_tracks File.open | FileAccess static-open | same class |
+| main/LevelMap.gd 9 `set_cell(x, y, id)` sites | `set_cell(0, Vector2i(x, y), id)` — the 4.x TileMap signature (layer 0 = the 3.x single layer) | the tile-id parameter is a recorded provisional: P2's TileSet rebuild owns the real tile-id mapping (the trap rows 1/7 class) |
+| player/Player.gd:39 set_deferred("mode", RigidBody2D.MODE_CHARACTER) | commented with the P3-supersede marker (matching PlayerFireball) | the constant access is itself a compile error — both trap-row-6 sites carry the provisional; P3 owns the design for both |
