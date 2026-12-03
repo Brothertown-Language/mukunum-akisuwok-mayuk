@@ -66,3 +66,21 @@ spec:
     scope: "re-validation round 4 (full-artifact read; every live-fact claim swept against the store, both live trees, and the roadmap; post-state vs live-state rows distinguished)"
     findings: []
     outcome: "zero findings — terminal cycle; reviewer verified the whole-artifact scoping conforms, all live-state claims match their cited sources, traceability both directions R-1..R-8 to SC-1..SC-9, repo-boundary containment both prongs, and the prior rounds' remediation chain clean"
+plan:
+  - round: 1
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc587c9c3ffePJSrafy6eJHBF1)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "initial plan validation (full read against plan-validation-standards; live spot-checks of instruments, trees, store, and the checker's reproducible RED)"
+    findings:
+      - class: "item atomicity"
+        ground: "Item 5 bundled the R-6 [autoload] registration edit into the SC-3 settings item, verified only distantly at Item 10"
+        remediation: "the registration edit moved into its own SC's item — Item 10 owns the [autoload] block edit + the probe; Item 5 explicitly excludes the block"
+      - class: "internal inconsistency / incomplete derivation"
+        ground: "Item 10's RED scheduled between Items 6 and 7 observed a pre-Item-5 state that no execution point provides; no mechanism named to materialize it"
+        remediation: "dissolved by the Item-10 ownership restructure: the RED observes the post-Item-9 daisy-chain state where the block still lacks the game entries (no ephemeral probe, no scheduling contortion)"
+      - class: "approach divergence / instrument-nature mismatch"
+        ground: "Item 6's landing-equals-scratch-snapshot compare degraded the spec's SC-4 instrument — the source-side mapped-event-set equality (the assertion that catches converter-side substitution) was absent"
+        remediation: "Item 6's GREEN restated to the spec's enforcing assertions: recorded mapping applied to the source side, per-action event-set equality, deadzone compare, 24-action set; the snapshot equality demoted to a transcription check"
+    outcome: "remediated in place; runner mode list gains --autoloads; re-validation dispatch follows"
