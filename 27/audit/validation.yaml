@@ -60,3 +60,19 @@ spec:
     scope: "round-4 re-validation (the round-3 remediation verified against the live records; residual-instance sweep over §1–§7; full defect-class and analysis-family judgment)"
     findings: []
     outcome: "zero findings — the round-3 remediation verified genuinely fixed (the §1 clause narrowed to the reconciliation record alone; reconciliation-record.md:42 carries the provisionals and discovery-record.md carries no set_cell entry; §7 row 105's grouped pair consistent); residual sweep clean (no surviving form of any rounds-1–3 finding: the nine-token six-file inventory, the mask-row home at LevelMap.tscn:18 not a scan finding, both offset sites in scope, the runtime-fatal cell_size mechanism); whole-artifact judgment clean across all defect classes and analysis families (layout conforms, §6 traceability complete both directions, instruments capable and existing, containment holds); spec passes validation — the loop is closed"
+plan:
+  - round: 1
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc352f158ffenwjob85KkhY4a7)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home; read-only sibling respected)"
+    scope: "initial plan validation (full-artifact read against the approved spec; representative live spot-checks: the runner's flag surface, the harness header, the suites, the code sites, the TileSet substrate, the generator's determinism, the evidence absence)"
+    findings:
+      - class: "broken ordering / internal inconsistency"
+        ground: "item 3's GREEN and instrument named the deprecated-members class, which spans both the 3.x-only scene rows and the .cell_size code reads — at item 3's position (before items 6 and 8) the code reads remain live, so the named classes could not reach zero and the instrument exited 1: a GREEN depending on later items"
+        remediation: "the class split into deprecated-scene-rows (3.x-only rows on map nodes) and deprecated-members (.cell_size reads on map variables); item 3's RED/GREEN/instrument rescoped to tilemap-scene-rows, node-collision-rows, deprecated-scene-rows — all three achievable at item 3; item 8's instrument stays on deprecated-members (now the code-reads class only)"
+      - class: "internal inconsistency"
+        ground: "item 6's tier-marks note claimed item 10 behaviorally asserts the portal/waypoint centering — item 10's scenarios cover paint parity, wall contact, and portal centers; there is no waypoint scenario, and the spec's SC-5 instrument makes only the portal assertion behavioral (the waypoint deletion verifies structurally)"
+        remediation: "item 6's tier note corrected: the portal centering rides item 10's behavioral half; the waypoint deletion verifies structurally via this item's scan class"
+    remediation_outcomes: "also verified clean by the reviewer: item 6's R-3-letter constructor-contract reading judged consistent (not divergence); coverage, other ordering, instruments, scope, atomicity/grain, instrument-nature, surface coverage, safety, structure all clean"
+    outcome: "both findings remediated in place; re-validation dispatch follows"
