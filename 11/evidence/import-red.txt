@@ -1,0 +1,13 @@
+# Item 9's RED record — pointer to the executed receipts
+
+The plan's Item 9 RED ("the first captured import run on the freshly
+converted tree") was executed on the converted scratch copy at Item 3: the
+capture lives at evidence/scratch-import-loadability.txt (exit 0 with the
+recorded error-class inventory: File/Array-remove/member-shadow/signal-
+collision/process_mode/native-override parse failures — the full list in
+evidence/discovery-record.md's inventory + the validation record round 1's
+adjudication). The resolving re-runs on the landing tree are
+evidence/import-reconciliation-run.txt and evidence/import-final-run.txt
+(zero corpus-path script errors). Exit codes were checked at execution
+(`echo $?` = 0) and the consolidated sweep carries the explicit per-instrument
+exit lines.
