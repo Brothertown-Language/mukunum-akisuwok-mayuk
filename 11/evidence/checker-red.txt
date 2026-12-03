@@ -1,0 +1,11 @@
+# Item 11's RED record — pointer to the executed receipts
+
+The checker's trunk failure (SC-2's delivery-static P0 clause: "store #24
+exists and is open" FAIL against the closed #24 record) was executed live on
+trunk at the spec-stage survey (2026-12-03, output recorded in the session
+transcript) and re-executed independently by the plan-validation round-1
+reviewer (verdict FAIL finding, .issues/11/audit/validation.yaml plan round 1
+"factually accurate and reproducible") and again by the plan round-2
+reviewer. The resolving GREEN capture is evidence/checker-green.txt (all
+modes exit 0 after the generalization) — re-confirmed by the consolidated
+sweep.
