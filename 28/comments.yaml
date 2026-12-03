@@ -1,1 +1,32 @@
-comments: []
+comments:
+- type: internal
+  body: 'Triage verdict 2026-12-03 (developer-directed): ACTIONABLE WORK, routed —
+    not converted into a spec. Grounds: (1) Freshness gate ran — root repo pulled
+    live-verified to remote trunk tip (origin/main 6e34383, ls-remote parity checked);
+    no registered submodules (the only gitlink is the .issues store mount, excluded
+    per the store''s own mechanics — not in .gitmodules); git submodule status''s
+    fatal-on-gitlink is expected, not a store defect. (2) Defect verified live on
+    trunk: nodes/DieNode.gd:74-76 loads d{n} with value=0 through d_path (''res://graphics/dice/d{n}.png'');
+    value=0 reached via setValue setter (set_die_face on every assignment) from explode
+    (:143, pre-free) and _exit_tree (:152, re-assert); corpus read live: 9 faces d1-d300
+    (d1,d2,d20,d3,d300,d4,d5,d6,d80), zero d0.png anywhere. Not verified-resolved,
+    not moot. (3) Verdict: actionable -> work-entry conversion; search-before-filing
+    mandate found the existing OPEN governing spec #30 covering the same requirement/behavior
+    class exactly (its R-2/SC-3 carry the face-0 guard + un-stubbed verification;
+    decision 7 records #28''s promotion route through #30 including this record staying
+    open through the implementation window and closing only when its fix''s instrument
+    runs green; deps table lists #28; the report''s d0.png-asset branch is #30''s
+    recorded discarded alternative). Per the mandate, the requirement routes into
+    #30 in place — no second spec filed, this record is NOT converted; re-triage and
+    work requests land on #30. Retains needs-approval (disposition rides the developer''s
+    read of the #30 spec). Repairs performed on discovery in this workflow: (a) #28
+    remote body brought conforming to the remote-body-format mandate (Problem/Scope/Requirements/Impact
+    sections, Triage note, closing artifacts blockquote + AI-facing .issues/28/ pointer)
+    via in-place gh issue edit; (b) label mirror drift repaired: needs-approval added
+    to #28 and #30 remotes (local-authoritative, #2561; palette-matching open siblings
+    #5/#14/#15); (c) stale needs-approval removed from delivered-closed #2/#4/#8 remotes
+    per the §5 rule (verified-complete deliverables never keep it; local mirrors carry
+    post-approval vocabulary); #18/#3/#9/#12/#24 verified conforming (local-only vocabulary
+    has no remote palette entry). No closure performed; no implementation entered;
+    plan/implementation stay on #30''s developer gates.'
+  timestamp: '2026-12-03T20:33:26+00:00'
