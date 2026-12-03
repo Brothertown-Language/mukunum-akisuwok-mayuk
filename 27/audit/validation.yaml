@@ -40,3 +40,15 @@ spec:
         ground: "the §1 attribution 'the set_cell provisionals, the offset sites, and the cell_size reads are recorded in the code and in P1's discovery and reconciliation records' is true only for the provisionals (reconciliation-record.md carries them) — both P1 records, read in full, carry no entry for the offset sites or the cell_size reads; their record homes are the code, the migration roadmap's trap row 1, the research card's center-semantics row, and this validation record's round 1 (engine-API dump + runtime probe)"
         remediation: "the attribution split: the provisionals alone attributed to P1's records; the offset sites to the code + roadmap trap row 1 + research card center-semantics row; the cell_size runtime-fatal behavior to the code + this validation record's round 1"
     outcome: "both findings remediated in place in the same §1 passage (a bounded in-place revision per the round-1 class, per the reviewer's loop note); re-validation dispatch follows"
+  - round: 3
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc36a209fffe37Ri2LMMT08epo)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "round-3 re-validation (both round-2 remediations verified; residual-instance sweep; full defect-class and analysis-family judgment; one earlier dispatch attempt was cancelled without a verdict — this record reflects the delivering reviewer)"
+    remediation_outcomes: "round-2 remediation 1 (the mask-row parenthetical) verified genuinely fixed; round-2 remediation 2 (the attribution split) verified on its three named attributions — its retained plural left one residual finding"
+    findings:
+      - class: "cross-reference sufficiency (fabricated-claims component: misstated current state)"
+        ground: "the §1 clause 'The set_cell provisionals are recorded in P1's discovery and reconciliation records' names the discovery record as a carrier — it is not one: discovery-record.md (read in full; case-insensitive grep over set_cell/cell_size/way_point/offset) carries no set_cell entry; the provisionals' sole recorded home is the reconciliation record (line 42, the boot-level extension table); §7 row 105's grouped source pair asserts no per-file distribution and is not part of the finding (a narrower instance of the round-2 class, on the same touched sentence)"
+        remediation: "the §1 clause narrowed to the reconciliation record alone (the discovery record's genuine contribution — the TileMap/TileSet loadability answer — already correctly attributed in §7 row 105's first claim)"
+    outcome: "the one finding remediated in place; re-validation dispatch follows"
