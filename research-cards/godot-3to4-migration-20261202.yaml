@@ -1,0 +1,74 @@
+topic: Godot 3.x → 4.x (4.7 line) migration facts — TileMap/TileSet + GDScript 2.0 + project pipeline
+date: 2026-12-02
+trigger: review of repo#11 (Cherokee Numbers Maze 3.x→4.7+ port spec) — developer flagged TileMap/related API divergence
+verified_against: https://docs.godotengine.org/en/stable/ (renders "Godot Engine 4.7 documentation"; 4.7.2-stable published 2026-08-18; 3.x side checked at /en/3.6/) — research sub-agent ses_dc5ed6b85ffez1mEszS0R5MynF
+
+findings:
+  - fact: TileMap is DEPRECATED but NOT removed in any shipped 4.x (class still present at 4.7.2-stable; being moved to a module, godotengine/godot#121548). TileMapLayer exists since 4.3 and is the recommended node; editor offers "Extract TileMap layers as individual TileMapLayer nodes".
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_tilemap.html
+  - fact: 4.x set_cell — TileMap.set_cell(layer, coords: Vector2i, source_id=-1, atlas_coords=Vector2i(-1,-1), alternative_tile=0); TileMapLayer.set_cell drops the layer arg. Getters: get_cell_source_id / get_cell_atlas_coords / get_cell_alternative_tile / get_cell_tile_data.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_tilemaplayer.html
+  - fact: map_to_world (top-left, 3.x) → map_to_local (CENTER, 4.x); world_to_map → local_to_map. Cell size lives on TileSet.tile_size (Vector2i) — no cell_size on TileMap/TileMapLayer. Existing "+=cell_size/2" offset code must be DELETED.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.html
+  - fact: 4.x TileSet — collision layer/mask live on TileSet physics layers (add_physics_layer, set_physics_layer_collision_layer/mask), NOT on the TileMap node (no node-level collision_layer/mask on either class). Per-tile shapes via TileData.add_collision_polygon / set_collision_polygon_points; tiles created via TileSetAtlasSource.create_tile + get_tile_data. TileMapLayer carries collision_enabled, use_kinematic_bodies, physics_quadrant_size, rendering_quadrant_size.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_tileset.html
+  - fact: RigidBody2D.body_entered docs state the reported body is "the other PhysicsBody2D or TileMap" — 3.x-style `body is TileMap` saw the node in 3.x and TileMap keeps reporting itself; TileMapLayer self-reporting is a docs GAP (in-engine verification recommended). Practical 4.x check: `body is TileMap or body is TileMapLayer`.
+    confidence: high (TileMap wording) / medium (TileMapLayer identity)
+    source: https://docs.godotengine.org/en/stable/classes/class_rigidbody2d.html
+  - fact: CLI project converter EXISTS on 4.7: `--convert-3to4 [<max_file_kb>] [<max_line_size>]` and `--validate-conversion-3to4`. It renames scripts/scenes/resources text, config_version 4→5, project-setting keys, and DOES migrate [input] event serialization (alt_pressed/ctrl_pressed/keycode/physical_keycode rows in renames_map_3_to_4.cpp). It provably does NOTHING for TileMap/TileSet (zero occurrences in converter+maps), themes, importer_defaults, stretch-mode value 2d→canvas_items, pixel-snap keys, or to_json/parse_json. setget conversion is partial.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.html
+  - fact: RigidBody2D MODE_CHARACTER/mode REMOVED at 4.0 entirely — surviving vocabulary: freeze / freeze_mode (FREEZE_MODE_STATIC|KINEMATIC) / lock_rotation; no docs mapping for character mode (behavioral replacement design needed).
+    confidence: high (absence) / medium (replacement mapping)
+    source: https://docs.godotengine.org/en/stable/classes/class_rigidbody2d.html
+  - fact: apply_impulse argument order SWAPPED: 3.x (offset, impulse) → 4.x (impulse, position=Vector2(0,0)); one-arg calls fine, 2-arg calls must re-order.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_rigidbody2d.html
+  - fact: Vector2.angle_to_point flipped in 4.x: now (b - a).angle() semantics.
+    confidence: high (4.x doc formula) / medium (3.x direction wording)
+    source: https://docs.godotengine.org/en/stable/classes/class_vector2.html
+  - fact: RectangleShape2D extents (half-size, 3.x) → size (FULL size, 4.x) — old values double.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_rectangleshape2d.html
+  - fact: Physics2DDirectBodyState → PhysicsDirectBodyState2D; body_shape_entered is (body_rid: RID, body: Node, body_shape_index: int, local_shape_index: int); contacts_reported → max_contacts_reported.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_physicsdirectbodystate2d.html
+  - fact: Color.coral (3.x lowercase constants) → Color.CORAL (uppercase; cadetblue→CADET_BLUE split) — converter auto-rows exist.
+    confidence: high
+    source: https://docs.godotengine.org/en/3.6/classes/class_color.html + https://docs.godotengine.org/en/stable/classes/class_color.html
+  - fact: File→FileAccess (static open returns null on failure, static file_exists; eof_reached still exists but documented loop is `while file.get_position() < file.get_length():`); to_json/parse_json → JSON.stringify/JSON.parse_string (manual — not in converter map).
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_fileaccess.html + https://docs.godotengine.org/en/stable/classes/class_json.html
+  - fact: OS.get_screen_size → DisplayServer.screen_get_size; Node.pause_mode → process_mode; Camera2D smoothing_enabled → position_smoothing_enabled; align() still exists (reset_smoothing() also exists — pick by intent); TextureRect rect_* → size/position/custom_minimum_size, STRETCH_SCALE_ON_EXPAND removed.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_displayserver.html + class_camera2d.html
+  - fact: AStar2D add_point/connect_points/has_point unchanged 3.6→4.7; get_point_path returns PackedVector2Array, gained allow_partial_path (4.3), returns empty path for solid from_id since 4.6 (GH-113988). DampedSpringJoint2D node_a/node_b/stiffness/rest_length/length unchanged.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/classes/class_astar2d.html
+  - fact: `self[key]` / `key in self` on Objects — undocumented in GDScript 2.0 docs; docs-backed replacement is Object.get()/set(). Prefix-dot base call (`.method()`) gone → super()/super.method(); lifecycle overrides no longer call parent implicitly.
+    confidence: high (replacement documented) / gap (self-indexing)
+    source: https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html
+  - fact: 3.x DynamicFont .tres — converter renames the class identifier (DynamicFont→FontFile) but serialized properties do not correspond → treat as rebuild from .ttf (+ FontVariation); importer output resource type FontFile (.fontdata). EditorIcons-based Theme .tres: treated as not portable — rebuild or ride the template theme.
+    confidence: medium (docs gap on loadability; converter-class-rename evidence)
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.html
+  - fact: .import files: 3.x-era ones are stale for 4.x; documented behavior is automatic reimport; `godot --headless --import` documented verbatim. [importer_defaults] untouched by converter — fix stale keys via Import dock. Scene formats: 3.x writes format=2; 4.7 writes format=4 (compat=3) and LOADS older formats.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html
+  - fact: project settings — auto-renamed: window/size width|height→viewport_width|viewbort..., test_*→window_(width|height)_override, use_vsync→vsync_mode, environment defaults → defaults/*, audio/default_bus_layout→audio/buses/default_bus_layout. MANUAL (no converter rows): stretch/mode value 2d→canvas_items, fullscreen bool→display/window/size/mode enum, vsync_via_compositor dropped, pixel snap → rendering/2d/snap/snap_2d_transforms_to_pixel + snap_2d_vertices_to_pixel, fallback_to_gles2 dropped.
+    confidence: high
+    source: renames_map_3_to_4.cpp @ 4.7.2-stable + https://docs.godotengine.org/en/stable/classes/projectsettings.html
+  - fact: 4.5 migration — TileMapLayer physics chunking default ON; get_coords_for_body_rid precision note (relevant only if code maps colliding RIDs→cells — this port does not).
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.5.html
+
+gaps:
+  - self[key]/key in self object indexing — undocumented; use get()/set() or verify in-engine
+  - TileMapLayer body identity in collision signals — in-engine check planned during port (SC-2 harness covers)
+  - whether a 3.x TileMap/TileSet loads with usable data when the project is upgraded in-editor — undocumented; converter provably does nothing; phase-0 discovery experiment planned
+  - 3.x .tres DynamicFont/Theme loadability — undocumented; treated as rebuild
+  - importer_defaults old→new key names — undocumented
+  - enum NUMERIC value shifts (e.g. TextureRect StretchMode) — compare enums by constant NAME, never by number
