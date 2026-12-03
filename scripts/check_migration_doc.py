@@ -192,11 +192,79 @@ def sc3(issues_root: Path, ticket: int) -> bool:
     return failure_list("SC-3", checks, header="-" * 74)
 
 
+def agents_surface() -> bool:
+    """SC-9 (#27): root AGENTS.md names the engine-tooling routes."""
+    import re as _re
+    agents = REPO / "AGENTS.md"
+    checks, adds = [], []
+    if not agents.is_file():
+        print("  FAIL  root AGENTS.md exists (missing)")
+        return failure_list("agents-surface", [("root AGENTS.md exists", False)], header="-" * 74)
+    text = agents.read_text(encoding="utf-8")
+    routes = [
+        ("provision engine tooling route", r"scripts/provision-godot\.sh"),
+        ("engine launcher route", r"\./launch\.sh|\blaunch\.sh"),
+        ("headless test harness route", r"scripts/run-tests\.sh"),
+        ("gdmcp CLI route", r"\.tools/gdmcp/bin/gdmcp"),
+    ]
+    for n, pat in routes:
+        add = _re.search(pat, text) is not None
+        adds.append(add)
+        checks.append((n, add))
+    primary = _re.search(r"gdmcp-primary|[Pp]rimary.*gdmcp|gdmcp.*[Pp]rimary|primary interaction path", text) is not None
+    checks.append(("gdmcp-primary ruling stated (the agent's primary engine interaction path)", primary))
+    return failure_list("agents-surface", checks, header="-" * 74)
+
+
+def prose_state(issues_root: Path) -> bool:
+    """SC-8's derived-state-claims scan: root ROADMAP.md's narrative state
+    phrases match the store (no stale `P1 selected` against the closed #11)."""
+    import re as _re
+    print("PROSE root ROADMAP.md derived state claims vs the store")
+    checks = []
+    if not ROADMAP.is_file():
+        checks.append(("root ROADMAP.md exists", False))
+        return failure_list("prose", checks, header="-" * 74)
+    text = ROADMAP.read_text(encoding="utf-8")
+
+    def state(number: int) -> str:
+        s = store_state(issues_root, number)
+        return (s[0] if s else "missing")
+
+    # narrative selection phrase: `(P<N> selected ...)` claims against store
+    stale = []
+    for m in _re.finditer(r"P([0-9])\s+(selected|delivered)", text):
+        point, marker = int(m.group(1)), m.group(2)
+        # phase markers on the migration doc name points not tickets; the
+        # narrative claims checked here are the P1/P2 conversion states
+        want_ticket = {1: 11, 2: 27}.get(point)
+        if want_ticket is None:
+            continue
+        st = state(want_ticket)
+        ok = (marker == "selected" and st == "open") or (marker == "delivered" and st == "closed")
+        checks.append((f"narrative 'P{point} {marker}' vs store #{want_ticket} state '{st}'",
+                       bool(ok)))
+        if not ok:
+            stale.append(f"P{point} {marker}")
+    # the staging line's phase range: P1 delivered claims leave P3-P5 staged
+    m = _re.search(r"staged as P([0-9])\D*P([0-9])", text)
+    checks.append(("staging line present with a phase range (P1-P5 family)",
+                   m is not None and (m.group(1), m.group(2)) == ("1", "5")))
+    ok = failure_list("prose", checks, header="-" * 74)
+    return ok
+
+
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="#24 migration-roadmap verification instruments")
     parser.add_argument("--sc1", action="store_true", help="SC-1 content assertions")
     parser.add_argument("--sc2", action="store_true", help="SC-2 store-derivation diff")
     parser.add_argument("--sc3", action="store_true", help="SC-3 ROADMAP.md derived rows")
+    parser.add_argument("--prose", action="store_true",
+                        help="SC-8 (#27): root ROADMAP.md derived state claims vs the store")
+    parser.add_argument("--agents-surface", action="store_true",
+                        help="SC-9 (#27): root AGENTS.md names the four engine-tooling routes")
     parser.add_argument("--issues", type=Path, default=REPO / ".issues", help="issue-store root (session-local mount; default: the repo-root store)")
     parser.add_argument("--ticket", type=int, default=DEFAULT_TICKET, help="deliverable ticket number (default 24)")
     args = parser.parse_args()
@@ -204,6 +272,8 @@ def main() -> int:
         (lambda: sc1(), args.sc1),
         (lambda: sc2(args.issues, args.ticket), args.sc2),
         (lambda: sc3(args.issues, args.ticket), args.sc3),
+        (agents_surface, args.agents_surface),
+        (lambda: prose_state(args.issues), args.prose),
     ) if requested]
     if not selected:
         selected = [sc1, lambda: sc2(args.issues, args.ticket), lambda: sc3(args.issues, args.ticket)]

@@ -44,11 +44,10 @@ func get_path(start:Vector2, end:Vector2)->PackedVector2Array:
 	var endId:int = end.y*width+end.x
 	return get_point_path(startId, endId)
 	
-func get_world_path(map:TileMap, world_start:Vector2, world_end:Vector2)->PackedVector2Array:
+func get_world_path(map:TileMapLayer, world_start:Vector2, world_end:Vector2)->PackedVector2Array:
 	var points:PackedVector2Array = PackedVector2Array()
 	for tile_point in get_path(map.local_to_map(world_start), map.local_to_map(world_end)):
 		var way_point:Vector2 = map.map_to_local(tile_point)
-		way_point += (cell_size/2) # shift to middle of tile
 		points.append(way_point)
 	return points
 	

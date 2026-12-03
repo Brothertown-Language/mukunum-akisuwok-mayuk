@@ -9,7 +9,7 @@ var die_ps:PackedScene = preload("res://nodes/DieNode.tscn")
 @onready var player:PlayerNode = $Player
 @onready var markers: = $Markers
 @onready var camera:Camera2D = $Camera2D
-@onready var tm:TileMap = $LevelMap/TileMap
+@onready var tm:TileMapLayer = $LevelMap/TileMap
 
 func _ready():
 	player.cameraFollow.remote_path = camera.get_path()

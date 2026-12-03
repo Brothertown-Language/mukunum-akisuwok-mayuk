@@ -548,9 +548,221 @@ def autoloads(landing_godot: Path) -> bool:
 
 
 # ---------------------------------------------------------------------------
+# migration scan (P2: level spine — TileSet rebuild + TileMapLayer migration)
+# ---------------------------------------------------------------------------
+
+MIGRATION_CLASSES = [
+    ("tilemap-scene-rows", "scene"),
+    ("map-code-refs", "gd"),
+    ("node-collision-rows", "scene"),
+    ("deprecated-scene-rows", "scene"),
+    ("deprecated-members", "gd"),
+    ("layer-arg-setcell", "gd"),
+    ("half-cell-offsets", "gd"),
+    ("physics-mask", "scene"),
+    ("collision-evidence", "evidence"),
+    ("mapping-evidence", "evidence"),
+    ("body-sites", "gd"),
+    ("code-mapping-match", "gd"),
+]
+
+MIGRATION_TOKEN = re.compile(r"""
+    :\s*TileMap\b(?!\w)                 # typed declaration / class-typed parameter
+  | \bis\s+TileMap\b(?!\w)              # 'is TileMap' checks
+  | \bas\s+TileMap\b(?!\w)
+""", re.X)
+
+MIGRATION_SETCELL_LAYER = re.compile(r"\bset_cell\(\s*0\s*,")
+
+MIGRATION_DEP_MEMBER = re.compile(r"[.\w]\s*\.cell_size\b|\.cell_size\b")
+
+MIGRATION_OFFSET = re.compile(r"cell_size(?:\.x|\.y)?\s*/\s*2\b")
+
+MIGRATION_SCENE_DEP = re.compile(
+    r"^\s*(cell_size\s*=|cell_quadrant_size\s*=|format\s*=\s*1\s*$)", re.M)
+
+
+def migration_corpus() -> "list[Path]":
+    """Game-corpus .gd files + levels/*.tscn, census exclusions applied."""
+    targets = []
+    for d in CENSUS_DIRS:
+        base = PROJECT / d
+        if not base.is_dir():
+            continue
+        for p in base.rglob("*"):
+            if p.is_file() and (p.suffix == ".gd"
+                                or (p.suffix == ".tscn" and d == "levels")):
+                targets.append(p)
+    return sorted(targets)
+
+
+def migration_scan(evidence: Path) -> "tuple[dict, list[str]]":
+    """Live inventory over the migration classes; returns (counts, notes)."""
+    counts = {cls: 0 for cls, _ in MIGRATION_CLASSES}
+    notes = []
+    for p in migration_corpus():
+        rel = str(p.relative_to(REPO))
+        text = p.read_text(encoding="utf-8", errors="replace")
+        if p.suffix == ".tscn":
+            if p.name == "Tiles1.tscn":
+                if "physics_layer_0/collision_mask" not in text:
+                    counts["physics-mask"] += 1
+                    notes.append(f"{rel}: TileSet physics mask row absent")
+            for m in re.finditer(r'^\[node name="[^"]*" type="TileMap"\]', text, re.M):
+                counts["tilemap-scene-rows"] += 1
+                notes.append(f"{rel}: type=\"TileMap\" node row")
+            for m in re.finditer(r"^\s*(collision_(?:layer|mask)\s*=\S*)", text, re.M):
+                counts["node-collision-rows"] += 1
+                notes.append(f"{rel}: node-level collision row")
+            for m in MIGRATION_SCENE_DEP.finditer(text):
+                head = m.group(1).split("=")[0].strip()
+                counts["deprecated-scene-rows"] += 1
+                notes.append(f"{rel}: {head} row")
+        else:
+            lines_by_idx = list(enumerate(text.splitlines(), 1))
+            per = {
+                "map-code-refs": [i for i, l in lines_by_idx if MIGRATION_TOKEN.search(l)],
+                "deprecated-members": [i for i, l in lines_by_idx if re.search(r"\.cell_size\b", l)],
+                "layer-arg-setcell": [i for i, l in lines_by_idx if MIGRATION_SETCELL_LAYER.search(l)],
+                "half-cell-offsets": [i for i, l in lines_by_idx if MIGRATION_OFFSET.search(l)],
+            }
+            for cls, lines in per.items():
+                counts[cls] += len(lines)
+                if lines:
+                    notes.append(f"{rel}: {cls} at lines {lines[:5]}")
+    # body-sites: conform = each 'body is TileMap' site matches the recorded
+    # answer's node type; unrecorded evidence = every site non-conformant
+    probe_path = evidence / "collision-body-identity.md"
+    if not probe_path.is_file():
+        counts["body-sites"] = len(_collect_body_sites())
+        notes.append("body-sites: probe answer unrecorded — all sites non-conformant")
+        counts["collision-evidence"] += 1
+        notes.append("collision-evidence: probe evidence file missing")
+    else:
+        answer = _probe_answer(probe_path)
+        hits = _collect_body_sites()
+        conformant = [h for h in hits if answer and f"is {answer}" in h[2]]
+        counts["body-sites"] = len(hits) - len(conformant)
+        if counts["body-sites"]:
+            notes.append(f"body-sites: {counts['body-sites']} site(s) vs recorded answer '{answer}'")
+    # mapping-evidence: table exists and covers the paint flow's id set (0-23)
+    mapping_path = evidence / "tile-id-mapping.md"
+    if not mapping_path.is_file():
+        counts["mapping-evidence"] += 1
+        notes.append("mapping-evidence: tile-id mapping table missing")
+    else:
+        covered = _mapping_coverage(mapping_path)
+        if covered != set(range(24)):
+            counts["mapping-evidence"] += 1
+            notes.append(f"mapping-evidence: paint-flow ids uncovered: {sorted(set(range(24)) - covered)}")
+        # code-mapping-match: the lookup's entries equal the recorded rows
+        lm = (PROJECT / "levels" / "LevelMap.gd").read_text(encoding="utf-8")
+        table_rows = _mapping_table_rows(mapping_path)
+        code_entries = _code_lookup_entries(lm)
+        if table_rows and code_entries != table_rows:
+            counts["code-mapping-match"] += 1
+            notes.append(f"code-mapping-match: lookup entries {code_entries[:3]}... != table rows {table_rows[:3]}... ({len(code_entries)} vs {len(table_rows)} entries)")
+    return counts, notes
+
+
+def _collect_body_sites() -> "list[tuple[str, int, str]]":
+    hits = []
+    for p in migration_corpus():
+        if p.suffix != ".gd":
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        for i, line in enumerate(text.splitlines(), 1):
+            if re.search(r"\bis\s+TileMap\b", line):
+                hits.append((str(p.relative_to(REPO)), i, line.strip()))
+    return hits
+
+
+def _probe_answer(path: Path) -> "str | None":
+    m = re.search(r"^\s*-?\s*\**\s*Answer(?:\s+node\s+type)?\**\s*:\s*`?`?(\w+)`?", path.read_text(encoding="utf-8"), re.M)
+    return m.group(1) if m else None
+
+
+def _mapping_table_rows(path: Path) -> "list[tuple]":
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        parts = [p.strip() for p in line.split("\t")]
+        if len(parts) >= 4 and parts[0].isdigit():
+            rows.append((int(parts[0]), tuple(parts[1:4])))
+    return rows
+
+
+def _mapping_coverage(path: Path) -> set:
+    return {rid for rid, _ in _mapping_table_rows(path)}
+
+
+def _code_lookup_entries(text: str) -> "list[tuple]":
+    m = re.search(r"const\s+\w*MAPPING\w*(\s*:\s*[\w\[\]\.]+)?\s*=\s*\{.*?\}", text, re.S)
+    if not m:
+        return []
+    entries = re.findall(r"(\d+)\s*:\s*\[\s*(\d+)\s*,\s*Vector2i\(\s*(\d+)\s*,\s*(\d+)\s*\)\s*,\s*(\d+)\s*\]", m.group(0))
+    return [(int(a), (f"source_id={b}", f"atlas_coords=({c},{d})", f"alternative_tile={e}")) for a, b, c, d, e in entries]
+
+
+def migration_baseline_record(evidence: Path) -> None:
+    """Record the scan's live inventory as the class-count baseline TSV."""
+    counts, _ = migration_scan(evidence)
+    rows = [f"{cls}\t{counts.get(cls, 0)}" for cls, _ in MIGRATION_CLASSES]
+    path = evidence / "migration-baseline.tsv"
+    path.write_text("\n".join(rows) + "\n", encoding="utf-8")
+    print(f"migration baseline recorded: {path} ({len(rows)} rows)")
+
+
+def migration_mode(evidence: Path, fail_on: "str | None", verify_baseline: bool, capture: bool) -> bool:
+    if capture:
+        migration_baseline_record(evidence)
+        return True
+    counts, notes = migration_scan(evidence)
+    checks = []
+    for cls, _ in MIGRATION_CLASSES:
+        n = counts[cls]
+        checks.append((f"{cls}: {n} finding(s)", n == 0, ""))
+    if fail_on:
+        wanted = [c.strip() for c in fail_on.split(",") if c.strip()]
+        checks = [c for c in checks if c[0].split(":")[0] in wanted]
+    body = []
+    body.append("$ migration-scan report")
+    for cls, _ in MIGRATION_CLASSES:
+        body.append(f"{cls}: {counts[cls]}")
+    if notes:
+        body.append("")
+        for n in notes:
+            body.append(f"- {n}")
+    (evidence / "migration-scan-report.txt").write_text("\n".join(body) + "\n", encoding="utf-8")
+    if verify_baseline:
+        path = evidence / "migration-baseline.tsv"
+        if not path.is_file():
+            print("  FAIL  migration baseline exists (missing)")
+            return fail_list("migration-scan --verify-baseline", checks, "-" * 74)
+        want = {}
+        for line in path.read_text(encoding="utf-8").splitlines():
+            parts = line.split("\t")
+            if len(parts) == 2:
+                want[parts[0]] = int(parts[1])
+        equal = all(counts[c] == want.get(c, -1) for c, _ in MIGRATION_CLASSES)
+        checks.append(("live report matches the recorded baseline table", equal,
+                       "; ".join(f"{c}: live {counts[c]} vs baseline {want.get(c)}" for c, _ in MIGRATION_CLASSES
+                                 if counts[c] != want.get(c, -1))))
+    ok = fail_list("migration-scan" + (" --verify-baseline" if verify_baseline else ""), checks, "-" * 74)
+    return ok
+
+
+# ---------------------------------------------------------------------------
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="#11 P1 conversion-spine verification instruments")
+    ap.add_argument("--migration-scan", action="store_true",
+                    help="P2 migration-scan mode: per-class finding counts over the game corpus")
+    ap.add_argument("--fail-on", type=str, default=None,
+                    help="comma-separated migration class list; exit 1 when a named class is non-zero")
+    ap.add_argument("--verify-baseline", action="store_true",
+                    help="migation-scan flag: also assert the live report equals the recorded baseline table")
+    ap.add_argument("--baseline-capture", action="store_true",
+                    help="migation-scan flag: (re)record the live inventory as the baseline table")
     ap.add_argument("--census-capture", action="store_true")
     ap.add_argument("--census", action="store_true")
     ap.add_argument("--porcelain-capture", action="store_true")
@@ -569,7 +781,13 @@ def main() -> int:
     args = ap.parse_args()
     EVIDENCE = args.issues / str(args.ticket) / "evidence"
     EVIDENCE.mkdir(parents=True, exist_ok=True)
-    selected = {
+    if args.migration_scan:
+        selected_names = ["migration-scan"]
+        selected = {"migration-scan": lambda: migration_mode(
+            EVIDENCE, args.fail_on, args.verify_baseline,
+            getattr(args, "baseline_capture", False))}
+    else:
+        selected = {
         "census-capture": lambda: census_capture(args.source, EVIDENCE / "census.txt"),
         "census": lambda: census_compare(args.source, EVIDENCE / "census.txt"),
         "porcelain-capture": lambda: porcelain_capture(args.source, EVIDENCE / "porcelain-baseline.txt"),

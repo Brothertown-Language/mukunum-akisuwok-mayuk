@@ -42,3 +42,20 @@ in this repo; its build/test commands will be pointed here when it is.
   context and end-of-session archive
 - `bash .agents/scripts/log-agent.sh` — agent invocation audit trail
 - `bash .agents/scripts/pre-compact.sh` — pre-compaction state snapshot
+
+## Engine tooling (Godot project — `.godotengine/` + `.tools/gdmcp/`)
+
+Engine interactions route through these commands; `docs/godotengine-directory.md`
+owns the full contract (gdmcp-primary developer ruling, 2026-11-30 — the
+`gdmcp` CLI is the agent's **primary interaction path** with the Godot
+project; the binary is never invoked ad-hoc over that path):
+
+- `bash scripts/provision-godot.sh` — idempotent provisioning of the vendored
+  Godot 4.7-stable binary (`.godotengine/`) and the `gdmcp` CLI
+  (`.tools/gdmcp/bin/gdmcp`); run on any fresh clone before engine work
+- `./launch.sh` — the engine launcher (#9): starts the Godot editor against
+  `mukunum-akisuwok-mayuk/` for the `godot_mcp` plugin that `gdmcp` connects to
+- `bash scripts/run-tests.sh` — the committed headless gdUnit4 runner (#3);
+  reports land under `mukunum-akisuwok-mayuk/reports/report_N/`
+- `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
+  root (PATH-prefixed), never via system PATH; `--help` lists its surface

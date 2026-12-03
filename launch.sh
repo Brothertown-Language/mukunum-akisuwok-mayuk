@@ -3,41 +3,97 @@
 # Starts the Godot editor against the game project, then OpenCode; traps
 # EXIT/INT/TERM to terminate its own engine PID, so stop-start cycles never
 # orphan an engine serving the godot_mcp MCP plugin. Spec: issue #9.
+# Launcher-defect amendments (session 2026-12-03, developer directive):
+#   --editor-only | --no-opencode   start the editor only; never launch a
+#                                   nested OpenCode TUI (agent-session use).
+#                                   Idempotent start: an editor already
+#                                   running for this project is adopted, not
+#                                   duplicated. The MCP service port
+#                                   (loopback :9080, per the engine
+#                                   directory doc) is health-checked and
+#                                   reported, never assumed.
+# Any other argument is forwarded to `opencode` in the default flow.
 set -u
+
+EDITOR_ONLY=0
+FORWARD_ARGS=()
+for arg in "$@"; do
+	case "$arg" in
+	--editor-only | --no-opencode) EDITOR_ONLY=1 ;;
+	*) FORWARD_ARGS+=("$arg") ;;
+	esac
+done
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$SCRIPT_DIR/mukunum-akisuwok-mayuk"
 GODOT_BIN="$SCRIPT_DIR/.godotengine/Godot_v4.7-stable_linux.x86_64"
 
 if [ ! -d "$PROJECT_DIR" ]; then
-  echo "Error: game project not found at '$PROJECT_DIR' (issue #4's baseline). Provision it first." >&2
-  exit 1
+	echo "Error: game project not found at '$PROJECT_DIR' (issue #4's baseline). Provision it first." >&2
+	exit 1
 fi
 if [ ! -x "$GODOT_BIN" ]; then
-  echo "Error: Godot binary not found at '$GODOT_BIN'. Run scripts/provision-godot.sh first." >&2
-  exit 1
+	echo "Error: Godot binary not found at '$GODOT_BIN'. Run scripts/provision-godot.sh first." >&2
+	exit 1
 fi
 
 GODOT_PID=""
 cleanup() {
-  local was_set="${GODOT_PID}"
-  if [ -n "$was_set" ] && kill -0 "$was_set" 2>/dev/null; then
-    kill "$was_set" 2>/dev/null
-    wait "$was_set" 2>/dev/null
-  fi
+	local was_set="${GODOT_PID}"
+	if [ -n "$was_set" ] && kill -0 "$was_set" 2>/dev/null; then
+		kill "$was_set" 2>/dev/null
+		wait "$was_set" 2>/dev/null
+	fi
 }
 trap cleanup EXIT INT TERM
 
+RUNNING_PID="$(pgrep -f -- "--path $PROJECT_DIR" | head -1)"
+if [ -n "$RUNNING_PID" ]; then
+	echo "Godot editor already running for this project (pid $RUNNING_PID); not starting a second engine."
+	if [ "$EDITOR_ONLY" -eq 0 ]; then
+		opencode "${FORWARD_ARGS[@]}"
+	fi
+	exit 0
+fi
+
 echo "Starting Godot editor..."
-"$GODOT_BIN" --path "$PROJECT_DIR" &
+# `-e` (--editor) is required for the editor to load project plugins — without
+# it the godot_mcp plugin never activates (witnessed 2026-12-03: `--path` alone
+# opens an engine session whose plugins don't load and :9080 never binds).
+# `-- --mcp-server` (user args after the `--`) forces the godot_mcp plugin's
+# server mode regardless of the persisted auto_start preference (this
+# project's persisted mcp_settings.cfg carries auto_start=false) — the
+# gdmcp-primary route (docs/godotengine-directory.md) then answers on :9080
+# with no manual Start-button step.
+"$GODOT_BIN" -e --path "$PROJECT_DIR" -- --mcp-server &
 GODOT_PID=$!
 
-sleep 5
+# editor health wait + MCP service check (loopback :9080 per the engine
+# directory doc); a slow import boot is normal, so give it a 45s window
+MCP_URL="http://127.0.0.1:9080"
+mcp_up=0
+for _i in $(seq 1 45); do
+	if ! kill -0 "$GODOT_PID" 2>/dev/null; then
+		echo "Error: Godot failed to start. Exiting." >&2
+		exit 1
+	fi
+	if curl -s -o /dev/null --max-time 1 "$MCP_URL"; then
+		mcp_up=1
+		break
+	fi
+	sleep 1
+done
+if [ "$mcp_up" -eq 1 ]; then
+	echo "Godot MCP service reachable at $MCP_URL (editor pid $GODOT_PID)."
+else
+	echo "Warning: Godot MCP service not reachable at $MCP_URL (editor pid $GODOT_PID); the godot_mcp plugin may still be booting or is not auto_start-enabled. gdmcp CLI calls will fail until it answers." >&2
+fi
 
-if ! kill -0 "$GODOT_PID" 2>/dev/null; then
-  echo "Error: Godot failed to start. Exiting." >&2
-  exit 1
+if [ "$EDITOR_ONLY" -eq 1 ]; then
+	echo "Editor-only mode: OpenCode launch skipped (--editor-only). Ctrl-C to stop the editor."
+	wait "$GODOT_PID"
+	exit $?
 fi
 
 echo "Godot MCP server running (PID $GODOT_PID). Starting OpenCode..."
-opencode "$@"
+opencode "${FORWARD_ARGS[@]}"

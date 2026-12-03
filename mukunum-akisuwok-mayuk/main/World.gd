@@ -11,7 +11,7 @@ class_name WorldNode
 
 @onready var map:LevelMap = $LevelMap
 @onready var player:PlayerNode = $Player
-@onready var tm:TileMap = $LevelMap/TileMap
+@onready var tm:TileMapLayer = $LevelMap/TileMap
 @onready var music:Music = $LevelMap/Music
 
 var camera:Camera2D
