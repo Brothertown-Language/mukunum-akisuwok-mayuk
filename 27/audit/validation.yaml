@@ -52,3 +52,11 @@ spec:
         ground: "the §1 clause 'The set_cell provisionals are recorded in P1's discovery and reconciliation records' names the discovery record as a carrier — it is not one: discovery-record.md (read in full; case-insensitive grep over set_cell/cell_size/way_point/offset) carries no set_cell entry; the provisionals' sole recorded home is the reconciliation record (line 42, the boot-level extension table); §7 row 105's grouped source pair asserts no per-file distribution and is not part of the finding (a narrower instance of the round-2 class, on the same touched sentence)"
         remediation: "the §1 clause narrowed to the reconciliation record alone (the discovery record's genuine contribution — the TileMap/TileSet loadability answer — already correctly attributed in §7 row 105's first claim)"
     outcome: "the one finding remediated in place; re-validation dispatch follows"
+  - round: 4
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc361e457ffeHv5oXty6ABZA6p)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "round-4 re-validation (the round-3 remediation verified against the live records; residual-instance sweep over §1–§7; full defect-class and analysis-family judgment)"
+    findings: []
+    outcome: "zero findings — the round-3 remediation verified genuinely fixed (the §1 clause narrowed to the reconciliation record alone; reconciliation-record.md:42 carries the provisionals and discovery-record.md carries no set_cell entry; §7 row 105's grouped pair consistent); residual sweep clean (no surviving form of any rounds-1–3 finding: the nine-token six-file inventory, the mask-row home at LevelMap.tscn:18 not a scan finding, both offset sites in scope, the runtime-fatal cell_size mechanism); whole-artifact judgment clean across all defect classes and analysis families (layout conforms, §6 traceability complete both directions, instruments capable and existing, containment holds); spec passes validation — the loop is closed"
