@@ -1,0 +1,23 @@
+$ migration-scan report
+tilemap-scene-rows: 0
+map-code-refs: 4
+node-collision-rows: 0
+deprecated-scene-rows: 0
+deprecated-members: 5
+layer-arg-setcell: 9
+half-cell-offsets: 3
+physics-mask: 0
+collision-evidence: 0
+mapping-evidence: 1
+body-sites: 0
+code-mapping-match: 0
+
+- mukunum-akisuwok-mayuk/levels/LevelMap.gd: map-code-refs at lines [12]
+- mukunum-akisuwok-mayuk/levels/LevelMap.gd: deprecated-members at lines [138, 172, 173, 179, 180]
+- mukunum-akisuwok-mayuk/levels/LevelMap.gd: layer-arg-setcell at lines [133, 134, 135, 136, 157]
+- mukunum-akisuwok-mayuk/levels/LevelMap.gd: half-cell-offsets at lines [172, 173]
+- mukunum-akisuwok-mayuk/main/World.gd: map-code-refs at lines [14]
+- mukunum-akisuwok-mayuk/misc/TestScene.gd: map-code-refs at lines [12]
+- mukunum-akisuwok-mayuk/scripts/maze/PathFinder.gd: map-code-refs at lines [47]
+- mukunum-akisuwok-mayuk/scripts/maze/PathFinder.gd: half-cell-offsets at lines [51]
+- mapping-evidence: tile-id mapping table missing
