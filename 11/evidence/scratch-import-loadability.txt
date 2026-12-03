@@ -1,0 +1,607 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+ERROR: Condition "!global_classes.has(p_class)" is true. Returning: String()
+   at: get_global_class_path (core/object/script_language.cpp:493)
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+SCRIPT ERROR: Parse Error: Cannot find member "remove" in base "Array".
+          at: GDScript::reload (res://scripts/Utils.gd:31)
+SCRIPT ERROR: Parse Error: Function "remove()" not found in base Array.
+          at: GDScript::reload (res://scripts/Utils.gd:31)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://scripts/Consts.gd:14)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "f" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/Consts.gd:14)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://scripts/Consts.gd:15)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://scripts/dice/DieTracker.gd:0)
+ERROR: Failed to load script "res://scripts/dice/DieTracker.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+ERROR: Failed to create an autoload, script 'res://scripts/Consts.gd' is not compiling.
+   at: _create_autoload (editor/settings/editor_autoload_settings.cpp:340)
+SCRIPT ERROR: Parse Error: Function "transition_mid" has the same name as a previously declared signal.
+          at: GDScript::reload (res://nodes/FadeOutIn.gd:13)
+ERROR: Failed to load script "res://nodes/FadeOutIn.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Could not resolve class "BaseMenu".
+          at: GDScript::reload (res://ui/menus/StartMenu.gd:1)
+ERROR: Failed to load script "res://ui/menus/StartMenu.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Member "size" redefined (original in native class 'Control')
+          at: GDScript::reload (res://ui/menus/BaseMenu.gd:8)
+ERROR: Failed to load script "res://ui/menus/BaseMenu.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Cannot assign a value of type "bool" as "Node.ProcessMode".
+          at: GDScript::reload (res://main/Music.gd:21)
+SCRIPT ERROR: Parse Error: Value of type "bool" cannot be assigned to a variable of type "Node.ProcessMode".
+          at: GDScript::reload (res://main/Music.gd:21)
+ERROR: Failed to load script "res://main/Music.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Could not resolve class "BaseMenu".
+          at: GDScript::reload (res://ui/menus/SelectGameSlot.gd:1)
+ERROR: Failed to load script "res://ui/menus/SelectGameSlot.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Could not resolve class "BaseMenu".
+          at: GDScript::reload (res://ui/menus/HowToPlay.gd:1)
+SCRIPT ERROR: Parse Error: Member "position" redefined (original in native class 'Control')
+          at: GDScript::reload (res://ui/menus/HowToPlay.gd:8)
+ERROR: Failed to load script "res://ui/menus/HowToPlay.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Variable "master_volume" has the same name as a previously declared signal.
+          at: GDScript::reload (res://ui/menus/OptionsMenu.gd:9)
+ERROR: Failed to load script "res://ui/menus/OptionsMenu.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Could not resolve class "BaseMenu".
+          at: GDScript::reload (res://ui/menus/AboutMenu.gd:1)
+SCRIPT ERROR: Parse Error: Member "position" redefined (original in native class 'Control')
+          at: GDScript::reload (res://ui/menus/AboutMenu.gd:8)
+ERROR: Failed to load script "res://ui/menus/AboutMenu.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Identifier "MODE_CHARACTER" not declared in the current scope.
+          at: GDScript::reload (res://player/PlayerFireball.gd:14)
+SCRIPT ERROR: Parse Error: Identifier "mode" not declared in the current scope.
+          at: GDScript::reload (res://player/PlayerFireball.gd:14)
+SCRIPT ERROR: Parse Error: The method "queue_free()" overrides a method from native class "Node". This won't be called by the engine and may not work as expected. (Warning treated as error.)
+          at: GDScript::reload (res://player/PlayerFireball.gd:29)
+ERROR: Failed to load script "res://player/PlayerFireball.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+WARNING: Concave polygon is assigned to ConvexPolygonShape2D.
+     at: _update_shape (scene/resources/2d/convex_polygon_shape_2d.cpp:74)
+SCRIPT ERROR: Parse Error: Function "next_level" has the same name as a previously declared signal.
+          at: GDScript::reload (res://levels/LevelMap.gd:230)
+ERROR: Failed to load script "res://levels/LevelMap.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Cannot find member "MODE_CHARACTER" in base "RigidBody2D".
+          at: GDScript::reload (res://player/Player.gd:39)
+ERROR: Failed to load script "res://player/Player.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Cannot find member "remove" in base "PackedVector2Array".
+          at: GDScript::reload (res://enemies/EnemySparklingFireball.gd:24)
+SCRIPT ERROR: Parse Error: Function "remove()" not found in base PackedVector2Array.
+          at: GDScript::reload (res://enemies/EnemySparklingFireball.gd:24)
+ERROR: Failed to load script "res://enemies/EnemySparklingFireball.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (38 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | NumberAudio[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | SoundFx[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | EnemyBase[39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | EnemySparklingFireball[39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | LevelMap[39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | Music[39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | WorldNode[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | TestSceneNode[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | DieExplosionNode[39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | DieNode[39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | FadeOutIn[39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | FloorPortal[39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | PackedScenesScript[39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | SlotButtonNode[39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | WarpInAreaDetect[39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | PlayerNode[39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | PlayerFireballNode[39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | AboutTextClass[39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | GameSettings[39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | GameSlot[39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | HowToPlayText[39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | Challenges[39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | DieTracker[39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | MazeGenerator[39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | PathFinder[39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | ChallengeAudioText[39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | Consts[39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | Utils[39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | PlayerHud[39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | AboutMenu[39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | BaseMenu[39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | HowToPlayScene[39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | OptionsMenu[39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | SelectGameSlotNode[39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | StartMenu[39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (122 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | box_moved.ogg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | ding.ogg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | drop_it.ogg[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | explode.ogg[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | explodemini.ogg[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | fireball1.ogg[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | fireball2.mp3[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | fireball2.wav[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | fireball-ended.ogg[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | growl.ogg[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | level_finished.ogg[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | pick_up.ogg[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | plink.ogg[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | airtone_-_tokyoStreet_1.ogg[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | AlexBeroza_-_No_M_s_Secretos.ogg[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | AlexBeroza_-_No_M_s_Secretos_2.ogg[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | DoKashiteru_-_ditto_ditto_.ogg[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | DoKashiteru_-_Yiourgh.ogg[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | duncan_beattie_-_sevenhundredbeats.ogg[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | Pitx_-_Black_Rainbow.ogg[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | Psykick_-_Over_Here.ogg[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.ogg[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | spinmeister_-_Intergalactic_Journey.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | spinmeister_-_Techno_Twang.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | volfoniq_-_Spatial_Cafeine_Dub.ogg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | 0.ogg[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | 1.ogg[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | 2.ogg[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | 3.ogg[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | 4.ogg[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | 5.ogg[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | 6.ogg[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | 7.ogg[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | 8.ogg[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | 9.ogg[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | 10.ogg[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | 11.ogg[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | 12.ogg[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | 13.ogg[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | 14.ogg[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | 15.ogg[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | 16.ogg[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | 17.ogg[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | 18.ogg[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | 19.ogg[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | 20.ogg[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | 20_.ogg[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | 30.ogg[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | 30_.ogg[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | 40.ogg[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | 40_.ogg[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | 50.ogg[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | 50_.ogg[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | 60.ogg[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | 60_.ogg[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | 70.ogg[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | 70_.ogg[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | 80.ogg[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | 80_.ogg[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | 90.ogg[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | 90_.ogg[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | 100.ogg[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | 200.ogg[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | 300.ogg[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | 400.ogg[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | 500.ogg[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | 600.ogg[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | 700.ogg[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | 800.ogg[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | 900.ogg[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | CherokeeHandone.ttf[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | d1.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | d2.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | d3.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | d4.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | d5.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | d6.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | d20.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | d80.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | d300.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | sparkling-fireball.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | explosion 1.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | explosion-column-4.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | fireball sheet.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | floor0.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | floor1.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | floor2.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | floor3.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | floor4.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | floor-portal.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | wall.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | floor0.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | floor1.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | floor2.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | floor3.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | floor4.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | floor-portal.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | wall.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | floor-portal.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | shadedDark24.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | shadedDark25.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | shadedDark26.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | shadedDark27.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | shadedDark45.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | nn-01-ch003-352x352.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | nn-01-ch003-384x384.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | nn-02-ch003.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | logo.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | test-tiles2.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | test-tiles.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | tiles-3.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | shadedDark36.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | shadedDark38.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | shadedDark39.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | shadedDark43.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | shadedDark45-double-flipped.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | shadedDark45.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | Blocks_01_128x128_Alt_04_002x.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | Blocks_01_128x128_Alt_04_003x.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | background-1.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (104 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mreimport[22m | CherokeeHandone.ttf[39m[0m
+[   0% ] [90m[1mreimport[22m | CherokeeHandone.ttf[39m[0m
+[   1% ] [90m[1mreimport[22m | 50_.ogg[39m[0m
+[   2% ] [90m[1mreimport[22m | 50.ogg[39m[0m
+[   3% ] [90m[1mreimport[22m | 40_.ogg[39m[0m
+[   4% ] [90m[1mreimport[22m | 40.ogg[39m[0m
+[   5% ] [90m[1mreimport[22m | 30_.ogg[39m[0m
+[   6% ] [90m[1mreimport[22m | 30.ogg[39m[0m
+[   7% ] [90m[1mreimport[22m | 20_.ogg[39m[0m
+[   8% ] [90m[1mreimport[22m | 20.ogg[39m[0m
+[   9% ] [90m[1mreimport[22m | 19.ogg[39m[0m
+[  10% ] [90m[1mreimport[22m | 18.ogg[39m[0m
+[  11% ] [90m[1mreimport[22m | 17.ogg[39m[0m
+[  12% ] [90m[1mreimport[22m | 16.ogg[39m[0m
+[  13% ] [90m[1mreimport[22m | 15.ogg[39m[0m
+[  14% ] [90m[1mreimport[22m | 14.ogg[39m[0m
+[  15% ] [90m[1mreimport[22m | 13.ogg[39m[0m
+[  16% ] [90m[1mreimport[22m | 12.ogg[39m[0m
+[  17% ] [90m[1mreimport[22m | 900.ogg[39m[0m
+[  18% ] [90m[1mreimport[22m | 800.ogg[39m[0m
+[  19% ] [90m[1mreimport[22m | 700.ogg[39m[0m
+[  20% ] [90m[1mreimport[22m | 600.ogg[39m[0m
+[  20% ] [90m[1mreimport[22m | 500.ogg[39m[0m
+[  21% ] [90m[1mreimport[22m | 400.ogg[39m[0m
+[  22% ] [90m[1mreimport[22m | 300.ogg[39m[0m
+[  23% ] [90m[1mreimport[22m | 200.ogg[39m[0m
+[  24% ] [90m[1mreimport[22m | 100.ogg[39m[0m
+[  25% ] [90m[1mreimport[22m | 90_.ogg[39m[0m
+[  26% ] [90m[1mreimport[22m | 90.ogg[39m[0m
+[  27% ] [90m[1mreimport[22m | 80_.ogg[39m[0m
+[  28% ] [90m[1mreimport[22m | 80.ogg[39m[0m
+[  29% ] [90m[1mreimport[22m | 70_.ogg[39m[0m
+[  30% ] [90m[1mreimport[22m | 70.ogg[39m[0m
+[  31% ] [90m[1mreimport[22m | 60_.ogg[39m[0m
+[  32% ] [90m[1mreimport[22m | 60.ogg[39m[0m
+[  33% ] [90m[1mreimport[22m | Psykick_-_Over_Here.ogg[39m[0m
+[  34% ] [90m[1mreimport[22m | Pitx_-_Black_Rainbow.ogg[39m[0m
+[  35% ] [90m[1mreimport[22m | duncan_beattie_-_sevenhundredbeats.ogg[39m[0m
+[  36% ] [90m[1mreimport[22m | DoKashiteru_-_Yiourgh.ogg[39m[0m
+[  37% ] [90m[1mreimport[22m | DoKashiteru_-_ditto_ditto_.ogg[39m[0m
+[  38% ] [90m[1mreimport[22m | AlexBeroza_-_No_M_s_Secretos_2.ogg[39m[0m
+[  39% ] [90m[1mreimport[22m | AlexBeroza_-_No_M_s_Secretos.ogg[39m[0m
+[  40% ] [90m[1mreimport[22m | airtone_-_tokyoStreet_1.ogg[39m[0m
+[  40% ] [90m[1mreimport[22m | plink.ogg[39m[0m
+[  41% ] [90m[1mreimport[22m | pick_up.ogg[39m[0m
+[  42% ] [90m[1mreimport[22m | growl.ogg[39m[0m
+[  43% ] [90m[1mreimport[22m | fireball1.ogg[39m[0m
+[  44% ] [90m[1mreimport[22m | explodemini.ogg[39m[0m
+[  45% ] [90m[1mreimport[22m | explode.ogg[39m[0m
+[  46% ] [90m[1mreimport[22m | drop_it.ogg[39m[0m
+[  47% ] [90m[1mreimport[22m | ding.ogg[39m[0m
+[  48% ] [90m[1mreimport[22m | box_moved.ogg[39m[0m
+[  49% ] [90m[1mreimport[22m | 11.ogg[39m[0m
+[  50% ] [90m[1mreimport[22m | 10.ogg[39m[0m
+[  51% ] [90m[1mreimport[22m | 9.ogg[39m[0m
+[  52% ] [90m[1mreimport[22m | 8.ogg[39m[0m
+[  53% ] [90m[1mreimport[22m | 7.ogg[39m[0m
+[  54% ] [90m[1mreimport[22m | 6.ogg[39m[0m
+[  55% ] [90m[1mreimport[22m | 5.ogg[39m[0m
+[  56% ] [90m[1mreimport[22m | 4.ogg[39m[0m
+[  57% ] [90m[1mreimport[22m | scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.ogg[39m[0m
+[  58% ] [90m[1mreimport[22m | spinmeister_-_Intergalactic_Journey.ogg[39m[0m
+[  59% ] [90m[1mreimport[22m | spinmeister_-_Techno_Twang.ogg[39m[0m
+[  60% ] [90m[1mreimport[22m | volfoniq_-_Spatial_Cafeine_Dub.ogg[39m[0m
+[  60% ] [90m[1mreimport[22m | George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg[39m[0m
+[  61% ] [90m[1mreimport[22m | 0.ogg[39m[0m
+[  62% ] [90m[1mreimport[22m | 1.ogg[39m[0m
+[  63% ] [90m[1mreimport[22m | 2.ogg[39m[0m
+[  64% ] [90m[1mreimport[22m | CherokeeHandone.ttf[39m[0m
+[  65% ] [90m[1mreimport[22m | 50_.ogg[39m[0m
+[  66% ] [90m[1mreimport[22m | 50.ogg[39m[0m
+[  67% ] [90m[1mreimport[22m | 40_.ogg[39m[0m
+[  68% ] [90m[1mreimport[22m | 40.ogg[39m[0m
+[  69% ] [90m[1mreimport[22m | 30_.ogg[39m[0m
+[  70% ] [90m[1mreimport[22m | 30.ogg[39m[0m
+[  71% ] [90m[1mreimport[22m | 20_.ogg[39m[0m
+[  72% ] [90m[1mreimport[22m | 20.ogg[39m[0m
+[  73% ] [90m[1mreimport[22m | 19.ogg[39m[0m
+[  74% ] [90m[1mreimport[22m | 18.ogg[39m[0m
+[  75% ] [90m[1mreimport[22m | 17.ogg[39m[0m
+[  76% ] [90m[1mreimport[22m | 16.ogg[39m[0m
+[  77% ] [90m[1mreimport[22m | 15.ogg[39m[0m
+[  78% ] [90m[1mreimport[22m | 14.ogg[39m[0m
+[  79% ] [90m[1mreimport[22m | 13.ogg[39m[0m
+[  80% ] [90m[1mreimport[22m | 12.ogg[39m[0m
+[  80% ] [90m[1mreimport[22m | 900.ogg[39m[0m
+[  81% ] [90m[1mreimport[22m | 800.ogg[39m[0m
+[  82% ] [90m[1mreimport[22m | 700.ogg[39m[0m
+[  83% ] [90m[1mreimport[22m | 600.ogg[39m[0m
+[  84% ] [90m[1mreimport[22m | 500.ogg[39m[0m
+[  85% ] [90m[1mreimport[22m | 400.ogg[39m[0m
+[  86% ] [90m[1mreimport[22m | 300.ogg[39m[0m
+[  87% ] [90m[1mreimport[22m | 200.ogg[39m[0m
+[  88% ] [90m[1mreimport[22m | 100.ogg[39m[0m
+[  89% ] [90m[1mreimport[22m | 90_.ogg[39m[0m
+[  90% ] [90m[1mreimport[22m | 90.ogg[39m[0m
+[  91% ] [90m[1mreimport[22m | 80_.ogg[39m[0m
+[  92% ] [90m[1mreimport[22m | 80.ogg[39m[0m
+[  93% ] [90m[1mreimport[22m | 70_.ogg[39m[0m
+[  94% ] [90m[1mreimport[22m | 70.ogg[39m[0m
+[  95% ] [90m[1mreimport[22m | 60_.ogg[39m[0m
+[  96% ] [90m[1mreimport[22m | 60.ogg[39m[0m
+[  97% ] [90m[1mreimport[22m | Psykick_-_Over_Here.ogg[39m[0m
+[  98% ] [90m[1mreimport[22m | fireball2.wav[39m[0m
+[  99% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (104 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+SCRIPT ERROR: Parse Error: Cannot find member "NOTIFICATION_WM_QUIT_REQUEST" in base "MainLoop".
+          at: GDScript::reload (res://main/Main.gd:24)
+SCRIPT ERROR: Parse Error: Cannot find member "NOTIFICATION_WM_GO_BACK_REQUEST" in base "MainLoop".
+          at: GDScript::reload (res://main/Main.gd:29)
+SCRIPT ERROR: Parse Error: Identifier "KEY_PERIODCENTERED" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:81)
+SCRIPT ERROR: Parse Error: Could not find type "File" in the current scope.
+          at: GDScript::reload (res://main/Main.gd:90)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:90)
+SCRIPT ERROR: Parse Error: Identifier "File" not declared in the current scope.
+          at: GDScript::reload (res://main/Main.gd:91)
+SCRIPT ERROR: Parse Error: Could not parse global class "FadeOutIn" from "res://nodes/FadeOutIn.gd".
+          at: GDScript::reload (res://main/Main.gd:124)
+SCRIPT ERROR: Parse Error: Could not parse global class "OptionsMenu" from "res://ui/menus/OptionsMenu.gd".
+          at: GDScript::reload (res://main/Main.gd:148)
+SCRIPT ERROR: Parse Error: Could not parse global class "OptionsMenu" from "res://ui/menus/OptionsMenu.gd".
+          at: GDScript::reload (res://main/Main.gd:149)
+ERROR: Failed to load script "res://main/Main.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: Could not parse global class "LevelMap" from "res://levels/LevelMap.gd".
+          at: GDScript::reload (res://main/World.gd:12)
+SCRIPT ERROR: Parse Error: Could not parse global class "FadeOutIn" from "res://nodes/FadeOutIn.gd".
+          at: GDScript::reload (res://main/World.gd:52)
+ERROR: Failed to load script "res://main/World.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Parse Error: The method "set_visible()" overrides a method from native class "CanvasLayer". This won't be called by the engine and may not work as expected. (Warning treated as error.)
+          at: GDScript::reload (res://ui/hud/PlayerHud.gd:54)
+ERROR: Failed to load script "res://ui/hud/PlayerHud.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
