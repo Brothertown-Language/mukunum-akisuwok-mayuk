@@ -1,0 +1,41 @@
+SC-1 content assertions on docs/migration/roadmap.md
+--------------------------------------------------------------------------
+  PASS  file exists at docs/migration/roadmap.md
+  PASS  target state section
+  PASS  rolling workflow contract section
+  PASS  phase graph section
+  PASS  per-point P0..P5 coverage
+  PASS  per-point Scope/Seams/Exit-evidence fields
+  PASS  modernization mandate section
+  PASS  template ownership map section
+  PASS  modernization mandate cites TileMapLayer headliner
+  PASS  mandate cites the witnessed encounter ticket
+  PASS  trap row class: center-vs-corner map_to_local semantics
+  PASS  trap row class: collision-body identity (TileMap/TileMapLayer)
+  PASS  trap row class: shape-size semantics (extents half -> size full)
+  PASS  trap row class: angle direction flip (angle_to_point)
+  PASS  trap row class: impulse argument-order swap
+  PASS  trap row class: character-mode removal (MODE_CHARACTER)
+  PASS  trap row class: collision layer/mask relocation to TileSet physics layers
+  PASS  trap row class: project-settings value/key traps
+  PASS  trap table has >= 8 data rows (found 8)
+  PASS  evergreen update contract section
+  PASS  store-first progress derivation contract stated
+  PASS  in-place revision contract stated
+SC-1: exit 0
+SC-2 derivation diff: doc progress markers vs issue store
+--------------------------------------------------------------------------
+  PASS  marker table present in the doc (>= 6 point rows)
+  PASS  P0 references store ticket #24
+  PASS  P0 marker consistent with the deliverable ticket's store state (selected<->open, delivered<->closed)
+  PASS  no other marker contradicts the store
+SC-2: exit 0
+SC-3 root ROADMAP.md derived rows vs the store
+--------------------------------------------------------------------------
+  PASS  ROADMAP.md carries a #24 row
+  PASS  row appears in a derived table
+  PASS  row names the migration roadmap work
+  PASS  store cross-check: store record #24 numbering matches the row
+  PASS  store cross-check: record title names the migration roadmap document
+  PASS  conversion staging line present (converted design staged for P1+ selection)
+SC-3: exit 0
