@@ -1,0 +1,1406 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+Starting conversion.
+Trying to convert	1/700 file - "world_environment.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	2/700 file - "default_bus_layout.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	3/700 file - "NumbersMaze.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	4/700 file - "default_env.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	5/700 file - "project.godot" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	6/700 file - "icon.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	7/700 file - "enemies/EnemyBase.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	8/700 file - "enemies/EnemyBase.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	9/700 file - "enemies/EnemySparklingFireball.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	10/700 file - "enemies/EnemySparklingFireball.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	11/700 file - "ui/backdrops/backdrop.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	12/700 file - "ui/backdrops/background-1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	13/700 file - "ui/9patch/Blocks_01_128x128_Alt_04_003x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	14/700 file - "ui/9patch/Blocks_01_128x128_Alt_04_002x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	15/700 file - "ui/hud/PlayerHud.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	16/700 file - "ui/hud/PlayerHud.tscn" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	17/700 file - "ui/hud/PlayerHud-StyleBoxFlat.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	18/700 file - "ui/menus/StartMenu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	19/700 file - "ui/menus/AboutMenu.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	20/700 file - "ui/menus/HowToPlay.tscn" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	21/700 file - "ui/menus/OptionsMenu.tscn" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	22/700 file - "ui/menus/AboutMenu.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	23/700 file - "ui/menus/SelectGameSlot.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	24/700 file - "ui/menus/BaseMenu.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	25/700 file - "ui/menus/SelectGameSlot.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	26/700 file - "ui/menus/BaseMenu.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	27/700 file - "ui/menus/StartMenu.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	28/700 file - "ui/menus/HowToPlay.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	29/700 file - "ui/menus/OptionsMenu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	30/700 file - "ui/menus/title-bar-style-box.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	31/700 file - "levels/LevelMap.tscn" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	32/700 file - "levels/Tiles1.tscn" with size - 19 KB
+    File was changed, conversion took 12 ms.
+Trying to convert	33/700 file - "levels/LevelMap.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	34/700 file - "scripts/ChallengeAudioText.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	35/700 file - "scripts/Consts.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	36/700 file - "scripts/Utils.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	37/700 file - "scripts/maze/MazeGenerator.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	38/700 file - "scripts/maze/PathFinder.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	39/700 file - "scripts/dice/Challenges.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	40/700 file - "scripts/dice/DieTracker.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	41/700 file - "scripts/dice/DieTracker.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	42/700 file - "scripts/classes/AboutTextClass.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	43/700 file - "scripts/classes/GameSlot.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	44/700 file - "scripts/classes/HowToPlayText.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	45/700 file - "scripts/classes/GameSettingsClass.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	46/700 file - "test/ProjectLoadTest.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	47/700 file - "graphics/explosions/explosion 1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	48/700 file - "graphics/floor-tiles/floor-portal.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	49/700 file - "graphics/floor-tiles/floor3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	50/700 file - "graphics/floor-tiles/floor4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	51/700 file - "graphics/floor-tiles/floor2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	52/700 file - "graphics/floor-tiles/floor0.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	53/700 file - "graphics/floor-tiles/floor1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	54/700 file - "graphics/floor-tiles/wall.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	55/700 file - "graphics/floor-tiles/128x128/floor-portal.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	56/700 file - "graphics/floor-tiles/128x128/floor3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	57/700 file - "graphics/floor-tiles/128x128/floor4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	58/700 file - "graphics/floor-tiles/128x128/floor2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	59/700 file - "graphics/floor-tiles/128x128/floor0.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	60/700 file - "graphics/floor-tiles/128x128/floor1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	61/700 file - "graphics/floor-tiles/128x128/wall.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	62/700 file - "graphics/fireballs/fireball sheet.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	63/700 file - "graphics/fireballs/explosion-column-4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	64/700 file - "graphics/enemies/sparkling-fireball.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	65/700 file - "graphics/tilesets/test-tiles2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	66/700 file - "graphics/tilesets/tiles-3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	67/700 file - "graphics/tilesets/test-tiles.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	68/700 file - "graphics/dice/d6.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	69/700 file - "graphics/dice/d300.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	70/700 file - "graphics/dice/d2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	71/700 file - "graphics/dice/d80.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	72/700 file - "graphics/dice/d20.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	73/700 file - "graphics/dice/d5.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	74/700 file - "graphics/dice/d1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	75/700 file - "graphics/dice/d4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	76/700 file - "graphics/dice/d3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	77/700 file - "graphics/splash/logo.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	78/700 file - "graphics/on-screen-controls/shadedDark/shadedDark24.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	79/700 file - "graphics/on-screen-controls/shadedDark/shadedDark26.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	80/700 file - "graphics/on-screen-controls/shadedDark/shadedDark45.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	81/700 file - "graphics/on-screen-controls/shadedDark/shadedDark25.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	82/700 file - "graphics/on-screen-controls/shadedDark/shadedDark27.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	83/700 file - "graphics/player/nn-01-ch003-384x384.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	84/700 file - "graphics/player/nn-01-ch003-352x352.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	85/700 file - "graphics/player/nn-02-ch003.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	86/700 file - "graphics/misc/floor-portal.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	87/700 file - "themes/menu-theme.tres" with size - 6786 KB
+    Checking file took 0 ms.
+    ERROR: File has exceeded the maximum size allowed - 4096 KB
+Trying to convert	88/700 file - "nodes/WarpInAreaDetect.tscn" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	89/700 file - "nodes/SlotButtonNode.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	90/700 file - "nodes/FadeOutIn.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	91/700 file - "nodes/DieExplosion.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	92/700 file - "nodes/DieExplosionAnimationPlayer.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	93/700 file - "nodes/DieNode.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	94/700 file - "nodes/DieExplosion.tscn" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	95/700 file - "nodes/PackedScenes.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	96/700 file - "nodes/FloorPortal.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	97/700 file - "nodes/DieNode.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	98/700 file - "nodes/PackedScenes.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	99/700 file - "nodes/FloorPortal.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	100/700 file - "nodes/SlotButtonNode.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	101/700 file - "nodes/FadeOutIn.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	102/700 file - "nodes/WarpInAreaDetect.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	103/700 file - "scenes/menus/main_menu/main_menu.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	104/700 file - "fonts/CherokeeHandone-48.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	105/700 file - "fonts/CherokeeHandone-96-outlined.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	106/700 file - "fonts/CherokeeHandone-64.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	107/700 file - "fonts/CherokeeHandone-128.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	108/700 file - "fonts/CherokeeHandone-64-outlined.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	109/700 file - "fonts/CherokeeHandone-128-outlined.tres" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	110/700 file - "fonts/CherokeeHandone-96.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	111/700 file - "fonts/data/CherokeeHandone-data.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	112/700 file - "text/imgs/shadedDark45-double-flipped.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	113/700 file - "text/imgs/shadedDark39.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	114/700 file - "text/imgs/shadedDark45.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	115/700 file - "text/imgs/shadedDark38.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	116/700 file - "text/imgs/shadedDark36.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	117/700 file - "text/imgs/shadedDark43.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	118/700 file - "reports/report_2-fail-evidence-s2/css/logo.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	119/700 file - "main/Main.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	120/700 file - "main/Main.gd" with size - 6 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	121/700 file - "main/World.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	122/700 file - "main/Music.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	123/700 file - "player/Player.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	124/700 file - "player/Player.tscn" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	125/700 file - "player/PlayerFireball.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	126/700 file - "player/PlayerFireball.tscn" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	127/700 file - "addons/maaacks_game_template/plugin.gd" with size - 17 KB
+    File was changed, conversion took 11 ms.
+Trying to convert	128/700 file - "addons/maaacks_game_template/utilities/download_and_extract.gd" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	129/700 file - "addons/maaacks_game_template/utilities/download_and_extract.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	130/700 file - "addons/maaacks_game_template/utilities/api_client.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	131/700 file - "addons/maaacks_game_template/utilities/api_client.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	132/700 file - "addons/maaacks_game_template/assets/godot_engine_logo/logo_vertical_color_dark.png.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	133/700 file - "addons/maaacks_game_template/assets/git_logo/Git-Logo-2Color.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	134/700 file - "addons/maaacks_game_template/assets/plugin_logo/logo.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	135/700 file - "addons/maaacks_game_template/assets/input-icons/icons-outlined-white-vector.svg.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	136/700 file - "addons/maaacks_game_template/assets/input-icons/icons-filled-white-vector.svg.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	137/700 file - "addons/maaacks_game_template/assets/input-icons/icons-filled-colored-vector.svg.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	138/700 file - "addons/maaacks_game_template/assets/input-icons/icons-outlined-colored-2x.png.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	139/700 file - "addons/maaacks_game_template/assets/input-icons/icons-filled-colored.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	140/700 file - "addons/maaacks_game_template/assets/input-icons/icons-outlined-colored-vector.svg.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	141/700 file - "addons/maaacks_game_template/assets/input-icons/icons-filled-white-2x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	142/700 file - "addons/maaacks_game_template/assets/input-icons/icons-filled-white.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	143/700 file - "addons/maaacks_game_template/assets/input-icons/icons-outlined-white-2x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	144/700 file - "addons/maaacks_game_template/assets/input-icons/icons-outlined-colored.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	145/700 file - "addons/maaacks_game_template/assets/input-icons/icons-outlined-white.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	146/700 file - "addons/maaacks_game_template/assets/input-icons/icons-filled-colored-2x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	147/700 file - "addons/maaacks_game_template/base/translations/menus_translations.csv.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	148/700 file - "addons/maaacks_game_template/base/assets/remapping_input_icons/subtraction_symbol.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	149/700 file - "addons/maaacks_game_template/base/assets/remapping_input_icons/addition_symbol.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	150/700 file - "addons/maaacks_game_template/base/nodes/music_players/background_music_player.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	151/700 file - "addons/maaacks_game_template/base/nodes/utilities/file_lister.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	152/700 file - "addons/maaacks_game_template/base/nodes/utilities/capture_focus.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	153/700 file - "addons/maaacks_game_template/base/nodes/utilities/input_helper.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	154/700 file - "addons/maaacks_game_template/base/nodes/utilities/pause_menu_controller.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	155/700 file - "addons/maaacks_game_template/base/nodes/windows/overlaid_window.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	156/700 file - "addons/maaacks_game_template/base/nodes/windows/confirmation_overlaid_window.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	157/700 file - "addons/maaacks_game_template/base/nodes/windows/confirmation_overlaid_window.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	158/700 file - "addons/maaacks_game_template/base/nodes/windows/window_container.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	159/700 file - "addons/maaacks_game_template/base/nodes/windows/overlaid_window_scene_container.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	160/700 file - "addons/maaacks_game_template/base/nodes/windows/window_container.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	161/700 file - "addons/maaacks_game_template/base/nodes/windows/overlaid_window.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	162/700 file - "addons/maaacks_game_template/base/nodes/windows/overlaid_window_scene_container.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	163/700 file - "addons/maaacks_game_template/base/nodes/config/app_settings.gd" with size - 7 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	164/700 file - "addons/maaacks_game_template/base/nodes/config/player_config.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	165/700 file - "addons/maaacks_game_template/base/nodes/autoloads/scene_loader/scene_loader.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	166/700 file - "addons/maaacks_game_template/base/nodes/autoloads/scene_loader/scene_loader.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	167/700 file - "addons/maaacks_game_template/base/nodes/autoloads/app_config/app_config.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	168/700 file - "addons/maaacks_game_template/base/nodes/autoloads/app_config/app_config.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	169/700 file - "addons/maaacks_game_template/base/nodes/autoloads/ui_sound_controller/project_ui_sound_controller.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	170/700 file - "addons/maaacks_game_template/base/nodes/autoloads/ui_sound_controller/ui_sound_controller.gd" with size - 9 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	171/700 file - "addons/maaacks_game_template/base/nodes/autoloads/music_controller/project_music_controller.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	172/700 file - "addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	173/700 file - "addons/maaacks_game_template/base/nodes/loading_screen/loading_screen.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	174/700 file - "addons/maaacks_game_template/base/nodes/loading_screen/loading_screen.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	175/700 file - "addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.tscn" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	176/700 file - "addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	177/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/mini_options_menu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	178/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/paginated_tab_container.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	179/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/option_control.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	180/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/list_option_control.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	181/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/vector_2_list_option_control.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	182/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/vector_2_list_option_control.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	183/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/list_option_control.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	184/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/option_control.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	185/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/slider_option_control.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	186/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/option_control/toggle_option_control.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	187/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/video/video_options_menu.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	188/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/video/video_options_menu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	189/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_icon_mapper.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	190/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/key_assignment_window.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	191/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_actions_tree.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	192/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_actions_list.gd" with size - 14 KB
+    File was changed, conversion took 9 ms.
+Trying to convert	193/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_options_menu.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	194/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/key_assignment_window.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	195/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_options_menu.tscn" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	196/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_actions_tree.gd" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	197/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_icon_mapper.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	198/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/input/input_actions_list.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	199/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/audio/audio_options_menu.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	200/700 file - "addons/maaacks_game_template/base/nodes/menus/options_menu/audio/audio_options_menu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	201/700 file - "addons/maaacks_game_template/base/nodes/state/global_state_data.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	202/700 file - "addons/maaacks_game_template/base/nodes/state/global_state.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	203/700 file - "addons/maaacks_game_template/base/nodes/labels/config_name_label.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	204/700 file - "addons/maaacks_game_template/base/nodes/labels/plugin_version_label.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	205/700 file - "addons/maaacks_game_template/base/nodes/labels/config_version_label.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	206/700 file - "addons/maaacks_game_template/base/nodes/labels/credits_label.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	207/700 file - "addons/maaacks_game_template/base/nodes/opening/opening.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	208/700 file - "addons/maaacks_game_template/base/nodes/opening/opening.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	209/700 file - "addons/maaacks_game_template/installer/release_notes_label.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	210/700 file - "addons/maaacks_game_template/installer/theme_selection_dialog.tscn" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	211/700 file - "addons/maaacks_game_template/installer/destination_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	212/700 file - "addons/maaacks_game_template/installer/copy_and_edit_files.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	213/700 file - "addons/maaacks_game_template/installer/kenney_input_prompts_installer.gd" with size - 11 KB
+    File was changed, conversion took 8 ms.
+Trying to convert	214/700 file - "addons/maaacks_game_template/installer/kenney_input_prompts_dialog.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	215/700 file - "addons/maaacks_game_template/installer/setup_wizard.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	216/700 file - "addons/maaacks_game_template/installer/copy_and_edit_files.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	217/700 file - "addons/maaacks_game_template/installer/update_plugin.gd" with size - 6 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	218/700 file - "addons/maaacks_game_template/installer/kenney_input_prompts_installer.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	219/700 file - "addons/maaacks_game_template/installer/delete_examples_confirmation_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	220/700 file - "addons/maaacks_game_template/installer/update_plugin.tscn" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	221/700 file - "addons/maaacks_game_template/installer/kenney_input_prompts_dialog.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	222/700 file - "addons/maaacks_game_template/installer/check_plugin_version.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	223/700 file - "addons/maaacks_game_template/installer/delete_examples_short_confirmation_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	224/700 file - "addons/maaacks_game_template/installer/setup_wizard.tscn" with size - 6 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	225/700 file - "addons/maaacks_game_template/installer/check_plugin_version.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	226/700 file - "addons/maaacks_game_template/installer/main_scene_confirmation_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	227/700 file - "addons/maaacks_game_template/installer/copy_confirmation_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	228/700 file - "addons/maaacks_game_template/installer/main_scene_confirmation_dialog.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	229/700 file - "addons/maaacks_game_template/installer/play_opening_confirmation_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	230/700 file - "addons/maaacks_game_template/installer/theme_selection_dialog.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	231/700 file - "addons/maaacks_game_template/installer/setup_complete_dialog.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	232/700 file - "addons/maaacks_game_template/examples/scripts/level_state.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	233/700 file - "addons/maaacks_game_template/examples/scripts/level_and_state_manager.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	234/700 file - "addons/maaacks_game_template/examples/scripts/game_state.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	235/700 file - "addons/maaacks_game_template/examples/assets/godot_engine_logo/logo_vertical_color_dark.png.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	236/700 file - "addons/maaacks_game_template/examples/assets/git_logo/Git-Logo-2Color.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	237/700 file - "addons/maaacks_game_template/examples/assets/plugin_logo/logo.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	238/700 file - "addons/maaacks_game_template/examples/scenes/game/game.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	239/700 file - "addons/maaacks_game_template/examples/scenes/game/game_pixel_art_ui.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	240/700 file - "addons/maaacks_game_template/examples/scenes/game/tutorials/tutorial_1.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	241/700 file - "addons/maaacks_game_template/examples/scenes/game/tutorials/tutorial_2.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	242/700 file - "addons/maaacks_game_template/examples/scenes/game/tutorials/tutorial_3.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	243/700 file - "addons/maaacks_game_template/examples/scenes/game/levels/level_3.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	244/700 file - "addons/maaacks_game_template/examples/scenes/game/levels/level.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	245/700 file - "addons/maaacks_game_template/examples/scenes/game/levels/level_2.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	246/700 file - "addons/maaacks_game_template/examples/scenes/game/levels/level_1.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	247/700 file - "addons/maaacks_game_template/examples/scenes/game/scripts/input_display_label.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	248/700 file - "addons/maaacks_game_template/examples/scenes/game/scripts/configurable_sub_viewport.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	249/700 file - "addons/maaacks_game_template/examples/scenes/game/scripts/tutorial_manager.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	250/700 file - "addons/maaacks_game_template/examples/scenes/game/scripts/game_timer.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	251/700 file - "addons/maaacks_game_template/examples/scenes/windows/main_menu_credits_window.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	252/700 file - "addons/maaacks_game_template/examples/scenes/windows/level_lost_window.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	253/700 file - "addons/maaacks_game_template/examples/scenes/windows/pause_menu.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	254/700 file - "addons/maaacks_game_template/examples/scenes/windows/level_lost_window.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	255/700 file - "addons/maaacks_game_template/examples/scenes/windows/pause_menu_layer.tscn" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	256/700 file - "addons/maaacks_game_template/examples/scenes/windows/main_menu_credits_window.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	257/700 file - "addons/maaacks_game_template/examples/scenes/windows/level_won_window.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	258/700 file - "addons/maaacks_game_template/examples/scenes/windows/pause_menu_layer.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	259/700 file - "addons/maaacks_game_template/examples/scenes/windows/main_menu_options_window.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	260/700 file - "addons/maaacks_game_template/examples/scenes/windows/pause_menu.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	261/700 file - "addons/maaacks_game_template/examples/scenes/windows/game_won_window.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	262/700 file - "addons/maaacks_game_template/examples/scenes/windows/pause_menu_options_window.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	263/700 file - "addons/maaacks_game_template/examples/scenes/windows/game_won_window.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	264/700 file - "addons/maaacks_game_template/examples/scenes/windows/level_won_window.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	265/700 file - "addons/maaacks_game_template/examples/scenes/credits/scrollable_credits.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	266/700 file - "addons/maaacks_game_template/examples/scenes/credits/scrolling_credits.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	267/700 file - "addons/maaacks_game_template/examples/scenes/credits/scrolling_credits.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	268/700 file - "addons/maaacks_game_template/examples/scenes/credits/scrollable_credits.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	269/700 file - "addons/maaacks_game_template/examples/scenes/credits/credits_label.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	270/700 file - "addons/maaacks_game_template/examples/scenes/loading_screen/level_loading_screen.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	271/700 file - "addons/maaacks_game_template/examples/scenes/loading_screen/loading_screen.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	272/700 file - "addons/maaacks_game_template/examples/scenes/loading_screen/loading_screen_with_shader_caching.tscn" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	273/700 file - "addons/maaacks_game_template/examples/scenes/loading_screen/loading_screen_with_shader_caching.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	274/700 file - "addons/maaacks_game_template/examples/scenes/loading_screen/loading_screen.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	275/700 file - "addons/maaacks_game_template/examples/scenes/menus/main_menu/main_menu.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	276/700 file - "addons/maaacks_game_template/examples/scenes/menus/main_menu/main_menu_with_animations.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	277/700 file - "addons/maaacks_game_template/examples/scenes/menus/main_menu/main_menu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	278/700 file - "addons/maaacks_game_template/examples/scenes/menus/main_menu/main_menu_with_animations.tscn" with size - 12 KB
+    File was changed, conversion took 8 ms.
+Trying to convert	279/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/mini_options_menu.tscn" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	280/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/mini_options_menu_with_reset.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	281/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/master_options_menu_with_tabs.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	282/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/master_options_menu_with_tabs.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	283/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/mini_options_menu_with_reset.tscn" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	284/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/game/game_options_menu.tscn" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	285/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/game/game_options_menu.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	286/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/game/reset_game_control/reset_game_control.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	287/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/game/reset_game_control/reset_game_control.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	288/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/video/video_options_menu_with_extras.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	289/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/video/video_options_menu.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	290/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/input/input_icon_mapper.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	291/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/input/input_options_menu_with_mouse_sensitivity.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	292/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/input/input_options_menu.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	293/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/input/input_extras_menu.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	294/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/audio/audio_input_option_control.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	295/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/audio/audio_options_menu.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	296/700 file - "addons/maaacks_game_template/examples/scenes/menus/options_menu/audio/audio_input_option_control.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	297/700 file - "addons/maaacks_game_template/examples/scenes/menus/level_select_menu/level_select_menu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	298/700 file - "addons/maaacks_game_template/examples/scenes/menus/level_select_menu/level_select_menu.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	299/700 file - "addons/maaacks_game_template/examples/scenes/end_credits/end_credits.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	300/700 file - "addons/maaacks_game_template/examples/scenes/end_credits/end_credits.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	301/700 file - "addons/maaacks_game_template/examples/scenes/opening/opening.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	302/700 file - "addons/maaacks_game_template/examples/resources/themes/steal_this_theme.tres" with size - 18 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	303/700 file - "addons/maaacks_game_template/examples/resources/themes/lore.tres" with size - 6 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	304/700 file - "addons/maaacks_game_template/examples/resources/themes/gravity.tres" with size - 3 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	305/700 file - "addons/maaacks_game_template/examples/resources/themes/lab.tres" with size - 5 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	306/700 file - "addons/maaacks_game_template/examples/resources/themes/expedition.tres" with size - 3 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	307/700 file - "addons/maaacks_game_template/examples/resources/themes/grow.tres" with size - 3 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	308/700 file - "addons/maaacks_game_template/extras/scripts/win_lose_manager.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	309/700 file - "addons/maaacks_game_template/extras/scripts/level_loader.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	310/700 file - "addons/maaacks_game_template/extras/scripts/scene_lister.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	311/700 file - "addons/maaacks_game_template/extras/scripts/capture_mouse.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	312/700 file - "addons/maaacks_game_template/extras/scripts/level_manager.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	313/700 file - "addons/gdUnit4/plugin.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	314/700 file - "addons/gdUnit4/bin/GdUnitCmdTool.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	315/700 file - "addons/gdUnit4/bin/GdUnitCopyLog.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	316/700 file - "addons/gdUnit4/src/GdUnitAwaiter.gd" with size - 3 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	317/700 file - "addons/gdUnit4/src/GdUnitFailureAssert.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	318/700 file - "addons/gdUnit4/src/GdUnitResultAssert.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	319/700 file - "addons/gdUnit4/src/GdUnitFloatAssert.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	320/700 file - "addons/gdUnit4/src/GdUnitFileAssert.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	321/700 file - "addons/gdUnit4/src/GdUnitTestSuite.gd" with size - 28 KB
+    File was changed, conversion took 10 ms.
+Trying to convert	322/700 file - "addons/gdUnit4/src/GdUnitSignalAssert.gd" with size - 6 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	323/700 file - "addons/gdUnit4/src/Fuzzers.gd" with size - 3 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	324/700 file - "addons/gdUnit4/src/GdUnitTuple.gd" with size - 3 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	325/700 file - "addons/gdUnit4/src/Comparator.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	326/700 file - "addons/gdUnit4/src/GdUnitGodotErrorAssert.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	327/700 file - "addons/gdUnit4/src/GdUnitBoolAssert.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	328/700 file - "addons/gdUnit4/src/GdUnitStringAssert.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	329/700 file - "addons/gdUnit4/src/GdUnitAssert.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	330/700 file - "addons/gdUnit4/src/GdUnitArrayAssert.gd" with size - 5 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	331/700 file - "addons/gdUnit4/src/GdUnitObjectAssert.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	332/700 file - "addons/gdUnit4/src/GdUnitFuncAssert.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	333/700 file - "addons/gdUnit4/src/GdUnitConstants.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	334/700 file - "addons/gdUnit4/src/GdUnitIntAssert.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	335/700 file - "addons/gdUnit4/src/GdUnitValueExtractor.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	336/700 file - "addons/gdUnit4/src/GdUnitSceneRunner.gd" with size - 18 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	337/700 file - "addons/gdUnit4/src/GdUnitVectorAssert.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	338/700 file - "addons/gdUnit4/src/GdUnitDictionaryAssert.gd" with size - 3 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	339/700 file - "addons/gdUnit4/src/update/GdUnitUpdateNotify.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	340/700 file - "addons/gdUnit4/src/update/GdUnitPatcher.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	341/700 file - "addons/gdUnit4/src/update/GdUnitUpdateNotify.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	342/700 file - "addons/gdUnit4/src/update/GdUnitUpdateClient.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	343/700 file - "addons/gdUnit4/src/update/GdMarkDownReader.gd" with size - 13 KB
+    File was changed, conversion took 8 ms.
+Trying to convert	344/700 file - "addons/gdUnit4/src/update/GdUnitPatch.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	345/700 file - "addons/gdUnit4/src/update/GdUnitUpdate.gd" with size - 9 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	346/700 file - "addons/gdUnit4/src/update/GdUnitUpdate.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	347/700 file - "addons/gdUnit4/src/update/assets/border_bottom.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	348/700 file - "addons/gdUnit4/src/update/assets/dot2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	349/700 file - "addons/gdUnit4/src/update/assets/dot1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	350/700 file - "addons/gdUnit4/src/update/assets/horizontal-line2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	351/700 file - "addons/gdUnit4/src/update/assets/border_top.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	352/700 file - "addons/gdUnit4/src/update/assets/embedded.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	353/700 file - "addons/gdUnit4/src/core/GdUnitSignalCollector.gd" with size - 5 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	354/700 file - "addons/gdUnit4/src/core/GdUnitStackTraceElement.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	355/700 file - "addons/gdUnit4/src/core/GdUnitProperty.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	356/700 file - "addons/gdUnit4/src/core/GdUnitResult.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	357/700 file - "addons/gdUnit4/src/core/GdUnitSceneRunnerImpl.gd" with size - 23 KB
+    File was changed, conversion took 15 ms.
+Trying to convert	358/700 file - "addons/gdUnit4/src/core/GodotVersionFixures.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	359/700 file - "addons/gdUnit4/src/core/GdUnitTestResourceLoader.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	360/700 file - "addons/gdUnit4/src/core/GdUnitSignalAwaiter.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	361/700 file - "addons/gdUnit4/src/core/GdObjects.gd" with size - 24 KB
+    File was changed, conversion took 15 ms.
+Trying to convert	362/700 file - "addons/gdUnit4/src/core/GdUnitTools.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	363/700 file - "addons/gdUnit4/src/core/GdUnitSignals.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	364/700 file - "addons/gdUnit4/src/core/GdUnitSettings.gd" with size - 18 KB
+    File was changed, conversion took 13 ms.
+Trying to convert	365/700 file - "addons/gdUnit4/src/core/GdArrayTools.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	366/700 file - "addons/gdUnit4/src/core/_TestCase.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	367/700 file - "addons/gdUnit4/src/core/GdDiffTool.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	368/700 file - "addons/gdUnit4/src/core/GdUnit4Version.gd" with size - 1 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	369/700 file - "addons/gdUnit4/src/core/GdUnitStackTrace.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	370/700 file - "addons/gdUnit4/src/core/GdUnitRunnerConfig.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	371/700 file - "addons/gdUnit4/src/core/GdUnitTestSuiteScanner.gd" with size - 15 KB
+    File was changed, conversion took 10 ms.
+Trying to convert	372/700 file - "addons/gdUnit4/src/core/LocalTime.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	373/700 file - "addons/gdUnit4/src/core/GdUnitSingleton.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	374/700 file - "addons/gdUnit4/src/core/GdUnitFileAccess.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	375/700 file - "addons/gdUnit4/src/core/GdUnitTestSuiteBuilder.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	376/700 file - "addons/gdUnit4/src/core/parameters/GdInlineParameterSetResolver.gd" with size - 8 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	377/700 file - "addons/gdUnit4/src/core/parameters/GdBuiltinConstants.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	378/700 file - "addons/gdUnit4/src/core/parameters/GdParameterSetResolver.gd" with size - 6 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	379/700 file - "addons/gdUnit4/src/core/parameters/GdCallableParameterSetResolver.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	380/700 file - "addons/gdUnit4/src/core/parameters/GdParameterSetResolverFactory.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	381/700 file - "addons/gdUnit4/src/core/parameters/GdPropertyParameterSetResolver.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	382/700 file - "addons/gdUnit4/src/core/templates/test_suite/GdUnitTestSuiteTemplate.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	383/700 file - "addons/gdUnit4/src/core/templates/test_suite/GdUnitTestSuiteDefaultTemplate.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	384/700 file - "addons/gdUnit4/src/core/discovery/GdUnitGUID.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	385/700 file - "addons/gdUnit4/src/core/discovery/GdUnitTestCase.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	386/700 file - "addons/gdUnit4/src/core/discovery/GdUnitTestDiscoverGuard.gd" with size - 13 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	387/700 file - "addons/gdUnit4/src/core/discovery/GdUnitTestDiscoverSink.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	388/700 file - "addons/gdUnit4/src/core/discovery/GdUnitTestDiscoverer.gd" with size - 8 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	389/700 file - "addons/gdUnit4/src/core/thread/GdUnitThreadContext.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	390/700 file - "addons/gdUnit4/src/core/thread/GdUnitThreadManager.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	391/700 file - "addons/gdUnit4/src/core/runners/GdUnitTestRunner.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	392/700 file - "addons/gdUnit4/src/core/runners/GdUnitTestSessionRunner.gd" with size - 5 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	393/700 file - "addons/gdUnit4/src/core/runners/GdUnitTestRunner.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	394/700 file - "addons/gdUnit4/src/core/runners/GdUnitTestCIRunner.gd" with size - 13 KB
+    File was changed, conversion took 8 ms.
+Trying to convert	395/700 file - "addons/gdUnit4/src/core/runners/GdUnitScriptErrorCollector.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	396/700 file - "addons/gdUnit4/src/core/runners/GdUnitTestSession.gd" with size - 6 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	397/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandTestSession.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	398/700 file - "addons/gdUnit4/src/core/command/GdUnitShortcut.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	399/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandFileSystem.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	400/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandScriptEditorRunTests.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	401/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandScriptEditorCreateTest.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	402/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandRunTestsOverall.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	403/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandScriptEditor.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	404/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandHandler.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	405/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandFileSystemRunTests.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	406/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandScriptEditorDebugTests.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	407/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandInspectorTreeExpand.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	408/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandStopTestSession.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	409/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandFileSystemDebugTests.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	410/700 file - "addons/gdUnit4/src/core/command/GdUnitBaseCommand.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	411/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandInspectorDebugTests.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	412/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandInspectorRerunTestsUntilFailure.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	413/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandInspectorTreeCollapse.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	414/700 file - "addons/gdUnit4/src/core/command/GdUnitCommandInspectorRunTests.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	415/700 file - "addons/gdUnit4/src/core/hooks/GdUnitHtmlReporterTestSessionHook.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	416/700 file - "addons/gdUnit4/src/core/hooks/GdUnitTestSessionHookService.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	417/700 file - "addons/gdUnit4/src/core/hooks/GdUnitBaseReporterTestSessionHook.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	418/700 file - "addons/gdUnit4/src/core/hooks/GdUnitXMLReporterTestSessionHook.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	419/700 file - "addons/gdUnit4/src/core/hooks/GdUnitTestSessionHook.gd" with size - 4 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	420/700 file - "addons/gdUnit4/src/core/event/GdUnitEventTestDiscoverEnd.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	421/700 file - "addons/gdUnit4/src/core/event/GdUnitEventInit.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	422/700 file - "addons/gdUnit4/src/core/event/GdUnitSessionClose.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	423/700 file - "addons/gdUnit4/src/core/event/GdUnitEventTestDiscoverStart.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	424/700 file - "addons/gdUnit4/src/core/event/GdUnitEvent.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	425/700 file - "addons/gdUnit4/src/core/event/GdUnitSessionStart.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	426/700 file - "addons/gdUnit4/src/core/event/GdUnitEventStop.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	427/700 file - "addons/gdUnit4/src/core/assets/touch-button.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	428/700 file - "addons/gdUnit4/src/core/writers/GdUnitRichTextMessageWriter.gd" with size - 3 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	429/700 file - "addons/gdUnit4/src/core/writers/GdUnitCSIMessageWriter.gd" with size - 7 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	430/700 file - "addons/gdUnit4/src/core/writers/GdUnitMessageWriter.gd" with size - 7 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	431/700 file - "addons/gdUnit4/src/core/execution/GdUnitTestReportCollector.gd" with size - 1 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	432/700 file - "addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd" with size - 9 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	433/700 file - "addons/gdUnit4/src/core/execution/GdUnitTestSuiteExecutor.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	434/700 file - "addons/gdUnit4/src/core/execution/GdUnitProjectSettingsSnapshot.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	435/700 file - "addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	436/700 file - "addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	437/700 file - "addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteBeforeStage.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	438/700 file - "addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseBeforeStage.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	439/700 file - "addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	440/700 file - "addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	441/700 file - "addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	442/700 file - "addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteAfterStage.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	443/700 file - "addons/gdUnit4/src/core/execution/stages/fuzzed/GdUnitTestCaseFuzzedExecutionStage.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	444/700 file - "addons/gdUnit4/src/core/execution/stages/fuzzed/GdUnitTestCaseFuzzedTestStage.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	445/700 file - "addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd" with size - 1 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	446/700 file - "addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	447/700 file - "addons/gdUnit4/src/core/attributes/TestCaseAttribute.gd" with size - 2 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	448/700 file - "addons/gdUnit4/src/core/parse/GdDefaultValueDecoder.gd" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	449/700 file - "addons/gdUnit4/src/core/parse/GdClassDescriptor.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	450/700 file - "addons/gdUnit4/src/core/parse/GdFunctionDescriptor.gd" with size - 7 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	451/700 file - "addons/gdUnit4/src/core/parse/GdUnitExpressionRunner.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	452/700 file - "addons/gdUnit4/src/core/parse/GdFunctionArgument.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	453/700 file - "addons/gdUnit4/src/core/parse/GdScriptParser.gd" with size - 24 KB
+    File was changed, conversion took 15 ms.
+Trying to convert	454/700 file - "addons/gdUnit4/src/core/report/GdUnitError.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	455/700 file - "addons/gdUnit4/src/core/report/GdUnitReport.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	456/700 file - "addons/gdUnit4/src/reporters/GdUnitTestReporter.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	457/700 file - "addons/gdUnit4/src/reporters/GdUnitTestSuiteReport.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	458/700 file - "addons/gdUnit4/src/reporters/GdUnitReportSummary.gd" with size - 4 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	459/700 file - "addons/gdUnit4/src/reporters/GdUnitReportWriter.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	460/700 file - "addons/gdUnit4/src/reporters/GdUnitTestCaseReport.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	461/700 file - "addons/gdUnit4/src/reporters/console/GdUnitConsoleTestReporter.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	462/700 file - "addons/gdUnit4/src/reporters/html/GdUnitHtmlReportWriter.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	463/700 file - "addons/gdUnit4/src/reporters/html/GdUnitByPathReport.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	464/700 file - "addons/gdUnit4/src/reporters/html/GdUnitHtmlPatterns.gd" with size - 8 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	465/700 file - "addons/gdUnit4/src/reporters/html/GdUnitHtmlEncoder.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	466/700 file - "addons/gdUnit4/src/reporters/xml/XmlElement.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	467/700 file - "addons/gdUnit4/src/reporters/xml/JUnitXmlReportWriter.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	468/700 file - "addons/gdUnit4/src/ui/GdUnitFonts.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	469/700 file - "addons/gdUnit4/src/ui/GdUnitInspector.tscn" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	470/700 file - "addons/gdUnit4/src/ui/GdUnitInspectorTreeConstants.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	471/700 file - "addons/gdUnit4/src/ui/GdUnitUiTools.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	472/700 file - "addons/gdUnit4/src/ui/GdUnitConsole.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	473/700 file - "addons/gdUnit4/src/ui/GdUnitConsole.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	474/700 file - "addons/gdUnit4/src/ui/GdUnitScriptEditorControls.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	475/700 file - "addons/gdUnit4/src/ui/GdUnitInspector.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	476/700 file - "addons/gdUnit4/src/ui/templates/GdUnitTestSuiteTemplatePanel.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	477/700 file - "addons/gdUnit4/src/ui/templates/GdUnitTestSuiteTemplatePanel.tscn" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	478/700 file - "addons/gdUnit4/src/ui/menu/GdUnitInspectorContextMenu.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	479/700 file - "addons/gdUnit4/src/ui/menu/GdUnitScriptEditorContextMenuHandler.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	480/700 file - "addons/gdUnit4/src/ui/menu/GdUnitInspectorContextMenu.tscn" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	481/700 file - "addons/gdUnit4/src/ui/menu/GdUnitContextMenuItem.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	482/700 file - "addons/gdUnit4/src/ui/menu/GdUnitEditorFileSystemContextMenuHandler.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	483/700 file - "addons/gdUnit4/src/ui/utils/GdUnitEditorColorTheme.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	484/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorTreeMainPanel.gd" with size - 40 KB
+    File was changed, conversion took 26 ms.
+Trying to convert	485/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorProgressBar.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	486/700 file - "addons/gdUnit4/src/ui/parts/GdUnitReportPanel.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	487/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorTreeMainPanel.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	488/700 file - "addons/gdUnit4/src/ui/parts/GdUnitReportPanel.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	489/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorToolBar.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	490/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorProgressBar.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	491/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorToolBar.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	492/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorStatusBar.tscn" with size - 10 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	493/700 file - "addons/gdUnit4/src/ui/parts/GdUnitInspectorStatusBar.gd" with size - 9 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	494/700 file - "addons/gdUnit4/src/ui/settings/GdUnitSettingsDialog.tscn" with size - 11 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	495/700 file - "addons/gdUnit4/src/ui/settings/GdUnitSettingsTabHooks.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	496/700 file - "addons/gdUnit4/src/ui/settings/logo.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	497/700 file - "addons/gdUnit4/src/ui/settings/GdUnitInputCapture.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	498/700 file - "addons/gdUnit4/src/ui/settings/GdUnitInputCapture.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	499/700 file - "addons/gdUnit4/src/ui/settings/GdUnitSettingsTabHooks.tscn" with size - 21 KB
+    File was changed, conversion took 12 ms.
+Trying to convert	500/700 file - "addons/gdUnit4/src/ui/settings/GdUnitSettingsDialog.gd" with size - 11 KB
+    File was changed, conversion took 8 ms.
+Trying to convert	501/700 file - "addons/gdUnit4/src/network/GdUnitTask.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	502/700 file - "addons/gdUnit4/src/network/GdUnitServerConstants.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	503/700 file - "addons/gdUnit4/src/network/GdUnitTcpServer.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	504/700 file - "addons/gdUnit4/src/network/GdUnitServer.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	505/700 file - "addons/gdUnit4/src/network/GdUnitTcpClient.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	506/700 file - "addons/gdUnit4/src/network/GdUnitServer.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	507/700 file - "addons/gdUnit4/src/network/GdUnitTcpNode.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	508/700 file - "addons/gdUnit4/src/network/rpc/RPCGdUnitEvent.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	509/700 file - "addons/gdUnit4/src/network/rpc/RPC.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	510/700 file - "addons/gdUnit4/src/network/rpc/RPCClientConnect.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	511/700 file - "addons/gdUnit4/src/network/rpc/RPCMessage.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	512/700 file - "addons/gdUnit4/src/network/rpc/RPCClientDisconnect.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	513/700 file - "addons/gdUnit4/src/doubler/GdUnitMockFunctionDoubler.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	514/700 file - "addons/gdUnit4/src/doubler/GdUnitObjectInteractionsVerifier.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	515/700 file - "addons/gdUnit4/src/doubler/GdUnitClassDoubler.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	516/700 file - "addons/gdUnit4/src/doubler/GdUnitFunctionDoublerBuilder.gd" with size - 10 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	517/700 file - "addons/gdUnit4/src/doubler/GdUnitSpyFunctionDoubler.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	518/700 file - "addons/gdUnit4/src/doubler/GdUnitObjectInteractions.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	519/700 file - "addons/gdUnit4/src/doubler/CallableDoubler.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	520/700 file - "addons/gdUnit4/src/doubler/GdFunctionDoubler.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	521/700 file - "addons/gdUnit4/src/matchers/EqualsArgumentMatcher.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	522/700 file - "addons/gdUnit4/src/matchers/GdUnitArgumentMatcher.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	523/700 file - "addons/gdUnit4/src/matchers/AnyBuildInTypeArgumentMatcher.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	524/700 file - "addons/gdUnit4/src/matchers/ChainedArgumentMatcher.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	525/700 file - "addons/gdUnit4/src/matchers/AnyClazzArgumentMatcher.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	526/700 file - "addons/gdUnit4/src/matchers/AnyArgumentMatcher.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	527/700 file - "addons/gdUnit4/src/matchers/GdUnitArgumentMatchers.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	528/700 file - "addons/gdUnit4/src/monitor/GdUnitOrphanNodesMonitor.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	529/700 file - "addons/gdUnit4/src/monitor/GdUnitMonitor.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	530/700 file - "addons/gdUnit4/src/monitor/GodotGdErrorMonitor.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	531/700 file - "addons/gdUnit4/src/monitor/GdUnitOrphanNodeInfo.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	532/700 file - "addons/gdUnit4/src/monitor/ErrorLogEntry.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	533/700 file - "addons/gdUnit4/src/spy/GdUnitSpyBuilder.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	534/700 file - "addons/gdUnit4/src/spy/GdUnitSpyImpl.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	535/700 file - "addons/gdUnit4/src/asserts/GdUnitAssertImpl.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	536/700 file - "addons/gdUnit4/src/asserts/GdUnitArrayAssertImpl.gd" with size - 16 KB
+    File was changed, conversion took 11 ms.
+Trying to convert	537/700 file - "addons/gdUnit4/src/asserts/GdUnitFuncAssertImpl.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	538/700 file - "addons/gdUnit4/src/asserts/GdUnitFloatAssertImpl.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	539/700 file - "addons/gdUnit4/src/asserts/GdUnitVectorAssertImpl.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	540/700 file - "addons/gdUnit4/src/asserts/GdUnitFailureAssertImpl.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	541/700 file - "addons/gdUnit4/src/asserts/GdUnitGodotErrorAssertImpl.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	542/700 file - "addons/gdUnit4/src/asserts/GdUnitStringAssertImpl.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	543/700 file - "addons/gdUnit4/src/asserts/GdUnitResultAssertImpl.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	544/700 file - "addons/gdUnit4/src/asserts/GdAssertMessages.gd" with size - 29 KB
+    File was changed, conversion took 19 ms.
+Trying to convert	545/700 file - "addons/gdUnit4/src/asserts/ValueProvider.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	546/700 file - "addons/gdUnit4/src/asserts/CallBackValueProvider.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	547/700 file - "addons/gdUnit4/src/asserts/GdUnitSignalAssertImpl.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	548/700 file - "addons/gdUnit4/src/asserts/GdUnitIntAssertImpl.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	549/700 file - "addons/gdUnit4/src/asserts/GdUnitObjectAssertImpl.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	550/700 file - "addons/gdUnit4/src/asserts/GdAssertReports.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	551/700 file - "addons/gdUnit4/src/asserts/GdUnitBoolAssertImpl.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	552/700 file - "addons/gdUnit4/src/asserts/GdUnitFileAssertImpl.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	553/700 file - "addons/gdUnit4/src/asserts/GdUnitDictionaryAssertImpl.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	554/700 file - "addons/gdUnit4/src/asserts/DefaultValueProvider.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	555/700 file - "addons/gdUnit4/src/asserts/GdUnitAssertions.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	556/700 file - "addons/gdUnit4/src/mocking/GdUnitMockImpl.gd" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	557/700 file - "addons/gdUnit4/src/mocking/GdUnitMockBuilder.gd" with size - 6 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	558/700 file - "addons/gdUnit4/src/mocking/GdUnitMock.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	559/700 file - "addons/gdUnit4/src/extractors/GdUnitFuncValueExtractor.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	560/700 file - "addons/gdUnit4/src/dotnet/GdUnit4CSharpApi.cs" with size - 8 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	561/700 file - "addons/gdUnit4/src/dotnet/GdUnit4CSharpApiLoader.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	562/700 file - "addons/gdUnit4/src/cmd/CmdOption.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	563/700 file - "addons/gdUnit4/src/cmd/CmdCommandHandler.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	564/700 file - "addons/gdUnit4/src/cmd/CmdOptions.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	565/700 file - "addons/gdUnit4/src/cmd/CmdArgumentParser.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	566/700 file - "addons/gdUnit4/src/cmd/CmdCommand.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	567/700 file - "addons/gdUnit4/src/fuzzers/Vector2Fuzzer.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	568/700 file - "addons/gdUnit4/src/fuzzers/IntFuzzer.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	569/700 file - "addons/gdUnit4/src/fuzzers/StringFuzzer.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	570/700 file - "addons/gdUnit4/src/fuzzers/Fuzzer.gd" with size - 2 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	571/700 file - "addons/gdUnit4/src/fuzzers/FloatFuzzer.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	572/700 file - "addons/gdUnit4/src/fuzzers/Vector3Fuzzer.gd" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	573/700 file - "addons/gdUnit4/src/fuzzers/BoolFuzzer.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	574/700 file - "addons/godot_mcp/icon.svg.import" with size - 1 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	575/700 file - "addons/godot_mcp/mcp_server_native.gd" with size - 31 KB
+    File was changed, conversion took 18 ms.
+Trying to convert	576/700 file - "addons/godot_mcp/icon.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	577/700 file - "addons/godot_mcp/translations/tool_descriptions.csv.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	578/700 file - "addons/godot_mcp/translations/mcp_panel.csv.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	579/700 file - "addons/godot_mcp/runtime/mcp_runtime_probe.gd" with size - 60 KB
+    File was changed, conversion took 39 ms.
+Trying to convert	580/700 file - "addons/godot_mcp/utils/resource_utils.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	581/700 file - "addons/godot_mcp/utils/vibe_coding_policy.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	582/700 file - "addons/godot_mcp/utils/path_validator.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	583/700 file - "addons/godot_mcp/utils/script_utils.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	584/700 file - "addons/godot_mcp/utils/node_utils.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	585/700 file - "addons/godot_mcp/ui/mcp_panel_native.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	586/700 file - "addons/godot_mcp/ui/mcp_panel_native.gd" with size - 35 KB
+    File was changed, conversion took 24 ms.
+Trying to convert	587/700 file - "addons/godot_mcp/ui/mcp_tool_item.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	588/700 file - "addons/godot_mcp/ui/mcp_tool_group_item.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	589/700 file - "addons/godot_mcp/ui/mcp_cli_installer.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	590/700 file - "addons/godot_mcp/tools/editor_tools_native.gd" with size - 47 KB
+    File was changed, conversion took 29 ms.
+Trying to convert	591/700 file - "addons/godot_mcp/tools/resource_tools_native.gd" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	592/700 file - "addons/godot_mcp/tools/project_tools_native.gd" with size - 108 KB
+    File was changed, conversion took 70 ms.
+Trying to convert	593/700 file - "addons/godot_mcp/tools/scene_tools_native.gd" with size - 23 KB
+    File was changed, conversion took 14 ms.
+Trying to convert	594/700 file - "addons/godot_mcp/tools/node_tools_native.gd" with size - 72 KB
+    File was changed, conversion took 47 ms.
+Trying to convert	595/700 file - "addons/godot_mcp/tools/debug_tools_native.gd" with size - 156 KB
+    File was changed, conversion took 99 ms.
+Trying to convert	596/700 file - "addons/godot_mcp/tools/script_tools_native.gd" with size - 81 KB
+    File was changed, conversion took 52 ms.
+Trying to convert	597/700 file - "addons/godot_mcp/tools/script_tools_native_backup.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	598/700 file - "addons/godot_mcp/native_mcp/mcp_server_core.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	599/700 file - "addons/godot_mcp/native_mcp/translation_manager.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	600/700 file - "addons/godot_mcp/native_mcp/mcp_http_server_legacy.gd" with size - 21 KB
+    File was changed, conversion took 12 ms.
+Trying to convert	601/700 file - "addons/godot_mcp/native_mcp/mcp_transport_base.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	602/700 file - "addons/godot_mcp/native_mcp/mcp_resource_manager.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	603/700 file - "addons/godot_mcp/native_mcp/tool_definition.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	604/700 file - "addons/godot_mcp/native_mcp/tool_registry.gd" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	605/700 file - "addons/godot_mcp/native_mcp/mcp_stdio_server.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	606/700 file - "addons/godot_mcp/native_mcp/mcp_debugger_bridge.gd" with size - 33 KB
+    File was changed, conversion took 22 ms.
+Trying to convert	607/700 file - "addons/godot_mcp/native_mcp/mcp_tool_classifier.gd" with size - 15 KB
+    File was changed, conversion took 10 ms.
+Trying to convert	608/700 file - "addons/godot_mcp/native_mcp/mcp_types.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	609/700 file - "addons/godot_mcp/native_mcp/tool_execution_context.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	610/700 file - "addons/godot_mcp/native_mcp/cli_result_limiter.gd" with size - 4 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	611/700 file - "addons/godot_mcp/native_mcp/tool_executor.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	612/700 file - "addons/godot_mcp/native_mcp/tool_execution_result.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	613/700 file - "addons/godot_mcp/native_mcp/mcp_server_core_legacy.gd" with size - 30 KB
+    File was changed, conversion took 17 ms.
+Trying to convert	614/700 file - "addons/godot_mcp/native_mcp/tool_state_manager.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	615/700 file - "addons/godot_mcp/native_mcp/tool_policy.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	616/700 file - "addons/godot_mcp/native_mcp/cli_api_handler.gd" with size - 7 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	617/700 file - "addons/godot_mcp/native_mcp/mcp_auth_manager.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	618/700 file - "addons/godot_mcp/native_mcp/settings_manager.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	619/700 file - "addons/godot_mcp/native_mcp/mcp_http_server.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	620/700 file - "addons/godot_mcp/native_mcp/config_manager.gd" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	621/700 file - "misc/TestMarker.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	622/700 file - "misc/TestScene.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	623/700 file - "misc/TestScene.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	624/700 file - "audio/Audio.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	625/700 file - "audio/Music.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	626/700 file - "audio/NumberAudio.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	627/700 file - "audio/SoundFx.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	628/700 file - "audio/SoundFx.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	629/700 file - "audio/NumberAudio.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	630/700 file - "audio/music/volfoniq_-_Spatial_Cafeine_Dub.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	631/700 file - "audio/music/AlexBeroza_-_No_M_s_Secretos_2.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	632/700 file - "audio/music/spinmeister_-_Intergalactic_Journey.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	633/700 file - "audio/music/spinmeister_-_Techno_Twang.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	634/700 file - "audio/music/airtone_-_tokyoStreet_1.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	635/700 file - "audio/music/DoKashiteru_-_Yiourgh.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	636/700 file - "audio/music/AlexBeroza_-_No_M_s_Secretos.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	637/700 file - "audio/music/Pitx_-_Black_Rainbow.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	638/700 file - "audio/music/duncan_beattie_-_sevenhundredbeats.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	639/700 file - "audio/music/DoKashiteru_-_ditto_ditto_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	640/700 file - "audio/music/Psykick_-_Over_Here.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	641/700 file - "audio/music/scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	642/700 file - "audio/effects/box_moved.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	643/700 file - "audio/effects/plink.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	644/700 file - "audio/effects/fireball2.mp3.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	645/700 file - "audio/effects/growl.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	646/700 file - "audio/effects/drop_it.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	647/700 file - "audio/effects/explode.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	648/700 file - "audio/effects/fireball-ended.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	649/700 file - "audio/effects/fireball2.wav.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	650/700 file - "audio/effects/fireball1.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	651/700 file - "audio/effects/pick_up.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	652/700 file - "audio/effects/level_finished.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	653/700 file - "audio/effects/ding.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	654/700 file - "audio/effects/explodemini.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	655/700 file - "audio/music-startmenu/George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	656/700 file - "audio/numbers/13.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	657/700 file - "audio/numbers/500.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	658/700 file - "audio/numbers/200.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	659/700 file - "audio/numbers/80_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	660/700 file - "audio/numbers/50.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	661/700 file - "audio/numbers/90_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	662/700 file - "audio/numbers/400.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	663/700 file - "audio/numbers/2.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	664/700 file - "audio/numbers/15.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	665/700 file - "audio/numbers/16.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	666/700 file - "audio/numbers/5.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	667/700 file - "audio/numbers/20_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	668/700 file - "audio/numbers/70.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	669/700 file - "audio/numbers/100.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	670/700 file - "audio/numbers/11.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	671/700 file - "audio/numbers/20.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	672/700 file - "audio/numbers/3.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	673/700 file - "audio/numbers/50_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	674/700 file - "audio/numbers/40.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	675/700 file - "audio/numbers/30.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	676/700 file - "audio/numbers/900.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	677/700 file - "audio/numbers/90.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	678/700 file - "audio/numbers/7.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	679/700 file - "audio/numbers/40_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	680/700 file - "audio/numbers/700.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	681/700 file - "audio/numbers/6.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	682/700 file - "audio/numbers/14.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	683/700 file - "audio/numbers/60.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	684/700 file - "audio/numbers/12.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	685/700 file - "audio/numbers/19.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	686/700 file - "audio/numbers/10.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	687/700 file - "audio/numbers/17.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	688/700 file - "audio/numbers/30_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	689/700 file - "audio/numbers/80.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	690/700 file - "audio/numbers/60_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	691/700 file - "audio/numbers/70_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	692/700 file - "audio/numbers/600.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	693/700 file - "audio/numbers/8.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	694/700 file - "audio/numbers/4.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	695/700 file - "audio/numbers/9.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	696/700 file - "audio/numbers/1.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	697/700 file - "audio/numbers/300.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	698/700 file - "audio/numbers/0.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	699/700 file - "audio/numbers/800.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	700/700 file - "audio/numbers/18.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Conversion ended - all files(700), converted files: (699), not converted files: (1).
+Conversion of all files took      2.131 seconds.

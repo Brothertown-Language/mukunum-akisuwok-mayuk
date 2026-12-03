@@ -123,3 +123,51 @@ plan:
     amendment: "Item 10's deliverable amended: report directories are not committed (transient harness-managed artifacts, grounds recorded in the item); evidence for SC-7 = the captured engine output + exit code at the store record; before each item commit, harness-pruned tracked report dirs are git restored so no report churn enters the cycle's commits"
     spec_re_evaluation: "reasoned no-revision verdict: the spec's SC-7 instrument ('run scripts/run-tests.sh with engine output captured... recorded at evidence') never requires committing report directories - the spec needs no amendment"
     friction_relayed: "repo-hygiene question outside this ticket's SC set, for the developer's completion report: tracked dirs under mukunum-akisuwok-mayuk/reports/ churn on every suite run (the harness prunes them) - the #3-era committing precedent meets a self-defeating lifecycle"
+implementation:
+  - round: 1
+    date: "2026-12-03"
+    kind: "mid-cycle blocker re-evaluation (implement card rule 4) + item 3 discovery"
+    blocker: "the scratch conversion's loadability probe surfaced a parse-error class whose only design-owned member is PlayerFireball.gd:14 'mode = MODE_CHARACTER' (trap row 6) - P1's zero-fail import bar and registration probe (PackedScenes preloads the fireball scene, so a parse-broken script breaks the boot itself) both force a parseable corpus, while the roadmap assigns the replacement design to P3's spec"
+    re_evaluation:
+      - "spec re-check: no-revision verdict - SC-2/SC-7 bars stand and are jointly satisfiable; every other blocker is a mechanical rename/shadow/enum fix; the spec's own edge case ('the port converts or replaces the mechanism - never suppresses') + R-7's enumeration already govern the shape the provisional takes"
+      - "plan re-check: Item 9's reconciliation envelope gains the concrete inventory (discovery-record.md); Item 5's mapping table gains the two settings-posture rows (vsync_mode=0 value fix; native_method_override=1); the MODE_CHARACTER provisional is recorded with P3-supersede marker + grounds + expiry"
+      - "provisional grounds: no 4.x form preserves 3.x character-mode semantics - any substitution designs P3's decision; the comment-out carries the 3.x literal for P3's archaeology; the residue scan's MODE_CHARACTER class points at both sites (the provisional + the deferred set_deferred) so P3 loses no surface"
+    outcome: "adjudicated and recorded; the implementation continues per the amended understanding - no open disposition questions"
+implementation:
+  - round: 2
+    date: "2026-12-03"
+    kind: "mid-cycle blocker re-evaluation (implement card rule 4) + item 4 collateral gate"
+    blocker: "the mandated validate-conversion-3to4 dry-run on the landing project showed ~65 4.x-authored addon/template files carrying false-positive rewrite rows (string/comment content matches: 'Directory not found' -> 'DirAccess...', Path -> Path3D inside a doc comment, list_dir_begin() TODO-appenders on correct 4.x calls); the converter has no exclude flag - a bare landing convert would corrupt delivered addons"
+    re_evaluation:
+      - "spec re-check: no-revision verdict - R-2's landing conversion run remains executable and spec-faithful: the convert run happens on the landing project, with the collateral handled by post-run restoration of every non-corpus path in the same step (the corpus keeps the conversion; the addons stay byte-identical)"
+      - "plan re-check: Item 4 amended with the recorded collateral-gate route + the byte-diff cross-check against the scratch-converted corpus (Item 3) as its deterministic-equality verification"
+    outcome: "adjudicated and recorded; the conversion proceeds under the amended item; no open disposition questions"
+implementation:
+  - round: 3
+    date: "2026-12-03"
+    reviewer: "fresh-context verify reviewer (ses_dc553425fffeLf3bn1NBjRblDF)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "verify pass round 1 (all nine SCs judged PASS on receipt-backed evidence; four findings under the finding bar)"
+    findings:
+      - class: "unexplained out-of-scope diff (blast radius)"
+        ground: "reports/report_23/ (8 files) committed inside item-4's commit — the plan's report-no-commit amendment was already in force; the diff converts future suite runs into tracked-content deletion churn"
+        remediation: "git rm --cached the report_23 set (remediation commit 2e6129e); the probe's .gd.uid committed for sidecar consistency"
+      - class: "evidence-keeping against the plan's letter"
+        ground: "the plan-named RED-capture artifacts (import-red.txt, checker-red.txt, item-1 census RED) absent as files — the RED substance was recorded elsewhere"
+        remediation: "the three named evidence records written, each a pointer to the executed receipts"
+      - class: "instrument coverage (SC-5's scripted-presence half)"
+        ground: "SC-5's 'scripted presence + command-flag check' delivered as dispatch evidence rather than a runner mode"
+        remediation: "check_p1_spine.py gained --converter-evidence (all four captures checked; exit 0)"
+      - class: "receipt currency"
+        ground: "the standing residue-scan.md carried item-8-era counts (MODE_CHARACTER 2 vs the tree's 4)"
+        remediation: "--residue re-run to current (MODE_CHARACTER: 4 — both P3-supersede provisional sites + marker lines)"
+    outcome: "remediation commit 2e6129e; PR-not-yet-filed noted as the planned closure step (not a defect); fresh re-review follows"
+  - round: 4
+    date: "2026-12-03"
+    reviewer: "fresh-context verify reviewer (ses_dc546c847ffevfBjfOcZJSkLTY)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "verify pass round 2 (full re-review; all four remediations verified fixed with a residual-instance sweep; all nine SCs re-confirmed against the current tree and receipts)"
+    findings: []
+    outcome: "zero findings — terminal verdict: all nine SCs PASS; the branch's net diff verified report-churn-free; the consolidation sweep re-confirmed; the remaining boundary step is the PR filing"
