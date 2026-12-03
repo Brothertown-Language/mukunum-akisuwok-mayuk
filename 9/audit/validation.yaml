@@ -15,3 +15,38 @@ spec:
     scope: "re-validation after the renamed siblings' remediations; record state verified unchanged"
     findings: []
     outcome: "zero findings - terminal cycle"
+
+plan:
+  - round: 1
+    date: "2026-12-02"
+    reviewer: "qa-lead subagent (ses_dc6ae787cffesQ0NrCSRJ7zqlE)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "initial plan validation"
+    findings:
+      - class: "structural (missing required section)"
+        location: "plan.md"
+        ground: "no verification summary consolidating instrument classes and run timings"
+        remediation: "verification-summary section added (tiers, instrument classes, cycle-time vs suite-green timing, ephemeral-observation rule)"
+      - class: "structural (non-atomic item)"
+        location: "Item 2"
+        ground: "project.godot wiring (SC-2) and doc security record (SC-3) bundled in one RED/GREEN cycle"
+        remediation: "split into Item 2 (wiring) and Item 3 (doc record); launcher renumbered Item 4; dependency order and traceability updated"
+  - round: 2
+    date: "2026-12-02"
+    reviewer: "qa-lead subagent (ses_dc6ada5edffebtuaurXkiYUPEm)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "re-validation after remediation of rounds' two findings"
+    findings: []
+    outcome: "zero findings — whole-plan checks pass (full SC coverage with verbatim instruments, atomic items, edge-case-2 cleanup carried into launcher design, traceability bidirectional)"
+
+implementation:
+  - round: 1
+    date: "2026-12-02"
+    reviewer: "qa-lead subagent (ses_dc6aaaa91ffeac8DuIvadS2n6g)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "post-implementation verification of the #9 deliverable vs SC-1..SC-3"
+    findings: []
+    outcome: "zero findings — SC-1 re-run live (engine pgrep --path mukunum-akisuwok-mayuk, opencode observable, empty pgrep after TERM; natural-exit and TERM branches both exercised), SC-2 greps confirmed, SC-3 read confirmed, full recursive diff of the vendored tree against the reviewed sibling reported zero differences"
