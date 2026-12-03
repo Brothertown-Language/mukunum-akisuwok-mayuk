@@ -1,0 +1,27 @@
+spec:
+  - round: 1
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc38a7f1affeqZLq6HOygmZ1su)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "initial spec validation (full-artifact read; fabricated-claims spot-checks against the live trees, store, remote, and the vendored engine's API dump)"
+    findings:
+      - class: "fabricated claims"
+        ground: "the code-reference enumeration misstates the live corpus (the spec claimed ten TileMap references across four files; live: nine token occurrences across six .gd files — misc/TestScene.gd:12 and scripts/maze/PathFinder.gd:47 unnamed carriers)"
+        remediation: "the enumeration restated to the six-file inventory; R-3 and R-5's named surfaces gain the two missed carriers"
+      - class: "cross-reference sufficiency"
+        ground: "the problem statement attributed the set_cell/offset/cell_size defects and two collision/mask rows to the residue scan's classes; the scan carries one combined node-level collision/mask row and 13 TileMap-token findings — the provisionals live in the code and the P1 records, contradicting the spec's own §7 citation form"
+        remediation: "the enumeration restated: the scan's class rows named correctly, the provisionals attributed to the records they live in"
+      - class: "gap analysis / blast radius"
+        ground: "the center-semantics fix covered one of two live half-cell-offset sites — scripts/maze/PathFinder.gd:48-51's way_point offset survives the migration under the spec as written (consumed at LevelMap.gd:75), with no criterion surfacing the failure"
+        remediation: "R-4 widened to both live offset sites (portal + pathing waypoint); SC-5's instrument scans both"
+      - class: "traceability (orphan SC)"
+        ground: "§6 omitted SC-4 — no requirement traced to it; §9 and §8 contradict §6 (the edge case and cost frame both use it)"
+        remediation: "the table fixed: R-1 -> SC-4 added, R-6 -> SC-4 added"
+      - class: "gap analysis / instrument capability"
+        ground: "SC-8's umbrella missed root ROADMAP.md:5's derived state claim ('P1 selected' — false against the store) and the checker cannot arbitrate prose states — the derived-view-contradicts-store failure could stand under a green run"
+        remediation: "R-8's enumeration + SC-8's instrument gain the scripted prose-state scan of root ROADMAP.md"
+      - class: "fabricated claims"
+        ground: "the cell_size parse-mechanics claim (dead members on the deprecated class) contradicted the cited research card verbatim and was empirically false — the 4.7 engine API dump shows no cell_size on either class; a GDScript probe shows the reads pass --check-only under the analyzer's unknown-member tolerance and fail at runtime (Invalid access to property or key 'cell_size') — live-fatal sites in the paint flow"
+        remediation: "the problem statement restated to the runtime-fatal mechanism; the doc-sources table records the engine-API/probe verification"
+    outcome: "all six findings remediated in place; re-validation dispatch follows"
