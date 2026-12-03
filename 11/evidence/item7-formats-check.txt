@@ -1,0 +1,3 @@
+--------------------------------------------------------------------------
+  PASS  scanned 43 corpus scene/resource files: zero format=2 headers
+formats: exit 0
