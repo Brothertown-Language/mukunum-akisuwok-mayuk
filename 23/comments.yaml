@@ -1,1 +1,27 @@
-comments: []
+comments:
+- type: internal
+  body: 'Verify-ESOLVED triage 2026-12-03 (developer-directed — the ticket-doctrine
+    ruling of this session''s #28 closure; evidence independently supports it). Verdict:
+    the requirement is verifiably complete on trunk — no pending work. Grounds: (1)
+    The record''s own promotion condition — ''stays open until the migration is spec''d
+    as parts'' — is satisfied: the migration was spec''d as parts and delivered (#11''s
+    port PR #26; the TileMapLayer migration in #27''s P2, PR #29 merged 2026-12-03;
+    #27''s SC-7 instrument — the committed body-check-site scan re-run — zeroed the
+    class corpus-wide at close). (2) Live corpus read 2026-12-03 (this session''s
+    grep, the same instrument class): every map node is TileMapLayer-typed (levels/Tiles1.tscn:921
+    type=''TileMapLayer''; LevelMap.gd:46, World.gd:14, TestScene.gd:12 — TileMapLayer
+    variables against the ''TileMap'' node NAMES only), and zero deprecated TileMap-class
+    API usages exist in the gameplay corpus. (3) Residue, recorded not chased: addons/godot_mcp/
+    (the engine-tooling probe plugin, not the port corpus this record names) uses
+    the TileMap type in its runtime-probe/debug surfaces (mcp_runtime_probe.gd ×7,
+    debug_tools_native.gd prompt strings), and themes/menu-theme.tres:9629 references
+    an editor icon atlas entry. If the tooling-addon surface warrants its own record,
+    it is a new ticket or upstream gdmcp work — this record''s port-corpus requirement
+    carries none of it. (4) #23''s own remote body pre-stated this trajectory: ''this
+    repository: not-in-use… zero TileMap usage'' at filing; the port rode TileMapLayer
+    from the start as its promotion path required. (5) The P5 parity-gate linkage
+    in #30''s spec is overtaken by this resolution: those gates sweep for survivors
+    of a class this corpus does not carry; future gate material, no pending work here.
+    Remote reconciled: closed/completed, bitrot label removed (the ''pending developer
+    triage'' state it names is over). Deck-policy report: michael-conrad/.opencode#2812.'
+  timestamp: '2026-12-03T20:39:59+00:00'
