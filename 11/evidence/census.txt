@@ -1,0 +1,57 @@
+DIR assets .blend 4
+DIR assets .gif 1
+DIR assets .mp3 2
+DIR assets .ogg 126
+DIR assets .png 946
+DIR assets .psd 1
+DIR assets .sh 3
+DIR assets .svg 31
+DIR assets .swf 8
+DIR assets .ttf 1
+DIR assets .txt 5
+DIR assets .url 2
+DIR assets .wav 1
+DIR assets .xcf 10
+DIR assets .zip 14
+DIR audio .gd 2
+DIR audio .mp3 1
+DIR audio .ogg 69
+DIR audio .sh 2
+DIR audio .tscn 4
+DIR audio .txt 2
+DIR audio .wav 1
+DIR enemies .gd 2
+DIR enemies .tscn 2
+DIR fonts .tres 8
+DIR fonts .ttf 1
+DIR gamepad .txt 1
+DIR graphics .png 40
+DIR levels .gd 1
+DIR levels .tscn 2
+DIR main .gd 3
+DIR main .tscn 1
+DIR misc .gd 1
+DIR misc .tscn 2
+DIR nodes .gd 8
+DIR nodes .tscn 7
+DIR player .gd 2
+DIR player .tscn 2
+DIR scripts .gd 11
+DIR scripts .log 1
+DIR scripts .tscn 1
+DIR text .bbcode 1
+DIR text .png 6
+DIR text .txt 6
+DIR themes .tres 1
+DIR ui .gd 7
+DIR ui .log 1
+DIR ui .png 3
+DIR ui .tres 2
+DIR ui .tscn 8
+UNEXPECTED_DIRS -
+MISSING_CENSUS_DIRS -
+ROOT NumbersMaze.gd .gd
+ROOT default_bus_layout.tres .tres
+ROOT default_env.tres .tres
+ROOT world_environment.tres .tres
+ROOT icon.png .png
