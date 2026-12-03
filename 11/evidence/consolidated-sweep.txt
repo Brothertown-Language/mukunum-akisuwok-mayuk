@@ -1,0 +1,306 @@
+=== consolidated sweep 2026-12-03 (all SC instruments) ===
+--------------------------------------------------------------------------
+  PASS  assets/.blend: source 4 == landing 4
+  PASS  assets/.gif: source 1 == landing 1
+  PASS  assets/.mp3: source 2 == landing 2
+  PASS  assets/.ogg: source 126 == landing 126
+  PASS  assets/.png: source 946 == landing 946
+  PASS  assets/.psd: source 1 == landing 1
+  PASS  assets/.sh: source 3 == landing 3
+  PASS  assets/.svg: source 31 == landing 31
+  PASS  assets/.swf: source 8 == landing 8
+  PASS  assets/.ttf: source 1 == landing 1
+  PASS  assets/.txt: source 5 == landing 5
+  PASS  assets/.url: source 2 == landing 2
+  PASS  assets/.wav: source 1 == landing 1
+  PASS  assets/.xcf: source 10 == landing 10
+  PASS  assets/.zip: source 14 == landing 14
+  PASS  audio/.gd: source 2 == landing 2
+  PASS  audio/.mp3: source 1 == landing 1
+  PASS  audio/.ogg: source 69 == landing 69
+  PASS  audio/.sh: source 2 == landing 2
+  PASS  audio/.tscn: source 4 == landing 4
+  PASS  audio/.txt: source 2 == landing 2
+  PASS  audio/.wav: source 1 == landing 1
+  PASS  enemies/.gd: source 2 == landing 2
+  PASS  enemies/.tscn: source 2 == landing 2
+  PASS  fonts/.tres: source 8 == landing 8
+  PASS  fonts/.ttf: source 1 == landing 1
+  PASS  gamepad/.txt: source 1 == landing 1
+  PASS  graphics/.png: source 40 == landing 40
+  PASS  levels/.gd: source 1 == landing 1
+  PASS  levels/.tscn: source 2 == landing 2
+  PASS  main/.gd: source 3 == landing 3
+  PASS  main/.tscn: source 1 == landing 1
+  PASS  misc/.gd: source 1 == landing 1
+  PASS  misc/.tscn: source 2 == landing 2
+  PASS  nodes/.gd: source 8 == landing 8
+  PASS  nodes/.tscn: source 7 == landing 7
+  PASS  player/.gd: source 2 == landing 2
+  PASS  player/.tscn: source 2 == landing 2
+  PASS  scripts/.gd: source 11 == landing 11
+  PASS  scripts/.log: source 1 == landing 1
+  PASS  scripts/.tscn: source 1 == landing 1
+  PASS  text/.bbcode: source 1 == landing 1
+  PASS  text/.png: source 6 == landing 6
+  PASS  text/.txt: source 6 == landing 6
+  PASS  themes/.tres: source 1 == landing 1
+  PASS  ui/.gd: source 7 == landing 7
+  PASS  ui/.log: source 1 == landing 1
+  PASS  ui/.png: source 3 == landing 3
+  PASS  ui/.tres: source 2 == landing 2
+  PASS  ui/.tscn: source 8 == landing 8
+  PASS  root NumbersMaze.gd: source .gd == landing .gd
+  PASS  root default_bus_layout.tres: source .tres == landing .tres
+  PASS  root default_env.tres: source .tres == landing .tres
+  PASS  root world_environment.tres: source .tres == landing .tres
+  PASS  root icon.png: source .png == landing .png
+census: exit 0
+--------------------------------------------------------------------------
+  PASS  sibling porcelain output equals the filing-time baseline
+  PASS  baseline carries no tracked-path state (untracked residue only)
+porcelain: exit 0
+--------------------------------------------------------------------------
+  PASS  settings mapping table carries rows
+  PASS  mapping row window/size/viewport_width=1920 carries its recorded value
+  PASS  mapping row window/size/viewport_height=1080 carries its recorded value
+  PASS  mapping row window/size/mode=3 carries its recorded value
+  PASS  mapping row window/size/window_width_override=1920 carries its recorded value
+  PASS  mapping row window/size/window_height_override=1080 carries its recorded value
+  PASS  mapping row window/dpi/allow_hidpi=true carries its recorded value
+  PASS  mapping row window/vsync/vsync_mode=0 carries its recorded value
+  PASS  no migrated row on dropped key 'window/vsync/vsync_via_compositor' (mapping row: dropped)
+  PASS  mapping row window/stretch/mode="canvas_items" carries its recorded value
+  PASS  mapping row window/stretch/aspect="keep" carries its recorded value
+  PASS  no migrated row on dropped key 'quality/driver/fallback_to_gles2' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'quality/intended_usage/framebuffer_allocation' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'quality/intended_usage/framebuffer_allocation.mobile' (mapping row: dropped)
+  PASS  mapping row 2d/snap/snap_2d_vertices_to_pixel=true carries its recorded value
+  PASS  mapping row 2d/snap/snap_2d_transforms_to_pixel=true carries its recorded value
+  PASS  no migrated row on dropped key 'quality/2d/use_transform_snap' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'quality/2d/use_camera_snap' (mapping row: dropped)
+  PASS  mapping row textures/vram_compression/import_etc=true carries its recorded value
+  PASS  mapping row environment/defaults/default_clear_color=Color( 0, 0, 0, 1 ) carries its recorded value
+  PASS  mapping row environment/defaults/default_environment="res://default_env.tres" carries its recorded value
+  PASS  mapping row 2d/default_gravity=200 carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_property_access=true carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_method_access=true carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_cast=true carries its recorded value
+  PASS  mapping row gdscript/warnings/unsafe_call_argument=true carries its recorded value
+  PASS  mapping row gdscript/warnings/native_method_override=1 carries its recorded value
+  PASS  mapping row pointing/emulate_touch_from_mouse=true carries its recorded value
+  PASS  mapping row config/description="Cherokee Numbers Maze" carries its recorded value
+  PASS  mapping row boot_splash/image="res://graphics/splash/logo.png" carries its recorded value
+  PASS  mapping row boot_splash/minimum_display_time=3 carries its recorded value
+  PASS  mapping row config/quit_on_go_back=false carries its recorded value
+  PASS  mapping row config/icon="res://assets/icons/Android-512x512-alt.png" carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/mode=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/lossy_quality=0.7 carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/normal_map=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:compress/hdr_compression=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:detect_3d/compress_to=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:mipmaps/generate=false carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/hdr_as_srgb=false carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/fix_alpha_border=true carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/premult_alpha=false carries its recorded value
+  PASS  mapping row importer_defaults:texture:process/size_limit=0 carries its recorded value
+  PASS  no migrated row on dropped key 'importer_defaults/texture:compress/bptc_ldr' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/anisotropic' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/filter' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/repeat' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:flags/srgb' (mapping row: dropped)
+  PASS  no migrated row on dropped key 'importer_defaults/texture:stream' (mapping row: dropped)
+  PASS  mapping row importer_defaults:ogg_vorbis:loop=false carries its recorded value
+  PASS  mapping row importer_defaults:ogg_vorbis:loop_offset=0 carries its recorded value
+  PASS  mapping row importer_defaults:texture:svg/scale=1.0 carries its recorded value
+  PASS  dropped key 'vsync_via_compositor' absent from the landing project file
+  PASS  dropped key 'fallback_to_gles2' absent from the landing project file
+settings: exit 0
+--------------------------------------------------------------------------
+  PASS  event serialization mapping table carries rows
+  PASS  action-name set equals the source's (all 24 declared actions)
+  PASS  btn_a: source-mapped event set == landing event set
+  PASS  btn_a: deadzone carried (0.5 == 0.5)
+  PASS  btn_b: source-mapped event set == landing event set
+  PASS  btn_b: deadzone carried (0.5 == 0.5)
+  PASS  btn_select: source-mapped event set == landing event set
+  PASS  btn_select: deadzone carried (0.5 == 0.5)
+  PASS  btn_start: source-mapped event set == landing event set
+  PASS  btn_start: deadzone carried (0.5 == 0.5)
+  PASS  btn_x: source-mapped event set == landing event set
+  PASS  btn_x: deadzone carried (0.5 == 0.5)
+  PASS  btn_y: source-mapped event set == landing event set
+  PASS  btn_y: deadzone carried (0.5 == 0.5)
+  PASS  down: source-mapped event set == landing event set
+  PASS  down: deadzone carried (0.5 == 0.5)
+  PASS  left: source-mapped event set == landing event set
+  PASS  left: deadzone carried (0.5 == 0.5)
+  PASS  move_to: source-mapped event set == landing event set
+  PASS  move_to: deadzone carried (0.5 == 0.5)
+  PASS  right: source-mapped event set == landing event set
+  PASS  right: deadzone carried (0.5 == 0.5)
+  PASS  ui_accept: source-mapped event set == landing event set
+  PASS  ui_accept: deadzone carried (0.5 == 0.5)
+  PASS  ui_cancel: source-mapped event set == landing event set
+  PASS  ui_cancel: deadzone carried (0.5 == 0.5)
+  PASS  ui_down: source-mapped event set == landing event set
+  PASS  ui_down: deadzone carried (0.5 == 0.5)
+  PASS  ui_end: source-mapped event set == landing event set
+  PASS  ui_end: deadzone carried (0.5 == 0.5)
+  PASS  ui_focus_next: source-mapped event set == landing event set
+  PASS  ui_focus_next: deadzone carried (0.5 == 0.5)
+  PASS  ui_focus_prev: source-mapped event set == landing event set
+  PASS  ui_focus_prev: deadzone carried (0.5 == 0.5)
+  PASS  ui_home: source-mapped event set == landing event set
+  PASS  ui_home: deadzone carried (0.5 == 0.5)
+  PASS  ui_left: source-mapped event set == landing event set
+  PASS  ui_left: deadzone carried (0.5 == 0.5)
+  PASS  ui_page_down: source-mapped event set == landing event set
+  PASS  ui_page_down: deadzone carried (0.5 == 0.5)
+  PASS  ui_page_up: source-mapped event set == landing event set
+  PASS  ui_page_up: deadzone carried (0.5 == 0.5)
+  PASS  ui_right: source-mapped event set == landing event set
+  PASS  ui_right: deadzone carried (0.5 == 0.5)
+  PASS  ui_select: source-mapped event set == landing event set
+  PASS  ui_select: deadzone carried (0.5 == 0.5)
+  PASS  ui_up: source-mapped event set == landing event set
+  PASS  ui_up: deadzone carried (0.5 == 0.5)
+  PASS  up: source-mapped event set == landing event set
+  PASS  up: deadzone carried (0.5 == 0.5)
+  PASS  no 3.x-only event property token survives the migration
+input-map: exit 0
+--------------------------------------------------------------------------
+  PASS  scanned 43 corpus scene/resource files: zero format=2 headers
+formats: exit 0
+# P1 residue scan — the P2–P4 rename-fix checklist
+
+Generated by scripts/check_p1_spine.py --residue over the converted landing corpus (census directories + root game files).
+
+- TileMap usage: 13 finding(s) — first entries: mukunum-akisuwok-mayuk/enemies/EnemySparklingFireball.gd:59, mukunum-akisuwok-mayuk/levels/LevelMap.gd:12, mukunum-akisuwok-mayuk/levels/LevelMap.gd:12, mukunum-akisuwok-mayuk/levels/LevelMap.tscn:16, mukunum-akisuwok-mayuk/levels/Tiles1.tscn:920
+- node-level collision layer/mask (TileMap node rows): 1 finding(s) — first entries: mukunum-akisuwok-mayuk/levels/Tiles1.tscn:920
+- shape extents: 2 finding(s) — first entries: mukunum-akisuwok-mayuk/nodes/DieNode.gd:78, mukunum-akisuwok-mayuk/nodes/DieNode.gd:79
+- angle_to_point: 2 finding(s) — first entries: mukunum-akisuwok-mayuk/enemies/EnemySparklingFireball.gd:20, mukunum-akisuwok-mayuk/player/Player.gd:168
+- apply_impulse call sites: 1 finding(s) — first entries: mukunum-akisuwok-mayuk/player/Player.gd:88
+- MODE_CHARACTER: 4 finding(s) — first entries: mukunum-akisuwok-mayuk/player/Player.gd:39, mukunum-akisuwok-mayuk/player/Player.gd:40, mukunum-akisuwok-mayuk/player/Player.gd:42, mukunum-akisuwok-mayuk/player/PlayerFireball.gd:14
+- to_json / parse_json: 0 finding(s)
+- setget residue: 0 finding(s)
+- DynamicFont / 3.x font resources: 2 finding(s) — first entries: mukunum-akisuwok-mayuk/themes/menu-theme.tres:9207, mukunum-akisuwok-mayuk/themes/menu-theme.tres:9208
+- 3.x Theme resources: 1 finding(s) — first entries: mukunum-akisuwok-mayuk/themes/menu-theme.tres:1
+
+This report is the P2–P4 rename-fix checklist: every class above with a nonzero count is owned by its roadmap phase; a zero count is a stated zero.
+
+--------------------------------------------------------------------------
+  PASS  class 'TileMap usage' enumerated (13 finding(s))
+  PASS  class 'node-level collision layer/mask (TileMap node rows)' enumerated (1 finding(s))
+  PASS  class 'shape extents' enumerated (2 finding(s))
+  PASS  class 'angle_to_point' enumerated (2 finding(s))
+  PASS  class 'apply_impulse call sites' enumerated (1 finding(s))
+  PASS  class 'MODE_CHARACTER' enumerated (4 finding(s))
+  PASS  class 'to_json / parse_json' enumerated (0 finding(s))
+  PASS  class 'setget residue' enumerated (0 finding(s))
+  PASS  class 'DynamicFont / 3.x font resources' enumerated (2 finding(s))
+  PASS  class '3.x Theme resources' enumerated (1 finding(s))
+residue: exit 0
+--------------------------------------------------------------------------
+  PASS  project autoload block declares the expected nine names in order
+  PASS  template + MCP layer entries precede the game entries (source order preserved)
+  PASS  game entries in the source's declaration order
+autoloads: exit 0
+=== checker: ===
+SC-1 content assertions on docs/migration/roadmap.md
+--------------------------------------------------------------------------
+  PASS  file exists at docs/migration/roadmap.md
+  PASS  target state section
+  PASS  rolling workflow contract section
+  PASS  phase graph section
+  PASS  per-point P0..P5 coverage
+  PASS  per-point Scope/Seams/Exit-evidence fields
+  PASS  modernization mandate section
+  PASS  template ownership map section
+  PASS  modernization mandate cites TileMapLayer headliner
+  PASS  mandate cites the witnessed encounter ticket
+  PASS  trap row class: center-vs-corner map_to_local semantics
+  PASS  trap row class: collision-body identity (TileMap/TileMapLayer)
+  PASS  trap row class: shape-size semantics (extents half -> size full)
+  PASS  trap row class: angle direction flip (angle_to_point)
+  PASS  trap row class: impulse argument-order swap
+  PASS  trap row class: character-mode removal (MODE_CHARACTER)
+  PASS  trap row class: collision layer/mask relocation to TileSet physics layers
+  PASS  trap row class: project-settings value/key traps
+  PASS  trap table has >= 8 data rows (found 8)
+  PASS  evergreen update contract section
+  PASS  store-first progress derivation contract stated
+  PASS  in-place revision contract stated
+SC-1: exit 0
+SC-2 derivation diff: doc progress markers vs issue store
+--------------------------------------------------------------------------
+  PASS  marker table present in the doc (>= 6 point rows)
+  PASS  P0 references store ticket #24
+  PASS  P0 marker consistent with the deliverable ticket's store state (selected<->open, delivered<->closed)
+  PASS  no other marker contradicts the store
+SC-2: exit 0
+SC-3 root ROADMAP.md derived rows vs the store
+--------------------------------------------------------------------------
+  PASS  ROADMAP.md carries a #24 row
+  PASS  row appears in a derived table
+  PASS  row names the migration roadmap work
+  PASS  store cross-check: store record #24 numbering matches the row
+  PASS  store cross-check: record title names the migration roadmap document
+  PASS  conversion staging line present (converted design staged for P1+ selection)
+SC-3: exit 0
+=== suite: ===
+ERROR: The remote port number must be between 1 and 65535 (inclusive).
+   at: connect_to_host (core/io/stream_peer_tcp.cpp:69)
+ERROR: Remote Debugger: Unable to connect to host '127.0.0.1:0'.
+   at: create_tcp (core/debugger/remote_debugger_peer.cpp:247)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[2J[H[38;2;233;150;122m
+--------------------------------------------------------------------------------------------------
+GdUnit4 Comandline Tool
+--------------------------------------------------------------------------------------------------[0m
+[38;2;0;191;255mDisabled fail fast![0m
+[38;2;218;165;32m
+Headless mode is ignored by option '--ignoreHeadlessMode'"
+
+Please note that tests that use UI interaction do not work correctly in headless mode.
+Godot 'InputEvents' are not transported by the Godot engine in headless mode and therefore
+have no effect in the test!
+[0m
+Scanning for test suites in: res://test
+[38;2;100;149;237mInstalling GdUnit4 session system hooks.[0m
+[38;2;100;149;237mSession hook 'GdUnitHtmlTestReporter' installed.[0m
+[38;2;100;149;237mSession hook 'GdUnitXMLTestReporter' installed.[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/ProjectLoadTest.gd[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_project_load[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_project_load[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_exists[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_exists[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_loads_as_packed_scene[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_loads_as_packed_scene[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 94ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 107ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_autoloads_register_in_declaration_order[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_autoloads_register_in_declaration_order[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_game_autoloads_boot_live[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_game_autoloads_boot_live[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 2 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 13ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mOverall Summary:[0m[38;2;255;255;255m 5 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m
+[38;2;233;150;122mExecuted test suites: (2/2)[0m
+[38;2;233;150;122mExecuted test cases : (5/5)[0m
+[38;2;233;150;122mTotal execution time: 120ms[0m
+[38;2;255;255;255m [0m[38;2;100;149;237mOpen XML Report at: file:///home/muksihs/git/mukunum-akisuwok-mayuk/mukunum-akisuwok-mayuk/reports/report_27/results.xml[0m
+[38;2;100;149;237mOpen HTML Report at: file:///home/muksihs/git/mukunum-akisuwok-mayuk/mukunum-akisuwok-mayuk/reports/report_27/index.html[0m
+[38;2;233;150;122mExit code: 0[0m
+Run dispose test resources
+Run tests ends with 0
+Run tests ends with 0
