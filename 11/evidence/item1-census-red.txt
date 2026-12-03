@@ -1,0 +1,8 @@
+# Item 2's RED record — pointer to the executed receipts
+
+The landing-side RED was demonstrated by running `check_p1_spine.py --census`
+against the pre-landing tree at Item 1's verification: the output reported the
+per-directory FAIL rows ("assets/.blend: source 4 == landing 0" and the full
+missing-directory set — the recorded census's 57 rows all unmet). The
+resolving GREEN capture is evidence/item2-landing-census.txt (all rows PASS,
+exit 0), re-confirmed by the consolidated sweep's census mode.
