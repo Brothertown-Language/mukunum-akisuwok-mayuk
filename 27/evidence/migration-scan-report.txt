@@ -8,9 +8,9 @@ layer-arg-setcell: 9
 half-cell-offsets: 3
 physics-mask: 0
 collision-evidence: 0
-mapping-evidence: 1
+mapping-evidence: 0
 body-sites: 0
-code-mapping-match: 0
+code-mapping-match: 1
 
 - mukunum-akisuwok-mayuk/levels/LevelMap.gd: map-code-refs at lines [12]
 - mukunum-akisuwok-mayuk/levels/LevelMap.gd: deprecated-members at lines [138, 172, 173, 179, 180]
@@ -20,4 +20,4 @@ code-mapping-match: 0
 - mukunum-akisuwok-mayuk/misc/TestScene.gd: map-code-refs at lines [12]
 - mukunum-akisuwok-mayuk/scripts/maze/PathFinder.gd: map-code-refs at lines [47]
 - mukunum-akisuwok-mayuk/scripts/maze/PathFinder.gd: half-cell-offsets at lines [51]
-- mapping-evidence: tile-id mapping table missing
+- code-mapping-match: lookup entries []... != table rows [(0, ('source_id=0', 'atlas_coords=(0,0)', 'alternative_tile=0')), (1, ('source_id=1', 'atlas_coords=(0,0)', 'alternative_tile=0')), (2, ('source_id=2', 'atlas_coords=(0,0)', 'alternative_tile=0'))]... (0 vs 24 entries)
