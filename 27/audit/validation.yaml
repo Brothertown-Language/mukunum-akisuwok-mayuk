@@ -76,6 +76,18 @@ plan:
         remediation: "item 6's tier note corrected: the portal centering rides item 10's behavioral half; the waypoint deletion verifies structurally via this item's scan class"
     remediation_outcomes: "also verified clean by the reviewer: item 6's R-3-letter constructor-contract reading judged consistent (not divergence); coverage, other ordering, instruments, scope, atomicity/grain, instrument-nature, surface coverage, safety, structure all clean"
     outcome: "both findings remediated in place; re-validation dispatch follows"
+  - round: 3
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc3469046ffeYcs6ELgwgE0VOP)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "round-3 plan re-validation (both round-2 remediations verified against the research card, the live scenes, and a plan-wide RED-field sweep; residual sweep; full defect-class judgment; live derivation checks on the 24-id claim and the nine-site decomposition)"
+    remediation_outcomes: "both round-2 remediations verified genuinely fixed (the quadrant disposition grounded in the research card's recorded rename fact with zero spec quadrant mentions anywhere; all eleven RED fields pin-free — plan-wide zero matches); one new finding surfaced"
+    findings:
+      - class: "internal inconsistency / incomplete derivation (cross-reference insufficiency: the stated construction sources do not carry the required content)"
+        ground: "item 1's baseline expectation table claimed construction from 'the P1 residue scan's inventory and the spec's named sites' — neither source carries the deprecated-scene-rows baseline (the residue scan records no property-row entries; the spec names no per-row site or count), yet item 3's RED requires the three live scene rows in the baseline (Tiles1.tscn's typed-node cell_size/format rows and the map instance's dead quadrant override) and its GREEN requires those classes zero — an implementer building the table from the two named sources alone hits a report mismatch the stated sources cannot resolve"
+        remediation: "the table's provenance restated: the scan's own live pre-migration inventory of the corpus at this cycle's start anchors the table (its three deprecated-scene-rows entries named), with the P1 residue scan's counts and the spec's named sites as the recorded cross-checks for the classes they carry; item 1's GREEN scoped the same way"
+    outcome: "the one finding remediated in place; re-validation dispatch follows"
   - round: 2
     date: "2026-12-03"
     reviewer: "fresh-context subagent (ses_dc34e77ccffeZMCeNu0wIEwZRn)"
