@@ -1,0 +1,412 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+Starting conversion.
+Trying to convert	1/203 file - "icon.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	2/203 file - "world_environment.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	3/203 file - "default_env.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	4/203 file - "default_bus_layout.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	5/203 file - "NumbersMaze.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	6/203 file - "project.godot" with size - 13 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	7/203 file - "audio/SoundFx.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	8/203 file - "audio/SoundFx.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	9/203 file - "audio/NumberAudio.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	10/203 file - "audio/NumberAudio.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	11/203 file - "audio/Music.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	12/203 file - "audio/Audio.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	13/203 file - "audio/effects/fireball2.wav.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	14/203 file - "audio/effects/pick_up.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	15/203 file - "audio/effects/fireball2.mp3.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	16/203 file - "audio/effects/ding.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	17/203 file - "audio/effects/plink.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	18/203 file - "audio/effects/growl.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	19/203 file - "audio/effects/level_finished.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	20/203 file - "audio/effects/explode.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	21/203 file - "audio/effects/fireball-ended.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	22/203 file - "audio/effects/drop_it.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	23/203 file - "audio/effects/fireball1.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	24/203 file - "audio/effects/explodemini.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	25/203 file - "audio/effects/box_moved.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	26/203 file - "audio/music-startmenu/George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	27/203 file - "audio/music/AlexBeroza_-_No_M_s_Secretos_2.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	28/203 file - "audio/music/DoKashiteru_-_Yiourgh.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	29/203 file - "audio/music/duncan_beattie_-_sevenhundredbeats.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	30/203 file - "audio/music/AlexBeroza_-_No_M_s_Secretos.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	31/203 file - "audio/music/Pitx_-_Black_Rainbow.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	32/203 file - "audio/music/spinmeister_-_Intergalactic_Journey.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	33/203 file - "audio/music/volfoniq_-_Spatial_Cafeine_Dub.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	34/203 file - "audio/music/spinmeister_-_Techno_Twang.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	35/203 file - "audio/music/Psykick_-_Over_Here.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	36/203 file - "audio/music/airtone_-_tokyoStreet_1.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	37/203 file - "audio/music/DoKashiteru_-_ditto_ditto_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	38/203 file - "audio/music/scottaltham_-_Never_Heard_a_Rhyme_Like_This_Before.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	39/203 file - "audio/numbers/18.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	40/203 file - "audio/numbers/14.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	41/203 file - "audio/numbers/40.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	42/203 file - "audio/numbers/90_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	43/203 file - "audio/numbers/50.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	44/203 file - "audio/numbers/13.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	45/203 file - "audio/numbers/700.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	46/203 file - "audio/numbers/6.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	47/203 file - "audio/numbers/600.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	48/203 file - "audio/numbers/60.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	49/203 file - "audio/numbers/500.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	50/203 file - "audio/numbers/50_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	51/203 file - "audio/numbers/400.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	52/203 file - "audio/numbers/1.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	53/203 file - "audio/numbers/11.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	54/203 file - "audio/numbers/300.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	55/203 file - "audio/numbers/5.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	56/203 file - "audio/numbers/20_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	57/203 file - "audio/numbers/200.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	58/203 file - "audio/numbers/60_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	59/203 file - "audio/numbers/0.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	60/203 file - "audio/numbers/12.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	61/203 file - "audio/numbers/100.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	62/203 file - "audio/numbers/17.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	63/203 file - "audio/numbers/3.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	64/203 file - "audio/numbers/30.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	65/203 file - "audio/numbers/20.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	66/203 file - "audio/numbers/70.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	67/203 file - "audio/numbers/2.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	68/203 file - "audio/numbers/70_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	69/203 file - "audio/numbers/80_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	70/203 file - "audio/numbers/15.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	71/203 file - "audio/numbers/80.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	72/203 file - "audio/numbers/30_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	73/203 file - "audio/numbers/90.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	74/203 file - "audio/numbers/16.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	75/203 file - "audio/numbers/10.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	76/203 file - "audio/numbers/800.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	77/203 file - "audio/numbers/19.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	78/203 file - "audio/numbers/8.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	79/203 file - "audio/numbers/4.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	80/203 file - "audio/numbers/7.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	81/203 file - "audio/numbers/40_.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	82/203 file - "audio/numbers/900.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	83/203 file - "audio/numbers/9.ogg.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	84/203 file - "enemies/EnemySparklingFireball.tscn" with size - 2 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	85/203 file - "enemies/EnemySparklingFireball.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	86/203 file - "enemies/EnemyBase.tscn" with size - 1 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	87/203 file - "enemies/EnemyBase.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	88/203 file - "fonts/CherokeeHandone-64-outlined.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	89/203 file - "fonts/CherokeeHandone-96-outlined.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	90/203 file - "fonts/CherokeeHandone-96.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	91/203 file - "fonts/CherokeeHandone-64.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	92/203 file - "fonts/CherokeeHandone-128-outlined.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	93/203 file - "fonts/CherokeeHandone-48.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	94/203 file - "fonts/CherokeeHandone-128.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	95/203 file - "fonts/data/CherokeeHandone-data.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	96/203 file - "graphics/dice/d3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	97/203 file - "graphics/dice/d2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	98/203 file - "graphics/dice/d80.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	99/203 file - "graphics/dice/d1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	100/203 file - "graphics/dice/d20.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	101/203 file - "graphics/dice/d5.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	102/203 file - "graphics/dice/d4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	103/203 file - "graphics/dice/d6.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	104/203 file - "graphics/dice/d300.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	105/203 file - "graphics/enemies/sparkling-fireball.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	106/203 file - "graphics/explosions/explosion 1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	107/203 file - "graphics/fireballs/explosion-column-4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	108/203 file - "graphics/fireballs/fireball sheet.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	109/203 file - "graphics/floor-tiles/wall.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	110/203 file - "graphics/floor-tiles/floor-portal.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	111/203 file - "graphics/floor-tiles/floor4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	112/203 file - "graphics/floor-tiles/floor3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	113/203 file - "graphics/floor-tiles/floor2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	114/203 file - "graphics/floor-tiles/floor1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	115/203 file - "graphics/floor-tiles/floor0.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	116/203 file - "graphics/floor-tiles/128x128/wall.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	117/203 file - "graphics/floor-tiles/128x128/floor-portal.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	118/203 file - "graphics/floor-tiles/128x128/floor4.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	119/203 file - "graphics/floor-tiles/128x128/floor3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	120/203 file - "graphics/floor-tiles/128x128/floor2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	121/203 file - "graphics/floor-tiles/128x128/floor1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	122/203 file - "graphics/floor-tiles/128x128/floor0.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	123/203 file - "graphics/misc/floor-portal.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	124/203 file - "graphics/on-screen-controls/shadedDark/shadedDark27.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	125/203 file - "graphics/on-screen-controls/shadedDark/shadedDark24.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	126/203 file - "graphics/on-screen-controls/shadedDark/shadedDark45.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	127/203 file - "graphics/on-screen-controls/shadedDark/shadedDark25.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	128/203 file - "graphics/on-screen-controls/shadedDark/shadedDark26.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	129/203 file - "graphics/player/nn-02-ch003.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	130/203 file - "graphics/player/nn-01-ch003-384x384.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	131/203 file - "graphics/player/nn-01-ch003-352x352.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	132/203 file - "graphics/splash/logo.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	133/203 file - "graphics/tilesets/test-tiles2.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	134/203 file - "graphics/tilesets/test-tiles.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	135/203 file - "graphics/tilesets/tiles-3.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	136/203 file - "levels/LevelMap.gd" with size - 6 KB
+    File was changed, conversion took 5 ms.
+Trying to convert	137/203 file - "levels/LevelMap.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	138/203 file - "levels/Tiles1.tscn" with size - 19 KB
+    File was changed, conversion took 13 ms.
+Trying to convert	139/203 file - "main/Main.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	140/203 file - "main/Music.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	141/203 file - "main/Main.gd" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	142/203 file - "main/World.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	143/203 file - "misc/TestScene.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	144/203 file - "misc/TestScene.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	145/203 file - "misc/TestMarker.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	146/203 file - "nodes/FloorPortal.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	147/203 file - "nodes/FadeOutIn.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	148/203 file - "nodes/WarpInAreaDetect.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	149/203 file - "nodes/SlotButtonNode.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	150/203 file - "nodes/SlotButtonNode.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	151/203 file - "nodes/PackedScenes.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	152/203 file - "nodes/WarpInAreaDetect.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	153/203 file - "nodes/FloorPortal.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	154/203 file - "nodes/FadeOutIn.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	155/203 file - "nodes/DieNode.tscn" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	156/203 file - "nodes/DieNode.gd" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	157/203 file - "nodes/DieExplosionAnimationPlayer.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	158/203 file - "nodes/DieExplosion.tscn" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	159/203 file - "nodes/DieExplosion.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	160/203 file - "nodes/PackedScenes.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	161/203 file - "player/Player.tscn" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	162/203 file - "player/PlayerFireball.tscn" with size - 6 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	163/203 file - "player/PlayerFireball.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	164/203 file - "player/Player.gd" with size - 5 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	165/203 file - "scripts/Utils.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	166/203 file - "scripts/ChallengeAudioText.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	167/203 file - "scripts/Consts.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	168/203 file - "scripts/classes/GameSettingsClass.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	169/203 file - "scripts/classes/AboutTextClass.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	170/203 file - "scripts/classes/HowToPlayText.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	171/203 file - "scripts/classes/GameSlot.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	172/203 file - "scripts/dice/DieTracker.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	173/203 file - "scripts/dice/DieTracker.gd" with size - 3 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	174/203 file - "scripts/dice/Challenges.gd" with size - 3 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	175/203 file - "scripts/maze/PathFinder.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	176/203 file - "scripts/maze/MazeGenerator.gd" with size - 4 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	177/203 file - "text/imgs/shadedDark36.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	178/203 file - "text/imgs/shadedDark38.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	179/203 file - "text/imgs/shadedDark39.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	180/203 file - "text/imgs/shadedDark45-double-flipped.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	181/203 file - "text/imgs/shadedDark45.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	182/203 file - "text/imgs/shadedDark43.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	183/203 file - "themes/menu-theme.tres" with size - 6786 KB
+    Checking file took 0 ms.
+    ERROR: File has exceeded the maximum size allowed - 4096 KB
+Trying to convert	184/203 file - "ui/9patch/Blocks_01_128x128_Alt_04_003x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	185/203 file - "ui/9patch/Blocks_01_128x128_Alt_04_002x.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	186/203 file - "ui/backdrops/background-1.png.import" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	187/203 file - "ui/backdrops/backdrop.tscn" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	188/203 file - "ui/hud/PlayerHud.gd" with size - 1 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	189/203 file - "ui/hud/PlayerHud.tscn" with size - 9 KB
+    File was changed, conversion took 7 ms.
+Trying to convert	190/203 file - "ui/hud/PlayerHud-StyleBoxFlat.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	191/203 file - "ui/menus/OptionsMenu.tscn" with size - 9 KB
+    File was changed, conversion took 6 ms.
+Trying to convert	192/203 file - "ui/menus/title-bar-style-box.tres" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	193/203 file - "ui/menus/StartMenu.tscn" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	194/203 file - "ui/menus/StartMenu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	195/203 file - "ui/menus/SelectGameSlot.tscn" with size - 4 KB
+    File was changed, conversion took 3 ms.
+Trying to convert	196/203 file - "ui/menus/SelectGameSlot.gd" with size - 2 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	197/203 file - "ui/menus/AboutMenu.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	198/203 file - "ui/menus/HowToPlay.tscn" with size - 5 KB
+    File was changed, conversion took 4 ms.
+Trying to convert	199/203 file - "ui/menus/BaseMenu.gd" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	200/203 file - "ui/menus/BaseMenu.tscn" with size - 0 KB
+    File was changed, conversion took 1 ms.
+Trying to convert	201/203 file - "ui/menus/HowToPlay.gd" with size - 0 KB
+    File was changed, conversion took 0 ms.
+Trying to convert	202/203 file - "ui/menus/AboutMenu.tscn" with size - 4 KB
+    File was changed, conversion took 2 ms.
+Trying to convert	203/203 file - "ui/menus/OptionsMenu.gd" with size - 1 KB
+    File was changed, conversion took 1 ms.
+Conversion ended - all files(203), converted files: (202), not converted files: (1).
+Conversion of all files took      0.563 seconds.
