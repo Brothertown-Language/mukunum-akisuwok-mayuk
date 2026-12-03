@@ -29,4 +29,23 @@ spec:
     scope: "full-artifact re-validation (round 3) — the round-2 remediation verified in place: SC-12's restated mechanism checked against DieNode.gd:70–84 (the throw site :78, the :80 reassignment, the :81–84 modulate branch) and DieNode.tscn:9–10/26; the discriminating-size basis (d20/d80 36×36, d300 48×48 vs the scene stub's 30×30) confirmed against the live asset listing; the scoping-verdict verification re-ran clean"
     findings: []
     outcome: "zero-finding terminal cycle — the reviewer's closure: the instrument can genuinely fail pre-repair (the round-2 defect remediated, not reworded); the scoping verdict held (enumeration complete, no stale surviving reference, the remote mirror clean); layout, traceability (R-1…R-8 ↔ SC-1…SC-12, no orphans), decomposition, instrument capability, and repo-boundary containment all clean; the spec waits for the developer's authorization before plan"
+plan:
+  - round: 1
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc1b41c2cffeQ4HKuq5SUhISKr)"
+    verdict: FAIL
+    findings:
+      - class: "broken ordering / internal inconsistency (validation classes 2+5)"
+        ground: "the old items 2/3 split created a RED-dependency cycle (item 2's RED depended on item 3's artifact; item 3's RED required the unrepaired node item 2 removes); line-78 'no cycles' claim false as written"
+        remediation: "items 2 and 3 merged into one atomic item (the suite authored within the item: authored → RED captured → edit → GREEN); dependency order renumbered 1–5; §4 acyclicity restated"
+      - class: "factually wrong RED against the live instrument (classes 9+7)"
+        ground: "the fail-filter (check_migration_doc.py's migration_mode, check_p1_spine.py:724–726) silently filters unknown class names to empty and exits 0 — the stated RED ('errors with an unknown class') exits green live"
+        remediation: "RED restated to the silent-selection behavior; unknown-class rejection added to item 1's deliverable/GREEN"
+    outcome: "remediated in place; round-2 dispatch follows"
+  - round: 2
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc1b202a2ffeVoKyqTMYNDsR54)"
+    verdict: PASS
+    findings: []
+    outcome: "zero-finding terminal cycle — both prior remediations verified against live ground (the merged item-2 cycle stated at plan lines 28–34/69; the silent-filter RED matching check_p1_spine.py:726's live behavior); SC coverage both directions clean (all 12 SCs, no orphans, spec §6 cross-checked); REDs fail against the live corpus; structure, tier marks, instruments, atomicity, and scope containment clean"
 
