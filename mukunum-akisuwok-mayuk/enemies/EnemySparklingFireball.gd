@@ -56,7 +56,7 @@ func explode_check(body:Node)->void:
 			animationPlayer.seek(0.75)
 		mutex.unlock()
 		return
-	if not body is TileMap:
+	if not body is TileMapLayer:
 		explode()
 	mutex.unlock()
 	

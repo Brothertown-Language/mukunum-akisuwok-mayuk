@@ -14,8 +14,6 @@ anchor_bottom = 1.0
 stretch_mode = 2
 
 [node name="TileMap" parent="." instance=ExtResource("1")]
-cell_quadrant_size = 32
-collision_mask = 0
 
 [node name="Music" parent="." instance=ExtResource("3")]
 

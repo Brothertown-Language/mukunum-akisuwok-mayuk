@@ -4,12 +4,46 @@ class_name LevelMap
 
 const path="res://audio/music"
 
+# tile-id vocabulary — the recorded mapping (P2: painter id -> [source_id, atlas_coords, alternative_tile])
+# onto the delivered TileSet's sources/atlas-coords/alternatives; every id the
+# paint flow uses (wall bitmask 0-15, borders 16-19, corners 20-23).
+const TILE_ID_MAPPING:Dictionary = {
+	0: [0, Vector2i(0, 0), 0],
+	1: [1, Vector2i(0, 0), 0],
+	2: [2, Vector2i(0, 0), 0],
+	3: [3, Vector2i(0, 0), 0],
+	4: [4, Vector2i(0, 0), 0],
+	5: [5, Vector2i(0, 0), 0],
+	6: [6, Vector2i(0, 0), 0],
+	7: [7, Vector2i(0, 0), 0],
+	8: [8, Vector2i(0, 0), 0],
+	9: [9, Vector2i(0, 0), 0],
+	10: [10, Vector2i(0, 0), 0],
+	11: [11, Vector2i(0, 0), 0],
+	12: [12, Vector2i(0, 0), 0],
+	13: [13, Vector2i(0, 0), 0],
+	14: [14, Vector2i(0, 0), 0],
+	15: [15, Vector2i(0, 0), 0],
+	16: [16, Vector2i(0, 0), 0],
+	17: [17, Vector2i(0, 0), 0],
+	18: [18, Vector2i(0, 0), 0],
+	19: [19, Vector2i(0, 0), 0],
+	20: [20, Vector2i(0, 0), 0],
+	21: [21, Vector2i(0, 0), 0],
+	22: [22, Vector2i(0, 0), 0],
+	23: [23, Vector2i(0, 0), 0],
+}
+
+func _paint(cell:Vector2i, id:int)->void:
+	var t:Array = TILE_ID_MAPPING[id]
+	map.set_cell(cell, t[0], t[1], t[2])
+
 @onready var die_ps:PackedScene = PackedScenes.DieNode
 @onready var portal_ps:PackedScene = PackedScenes.FloorPortal
 @onready var warpin_ps:PackedScene = PackedScenes.WarpInAreaDetect
 @onready var EnemySparklingFireball:PackedScene = PackedScenes.EnemySparklingFireball
 
-@onready var map:TileMap = $TileMap
+@onready var map:TileMapLayer = $TileMap
 @onready var backdrop:TextureRect = $Backdrop
 @onready var music:Music = $Music
 @onready var repeatTimer:Timer = $AudioRepeatTimer
@@ -130,12 +164,12 @@ func generate()->void:
 	mg.level=level
 	mg.generate()
 	
-	map.set_cell(0, Vector2i(-1, -1), 20)
-	map.set_cell(0, Vector2i(mg.width, -1), 21)
-	map.set_cell(0, Vector2i(-1, mg.height), 22)
-	map.set_cell(0, Vector2i(mg.width, mg.height), 23)
+	_paint(Vector2i(-1, -1), 20)
+	_paint(Vector2i(mg.width, -1), 21)
+	_paint(Vector2i(-1, mg.height), 22)
+	_paint(Vector2i(mg.width, mg.height), 23)
 	
-	pathFinder = PathFinder.new(mg.width, mg.height, map.cell_size)
+	pathFinder = PathFinder.new(mg.width, mg.height, map.tile_set.tile_size)
 
 	for y in range(0, mg.height):
 		for x in range(0, mg.width):
@@ -154,30 +188,28 @@ func generate()->void:
 			if wall.w:
 				ix|=8
 			
-			map.set_cell(0, Vector2i(x, y), ix)
+			_paint(Vector2i(x, y), ix)
 			
 			if y==0:
-				map.set_cell(0, Vector2i(x, -1), 16)
+				_paint(Vector2i(x, -1), 16)
 			if y==mg.height-1:
-				map.set_cell(0, Vector2i(x, mg.height), 18)
+				_paint(Vector2i(x, mg.height), 18)
 			if x==0:
-				map.set_cell(0, Vector2i(-1, y), 19)
+				_paint(Vector2i(-1, y), 19)
 			if x==mg.width-1:
-				map.set_cell(0, Vector2i(mg.width, y), 17)
+				_paint(Vector2i(mg.width, y), 17)
 				
 	for portal in mg.portals:
 		if portal is Vector2:
 			var world_portal:Vector2
-			world_portal = map.map_to_local(portal) # top left corner
-			world_portal.x+=map.cell_size.x/2
-			world_portal.y+=map.cell_size.y/2
+			world_portal = map.map_to_local(portal) # cell center
 			portals.append(world_portal)
 			
 	var floorNumber:int = level % 5
 	backdrop.texture = load("res://graphics/floor-tiles/floor"+str(floorNumber)+".png")
 	backdrop.global_position=Vector2.ZERO#(64,64)
-	backdrop.size.x=map.cell_size.x*mg.width
-	backdrop.size.y=map.cell_size.y*mg.height
+	backdrop.size.x=map.tile_set.tile_size.x*mg.width
+	backdrop.size.y=map.tile_set.tile_size.y*mg.height
 	
 	size=Vector2(backdrop.size.x, backdrop.size.y)
 
@@ -186,6 +218,7 @@ func generate()->void:
 	music.play()
 
 	challenges=Challenges.new(level)
+	add_child(challenges)
 	
 	dieTracker.reset(level)
 	dieTracker.remaining=challenges.challengeTotalValue

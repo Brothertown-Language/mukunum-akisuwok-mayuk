@@ -111,7 +111,7 @@ func _on_body_entered(body: Node) -> void:
 		explode(body.is_in_group(Consts.PLAYER_EXPLOSION))
 		return
 		
-	if body is TileMap or Utils.is_type(body, "DieNode"):
+	if body is TileMapLayer or Utils.is_type(body, "DieNode"):
 		sfx.effect(Consts.fx.plink)
 		return
 

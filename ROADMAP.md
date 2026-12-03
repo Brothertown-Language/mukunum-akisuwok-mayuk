@@ -2,7 +2,7 @@
 
 The Modern Mohegan numbers maze. This document is the project's roadmap — a derived, evergreen view of the issue store (`.issues/`): where the project has been, what comes next and in what order, and what's deliberately not spec'd yet. Change the store first; this document follows.
 
-**Where this is headed:** the maze runs on Godot 4.7+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, this roadmap itself, the game project's template baseline, the engine launcher, and the headless test harness; what remains is the conversion ladder — port the 3.x maze code onto that base until the core loop runs verified, staged as P1–P5 on `docs/migration/roadmap.md` (P1 selected) — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
+**Where this is headed:** the maze runs on Godot 4.7+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, this roadmap itself, the game project's template baseline, the engine launcher, and the headless test harness; what remains is the conversion ladder — port the 3.x maze code onto that base until the core loop runs verified, staged as P1–P5 on `docs/migration/roadmap.md` (P1 delivered — PR #26; P2 selected — #27) — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
 
 ## Delivered
 
@@ -19,6 +19,7 @@ Closed tickets — their work no longer gates anything:
 | 9 | Godot engine launcher + godot_mcp plugin integration (part of #2) | closed |
 | 3 | gdUnit4 headless test harness | closed |
 | 24 | Godot 3.x→4.7+ conversion — migration roadmap document (P0) `docs/migration/roadmap.md` | closed (documentation) |
+| 11 | Godot 3.x→4.7+ conversion — P1: ingest + conversion spine | closed (PR #26 merged 2026-12-03) |
 
 The founding governance record is in place; the game-studio agent layer (roles, skill cards, validators) is installed; any fresh clone provisions the vendored Godot 4.7-stable binary and the `gdmcp` CLI with one idempotent script; the roadmap — this document — is itself delivered; and the #2 environment umbrella was closed by developer instruction (its coordination content lives in the delivered #8 record and environment doc, and #9's own record — its history stays in the store).
 
@@ -28,7 +29,7 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 
 | # | Work | State | Why here |
 |---|---|---|---|
-| 11 | Godot 3.x→4.7+ conversion — P1: ingest + conversion spine | open (needs-approval) | current: P1 of the conversion staging — the port record revised into this point's ticket; lands into #4's baseline, probed on #3's harness surface, runs on #8's binary, named per #18's contract — own §5 table |
+| 27 | Godot 3.x→4.7+ conversion — P2: level spine — TileSet rebuild + TileMapLayer migration | open | current: P2 of the conversion staging — the level spine (levels scenes + map-API code) migrates onto TileMapLayer; probe answer + tile vocabulary recorded for P3 — own spec, PR pending |
 | 5 | Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference #15; asset acquisition plumbing #14) | open (needs-approval) | umbrella; closes when its parts close — grounded in #1's content-gate context (its own §5) |
 | 14 | Asset acquisition plumbing — manifest-driven itch.io fetch + inventory/attribution checker (part of #5) | open (needs-approval) | #5's acquisition part — own §5 table (its #4 row marked not needed for this deliverable) |
 | 15 | Curated Godot engine reference (part of #5) | open (needs-approval) | #5's reference part — own §5 table |
@@ -39,7 +40,7 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 Deliberate deferrals, recorded in the store but not yet spec'd — never tickets here:
 
 - Mohegan language-content replacement (word/audio) — gated by the entry-canon rule, the consultation register, and the tribal-property gate (cites: #1 gates R-5/R-7/R-8)
-- The Godot 3.x→4.7+ conversion's later phases — P2–P5 on `docs/migration/roadmap.md` (the migration roadmap's staged points): file at their point selection per the rolling workflow contract (P1's ticket is the revised #11 record — spec'd, awaiting approval; #23's TileMap deprecation encounter closes via the spec'd migration) (cites: #24 design of record)
+- The Godot 3.x→4.7+ conversion's later phases — P3–P5 on `docs/migration/roadmap.md` (the migration roadmap's staged points): file at their point selection per the rolling workflow contract (P1 delivered as PR #26; P2's ticket is #27 — spec'd; #23's TileMap deprecation encounter closes via the spec'd migration) (cites: #24 design of record)
 - The audio-pipeline workstream (cites: #1 §2 staging sentence)
 - Export presets (android/html5/tv) (cites: #4/#11 exclusion records)
 - itch publishing (cites: #4/#11 exclusion records)
