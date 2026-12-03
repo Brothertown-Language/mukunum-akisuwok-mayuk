@@ -147,4 +147,4 @@ Every SC covered (SC-1: items 1, 3, 7, 8; SC-2: 5, 9; SC-3: 8, 9, 10; SC-4: 10; 
 - **Behavioral runs**: item 10's driver run (the SC-3 painted-output parity, SC-4 wall contact, SC-5 portal centers) and item 4's probe run ride `scripts/run-tests.sh` headlessly through the vendored binary; these run at cycle time and at PR-check (the same default smoke gate — no heavyweight tier exists in this plan).
 - **Recorded evidence (not dispatch outputs)**: `.issues/27/evidence/collision-body-identity.md` (item 4's measured answer) and `.issues/27/evidence/tile-id-mapping.md` (item 5's recorded table) — the ticket's evidence artifacts P3 consumes.
 
-🤖 Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash)
+🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
