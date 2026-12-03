@@ -25,3 +25,18 @@ spec:
         ground: "the cell_size parse-mechanics claim (dead members on the deprecated class) contradicted the cited research card verbatim and was empirically false — the 4.7 engine API dump shows no cell_size on either class; a GDScript probe shows the reads pass --check-only under the analyzer's unknown-member tolerance and fail at runtime (Invalid access to property or key 'cell_size') — live-fatal sites in the paint flow"
         remediation: "the problem statement restated to the runtime-fatal mechanism; the doc-sources table records the engine-API/probe verification"
     outcome: "all six findings remediated in place; re-validation dispatch follows"
+  - round: 2
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc37759f6ffeuEsDY20HHLe8P3)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "round-2 re-validation (the six round-1 remediations re-verified against corpus, records, store, engine extension-API dump; residual-instance sweep over §1–§7; full defect-class and analysis-family judgment)"
+    remediation_outcomes: "five of six round-1 remediations verified genuinely fixed; the sixth (the scan-description restatement) fixed three of five sub-attributions with both residues in one §1 sentence — the reviewer's loop note: remediation-partial, not spin"
+    findings:
+      - class: "fabricated claims (misstated current state) / cross-reference sufficiency"
+        ground: "the §1 parenthetical attributed the residue scan's combined node-level collision-layer/mask class row to 'the dead mask row at Tiles1.tscn:920' — false on two counts: Tiles1.tscn:920 is the typed TileMap node row (the class's detector and its actual single finding; its block carries no mask row) and the dead collision_mask = 0 row lives on the LevelMap.tscn instance at :18 — as §1's own first sentence states, so the parenthetical contradicted the artifact; the scan never recorded the mask row (an instance row does not match the typed-node detector) — its records are the delivered map scene (§7) and R-6's basis"
+        remediation: "the parenthetical restated: the scan class's single finding named as the typed node row at Tiles1.tscn:920; the dead mask row's home (LevelMap.tscn:18, per the first sentence) and its record homes (the delivered map scene row + R-6's basis) restated"
+      - class: "cross-reference sufficiency (claim cites sources the sources do not carry)"
+        ground: "the §1 attribution 'the set_cell provisionals, the offset sites, and the cell_size reads are recorded in the code and in P1's discovery and reconciliation records' is true only for the provisionals (reconciliation-record.md carries them) — both P1 records, read in full, carry no entry for the offset sites or the cell_size reads; their record homes are the code, the migration roadmap's trap row 1, the research card's center-semantics row, and this validation record's round 1 (engine-API dump + runtime probe)"
+        remediation: "the attribution split: the provisionals alone attributed to P1's records; the offset sites to the code + roadmap trap row 1 + research card center-semantics row; the cell_size runtime-fatal behavior to the code + this validation record's round 1"
+    outcome: "both findings remediated in place in the same §1 passage (a bounded in-place revision per the round-1 class, per the reviewer's loop note); re-validation dispatch follows"
