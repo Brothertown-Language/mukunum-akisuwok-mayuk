@@ -1,0 +1,53 @@
+--------------------------------------------------------------------------
+  PASS  event serialization mapping table carries rows
+  PASS  action-name set equals the source's (all 24 declared actions)
+  PASS  btn_a: source-mapped event set == landing event set
+  PASS  btn_a: deadzone carried (0.5 == 0.5)
+  PASS  btn_b: source-mapped event set == landing event set
+  PASS  btn_b: deadzone carried (0.5 == 0.5)
+  PASS  btn_select: source-mapped event set == landing event set
+  PASS  btn_select: deadzone carried (0.5 == 0.5)
+  PASS  btn_start: source-mapped event set == landing event set
+  PASS  btn_start: deadzone carried (0.5 == 0.5)
+  PASS  btn_x: source-mapped event set == landing event set
+  PASS  btn_x: deadzone carried (0.5 == 0.5)
+  PASS  btn_y: source-mapped event set == landing event set
+  PASS  btn_y: deadzone carried (0.5 == 0.5)
+  PASS  down: source-mapped event set == landing event set
+  PASS  down: deadzone carried (0.5 == 0.5)
+  PASS  left: source-mapped event set == landing event set
+  PASS  left: deadzone carried (0.5 == 0.5)
+  PASS  move_to: source-mapped event set == landing event set
+  PASS  move_to: deadzone carried (0.5 == 0.5)
+  PASS  right: source-mapped event set == landing event set
+  PASS  right: deadzone carried (0.5 == 0.5)
+  PASS  ui_accept: source-mapped event set == landing event set
+  PASS  ui_accept: deadzone carried (0.5 == 0.5)
+  PASS  ui_cancel: source-mapped event set == landing event set
+  PASS  ui_cancel: deadzone carried (0.5 == 0.5)
+  PASS  ui_down: source-mapped event set == landing event set
+  PASS  ui_down: deadzone carried (0.5 == 0.5)
+  PASS  ui_end: source-mapped event set == landing event set
+  PASS  ui_end: deadzone carried (0.5 == 0.5)
+  PASS  ui_focus_next: source-mapped event set == landing event set
+  PASS  ui_focus_next: deadzone carried (0.5 == 0.5)
+  PASS  ui_focus_prev: source-mapped event set == landing event set
+  PASS  ui_focus_prev: deadzone carried (0.5 == 0.5)
+  PASS  ui_home: source-mapped event set == landing event set
+  PASS  ui_home: deadzone carried (0.5 == 0.5)
+  PASS  ui_left: source-mapped event set == landing event set
+  PASS  ui_left: deadzone carried (0.5 == 0.5)
+  PASS  ui_page_down: source-mapped event set == landing event set
+  PASS  ui_page_down: deadzone carried (0.5 == 0.5)
+  PASS  ui_page_up: source-mapped event set == landing event set
+  PASS  ui_page_up: deadzone carried (0.5 == 0.5)
+  PASS  ui_right: source-mapped event set == landing event set
+  PASS  ui_right: deadzone carried (0.5 == 0.5)
+  PASS  ui_select: source-mapped event set == landing event set
+  PASS  ui_select: deadzone carried (0.5 == 0.5)
+  PASS  ui_up: source-mapped event set == landing event set
+  PASS  ui_up: deadzone carried (0.5 == 0.5)
+  PASS  up: source-mapped event set == landing event set
+  PASS  up: deadzone carried (0.5 == 0.5)
+  PASS  no 3.x-only event property token survives the migration
+input-map: exit 0
