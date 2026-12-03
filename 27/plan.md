@@ -160,3 +160,18 @@ Every SC covered (SC-1: items 1, 3, 7, 8; SC-2: 5, 9; SC-3: 8, 9, 10; SC-4: 10; 
 - **Recorded evidence (not dispatch outputs)**: `.issues/27/evidence/collision-body-identity.md` (item 4's measured answer) and `.issues/27/evidence/tile-id-mapping.md` (item 5's recorded table) — the ticket's evidence artifacts P3 consumes.
 
 🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
+
+## 7. Mid-cycle re-evaluation record (verify pass, 2026-12-03)
+
+- Fresh-context verify verdict: PASS on SC-1..SC-9; one S3 finding — the item-10
+  instrument literally required the suite gate to exit 0 while gdUnit's orphan
+  warning (3 leaked nodes: the driver's non-auto_freed contact body + one
+  pre-existing `Challenges` tree orphan per `generate()` boot) produced exit 101.
+- Remediation, not amendment: the driver's body is auto_freed; the pre-existing
+  orphan is fixed in the delivered line — `LevelMap.gd` parents the
+  `Challenges` data node (`implements-tree-neutral`, the live game leaked it the
+  same way). Post-remediation `bash scripts/run-tests.sh` exits 0, 9/9 cases,
+  0 orphans. The plan's item-10 instrument wording ("exits 0") is now met as
+  written; no wording amendment needed.
+- Also recorded: the gdUnit orphan-detection detail collection
+  (`collect_orphan_node_details`) identified the leak class.
