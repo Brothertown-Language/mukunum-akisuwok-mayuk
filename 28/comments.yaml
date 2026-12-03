@@ -30,3 +30,18 @@ comments:
     has no remote palette entry). No closure performed; no implementation entered;
     plan/implementation stay on #30''s developer gates.'
   timestamp: '2026-12-03T20:33:26+00:00'
+- type: internal
+  body: 'Closure reconciliation per ticket-state hygiene (remote anchors reality):
+    the developer closed this ticket on the tracker at 2026-12-03T20:37:23Z, stating
+    grounds that the record is performative — it never produces a PR of its own and
+    its fix is governed by mukunum-akisuwok-mayuk#30 (verbatim register: ''bullshit
+    performative crap ... because you told me #30 fixes it''). Local state reconciled:
+    closed/not_planned; needs-approval removed both sides (supersession closure, the
+    label rule). Grounds of record: the 2026-12-03 triage''s actionable verdict routed
+    the defect''s requirement into #30 (R-2/SC-3; decision 7 promotion route); closure
+    does NOT claim the fix delivered — the fix''s delivery and verification remain
+    #30''s exit bar (SC-3 instrument green, #30''s own completion gate). The policy
+    disagreement''s record: michael-conrad/.opencode#2812 (routing-supersession closure
+    request). Reopen authority note: this closure stands on the developer''s explicit
+    naming and instruction of 2026-12-03.'
+  timestamp: '2026-12-03T20:38:19+00:00'
