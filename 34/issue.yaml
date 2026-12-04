@@ -1,4 +1,5 @@
-title: '[DEFECT] run-tests.sh coexistence: import resave race + tracked report pruning'
+title: '[SPEC] test-run reports policy — ephemeral run data untracked in the main
+  repo'
 status: open
 labels:
 - needs-approval
@@ -6,66 +7,102 @@ labels:
 body: '## Problem
 
 
-  `scripts/run-tests.sh` (the committed headless gdUnit4 runner) corrupts or deletes
-  files when run alongside the live editor. **Reported:** 2026-12-04, during #33 P4
-  implementation (harness runs against the vendored 4.7 binary, `gdUnit4` via the
-  committed runner).
-
-
-  ### Observed behaviors (evidence)
-
-
-  1. **Import-pass resave race (data-corruption class).** Every `run-tests.sh` invocation
-  runs `godot --headless --import --path .` unconditionally. On this machine that
-  pass resaves `project.godot` and scene files (e.g. `scenes/menus/main_menu/main_menu.tscn`):
-  section reordering plus *dropped* rows (`window/dpi/allow_hidpi=true`, `window/vsync/vsync_mode=0`).
-  While the live editor (gdmcp host) holds stale buffers for those same paths, this
-  triggers the "Files have been modified outside Godot" dialog; an "Overwrite" answer
-  pushes the drift back over committed content — observed live 2026-12-04 as git diffs
-  dropping the two rows above. The only safe dialog action is "Reload from disk",
-  which the harness design does not guarantee.
-
-  2. **Tracked evidence pruned.** During the same session''s runs, 116 tracked files
-  under `mukunum-akisuwok-mayuk/reports/` (evidence artifacts committed with earlier
-  PRs, e.g. `reports/report_2-fail-evidence-s2/`) disappeared from the working tree
-  (restored via `git checkout -- mukunum-akisuwok-mayuk/reports/` 2026-12-04). The
-  harness (or gdUnit''s report housekeeping) prunes tracked report content.
+  gdUnit4 run output — numbered report directories (`results.xml` + HTML) under `mukunum-akisuwok-mayuk/reports/`
+  — is git-tracked in this repo: 213 tracked files at decision time. Run output is
+  ephemeral by nature; tracking it (a) accumulates throwaway per-run data in the main
+  repo, (b) exposes committed evidence to the numbered-dir housekeeping that deleted
+  116 tracked files from the working tree on 2026-12-04 (restored via `git checkout
+  --`), and (c) makes every harness run potential churn against tracked content. The
+  convention dates to #3''s harness spec (committed receipts in lieu of CI); its receipts
+  role failed in practice when housekeeping pruned the tracked receipts themselves.
+  The developer directed 2026-12-04: *"there is no reason to track ephemeral test
+  data in the main repo."*
 
 
   ## Scope
 
 
-  Pre-spec defect record: the governing spec does not yet exist — the record converts
-  into the spec in place once the fix direction is decided. Work targets the committed
-  test harness (`scripts/run-tests.sh`) and the report-output handling under `mukunum-akisuwok-mayuk/reports/`;
-  one repository, this one.
+  The test-run reports path''s tracking state in this repository: one corpus-wide
+  `.gitignore` exclusion plus a single migration commit untracking the existing content.
+  One repository, this one. This record is one of two governing records split from
+  the original `[DEFECT] run-tests.sh coexistence` report on 2026-12-04 — the import-pass
+  resave race moved to the sibling record #36 (its spec awaits the import-side design
+  direction; this record''s spec is authored below).
 
 
   ## Requirements
 
 
-  Pending the owner''s call (the record carries `needs-approval`) — candidate fix
-  directions from the report, not yet decided requirements:
+  - **R-1.** The repository''s `.gitignore` SHALL carry a corpus-wide exclusion rule
+  for the directory `mukunum-akisuwok-mayuk/reports/`, such that untracked content
+  beneath that path never appears as trackable in git status or diff listings.
 
-
-  - import pass only when the `.godot` import cache is missing/stale (or copy the
-  tree out for the import), so a live editor''s buffers never diverge;
-
-  - report output into a gitignored reports dir, or prune only untracked reports.
+  - **R-2.** The working tree SHALL carry zero tracked files under `mukunum-akisuwok-mayuk/reports/`;
+  the migration untracks all currently tracked content while leaving history intact.
 
 
   ## Impact
 
 
-  - Data-corruption class: committed `project.godot` / scene content can be overwritten
-  through the live editor''s stale-buffer "Overwrite" dialog.
+  - The committed-receipts convention for PR executed-test evidence ends with this
+  change: the guarantee becomes reproducibility (committed runner + suite + provisioning
+  — any reviewer re-runs) plus PR bodies stating the executed run''s exit code and
+  suite outcome.
 
-  - Tracked evidence artifacts under `mukunum-akisuwok-mayuk/reports/` are removed
-  from the working tree by the harness (or gdUnit report housekeeping) — 116 tracked
-  files observed missing, restored 2026-12-04.
+  - Git history is untouched — receipts committed with earlier PRs remain resolvable
+  there.
 
-  - Blast radius: the committed test runner, the vendored-binary harness path, and
-  committed gdUnit4 report evidence.
+  - #31''s corpus-wide `.uid` tracking mandate is unaffected: `reports/` carries no
+  script or scene files (verified live 2026-12-04), so no `.uid` surface exists under
+  the newly ignored path.
+
+  - The housekeeping deletion risk to tracked content is removed by the untracking
+  itself; pruning of numbered report dirs becomes benign local cleanup.
+
+
+  ## Success criteria
+
+
+  Each criterion classified, each with a verification instrument (full table in the
+  local spec):
+
+
+  | ID | Criterion | Class | Instrument |
+
+  |---|---|---|---|
+
+  | SC-1 | Git reports the path `mukunum-akisuwok-mayuk/reports/` as ignored | structural
+  | `git check-ignore -v mukunum-akisuwok-mayuk/reports/` exits 0 naming a matching
+  rule (exit 1 when the rule is absent or shadowed) |
+
+  | SC-2 | Zero tracked files under `mukunum-akisuwok-mayuk/reports/` | structural
+  | `git ls-files mukunum-akisuwok-mayuk/reports/ \| wc -l` returns 0 |
+
+  | SC-3 | A runner run produces report output under the ignored path and the path
+  contributes nothing to git status | behavioral | run `bash scripts/run-tests.sh`;
+  report run directory exists and `git status --porcelain -- mukunum-akisuwok-mayuk/reports/`
+  outputs nothing |
+
+
+  ## Out of scope
+
+
+  - The import-pass resave race — sibling record `mukunum-akisuwok-mayuk#36` (linked
+  sub-issue); instruments here scope git-status checks to the reports path so the
+  sibling''s unfixed behavior cannot confound them.
+
+  - The pruner''s side (harness vs gdUnit housekeeping) — stays undetermined; benign
+  once output is untracked.
+
+  - CI infrastructure, git history, gdUnit version, runner code, suite content — unchanged.
+
+
+  ## Approach
+
+
+  Untrack the reports directory in one migration commit (history preserved) and exclude
+  the path corpus-wide in `.gitignore`; the executed-test-evidence guarantee rests
+  on reproducibility from the committed tree and PR-body statements of executed results.
 
 
   > Full spec and plan artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/34/
@@ -78,5 +115,5 @@ body: '## Problem
 
   '
 created_at: '2026-12-04T04:20:19+00:00'
-updated_at: '2026-12-04T13:52:05+00:00'
+updated_at: '2026-12-04T18:54:10+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/34
