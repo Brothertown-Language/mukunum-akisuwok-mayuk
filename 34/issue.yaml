@@ -3,6 +3,51 @@ status: open
 labels:
 - needs-approval
 - defect
-body: ''
+body: '## Defect — `scripts/run-tests.sh` coexistence behavior corrupts / deletes
+  files
+
+
+  **Reported:** 2026-12-04, during #33 P4 implementation (harness runs against the
+  vendored 4.7 binary, `gdUnit4` via the committed runner).
+
+
+  ### Observed behaviors (evidence)
+
+
+  1. **Import-pass resave race (data-corruption class).** Every `run-tests.sh` invocation
+  runs `godot --headless --import --path .` unconditionally. On this machine that
+  pass resaves `project.godot` and scene files (e.g. `scenes/menus/main_menu/main_menu.tscn`):
+  section reordering plus *dropped* rows (`window/dpi/allow_hidpi=true`, `window/vsync/vsync_mode=0`).
+  While the live editor (gdmcp host) holds stale buffers for those same paths, this
+  triggers the "Files have been modified outside Godot" dialog; an "Overwrite" answer
+  pushes the drift back over committed content — observed live 2026-12-04 as git diffs
+  dropping the two rows above. The only safe dialog action is "Reload from disk",
+  which the harness design does not guarantee.
+
+  2. **Tracked evidence pruned.** During the same session''s runs, 116 tracked files
+  under `mukunum-akisuwok-mayuk/reports/` (evidence artifacts committed with earlier
+  PRs, e.g. `reports/report_2-fail-evidence-s2/`) disappeared from the working tree
+  (restored via `git checkout -- mukunum-akisuwok-mayuk/reports/` 2026-12-04). The
+  harness (or gdUnit''s report housekeeping) prunes tracked report content.
+
+
+  ### Candidate fixes (owner''s call)
+
+
+  - import pass only when the `.godot` import cache is missing/stale (or copy the
+  tree out for the import), so a live editor''s buffers never diverge;
+
+  - report output into a gitignored reports dir, or prune only untracked reports.
+
+
+  ### Local artifacts
+
+
+  > issue 34 local artifacts: `.issues/37/`
+
+
+  🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
+
+  '
 created_at: '2026-12-04T04:20:19+00:00'
-updated_at: '2026-12-04T04:20:19+00:00'
+updated_at: '2026-12-04T04:20:25+00:00'
