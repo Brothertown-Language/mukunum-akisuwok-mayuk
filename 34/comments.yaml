@@ -1,1 +1,9 @@
-comments: []
+comments:
+- type: internal
+  body: 'Design direction from the developer, 2026-12-04: there is no reason to track
+    ephemeral test data in the main repo. Resolves the reports half of this record''s
+    owner''s-call fork toward untracked output (ephemeral run data not tracked; the
+    gitignored-reports candidate is the selected direction). Tracked-receipt practice
+    under #3''s reports convention is a migration/consolidation question for this
+    record''s governing spec. The import-race half remains pending direction.'
+  timestamp: '2026-12-04T18:48:06+00:00'
