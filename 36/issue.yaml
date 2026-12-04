@@ -3,6 +3,73 @@ status: open
 labels:
 - needs-approval
 - defect
-body: ''
+body: '## Problem
+
+
+  `scripts/run-tests.sh` — the committed headless gdUnit4 runner — corrupts committed
+  project files through its unconditional import pass, in coexistence with the live
+  Godot editor (gdmcp host from `./launch.sh`). Every invocation runs `godot --headless
+  --import --path .` (script line 26, output discarded). On this machine that pass
+  resaves `project.godot` and scene files (e.g. `scenes/menus/main_menu/main_menu.tscn`):
+  section reordering plus *dropped* rows (`window/dpi/allow_hidpi=true`, `window/vsync/vsync_mode=0`).
+  While the live editor holds stale buffers for the same paths, Godot raises "Files
+  have been modified outside Godot"; an "Overwrite" answer pushes the drift back over
+  committed content — observed live 2026-12-04 as git diffs dropping the two rows
+  above. The only safe dialog action is "Reload from disk", which the harness design
+  does not guarantee.
+
+
+  **Reported:** 2026-12-04, during #33 P4 implementation. This record is the import-race
+  half of the original `[DEFECT] run-tests.sh coexistence` report (#34), split with
+  #34''s conversion: #34 now governs the test-run reports tracking policy and links
+  back to this record as its sibling.
+
+
+  ## Scope
+
+
+  Pre-spec defect record: the governing spec does not yet exist — design direction
+  is pending the owner''s call (the record carries `needs-approval`). Candidate fix
+  directions from the report, not yet decided requirements:
+
+
+  - run the import pass only when the `.godot` import cache is missing/stale (the
+  runner''s own comment names the cache file as the marker), or
+
+  - copy the tree out for the import so the working tree is never resaved and a live
+  editor''s buffers never diverge.
+
+
+  ## Requirements
+
+
+  Pending the import-side design direction; this spec authors on that decision. The
+  decided reports side lives in the sibling record''s spec (linked below).
+
+
+  ## Impact
+
+
+  - Data-corruption class: committed `project.godot` / scene content can be silently
+  overwritten through the live editor''s stale-buffer "Overwrite" dialog.
+
+  - The repo''s documented build/check command (`bash scripts/run-tests.sh`) is the
+  trigger — every agent session or developer run against an open editor risks committed
+  project config and scene integrity.
+
+  - Blast radius: the committed test runner, the vendored-binary provisioning contract
+  (`scripts/provision-godot.sh`), and committed `project.godot` / scene files.
+
+
+  🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
+
+
+  > Full spec and plan artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/36/
+
+
+  > issue 36 local artifacts: `.issues/36/`
+
+  '
 created_at: '2026-12-04T18:52:15+00:00'
-updated_at: '2026-12-04T18:52:15+00:00'
+updated_at: '2026-12-04T18:52:17+00:00'
+remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/36
