@@ -7,3 +7,24 @@ comments:
     under #3''s reports convention is a migration/consolidation question for this
     record''s governing spec. The import-race half remains pending direction.'
   timestamp: '2026-12-04T18:48:06+00:00'
+- type: stakeholder
+  body: '[split notice] The original defect record is restructured 2026-12-04 into
+    two governing records — the two failure modes carry independent fixes and were
+    holding one another''s gates:
+
+
+    - This record now governs the **test-run reports tracking policy** (ephemeral
+    run data untracked in the main repo). Full spec: `.issues/34/` — artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/34/
+
+    - The **import-pass resave race** (project.godot / scene corruption via the live
+    editor''s stale buffers) moved to sibling record #36, linked as this record''s
+    sub-issue: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/36
+    — artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/36/
+
+
+    Authorization consequence: no implementation authorization existed for the pre-split
+    scope, so nothing is void; both records proceed through the spec pipeline with
+    the developer''s approval as the gate. #36 awaits the import-side design direction
+    (owner''s call: conditional import keyed on cache staleness, isolated copy-out
+    import, or a stated alternative); this record''s spec awaits validation and approval.'
+  timestamp: '2026-12-04T18:54:23+00:00'
