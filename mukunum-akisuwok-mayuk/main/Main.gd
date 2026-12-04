@@ -2,13 +2,6 @@ extends Node
 
 #class_name Main
 
-@onready var HowToPlay:PackedScene = PackedScenes.HowToPlay
-@onready var FadeOutIn:PackedScene = PackedScenes.FadeOutIn
-@onready var startMenu:PackedScene = PackedScenes.StartMenu
-@onready var playMenu:PackedScene = PackedScenes.SelectGameSlot
-@onready var optionsMenu:PackedScene = PackedScenes.OptionsMenu
-@onready var aboutMenu:PackedScene = PackedScenes.AboutMenu
-
 @onready var world:WorldNode = $World
 @onready var ui = $UI
 #onready var map:LevelMap = $World/LevelMap
@@ -33,10 +26,10 @@ func _notification(what):
 func event_select():
 	var ev:InputEventAction = InputEventAction.new()
 	ev.action="btn_select"
-	ev.button_pressed=false
+	ev.pressed=false
 	Input.parse_input_event(ev)
-	await get_tree().idle_frame
-	ev.button_pressed=true
+	await get_tree().process_frame
+	ev.pressed=true
 	Input.parse_input_event(ev)
 
 func _ready():
@@ -66,7 +59,6 @@ func _ready():
 	world.camera=camera
 # warning-ignore:return_value_discarded
 	Input.connect("joy_connection_changed", Callable(self, "joy_connection_changed"))
-	call_deferred("show_ui", startMenu)
 	
 # warning-ignore:return_value_discarded
 	playerHud.connect("quit_level", Callable(self, "quit_level"))
@@ -75,6 +67,16 @@ func _ready():
 	
 	playerHud.visible=false
 	playerHud.pauseMenu.visible=false
+	
+	# loader-routed session entry (#33 R-1): AFTER the HUD's initial state —
+	# a pending slot request drives the session; no pending request hands
+	# the tree back to the game's menu flow through the loader
+	if SelectGameSlotNode.pending_start.is_empty():
+		call_deferred("_nav_to_start_menu")
+	else:
+		var req:Dictionary = SelectGameSlotNode.pending_start
+		SelectGameSlotNode.pending_start = {}
+		start_level(req["slot"], req["level"], req["score"])
 	
 func updateInputMap()->void:
 	var event: = InputEventKey.new()
@@ -109,85 +111,23 @@ func ui_clear()->void:
 	for child in ui.get_children():
 		child.queue_free()
 		
-func show_ui(scene:PackedScene):
-#	if scene == null:
-#		var fader:FadeOutIn = FadeOutIn.instance()
-#		get_tree().root.add_child(fader)
-#		# warning-ignore:return_value_discarded
-#		fader.connect("transition_mid", self, "ui_clear")
-#		fader.fade()
-#		return
-
-	var menu = scene.instantiate()
-	print("UI Menu: "+menu.name)
-
-	var fader:FadeOutIn = FadeOutIn.instantiate()
-	get_tree().root.add_child(fader)
-# warning-ignore:return_value_discarded
-	fader.connect("transition_mid", Callable(self, "__show").bind(menu))
-	fader.fade()
-
-func __show(menu)->void:
-	ui_clear()
-	ui.add_child(menu)
-#	reset_ui_margin()
-	
-	if menu.has_signal("main_menu") and not menu is StartMenu:
-		menu.connect("main_menu", Callable(self, "main_menu"))
-		
-	if menu is StartMenu:
-		menu.connect("play_game", Callable(self, "play_game"))
-		menu.connect("options", Callable(self, "options"))
-		menu.connect("how_to_play", Callable(self, "how_to_play"))
-		menu.connect("about", Callable(self, "about"))
-		menu.connect("quit", Callable(self, "quit"))
-		
-	if menu is SelectGameSlotNode:
-		menu.connect("start_level", Callable(self, "start_level"))
-		
-	if menu is OptionsMenu:
-		var oMenu = (menu as OptionsMenu)
-		oMenu.connect("master_volume", Callable(self, "set_master_volume"))
-		oMenu.connect("fx_volume", Callable(self, "set_fx_volume"))
-		oMenu.connect("music_volume", Callable(self, "set_music_volume"))
-		
-		oMenu.master_volume_bar.value=game_settings.volume_master
-		oMenu.fx_volume_bar.value=game_settings.volume_fx
-		oMenu.music_volume_bar.value=game_settings.volume_music
-
-func how_to_play():
-	show_ui(HowToPlay)
-
 func quit_level():
 	numberAudio.stop()
 # warning-ignore:unsafe_method_access
 	world.clear_level()
 	playerHud.visible=false
 	playerHud.pauseMenu.visible=false
-	get_tree().paused=true
-	show_ui(startMenu)
+	get_tree().paused=false
+	_nav_to_start_menu()
 	
 func resume_level():
 	get_tree().paused=false
 	playerHud.pauseMenu.visible=false
 
-func play_game() -> void:
-# warning-ignore:unsafe_method_access
-	world.clear_level() #clear out previous game
-	show_ui(playMenu)
+func _nav_to_start_menu()->void:
+	# loader-routed menu↔game edge (#33 R-2/R-3)
+	SceneLoader.load_scene("res://ui/menus/StartMenu.tscn")
 
-func options() -> void:
-	show_ui(optionsMenu)
-
-func about() -> void:
-	show_ui(aboutMenu)	
-
-func quit() -> void:
-	get_tree().quit()
-	
-func main_menu()->void:
-	show_ui(startMenu)
-	
 func start_level(slot:int, level:int, score:int)->void:	
 	get_tree().paused=false
 	ui_clear()
@@ -227,22 +167,3 @@ func _on_World_score_changed(number) -> void:
 
 func _on_World_start_level(slot, level, score) -> void:
 	start_level(slot, level, score)
-
-func set_master_volume(value:int)->void:
-	if game_settings.volume_master != value:
-		game_settings.volume_master = value
-		game_settings.save()
-	Utils.setMasterVolume(value)
-	
-func set_fx_volume(value:int)->void:
-	if game_settings.volume_fx != value:
-		game_settings.volume_fx = value
-		game_settings.save()
-	Utils.setFxVolume(value)
-	
-func set_music_volume(value:int)->void:
-	if game_settings.volume_music != value:
-		game_settings.volume_music = value
-		game_settings.save()
-	Utils.setMusicVolume(value)
-	

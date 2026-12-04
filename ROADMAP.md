@@ -2,7 +2,7 @@
 
 The Modern Mohegan numbers maze. This document is the project's roadmap — a derived, evergreen view of the issue store (`.issues/`): where the project has been, what comes next and in what order, and what's deliberately not spec'd yet. Change the store first; this document follows.
 
-**Where this is headed:** the maze runs on Godot 4.7+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, this roadmap itself, the game project's template baseline, the engine launcher, and the headless test harness; what remains is the conversion ladder — port the 3.x maze code onto that base until the core loop runs verified, staged as P1–P5 on `docs/migration/roadmap.md` (P1 delivered — PR #26; P2 delivered — PR #29; P3 selected — #30) — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
+**Where this is headed:** the maze runs on Godot 4.7+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, this roadmap itself, the game project's template baseline, the engine launcher, and the headless test harness; what remains is the conversion ladder — port the 3.x maze code onto that base until the core loop runs verified, staged as P1–P5 on `docs/migration/roadmap.md` (P1 delivered — PR #26; P2 delivered — PR #29; P3 delivered — PR #32; P4 selected — #33) — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
 
 ## Delivered
 
@@ -30,7 +30,8 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 
 | # | Work | State | Why here |
 |---|---|---|---|
-| 30 | Godot 3.x→4.7+ conversion — P3: physics + gameplay core loop | open | current: P3 of the conversion staging — the gameplay layer migrates to 4.x physics semantics and the un-stubbed core loop driver evidences the loop headless (the P5 anchors) — own spec, PR pending |
+| 30 | Godot 3.x→4.7+ conversion — P3: physics + gameplay core loop | delivered (closed by PR #32 merge — cleanup pending) | current: P3 of the conversion staging — the gameplay layer migrates to 4.x physics semantics and the un-stubbed core loop driver evidences the loop headless (the P5 anchors) — own spec, PR #32 |
+| 33 | Godot 3.x→4.7+ conversion — P4: presentation + template wiring | open (needs-approval) | current: P4 of the conversion staging — presentation + template wiring per `docs/migration/roadmap.md` (the migration roadmap's staged points) — the template path wires (entry, SceneLoader flow, menu family, music controller, settings bindings, theme retirement) — own spec on the store record |
 | 5 | Engine reference and asset acquisition plumbing — umbrella over recomposed parts (engine reference #15; asset acquisition plumbing #14) | open (needs-approval) | umbrella; closes when its parts close — grounded in #1's content-gate context (its own §5) |
 | 14 | Asset acquisition plumbing — manifest-driven itch.io fetch + inventory/attribution checker (part of #5) | open (needs-approval) | #5's acquisition part — own §5 table (its #4 row marked not needed for this deliverable) |
 | 15 | Curated Godot engine reference (part of #5) | open (needs-approval) | #5's reference part — own §5 table |
@@ -41,7 +42,7 @@ Open tickets, ordered by what they need from each other (the reasons cite each r
 Deliberate deferrals, recorded in the store but not yet spec'd — never tickets here:
 
 - Mohegan language-content replacement (word/audio) — gated by the entry-canon rule, the consultation register, and the tribal-property gate (cites: #1 gates R-5/R-7/R-8)
-- The Godot 3.x→4.7+ conversion's later phases — P4–P5 on `docs/migration/roadmap.md` (the migration roadmap's staged points): file at their point selection per the rolling workflow contract (P1 delivered as PR #26; P2 delivered as PR #29; P3's ticket is #30 — spec'd; the #23 TileMap deprecation record closed 2026-12-03 on its resolution grounds) (cites: #24 design of record)
+- The Godot 3.x→4.7+ conversion's later phases — P5 on `docs/migration/roadmap.md` (the migration roadmap's staged points): file at the point's selection per the rolling workflow contract (P1 delivered as PR #26; P2 delivered as PR #29; P3 delivered as PR #32; P4's ticket is #33 — spec'd; the #23 TileMap deprecation record closed 2026-12-03 on its resolution grounds) (cites: #24 design of record)
 - The audio-pipeline workstream (cites: #1 §2 staging sentence)
 - Export presets (android/html5/tv) (cites: #4/#11 exclusion records)
 - itch publishing (cites: #4/#11 exclusion records)

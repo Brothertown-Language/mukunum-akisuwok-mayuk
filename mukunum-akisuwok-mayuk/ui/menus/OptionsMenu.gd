@@ -15,12 +15,20 @@ var ix:int = 0
 var count:int = 0
 var buttons:Array = []
 
+var settings:GameSettings
+
 func _ready() -> void:
 	container = $VBox
 	buttons.append($VBox/HBox_2/MasterVolume)
 	buttons.append($VBox/HBox_3/FxVolume)
 	buttons.append($VBox/HBox_4/MusicVolume)
 	count = buttons.size()
+	# slider writes land through the GameSettingsClass surface and persist
+	# (user://global-settings.json) — #33 R-6/SC-6
+	settings = GameSettings.new()
+	master_volume_bar.value = settings.volume_master
+	fx_volume_bar.value = settings.volume_fx
+	music_volume_bar.value = settings.volume_music
 	update_buttons()	
 	menu_music()
 	
@@ -50,14 +58,23 @@ func inc_value(percent:int)->void:
 
 func inc_master_volume(percent:int)->void:
 	master_volume_bar.value+=percent
+	settings.volume_master = master_volume_bar.value
+	settings.save()
+	Utils.setMasterVolume(master_volume_bar.value)
 	emit_signal("master_volume", master_volume_bar.value)
 	
 func inc_fx_volume(percent:int)->void:
 	fx_volume_bar.value+=percent
+	settings.volume_fx = fx_volume_bar.value
+	settings.save()
+	Utils.setFxVolume(fx_volume_bar.value)
 	emit_signal("fx_volume", fx_volume_bar.value)
 	
 func inc_music_volume(percent:int)->void:
 	music_volume_bar.value+=percent
+	settings.volume_music = music_volume_bar.value
+	settings.save()
+	Utils.setMusicVolume(music_volume_bar.value)
 	emit_signal("music_volume", music_volume_bar.value)
 	
 func update_buttons() -> void:

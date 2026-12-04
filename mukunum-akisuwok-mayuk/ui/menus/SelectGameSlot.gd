@@ -10,15 +10,24 @@ var row:int=0
 
 signal start_level(slot, level, score)
 
+## Session intent crossing the loader boundary (static: survives the
+## scene change SceneLoader performs — #33 R-6/SC-7).
+static var pending_start:Dictionary = {}
+
 func _ready():
 	load_slots_into_buttons()
 	update_buttons()
 	container = $VBoxContainer
 	menu_music()
+	start_level.connect(_on_start_level)
 	
 func slot_number()->int:
 	return col*5 + row + 1
 	
+func _on_start_level(slot:int, level:int, score:int)->void:
+	pending_start = {"slot": slot, "level": level, "score": score}
+	SceneLoader.load_scene("res://main/Main.tscn")
+
 func load_slots_into_buttons()->void:
 	for ix in range(1, 11):
 		var slot:GameSlot = GameSlot.new(ix)

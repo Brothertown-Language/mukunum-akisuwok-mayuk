@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://ui/hud/PlayerHud.gd" id="1"]
-[ext_resource type="Theme" path="res://themes/menu-theme.tres" id="2"]
+[ext_resource type="Theme" path="res://themes/game-theme.tres" id="2"]
 [ext_resource type="StyleBox" path="res://ui/menus/title-bar-style-box.tres" id="3"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128-outlined.tres" id="4"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-64-outlined.tres" id="5"]
