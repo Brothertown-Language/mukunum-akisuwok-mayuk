@@ -33,13 +33,14 @@
 - The import-pass resave race (`project.godot` / scene corruption in coexistence with the live editor) — a separate failure mode; it is the sibling record's subject (`mukunum-akisuwok-mayuk#36`, linked as this record's sub-issue). This spec's verification instruments scope git-status checks to the reports path so the sibling's unfixed working-tree behavior cannot confound them.
 - gdUnit's retention/pruning behavior of numbered report directories — unchanged. Once reports output is untracked, pruning is benign local cleanup; no pruner configuration is demanded, and the undetermined pruner side (harness vs gdUnit housekeeping) stays out of scope.
 - CI infrastructure — out of scope (standing exclusion, unchanged since #3).
-- Git history — untouched: previously committed receipts stay committed in history and remain resolvable for the PRs that carried them.
+- Git history handling — excluded: history is neither rewritten nor migrated. The preservation side is requirement-backed, carried by R-3 and SC-4, not merely excluded content: previously committed receipts stay committed in history and remain resolvable for the PRs that carried them.
 - gdUnit version, run-tests.sh code, suite content — unchanged by this spec.
 
 ## 3. Requirements
 
 - **R-1.** The repository's `.gitignore` SHALL carry a corpus-wide exclusion rule for the directory `mukunum-akisuwok-mayuk/reports/`, such that untracked content beneath that path never appears as trackable in git status or diff listings.
-- **R-2.** The working tree SHALL carry zero tracked files under `mukunum-akisuwok-mayuk/reports/`; the migration untracks all currently tracked content (213 files at write time, including 15 image `.import` sidecars) while leaving history intact.
+- **R-2.** The working tree SHALL carry zero tracked files under `mukunum-akisuwok-mayuk/reports/`; the migration untracks all currently tracked content (213 files at write time, including 15 image `.import` sidecars).
+- **R-3.** The migration SHALL leave repository history unrewritten: previously committed reports content stays committed and resolvable — the receipt-bearing commits this spec pins (`b60f6a8ced18335d1fe0b0acb00956b356c4f3c1`, `8a1d03a3728a5922a59f5bcd61de9f1dc722de5d`) persist and remain ancestors of the migrated tree's tip.
 
 ## 4. Success criteria
 
@@ -48,6 +49,7 @@
 | SC-1 | Git reports the path `mukunum-akisuwok-mayuk/reports/` as ignored (the R-1 rule is in force) | structural | `git check-ignore -v mukunum-akisuwok-mayuk/reports/` exits 0 and names a matching rule; it exits 1 and prints nothing when the rule is absent or shadowed |
 | SC-2 | Zero tracked files under `mukunum-akisuwok-mayuk/reports/` (the R-2 end state holds) | structural | `git ls-files mukunum-akisuwok-mayuk/reports/ | wc -l` returns 0; any residual or re-added tracked file yields a nonzero count |
 | SC-3 | A headless runner run produces report output under the ignored path and the reports path contributes nothing to git status listings | behavioral | run `bash scripts/run-tests.sh`; verify a report run directory exists under `mukunum-akisuwok-mayuk/reports/` and `git status --porcelain -- mukunum-akisuwok-mayuk/reports/` outputs nothing |
+| SC-4 | The receipt-bearing history survives the migration: the pinned receipt commits persist and remain in the migrated tip's ancestry | structural | `git cat-file -e b60f6a8ced18335d1fe0b0acb00956b356c4f3c1^{commit}` and `git cat-file -e 8a1d03a3728a5922a59f5bcd61de9f1dc722de5d^{commit}` exit 0, and `git merge-base --is-ancestor b60f6a8 HEAD` and `git merge-base --is-ancestor 8a1d03a HEAD` exit 0; any history rewrite displacing or dropping either pin yields nonzero — a displaced commit fails the ancestry check even when its object survives dangling |
 
 SC-3 scoping note: the runner's import pass currently resaves files outside the reports path (the sibling defect #36, unfixed); SC-3's status check is scoped to the reports path and asserts only this spec's behavior. The suite outcome and the runner's exit code are not part of this criterion — the runner's own behavior is unchanged by this spec.
 
@@ -65,6 +67,7 @@ SC-3 scoping note: the runner's import pass currently resaves files outside the 
 |---|---|
 | R-1 | SC-1, SC-3 |
 | R-2 | SC-2, SC-3 |
+| R-3 | SC-4 |
 
 (SC-3 exercises the two requirements end-to-end: real run output lands ignored, with no tracked content to conflict.)
 
@@ -84,6 +87,7 @@ SC-3 scoping note: the runner's import pass currently resaves files outside the 
 
 - SC-1 / SC-2 — verification costs seconds (git queries); skipping it costs the directive staying unimplemented while appearing done — the exact failure SC-2's zero-check exists against.
 - SC-3 — costs one runner run (import pass plus suite, minutes); skipping it leaves the ignore rule unverified against real output — the end-to-end state the structural checks cannot reach.
+- SC-4 — costs seconds (git object and ancestry queries); skipping it leaves receipt resolvability unprotected — a history rewrite discarding the committed receipts is an irreversible loss no other criterion would catch.
 
 ## 9. Edge cases
 

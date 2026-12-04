@@ -38,7 +38,12 @@ body: '## Problem
   beneath that path never appears as trackable in git status or diff listings.
 
   - **R-2.** The working tree SHALL carry zero tracked files under `mukunum-akisuwok-mayuk/reports/`;
-  the migration untracks all currently tracked content while leaving history intact.
+  the migration untracks all currently tracked content.
+
+  - **R-3.** The migration SHALL leave repository history unrewritten: previously
+  committed reports content stays committed and resolvable — the receipt-bearing commits
+  this spec pins (`b60f6a8ced18335d1fe0b0acb00956b356c4f3c1`, `8a1d03a3728a5922a59f5bcd61de9f1dc722de5d`)
+  persist and remain ancestors of the migrated tree''s tip.
 
 
   ## Impact
@@ -49,8 +54,10 @@ body: '## Problem
   — any reviewer re-runs) plus PR bodies stating the executed run''s exit code and
   suite outcome.
 
-  - Git history is untouched — receipts committed with earlier PRs remain resolvable
-  there.
+  - Git history handling is requirement-backed: the migration neither rewrites nor
+  migrates history, and the receipt-bearing commits'' persistence and ancestry are
+  carried by R-3/SC-4 — previously committed receipts stay committed and remain resolvable
+  for the PRs that carried them.
 
   - #31''s corpus-wide `.uid` tracking mandate is unaffected: `reports/` carries no
   script or scene files (verified live 2026-12-04), so no `.uid` surface exists under
@@ -82,6 +89,11 @@ body: '## Problem
   contributes nothing to git status | behavioral | run `bash scripts/run-tests.sh`;
   report run directory exists and `git status --porcelain -- mukunum-akisuwok-mayuk/reports/`
   outputs nothing |
+
+  | SC-4 | The pinned receipt commits persist and remain in the migrated tip''s ancestry
+  | structural | `git cat-file -e` on both pinned SHAs exits 0 and `git merge-base
+  --is-ancestor` on both against HEAD exits 0; a rewrite displacing or dropping either
+  pin yields nonzero |
 
 
   ## Out of scope
@@ -115,5 +127,5 @@ body: '## Problem
 
   '
 created_at: '2026-12-04T04:20:19+00:00'
-updated_at: '2026-12-04T18:54:10+00:00'
+updated_at: '2026-12-04T19:06:47+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/34

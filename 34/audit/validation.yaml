@@ -1,0 +1,26 @@
+spec:
+  rounds:
+    - round: 1
+      verdict: FAIL
+      reviewer: fresh-context reviewer dispatch, session ses_dbd977674ffethxMZKAUQvEVIT, criteria read from validation-standards + spec-structure-standards references
+      findings:
+        - class: "incapable instrument (class 5, weaker-question shape), with gap-analysis and safety analysis families"
+          finding: "R-2's history-intact clause was stated normatively in four places (R-2 second clause, the history exclusion row, Key Design Decision 3, the Approach) with no criterion observing it — an implementation passing every existing SC could rewrite history and destroy the receipt resolvability the spec names as its intent, an irreversible loss no instrument would catch"
+          disposition: "remediated in place — the history constraint became its own requirement R-3 ('the migration SHALL leave repository history unrewritten') with SC-4's preservation instrument (pinned receipt-commit SHAs resolve via git cat-file -e AND remain ancestors of the migrated tip via git merge-base --is-ancestor); R-2 reworded to the tracked-file end state alone; traceability gained the R-3 → SC-4 row; the cost frame gained SC-4; the Not Included history row now points at R-3/SC-4 as requirement-backed"
+      loop-state: revised, awaiting round 2 review
+      adjudicated-preferences: []
+    - round: 2
+      verdict: FAIL
+      reviewer: fresh-context reviewer dispatch, session ses_dbd93badfffextBip9gwunEpeo, criteria read from validation-standards + spec-structure-standards references verbatim (full-artifact read)
+      findings:
+        - class: "incapable instrument (class 5, weaker-question shape) — same adjudicated class as round 1, narrower ground: SC-4's own instrument scope"
+          finding: "SC-4's instrument demonstrated ancestry for only one of the two pinned commits (merge-base --is-ancestor b60f6a8 HEAD); git cat-file -e tests object existence, not reachability, so a rewrite displacing the second pin (8a1d03a) while keeping the first passed every stated instrument component despite violating the criterion's both-pins ancestry scope; the instrument's trailing clause misstated the displaced-commit outcome"
+          disposition: "remediated in place — the ancestry check added for the second pinned SHA alongside the first, and the trailing clause corrected: displacing or dropping either pin yields nonzero, a displaced commit failing the ancestry check even when its object survives dangling; criterion and R-3 text unchanged"
+      loop-state: revised, awaiting round 3 review
+      adjudicated-preferences: []
+    - round: 3
+      verdict: PASS
+      reviewer: fresh-context reviewer dispatch, session ses_dbd8e500dffeCVi5L1yjy1RdbJ, criteria read from validation-standards + spec-structure-standards references verbatim (full-artifact read)
+      findings: []
+      loop-state: terminal clean PASS — zero findings; loop exits
+      adjudicated-preferences: []
