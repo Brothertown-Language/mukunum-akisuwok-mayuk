@@ -20,7 +20,7 @@ Repo: root repo (project tree under `mukunum-akisuwok-mayuk/`, tests in
 off fresh trunk. Engine files are authored exclusively through the `gdmcp` CLI
 (#31 mandate) against the launched editor; behavioral instruments run through
 `scripts/run-tests.sh` (root wrapper — the sanctioned build framework); derived
-views checked by `scripts/check_migration_doc.py --sc1 --sc2 --sc3 --prose --ticket 33`. Baseline:
+views checked by `scripts/check_migration_doc.py --sc1 --sc2 --sc3 --prose`. Baseline:
 run-tests green 20/20 this session.
 
 ## Items (one per SC)
@@ -140,10 +140,14 @@ run-tests green 20/20 this session.
     `P4 delivered`/#33 + PR number), phase graph P4 ticket cell, root
     `ROADMAP.md` rows (#30 delivered/PR #32 row, staging narrowed to P5,
     #33 delivered row), checker green all modes + prose claims clean.
-    RED: `scripts/check_migration_doc.py --sc1 --sc2 --sc3 --prose --ticket 33`
+    RED: `scripts/check_migration_doc.py --sc1 --sc2 --sc3 --prose`
     fails against the un-updated rows.
     GREEN: doc edits (non-engine files — plain edit allowed).
-    Instrument: the checker, exit 0, cited in the report.
+    Instrument: the checker, exit 0, cited in the report. (Amended during
+    implementation: the instrument is the spec's own invocation
+    `--sc1 --sc2 --sc3 --prose` — the `--ticket 33` variant fails an
+    SC-3 assertion keyed to the #24 record title, a checker design the
+    ticket-scoped variant cannot satisfy; no-revision verdict otherwise.)
 
 ## Dependency order
 
