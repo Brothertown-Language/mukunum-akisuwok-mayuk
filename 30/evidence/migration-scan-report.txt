@@ -11,25 +11,17 @@ collision-evidence: 1
 mapping-evidence: 1
 body-sites: 0
 code-mapping-match: 0
-shape-extents: 2
-mode-character: 4
-steering-form: 2
-lock-rotation: 2
-face-guard: 1
+shape-extents: 0
+mode-character: 0
+steering-form: 0
+lock-rotation: 0
+face-guard: 0
 spawn-stub: 1
 apply-impulse-order: 0
 array-renames: 0
 json-class: 0
 connect-style: 0
 
-- mukunum-akisuwok-mayuk/enemies/EnemySparklingFireball.gd: steering-form 1 unrepaired site(s)
-- mukunum-akisuwok-mayuk/nodes/DieNode.gd: shape-extents at lines [78, 79]
-- mukunum-akisuwok-mayuk/nodes/DieNode.gd: face-0 guard absent from set_die_face
-- mukunum-akisuwok-mayuk/player/Player.gd: mode-character at lines [39, 40, 42]
-- mukunum-akisuwok-mayuk/player/Player.gd: steering-form 1 unrepaired site(s)
-- mukunum-akisuwok-mayuk/player/Player.gd: lock_rotation = true absent
-- mukunum-akisuwok-mayuk/player/PlayerFireball.gd: mode-character at lines [14]
-- mukunum-akisuwok-mayuk/player/PlayerFireball.gd: lock_rotation = true absent
 - spawn-stub: nextDie-overriding stub class in test/
 - body-sites: probe answer unrecorded — all sites non-conformant
 - collision-evidence: probe evidence file missing
