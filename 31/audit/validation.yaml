@@ -1,0 +1,23 @@
+spec:
+  - round: 1
+    date: "2026-12-03"
+    reviewer: "fresh-context subagent (ses_dc19c91d1ffeLrYCMi681H1Ezn)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home — both prongs verified)"
+    scope: "initial spec validation (full-artifact read; executed instrument spot-checks: 'git status --porcelain' pathspec forms, '.gitignore' grep, root AGENTS.md mandate-absence greps, docs/godotengine-directory.md gdmcp-primary ruling)"
+    revision_scoping_verdict: "targeted-delta"
+    scoping_analysis: "recorded before the revision: the instrument text appears in exactly one within-artifact consumer — SC-3's Instrument cell; the §8 cost frame and §10 gate cite SC-3 by ID, not by its instrument text; no other passage carries the pathspec literal"
+    scoping_verdict_outcome: "held — the single-consumer enumeration was complete; the restatement touches only the SC-3 row"
+    findings:
+      - class: "incapable instrument (defect class 5)"
+        ground: "SC-3's git-status prong carried a doubled-backslash pathspec ('\\*\\\\.uid' rendered as doubled) that matches nothing — the check would exit 0 pre-work and could never fail post-work either; verified live: doubled form returns 0 lines while the tree carries 3 untracked .uid files (test/LevelSpineTest.gd.uid, test/CollisionBodyProbeTest.gd.uid, test/GameLoopTest.gd.uid), single-quoted '*.uid' form returns 3"
+        remediation: "SC-3's instrument cell restated to the single-quoted '*.uid' pathspec forms"
+    outcome: "remediated in place; the round-2 re-validation dispatch follows"
+  - round: 2
+    date: "2026-12-04"
+    reviewer: "fresh-context subagent (ses_dc19b8715ffejeu1sw38Mcov5N)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home — both prongs re-verified)"
+    scope: "round-2 re-validation — remediation verified live (corrected '*.uid' pathspec returns 3 untracked entries pre-work; .gitignore grep == 0), scoping-verdict verification ran clean (the pathspec literal survives only in SC-3's Instrument cell), full-artifact re-check against both standards clean"
+    findings: []
+    outcome: "zero-finding terminal cycle — structure, classification, traceability, analysis families, and hygiene all clean; the spec waits for the developer's authorization before plan"
