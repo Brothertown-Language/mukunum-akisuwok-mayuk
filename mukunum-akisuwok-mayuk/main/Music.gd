@@ -2,35 +2,35 @@ extends Node
 
 class_name Music
 
-var volume_db:float = 0.0
+# Per-level track cycling is game-owned; playback and the bus relationship
+# ride the template's ProjectMusicController (#33 R-5).
 var list: = Array()
 
-@onready var channel:AudioStreamPlayer = $Channel_1
+var volume_db:float = 0.0
+
 var ix: = 0
-var count:int
 
 func _ready() -> void:
-	channel.bus="Music"
+	pass
 
 func play():
-	count = list.size()
+	var count:int = list.size()
 	if (count<1):
 		print_debug("NO MUSIC TO PLAY")
 		return
-	if channel.process_mode:
-		channel.process_mode = PROCESS_MODE_PAUSABLE
-	if channel.playing:
-		channel.stop()
-	channel.stop()
-	channel.stream=load(list[ix])
-	channel.volume_db=volume_db
-	channel.play()
-	print("Music: "+list[ix])
+	_play_track(load(list[ix]) as AudioStream)
 	ix = (ix+1)%count
 
+func _play_track(stream:AudioStream)->void:
+	if stream == null:
+		return
+	ProjectMusicController.play_stream(stream)
+	var player:AudioStreamPlayer = ProjectMusicController.music_stream_player
+	if player != null and is_instance_valid(player):
+		player.volume_db = volume_db
+
 func stop():
-	channel.stop()
+	ProjectMusicController.stop()
 
 func _on_Channel_1_finished():
-	channel.stream = null
-	play()
+	pass

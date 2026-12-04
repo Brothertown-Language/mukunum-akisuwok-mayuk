@@ -28,6 +28,28 @@ func _ready():
 	
 	is_html = OS.get_name() == "HTML5"
 	($VBoxContainer/Quit as Button).visible=!is_html
+	
+	# loader-routed menu navigation (#33 R-2): menu↔menu and menu↔game edges
+	play_game.connect(_on_play_game)
+	options.connect(_on_options)
+	how_to_play.connect(_on_how_to_play)
+	about.connect(_on_about)
+	quit.connect(_on_quit)
+
+func _on_play_game()->void:
+	SceneLoader.load_scene("res://ui/menus/SelectGameSlot.tscn")
+
+func _on_options()->void:
+	SceneLoader.load_scene("res://ui/menus/OptionsMenu.tscn")
+
+func _on_how_to_play()->void:
+	SceneLoader.load_scene("res://ui/menus/HowToPlay.tscn")
+
+func _on_about()->void:
+	SceneLoader.load_scene("res://ui/menus/AboutMenu.tscn")
+
+func _on_quit()->void:
+	get_tree().quit()
 
 func _physics_process(_delta):
 	if Input.is_action_just_pressed("up"):
@@ -70,3 +92,4 @@ func update_buttons() -> void:
 	for button in buttons:
 		(button as Button).disabled=true
 	(buttons[ix] as Button).disabled=false
+

@@ -44,8 +44,8 @@ cycle.
 | P0 | this roadmap document (design of record) | #24 |
 | P1 | ingest + conversion spine | #11 (the port record, revised into this ticket at selection 2026-12-03) |
 | P2 | level spine — TileSet rebuild + TileMapLayer migration | #27 (delivered 2026-12-03, PR #29) |
-| P3 | physics + gameplay core loop | #30 (selected 2026-12-03) |
-| P4 | presentation + template wiring | none yet |
+| P3 | physics + gameplay core loop | #30 (delivered 2026-12-03) |
+| P4 | presentation + template wiring | #33 (selected 2026-12-04) |
 | P5 | harness completion + parity regression | none yet |
 
 Downstream dependencies recorded by the port's own dependency table: #4
@@ -202,8 +202,8 @@ Markers re-derive from the store on every loop transition (`scripts/check_migrat
 | P0 | delivered | #24 | 2026-12-03 |
 | P1 | delivered | #11 | 2026-12-03 |
 | P2 | delivered | #27 | 2026-12-03 |
-| P3 | selected | #30 | 2026-12-03 |
-| P4 | not selected | — | 2026-12-03 |
+| P3 | delivered | #30 | 2026-12-03 |
+| P4 | selected | #33 | 2026-12-04 |
 | P5 | not selected | — | 2026-12-03 |
 
 ## Updating this roadmap
