@@ -564,6 +564,17 @@ MIGRATION_CLASSES = [
     ("mapping-evidence", "evidence"),
     ("body-sites", "gd"),
     ("code-mapping-match", "gd"),
+    # P3 gameplay classes (#30)
+    ("shape-extents", "gd"),
+    ("mode-character", "gd"),
+    ("steering-form", "gd-site"),
+    ("lock-rotation", "gd-site"),
+    ("face-guard", "gd-site"),
+    ("spawn-stub", "test-gd"),
+    ("apply-impulse-order", "gd"),
+    ("array-renames", "gd"),
+    ("json-class", "gd"),
+    ("connect-style", "gd"),
 ]
 
 MIGRATION_TOKEN = re.compile(r"""
@@ -625,11 +636,38 @@ def migration_scan(evidence: Path) -> "tuple[dict, list[str]]":
                 "deprecated-members": [i for i, l in lines_by_idx if re.search(r"\.cell_size\b", l)],
                 "layer-arg-setcell": [i for i, l in lines_by_idx if MIGRATION_SETCELL_LAYER.search(l)],
                 "half-cell-offsets": [i for i, l in lines_by_idx if MIGRATION_OFFSET.search(l)],
+                # P3 gameplay classes (#30)
+                "shape-extents": [i for i, l in lines_by_idx if GAMEPLAY_EXTENTS.search(l)],
+                "mode-character": [i for i, l in lines_by_idx if re.search(r"\bMODE_CHARACTER\b", l)],
+                "apply-impulse-order": [i for i, l in lines_by_idx if re.search(r"apply_impulse\s*\(\s*Vector2\.ZERO", l)],
+                "array-renames": [i for i, l in lines_by_idx if re.search(r"\.remove\(", l)],
+                "json-class": [i for i, l in lines_by_idx if re.search(r"\b(to_json|parse_json)\b", l)],
+                "connect-style": [i for i, l in lines_by_idx
+                                  if not l.lstrip().startswith("#")
+                                  and re.search(r'connect\(\s*"[^"]+"\s*,\s*[\w.]+\s*,\s*"', l)],
             }
             for cls, lines in per.items():
                 counts[cls] += len(lines)
                 if lines:
                     notes.append(f"{rel}: {cls} at lines {lines[:5]}")
+            # site classes: conformance over the named surfaces
+            sf = _steering_form_findings(text)
+            counts["steering-form"] += sf
+            if sf:
+                notes.append(f"{rel}: steering-form {sf} unrepaired site(s)")
+            if p.name == "Player.gd" or p.name == "PlayerFireball.gd":
+                if not re.search(r"\block_rotation\s*=\s*true\b", text):
+                    counts["lock-rotation"] += 1
+                    notes.append(f"{rel}: lock_rotation = true absent")
+            if p.name == "DieNode.gd":
+                if not _face_guard_present(text):
+                    counts["face-guard"] += 1
+                    notes.append(f"{rel}: face-0 guard absent from set_die_face")
+    # spawn-stub: a nextDie-overriding stub class in the test surface (#30)
+    stubs = _spawn_stub_findings()
+    counts["spawn-stub"] += stubs
+    if stubs:
+        notes.append("spawn-stub: nextDie-overriding stub class in test/")
     # body-sites: conform = each 'body is TileMap' site matches the recorded
     # answer's node type; unrecorded evidence = every site non-conformant
     probe_path = evidence / "collision-body-identity.md"
@@ -663,6 +701,44 @@ def migration_scan(evidence: Path) -> "tuple[dict, list[str]]":
             counts["code-mapping-match"] += 1
             notes.append(f"code-mapping-match: lookup entries {code_entries[:3]}... != table rows {table_rows[:3]}... ({len(code_entries)} vs {len(table_rows)} entries)")
     return counts, notes
+
+
+def _steering_form_findings(text: str) -> int:
+    """Unrepaired steering sites: angle_to_point lines not in the measured
+    3.x-direction-restoring form `global_position.angle_to_point(way_point)`."""
+    return sum(
+        1 for l in text.splitlines()
+        if "angle_to_point" in l
+        and not re.search(r"global_position\.angle_to_point\(\s*way_point\s*\)", l))
+
+
+def _face_guard_present(text: str) -> bool:
+    """set_die_face carries a value-0 guard returning before any texture load."""
+    m = re.search(r"func set_die_face\(", text)
+    if not m:
+        return False
+    body = text[m.start():]
+    nxt = re.search(r"\nfunc ", body[1:])
+    if nxt:
+        body = body[:1 + nxt.start()]
+    guard = re.search(r"if\s+value\s*==\s*0\s*:.*?return", body, re.S)
+    load = re.search(r"\bload\(", body)
+    return bool(guard) and (not load or guard.start() < load.start())
+
+
+GAMEPLAY_EXTENTS = re.compile(r"\.extents\b")
+
+
+def _spawn_stub_findings() -> int:
+    """A nextDie-overriding stub class in the test surface."""
+    hits = 0
+    test_dir = PROJECT / "test"
+    if test_dir.is_dir():
+        for p in sorted(test_dir.glob("*.gd")):
+            text = p.read_text(encoding="utf-8", errors="replace")
+            if re.search(r"func\s+nextDie\s*\(", text):
+                hits += 1
+    return hits
 
 
 def _collect_body_sites() -> "list[tuple[str, int, str]]":
@@ -723,6 +799,11 @@ def migration_mode(evidence: Path, fail_on: "str | None", verify_baseline: bool,
         checks.append((f"{cls}: {n} finding(s)", n == 0, ""))
     if fail_on:
         wanted = [c.strip() for c in fail_on.split(",") if c.strip()]
+        known = {cls for cls, _ in MIGRATION_CLASSES}
+        unknown = [w for w in wanted if w not in known]
+        if unknown:
+            print(f"  FAIL  unknown migration class name(s): {', '.join(unknown)}")
+            return False
         checks = [c for c in checks if c[0].split(":")[0] in wanted]
     body = []
     body.append("$ migration-scan report")

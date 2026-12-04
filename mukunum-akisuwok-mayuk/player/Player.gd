@@ -36,11 +36,8 @@ func _ready():
 		if ray is RayCast2D:
 			rays.append(ray)
 	
-	# P3 supersedes (trap row 6): the 3.x line was 'set_deferred("mode", RigidBody2D.MODE_CHARACTER)' --
-	# RigidBody2D.mode/MODE_CHARACTER were removed in 4.x; the replacement design is P3's spec decision.
-	# Commented at P1 (parse-unblock) -- PlayerFireball.gd carries the matching provisional.
-	# set_deferred("mode", RigidBody2D.MODE_CHARACTER)
-	
+	lock_rotation = true
+
 	self.gravity_scale=0
 	self.linear_damp=10
 	
@@ -165,7 +162,7 @@ func move_check(delta:float)->void:
 		impulse.y=1
 	if Input.is_action_pressed("move_to"):
 		var way_point:Vector2 = get_global_mouse_position()
-		var rad: = way_point.angle_to_point(global_position)
+		var rad: = global_position.angle_to_point(way_point)
 		impulse = Vector2.RIGHT.rotated(rad)
 	animation_update(impulse, delta)
 	

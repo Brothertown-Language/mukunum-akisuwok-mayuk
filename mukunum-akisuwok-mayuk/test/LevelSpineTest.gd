@@ -13,36 +13,22 @@ extends GdUnitTestSuite
 const LEVEL := 1
 
 
-## Test stub: the die-spawn tail of generate() is P3's gameplay surface and a
-## pre-existing DieNode teardown defect fires on any die removal (face-0
-## re-render against the missing d0.png — filed [BITROT] record). The driver
-## stubs the tracker's nextDie to return 0 (addDie's value<1 guard) so the
-## spine's painting/portals path is exercised without spawning dice.
-class NoSpawnDieTracker extends DieTracker:
-	func nextDie(_current_challenge: int) -> int:
-		dieTime = false
-		return 0
-
-	func resetDieTime() -> void:
-		pass
-
-
 func _boot_spine() -> LevelMap:
 	var level_map: LevelMap = load("res://levels/LevelMap.tscn").instantiate()
 	auto_free(level_map)
 	level_map.level = LEVEL
-	dieTracker.set_script(NoSpawnDieTracker)
 	get_tree().root.add_child(level_map)
 	level_map.generate()
+	# P3: the spawn stub retired (#30 item 4) — the real DieTracker drives
+	# generate()'s addDie pass (the face-0 guard repairs the teardown defect
+	# the stub dodged). The spine asserts stay deterministic: no dieTime
+	# spawns mid-test, and the generated dice are cleared before the asserts.
+	dieTracker.timer.stop()
+	dieTracker.dieTime = false
+	for die in get_tree().get_nodes_in_group(Consts.GROUP_DICE):
+		if is_instance_valid(die):
+			die.queue_free()
 	return level_map
-
-
-func _restore_dieTracker() -> void:
-	dieTracker.set_script(load("res://scripts/dice/DieTracker.gd"))
-
-
-func after_test() -> void:
-	_restore_dieTracker()
 
 
 func _expected_inventory(mg: MazeGenerator) -> Dictionary:

@@ -71,12 +71,13 @@ func set_die_face()->void:
 	if not is_instance_valid(sprite):
 		push_warning("Die face sprite is not valid")
 		return
+	if value==0:
+		return
 	var texture:Texture2D = load(d_path.replace("{n}", str(value)))
 	sprite.texture=texture
 	var size:Vector2 = sprite.texture.get_size() * sprite.scale
 	var shape:RectangleShape2D = RectangleShape2D.new()
-	shape.extents.x = size.x/2
-	shape.extents.y = size.y/2
+	shape.size = size
 	collider.shape=shape
 	if value in valid_die_faces:
 		var color:int = valid_die_faces.find(value)

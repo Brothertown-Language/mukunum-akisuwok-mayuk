@@ -11,9 +11,7 @@ var DieExplosion:PackedScene = PackedScenes.DieExplosion
 signal finished
 
 func _ready() -> void:
-	# P3 supersedes (trap row 6): the 3.x line was "mode = MODE_CHARACTER" -- RigidBody2D.mode was
-	# removed in 4.x and no parseable 4.x form preserves the character-mode semantics; the
-	# replacement design is P3's spec decision. Commented at P1 to meet the loadability bar.
+	lock_rotation = true
 	audioSwoosh.play(0.15)
 	animationPlayer.play("fireball")
 	
