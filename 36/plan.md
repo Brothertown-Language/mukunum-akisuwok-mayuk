@@ -27,9 +27,11 @@ files, independent of an open editor.
   invocation removed; the run executes entirely against a temporary real-byte copy
   of the project tree (built with `cp -a`, excluding `.godot/` and prior `reports/`),
   with import pass, gdUnit4 suite invocation (same args), report artifact copy-back
-  into `mukunum-akisuwok-mayuk/reports/`, and trap-based copy cleanup; the existing
-  contract surfaces (binary check, project check, import-failure exit path, exit-code
-  passthrough, root invocation) preserved.
+  into `mukunum-akisuwok-mayuk/reports/`, and trap-based copy cleanup; before the
+  suite starts the runner announces the copy path on stdout as
+  `test-runner: isolated copy at <dir>` (the discriminating observable Item 3's
+  instrument reads); the existing contract surfaces (binary check, project check,
+  import-failure exit path, exit-code passthrough, root invocation) preserved.
 - **RED:** the current script fails SC-3 — `grep -- '--import' scripts/run-tests.sh`
   shows an import pass whose `--path .` resolves to the working-tree project
   directory (`SCRIPT_DIR/../mukunum-akisuwok-mayuk`).
@@ -48,10 +50,19 @@ files, independent of an open editor.
   this is observation of the state Item 1's rewrite produced, not a file change —
   the deliverable is the recorded instrument output, kept as work evidence, out of
   tracked files.
-- **RED:** executed against the current (pre-Item-1) state, the assertion fails: a
-  run of the current script changes tracked working-tree project content — before
-  and after `git diff` + `git status --porcelain` over `mukunum-akisuwok-mayuk/`
-  differ (the 2026-12-04 record corroborates: dropped config rows in git diff).
+- **RED:** the assertion — tracked working-tree project content changes across a
+  run of the current script (before/after `git diff` + `git status --porcelain`
+  over `mukunum-akisuwok-mayuk/` differ) — has a dated executed failing output: the
+  #36 record's 2026-12-04 observation recorded exactly this instrument's failure
+  shape (git diffs dropping `window/dpi/allow_hidpi=true` and
+  `window/vsync/vsync_mode=0` across a runner import pass; the observation ran
+  alongside a live editor). Environmental bound, recorded 2026-12-05: re-executing
+  the RED headless on today's tree does not re-fail — the tree's project/scene
+  content is already in canonical form and the "Overwrite" dialog half of the
+  defect requires a live editor's buffers, which the verification environment
+  cannot hold; the record's dated instrument output is the RED's failing evidence,
+  and SC-1's GREEN-side verification (after equals before under the rewrite) runs
+  today as specified.
 - **GREEN:** no further code change — Item 1's isolation is the GREEN; this item
   verifies it at system level.
 - **Tier marks:** no authored tests — executed-run fact check (ephemeral evidence).
@@ -71,9 +82,14 @@ files, independent of an open editor.
 - **GREEN:** no further code change — Item 1's design (suite inside the copy,
   copy-back) is the GREEN; this item verifies it.
 - **Tier marks:** no authored tests — executed-run fact check (ephemeral evidence).
-- **Instrument:** the same executed run as Items 1–2 (one full run serves all
-  three instruments); verify the run's exit code prints the suite's status and the
-  produced `reports/report_N/` contains `results.xml` in the working tree.
+- **Instrument:** the executed run serves SC-2's discriminating observables, not
+  only exit plus artifact presence: (a) before the run `rm -rf
+  mukunum-akisuwok-mayuk/.godot`; after the run the working tree's `.godot` is still
+  absent — the import and suite demonstrably never ran against the working tree;
+  (b) the runner's stdout announces the isolated copy path it executes in
+  (`test-runner: isolated copy at <dir>`), and the run log carries that path with
+  `<dir>` != `mukunum-akisuwok-mayuk`; (c) the run exits with the suite's status and
+  `mukunum-akisuwok-mayuk/reports/report_N/results.xml` exists for the run's N.
 
 ## Dependency order
 
@@ -96,11 +112,13 @@ depends only on prior items.
 
 No authored tests at any tier exist in this plan: the deliverable is a single shell
 runner whose verification is execution. Verification classes: Item 1 — fact check
-(grep + read) plus one executed run; Items 2–3 — executed-run instruments
-(ephemeral evidence, recorded in the session's work evidence, never in tracked test
-files). At cycle time (implement), one full `bash scripts/run-tests.sh` execution
-serves Items 1–3's instruments together, followed by the structural SC-3 check.
-No PR-check-time runs beyond the same instrument class are planned.
+(grep + read) plus one executed run; Item 2 — executed-run instrument (before/after
+git state capture; ephemeral evidence recorded in the session's work evidence);
+Item 3 — executed-run instrument with discriminating observables (working-tree
+`.godot` absence, announced copy path, exit status, copied-back `results.xml`). At
+cycle time (implement), one full `bash scripts/run-tests.sh` execution serves
+Items 1–3's instruments together, followed by the structural SC-3 check. No
+PR-check-time runs beyond the same instrument class are planned.
 
 ## Status boundary
 

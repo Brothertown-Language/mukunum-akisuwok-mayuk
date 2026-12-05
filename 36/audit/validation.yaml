@@ -1,0 +1,40 @@
+# Validation record — #36 (spec + plan + implementation-loop history)
+# Emitted 2026-12-05; agent: OpenCode (ollama-cloud/glm-5.3-flash)
+spec:
+  rounds:
+    - round: 1
+      verdict: "FAIL"
+      findings: "User Intent verbatim-quote attribution unverifiable against the exposed record"
+      disposition: "remediated in place"
+    - round: 2
+      verdict: "FAIL"
+      findings: "re-verification failed because the validator read the converted record body (source mutated by the conversion in the same workflow); both quotes verified verbatim against store commit 31085cc"
+      disposition: "provenance artifact .issues/36/original-record.yaml preserved and cited; quotes byte-verified against it"
+    - round: 3
+      verdict: "PASS"
+      findings: "none"
+      reviewer: "fresh-context subagent ses_dbb55ce73ffeAFPbhAkY26TfAR"
+plan:
+  rounds:
+    - round: 1
+      verdict: "FAIL"
+      findings: "Items 2 and 3 RED fields were meta/history statements, not failing assertions (class 7)"
+      disposition: "REDs rewritten as failing assertions"
+    - round: 2
+      verdict: "FAIL"
+      findings: "Item 3 instrument nature mismatch (class 12): exit + results.xml does not discriminate suite-execution location"
+      disposition: "discriminating observables added (working-tree .godot absent; announced copy path)"
+    - round: 3
+      verdict: "FAIL"
+      findings: "Item 1 Deliverable omitted the copy-path announcement Item 3's instrument reads (class 5/6)"
+      disposition: "announcement stated in Item 1 Deliverable"
+    - round: 4
+      verdict: "PASS"
+      findings: "none"
+      reviewer: "fresh-context subagent ses_dbb507077ffedPQZc3uQMuwT4v"
+implementation_re_evaluation:
+  trigger: "Item 2 RED environmental bound: 2026-12-05 headless re-execution of the working-tree-mutation assertion does not re-fail (tree already canonical; Overwrite-dialog half requires live editor buffers)"
+  scoping_verdict: "targeted-delta"
+  consumers_enumerated: ["Item 2 RED field", "plan Verification summary"]
+  verdict: "plan amended in place (Item 2 RED states dated executed failing evidence plus recorded bound); dated evidence: #36 record original-body observation 2026-12-04, executed instrument output (git diffs dropping window/dpi/allow_hidpi=true, window/vsync/vsync_mode=0)"
+  recorded: "2026-12-05"
