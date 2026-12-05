@@ -1,131 +1,70 @@
-title: '[SPEC] test-run reports policy — ephemeral run data untracked in the main
-  repo'
-status: open
+title: "[SPEC] test-run reports policy \u2014 ephemeral run data untracked in the\
+  \ main repo"
+status: closed
 labels:
 - needs-approval
 - defect
-body: '## Problem
-
-
-  gdUnit4 run output — numbered report directories (`results.xml` + HTML) under `mukunum-akisuwok-mayuk/reports/`
-  — is git-tracked in this repo: 213 tracked files at decision time. Run output is
-  ephemeral by nature; tracking it (a) accumulates throwaway per-run data in the main
-  repo, (b) exposes committed evidence to the numbered-dir housekeeping that deleted
-  116 tracked files from the working tree on 2026-12-04 (restored via `git checkout
-  --`), and (c) makes every harness run potential churn against tracked content. The
-  convention dates to #3''s harness spec (committed receipts in lieu of CI); its receipts
-  role failed in practice when housekeeping pruned the tracked receipts themselves.
-  The developer directed 2026-12-04: *"there is no reason to track ephemeral test
-  data in the main repo."*
-
-
-  ## Scope
-
-
-  The test-run reports path''s tracking state in this repository: one corpus-wide
-  `.gitignore` exclusion plus a single migration commit untracking the existing content.
-  One repository, this one. This record is one of two governing records split from
-  the original `[DEFECT] run-tests.sh coexistence` report on 2026-12-04 — the import-pass
-  resave race moved to the sibling record #36 (its spec awaits the import-side design
-  direction; this record''s spec is authored below).
-
-
-  ## Requirements
-
-
-  - **R-1.** The repository''s `.gitignore` SHALL carry a corpus-wide exclusion rule
-  for the directory `mukunum-akisuwok-mayuk/reports/`, such that untracked content
-  beneath that path never appears as trackable in git status or diff listings.
-
-  - **R-2.** The working tree SHALL carry zero tracked files under `mukunum-akisuwok-mayuk/reports/`;
-  the migration untracks all currently tracked content.
-
-  - **R-3.** The migration SHALL leave repository history unrewritten: previously
-  committed reports content stays committed and resolvable — the receipt-bearing commits
-  this spec pins (`b60f6a8ced18335d1fe0b0acb00956b356c4f3c1`, `8a1d03a3728a5922a59f5bcd61de9f1dc722de5d`)
-  persist and remain ancestors of the migrated tree''s tip.
-
-
-  ## Impact
-
-
-  - The committed-receipts convention for PR executed-test evidence ends with this
-  change: the guarantee becomes reproducibility (committed runner + suite + provisioning
-  — any reviewer re-runs) plus PR bodies stating the executed run''s exit code and
-  suite outcome.
-
-  - Git history handling is requirement-backed: the migration neither rewrites nor
-  migrates history, and the receipt-bearing commits'' persistence and ancestry are
-  carried by R-3/SC-4 — previously committed receipts stay committed and remain resolvable
-  for the PRs that carried them.
-
-  - #31''s corpus-wide `.uid` tracking mandate is unaffected: `reports/` carries no
-  script or scene files (verified live 2026-12-04), so no `.uid` surface exists under
-  the newly ignored path.
-
-  - The housekeeping deletion risk to tracked content is removed by the untracking
-  itself; pruning of numbered report dirs becomes benign local cleanup.
-
-
-  ## Success criteria
-
-
-  Each criterion classified, each with a verification instrument (full table in the
-  local spec):
-
-
-  | ID | Criterion | Class | Instrument |
-
-  |---|---|---|---|
-
-  | SC-1 | Git reports the path `mukunum-akisuwok-mayuk/reports/` as ignored | structural
-  | `git check-ignore -v mukunum-akisuwok-mayuk/reports/` exits 0 naming a matching
-  rule (exit 1 when the rule is absent or shadowed) |
-
-  | SC-2 | Zero tracked files under `mukunum-akisuwok-mayuk/reports/` | structural
-  | `git ls-files mukunum-akisuwok-mayuk/reports/ \| wc -l` returns 0 |
-
-  | SC-3 | A runner run produces report output under the ignored path and the path
-  contributes nothing to git status | behavioral | run `bash scripts/run-tests.sh`;
-  report run directory exists and `git status --porcelain -- mukunum-akisuwok-mayuk/reports/`
-  outputs nothing |
-
-  | SC-4 | The pinned receipt commits persist and remain in the migrated tip''s ancestry
-  | structural | `git cat-file -e` on both pinned SHAs exits 0 and `git merge-base
-  --is-ancestor` on both against HEAD exits 0; a rewrite displacing or dropping either
-  pin yields nonzero |
-
-
-  ## Out of scope
-
-
-  - The import-pass resave race — sibling record `mukunum-akisuwok-mayuk#36` (linked
-  sub-issue); instruments here scope git-status checks to the reports path so the
-  sibling''s unfixed behavior cannot confound them.
-
-  - The pruner''s side (harness vs gdUnit housekeeping) — stays undetermined; benign
-  once output is untracked.
-
-  - CI infrastructure, git history, gdUnit version, runner code, suite content — unchanged.
-
-
-  ## Approach
-
-
-  Untrack the reports directory in one migration commit (history preserved) and exclude
-  the path corpus-wide in `.gitignore`; the executed-test-evidence guarantee rests
-  on reproducibility from the committed tree and PR-body statements of executed results.
-
-
-  > Full spec and plan artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/34/
-
-
-  > issue 34 local artifacts: `.issues/34/`
-
-
-  🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
-
-  '
+body: "## Problem\n\ngdUnit4 run output \u2014 numbered report directories (`results.xml`\
+  \ + HTML) under `mukunum-akisuwok-mayuk/reports/` \u2014 is git-tracked in this\
+  \ repo: 213 tracked files at decision time. Run output is ephemeral by nature; tracking\
+  \ it (a) accumulates throwaway per-run data in the main repo, (b) exposes committed\
+  \ evidence to the numbered-dir housekeeping that deleted 116 tracked files from\
+  \ the working tree on 2026-12-04 (restored via `git checkout --`), and (c) makes\
+  \ every harness run potential churn against tracked content. The convention dates\
+  \ to #3's harness spec (committed receipts in lieu of CI); its receipts role failed\
+  \ in practice when housekeeping pruned the tracked receipts themselves. The developer\
+  \ directed 2026-12-04: *\"there is no reason to track ephemeral test data in the\
+  \ main repo.\"*\n\n## Scope\n\nThe test-run reports path's tracking state in this\
+  \ repository: one corpus-wide `.gitignore` exclusion plus a single migration commit\
+  \ untracking the existing content. One repository, this one. This record is one\
+  \ of two governing records split from the original `[DEFECT] run-tests.sh coexistence`\
+  \ report on 2026-12-04 \u2014 the import-pass resave race moved to the sibling record\
+  \ #36 (its spec awaits the import-side design direction; this record's spec is authored\
+  \ below).\n\n## Requirements\n\n- **R-1.** The repository's `.gitignore` SHALL carry\
+  \ a corpus-wide exclusion rule for the directory `mukunum-akisuwok-mayuk/reports/`,\
+  \ such that untracked content beneath that path never appears as trackable in git\
+  \ status or diff listings.\n- **R-2.** The working tree SHALL carry zero tracked\
+  \ files under `mukunum-akisuwok-mayuk/reports/`; the migration untracks all currently\
+  \ tracked content.\n- **R-3.** The migration SHALL leave repository history unrewritten:\
+  \ previously committed reports content stays committed and resolvable \u2014 the\
+  \ receipt-bearing commits this spec pins (`b60f6a8ced18335d1fe0b0acb00956b356c4f3c1`,\
+  \ `8a1d03a3728a5922a59f5bcd61de9f1dc722de5d`) persist and remain ancestors of the\
+  \ migrated tree's tip.\n\n## Impact\n\n- The committed-receipts convention for PR\
+  \ executed-test evidence ends with this change: the guarantee becomes reproducibility\
+  \ (committed runner + suite + provisioning \u2014 any reviewer re-runs) plus PR\
+  \ bodies stating the executed run's exit code and suite outcome.\n- Git history\
+  \ handling is requirement-backed: the migration neither rewrites nor migrates history,\
+  \ and the receipt-bearing commits' persistence and ancestry are carried by R-3/SC-4\
+  \ \u2014 previously committed receipts stay committed and remain resolvable for\
+  \ the PRs that carried them.\n- #31's corpus-wide `.uid` tracking mandate is unaffected:\
+  \ `reports/` carries no script or scene files (verified live 2026-12-04), so no\
+  \ `.uid` surface exists under the newly ignored path.\n- The housekeeping deletion\
+  \ risk to tracked content is removed by the untracking itself; pruning of numbered\
+  \ report dirs becomes benign local cleanup.\n\n## Success criteria\n\nEach criterion\
+  \ classified, each with a verification instrument (full table in the local spec):\n\
+  \n| ID | Criterion | Class | Instrument |\n|---|---|---|---|\n| SC-1 | Git reports\
+  \ the path `mukunum-akisuwok-mayuk/reports/` as ignored | structural | `git check-ignore\
+  \ -v mukunum-akisuwok-mayuk/reports/` exits 0 naming a matching rule (exit 1 when\
+  \ the rule is absent or shadowed) |\n| SC-2 | Zero tracked files under `mukunum-akisuwok-mayuk/reports/`\
+  \ | structural | `git ls-files mukunum-akisuwok-mayuk/reports/ \\| wc -l` returns\
+  \ 0 |\n| SC-3 | A runner run produces report output under the ignored path and the\
+  \ path contributes nothing to git status | behavioral | run `bash scripts/run-tests.sh`;\
+  \ report run directory exists and `git status --porcelain -- mukunum-akisuwok-mayuk/reports/`\
+  \ outputs nothing |\n| SC-4 | The pinned receipt commits persist and remain in the\
+  \ migrated tip's ancestry | structural | `git cat-file -e` on both pinned SHAs exits\
+  \ 0 and `git merge-base --is-ancestor` on both against HEAD exits 0; a rewrite displacing\
+  \ or dropping either pin yields nonzero |\n\n## Out of scope\n\n- The import-pass\
+  \ resave race \u2014 sibling record `mukunum-akisuwok-mayuk#36` (linked sub-issue);\
+  \ instruments here scope git-status checks to the reports path so the sibling's\
+  \ unfixed behavior cannot confound them.\n- The pruner's side (harness vs gdUnit\
+  \ housekeeping) \u2014 stays undetermined; benign once output is untracked.\n- CI\
+  \ infrastructure, git history, gdUnit version, runner code, suite content \u2014\
+  \ unchanged.\n\n## Approach\n\nUntrack the reports directory in one migration commit\
+  \ (history preserved) and exclude the path corpus-wide in `.gitignore`; the executed-test-evidence\
+  \ guarantee rests on reproducibility from the committed tree and PR-body statements\
+  \ of executed results.\n\n> Full spec and plan artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/34/\n\
+  \n> issue 34 local artifacts: `.issues/34/`\n\n\U0001F916 Co-authored with AI: OpenCode\
+  \ (ollama-cloud/glm-5.3-flash)\n"
 created_at: '2026-12-04T04:20:19+00:00'
 updated_at: '2026-12-04T19:06:47+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/34
