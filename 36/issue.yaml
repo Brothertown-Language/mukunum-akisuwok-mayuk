@@ -1,75 +1,59 @@
 title: '[DEFECT] run-tests.sh import-pass resave race corrupts tracked project files'
 status: open
 labels:
-- needs-approval
 - defect
-body: '## Problem
-
-
-  `scripts/run-tests.sh` — the committed headless gdUnit4 runner — corrupts committed
-  project files through its unconditional import pass, in coexistence with the live
-  Godot editor (gdmcp host from `./launch.sh`). Every invocation runs `godot --headless
-  --import --path .` (script line 26, output discarded). On this machine that pass
-  resaves `project.godot` and scene files (e.g. `scenes/menus/main_menu/main_menu.tscn`):
-  section reordering plus *dropped* rows (`window/dpi/allow_hidpi=true`, `window/vsync/vsync_mode=0`).
-  While the live editor holds stale buffers for the same paths, Godot raises "Files
-  have been modified outside Godot"; an "Overwrite" answer pushes the drift back over
-  committed content — observed live 2026-12-04 as git diffs dropping the two rows
-  above. The only safe dialog action is "Reload from disk", which the harness design
-  does not guarantee.
-
-
-  **Reported:** 2026-12-04, during #33 P4 implementation. This record is the import-race
-  half of the original `[DEFECT] run-tests.sh coexistence` report (#34), split with
-  #34''s conversion: #34 now governs the test-run reports tracking policy and links
-  back to this record as its sibling.
-
-
-  ## Scope
-
-
-  Pre-spec defect record: the governing spec does not yet exist — design direction
-  is pending the owner''s call (the record carries `needs-approval`). Candidate fix
-  directions from the report, not yet decided requirements:
-
-
-  - run the import pass only when the `.godot` import cache is missing/stale (the
-  runner''s own comment names the cache file as the marker), or
-
-  - copy the tree out for the import so the working tree is never resaved and a live
-  editor''s buffers never diverge.
-
-
-  ## Requirements
-
-
-  Pending the import-side design direction; this spec authors on that decision. The
-  decided reports side lives in the sibling record''s spec (linked below).
-
-
-  ## Impact
-
-
-  - Data-corruption class: committed `project.godot` / scene content can be silently
-  overwritten through the live editor''s stale-buffer "Overwrite" dialog.
-
-  - The repo''s documented build/check command (`bash scripts/run-tests.sh`) is the
-  trigger — every agent session or developer run against an open editor risks committed
-  project config and scene integrity.
-
-  - Blast radius: the committed test runner, the vendored-binary provisioning contract
-  (`scripts/provision-godot.sh`), and committed `project.godot` / scene files.
-
-
-  🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
-
-
-  > Full spec and plan artifacts: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/36/
-
-
-  > issue 36 local artifacts: `.issues/36/`
-
-  '
+- spec
+body: "## Problem\n\n`scripts/run-tests.sh` — the committed headless gdUnit4 runner\
+  \ — corrupts committed\nproject files through its unconditional import pass, in\
+  \ coexistence with the live\nGodot editor (gdmcp host from `./launch.sh`). Every\
+  \ invocation runs\n`godot --headless --import --path .` (script line 26, output\
+  \ discarded). On this\nmachine that pass resaves `project.godot` and scene files\
+  \ (e.g.\n`scenes/menus/main_menu/main_menu.tscn`) — section reordering plus *dropped*\
+  \ rows\n(`window/dpi/allow_hidpi=true`, `window/vsync/vsync_mode=0`). While the\
+  \ live editor\nholds stale buffers for the same paths, Godot raises \"Files have\
+  \ been modified outside\nGodot\"; an \"Overwrite\" answer pushes the drift back\
+  \ over committed content — observed\nlive 2026-12-04. The import race is the root\
+  \ cause; the editor prompt is an\nunavoidable host reaction (Godot ships no project\
+  \ or editor setting to auto-reload\nresources/scenes on external change — godot-proposals#15207,\
+  \ open as of 2026-12-05).\n\n## Approach\n\nThe runner never imports the working\
+  \ tree: each run copies the project tree out to a\ntemporary directory (excluding\
+  \ `.godot/` and prior `reports/`), runs the import pass\nand the gdUnit4 suite inside\
+  \ the copy, then copies the produced report artifacts back\ninto the working tree's\
+  \ `mukunum-akisuwok-mayuk/reports/` (the #34 contract path,\nunchanged and still\
+  \ gitignored). Working-tree tracked content is never resaved by any\nGodot process\
+  \ the runner starts.\n\n## Out of scope\n\n- Test-suite content and pass/fail state;\
+  \ the reports tracking policy (#34's\n  delivered contract, preserved); gdmcp/launch.sh\
+  \ editor coexistence generally;\n  upstream Godot work (#15207).\n\n## Requirements\n\
+  \n- **R-1:** the runner SHALL NOT run any Godot `--import` pass against the\n  working-tree\
+  \ project directory.\n- **R-2:** the runner SHALL run its import pass and its gdUnit4\
+  \ suite inside an\n  isolated temporary copy of the project tree — a real (non-hardlink)\
+  \ copy,\n  excluding `.godot/` and prior `reports/`.\n- **R-3:** the runner SHALL\
+  \ copy the gdUnit4 report artifacts back into the working\n  tree's `mukunum-akisuwok-mayuk/reports/`\
+  \ before it exits.\n- **R-4:** the runner SHALL preserve the existing contract surfaces:\
+  \ vendored-binary\n  and project presence checks, import-failure exit path, exit\
+  \ code semantics\n  (0 = all pass, nonzero = any failure), and the `bash scripts/run-tests.sh`\
+  \ entry\n  from the repo root.\n\n## Success criteria\n\n| ID | Criterion | Class\
+  \ | Instrument |\n|---|---|---|---|\n| SC-1 | A full runner run (with `.godot` absent)\
+  \ leaves the working tree's tracked project content unmodified — before/after `git\
+  \ diff` + `git status --porcelain` over `mukunum-akisuwok-mayuk/` identical. | behavioral\
+  \ | Execute `bash scripts/run-tests.sh`; diff recorded before/after git state. |\n\
+  | SC-2 | The suite executes end to end on the isolated copy: the run exits with\
+  \ the suite's status and produces a gdUnit4 report directory with `results.xml`\
+  \ in `mukunum-akisuwok-mayuk/reports/`. | behavioral | Same executed run; verify\
+  \ exit status and `results.xml` presence. |\n| SC-3 | The runner contains no `--import`\
+  \ invocation whose project path resolves to the working-tree project directory.\
+  \ | structural | Grep + read `scripts/run-tests.sh` — import's path lies inside\
+  \ the temporary copy path only. |\n\n## Impact\n\n- Closes a data-corruption class:\
+  \ committed `project.godot` / scene content can no\n  longer be silently overwritten\
+  \ through the live editor's stale-buffer \"Overwrite\"\n  dialog, regardless of\
+  \ whether an editor is open.\n- Consumers: the committed test runner (`scripts/run-tests.sh`),\
+  \ the documented check\n  command this repo ships, and the vendored gdUnit4 addon's\
+  \ run path (unmodified\n  itself — its host directory changes).\n- Blast radius:\
+  \ the runner script only; committed project/scene content, the Godot\n  project\
+  \ tree, and the gdmcp contract are untouched.\n\n> Full spec and plan artifacts:\
+  \ https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/tree/issues-data/36/\n\
+  \n> issue 36 local artifacts: `.issues/36/`\n\n\U0001F916 Co-authored with AI: OpenCode\
+  \ (ollama-cloud/glm-5.3-flash)\n"
 created_at: '2026-12-04T18:52:15+00:00'
-updated_at: '2026-12-04T18:52:17+00:00'
+updated_at: '2026-12-05T05:23:17+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/36
