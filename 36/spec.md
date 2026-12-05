@@ -50,9 +50,14 @@ starts.
   gitignored, so the copy-back writes no tracked content.
 
 **User Intent / Original Prompt:**
-- #36 record (2026-12-04): "This record is the import-race half of the original
-  `[DEFECT] run-tests.sh coexistence` report (#34)… commit content risk through the
-  runner's unconditional import pass."
+- #36 record (2026-12-04), quoted verbatim from the record's pre-conversion body,
+  preserved in this record's provenance artifact `.issues/36/original-record.yaml`
+  (store commit `31085cc`): "This record is the import-race half of the original
+  `[DEFECT] run-tests.sh coexistence` report (#34), split with #34's conversion: #34
+  now governs the test-run reports tracking policy and links back to this record as
+  its sibling." — and, from the same artifact's Impact section: "Data-corruption
+  class: committed `project.godot` / scene content can be silently overwritten
+  through the live editor's stale-buffer 'Overwrite' dialog."
 - Floor ruling (2026-12-03, #31): gdmcp is the sole permitted route for authoring
   engine files; the runner's direct binary invocation behind the committed runner
   contract (issue #3 R-2) stays sanctioned as the harness's own path.
