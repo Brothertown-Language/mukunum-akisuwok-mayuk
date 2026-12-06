@@ -53,3 +53,12 @@ implementation:
     scope: "docs/AGENTS.md amendment re-verification (review direction round 2): composition honesty vs root AGENTS.md + floor, fact-vs-tree checks (tri-point contract, roadmap ladder, reference rules), 21-file commit-shape arithmetic vs prior verified tip, PR-body wording match"
     findings: []
     outcome: "zero findings - docs/AGENTS.md done-check holds; prior verified state undisturbed (single-file delta); §2 'future need re-files' reading verified; terminal for the amendment"
+implementation:
+  - round: 4
+    date: "2026-12-06"
+    reviewer: "fresh-context verify reviewer (ses_db662b8c8ffeJLlaHk3yzM4DMf)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "AGENTS.md coverage-sweep re-verification (review direction round 3): 9-file enumeration incl. the store's issues-data-committed guide; per-file fact-vs-tree checks (scripts, .agents counts, project.godot facts, tooling homes, store anatomy, root currency fix); every named path walked; force-added tracked-files assertion; containment diff; checker re-run exit 0"
+    findings: []
+    outcome: "zero findings - every covered folder's SOP verified accurate and resolvable; root carries the living-guidance norm; binaries stay ignored; prior state holding; terminal for the sweep"
