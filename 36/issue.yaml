@@ -1,5 +1,5 @@
 title: '[DEFECT] run-tests.sh import-pass resave race corrupts tracked project files'
-status: open
+status: closed
 labels:
 - defect
 - spec
@@ -55,5 +55,7 @@ body: "## Problem\n\n`scripts/run-tests.sh` — the committed headless gdUnit4 r
   \n> issue 36 local artifacts: `.issues/36/`\n\n\U0001F916 Co-authored with AI: OpenCode\
   \ (ollama-cloud/glm-5.3-flash)\n"
 created_at: '2026-12-04T18:52:15+00:00'
-updated_at: '2026-12-05T05:23:17+00:00'
+updated_at: '2026-12-06T03:22:56+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/36
+closed_at: '2026-12-06T03:22:56+00:00'
+close_reason: completed
