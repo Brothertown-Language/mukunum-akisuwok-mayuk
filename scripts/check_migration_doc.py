@@ -108,6 +108,24 @@ def parse_markers(text: str):
     return {int(p): (marker.strip().lower(), (int(t) if t else None), date) for p, marker, _, t, date in pattern.findall(text)}
 
 
+def parse_phase_graph_cells(text: str):
+    """Phase-graph table Ticket cells shaped: | P<n> | work | #N (state ...) |
+
+    Returns {point: (ticket, state_claim)} for annotated cells; unannotated
+    cells ('none yet') carry no state claim and are skipped."""
+    m = re.search(r"^#+\s*Phase graph\s*$", text, re.M)
+    if not m:
+        return {}
+    cells = {}
+    for line in text[m.end():].splitlines():
+        if line.startswith("#"):
+            break
+        row = re.match(r"\|\s*P(\d)\s*\|.*?\|\s*#(\d+)\s*\((selected|delivered)", line)
+        if row:
+            cells[int(row.group(1))] = (int(row.group(2)), row.group(3))
+    return cells
+
+
 def store_state(issues_root: Path, number: int):
     """(status, title) for a store record, or None."""
     path = issues_root / str(number) / "issue.yaml"
@@ -166,6 +184,20 @@ def sc2(issues_root: Path, ticket: int) -> bool:
             inconsistent += 1
             divergences.append(f"P{point}: marker '{marker}' contradicts store state of #{ticket_ref} ({state[0] if state else 'missing'})")
     check("no other marker contradicts the store", inconsistent == 0)
+    # the phase-graph table's Ticket cells carry state claims too — the
+    # marker-parse row grammar skips those cells, so they are parsed here
+    # (#40's extension: the P4 cell's 'selected' claim vs the closed record
+    # was exactly the observable the progress-table parse could not fail on)
+    cells = parse_phase_graph_cells(text)
+    check("phase-graph carries annotated ticket cells (>= 1)", len(cells) >= 1)
+    cell_divergences = 0
+    for point, (cell_ticket, cell_state) in sorted(cells.items()):
+        state = store_state(issues_root, cell_ticket)
+        ok = state is not None and ((cell_state == "selected" and state[0] == "open") or (cell_state == "delivered" and state[0] == "closed"))
+        if not ok:
+            cell_divergences += 1
+            divergences.append(f"phase-graph cell P{point}: '{cell_state}' contradicts store state of #{cell_ticket} ({state[0] if state else 'missing'})")
+    check("no phase-graph ticket cell contradicts the store", cell_divergences == 0)
     ok = failure_list("SC-2", checks, header="-" * 74)
     if divergences:
         for d in divergences:
@@ -190,6 +222,93 @@ def sc3(issues_root: Path, ticket: int) -> bool:
     add("store cross-check: record title names the migration roadmap document", st is not None and "migration roadmap document" in (st[1] or "").lower())
     add("conversion staging line present (converted design staged for P1+ selection)", re.search(r"[Cc]onversion.{0,40}staging|staging.{0,40}[Cc]onversion|P1", text) is not None)
     return failure_list("SC-3", checks, header="-" * 74)
+
+
+def roadmap_store(issues_root: Path) -> bool:
+    """#40's root ROADMAP.md extraction mode: the derived tables (Delivered /
+    Pending) and the narrative state claims (staging line, Not-yet-spec'd
+    P5 line) parsed against the store — every enumerated element observable."""
+    print("ROADMAP-STORE root ROADMAP.md derived view vs the issue store")
+    checks = []
+    add = lambda n, ok: checks.append((n, bool(ok)))
+    divergences = []
+    if not ROADMAP.is_file():
+        add("root ROADMAP.md exists", False)
+        return failure_list("roadmap-store", checks, header="-" * 74)
+    text = ROADMAP.read_text(encoding="utf-8")
+
+    def table_rows(section_title: str):
+        m = re.search(rf"^#+\s*{re.escape(section_title)}.*$", text, re.M)
+        rows, section = {}, ""
+        if not m:
+            return rows
+        tail = text[m.end():]
+        end = re.search(r"^#+\s", tail, re.M)
+        section = tail[:end.start()] if end else tail
+        for line in section.splitlines():
+            row = re.match(r"\|\s*(\d+)\s*\|(.*)", line)
+            if row and not re.match(r"^\|[\s\-|:]+\|$", line.strip()):
+                rows[int(row.group(1))] = line
+        return rows
+
+    delivered_rows = table_rows("Delivered")
+    pending_rows = table_rows("Pending")
+    add("Delivered table carries rows (>= 5)", len(delivered_rows) >= 5)
+    add("Pending table carries rows (>= 1)", len(pending_rows) >= 1)
+    for number, _line in sorted(delivered_rows.items()):
+        st = store_state(issues_root, number)
+        ok = st is not None and st[0] == "closed"
+        if not ok:
+            divergences.append(f"Delivered row #{number} vs store state '{st[0] if st else 'missing'}'")
+    add("every Delivered-table row's ticket is closed in the store",
+        all((store_state(issues_root, n) or (None,))[0] == "closed" for n in delivered_rows))
+    for number, _line in sorted(pending_rows.items()):
+        st = store_state(issues_root, number)
+        ok = st is not None and st[0] == "open"
+        if not ok:
+            divergences.append(f"Pending row #{number} vs store state '{st[0] if st else 'missing'}'")
+    add("every Pending-table row's ticket is open in the store",
+        all((store_state(issues_root, n) or (None,))[0] == "open" for n in pending_rows))
+    # the conversion ladder's delivered tickets must surface in the Delivered
+    # table (the spec-enumerated set — a closed record pending here is a stale
+    # derived row)
+    ladder = [30, 33, 15, 18, 11, 27]
+    missing = [n for n in ladder if (store_state(issues_root, n) or (None,))[0] == "closed" and n not in delivered_rows]
+    add("the delivered conversion-ladder tickets all appear in the Delivered table", not missing)
+    if missing:
+        divergences.append(f"closed ladder tickets missing from Delivered: {missing}")
+    # narrative staging claims: `P<n> delivered — PR #M` / `P<n> selected — #k`
+    phase_ticket = {1: 11, 2: 27, 3: 30, 4: 33, 5: 40}
+    claim_bad = []
+    for m2 in re.finditer(r"P([0-9])\s+(selected|delivered)\b", text):
+        point, marker = int(m2.group(1)), m2.group(2)
+        want = phase_ticket.get(point)
+        if want is None:
+            continue
+        st = store_state(issues_root, want)
+        ok = (marker == "selected" and st is not None and st[0] == "open") or (marker == "delivered" and st is not None and st[0] == "closed")
+        checks.append((f"narrative 'P{point} {marker}' vs store #{want} '{st[0] if st else 'missing'}'", bool(ok)))
+        if not ok:
+            claim_bad.append(f"P{point} {marker}")
+    add("no narrative staging claim contradicts the store", not claim_bad)
+    if claim_bad:
+        divergences.append(f"staging claims: {claim_bad}")
+    # the Not-yet-spec'd section carries no P5 line (the ladder is delivered)
+    m3 = re.search(r"^##\s+Not yet spec'd\s*$", text, re.M)
+    add("Not-yet-spec'd section present", m3 is not None)
+    if m3:
+        tail = text[m3.end():]
+        end = re.search(r"^#+\s", tail, re.M)
+        section = tail[:end.start()] if end else tail
+        bad_p5 = re.search(r"P5", section) is not None
+        add("the Not-yet-spec'd section carries no P5 deferral line", not bad_p5)
+        if bad_p5:
+            divergences.append("Not-yet-spec'd still lists P5")
+    ok = failure_list("roadmap-store", checks, header="-" * 74)
+    if divergences:
+        for d in divergences:
+            print(f"  divergence: {d}")
+    return ok
 
 
 def agents_surface() -> bool:
@@ -263,6 +382,8 @@ def main() -> int:
     parser.add_argument("--sc3", action="store_true", help="SC-3 ROADMAP.md derived rows")
     parser.add_argument("--prose", action="store_true",
                         help="SC-8 (#27): root ROADMAP.md derived state claims vs the store")
+    parser.add_argument("--roadmap-store", action="store_true",
+                        help="#40: root ROADMAP.md derived tables + narrative claims vs the store")
     parser.add_argument("--agents-surface", action="store_true",
                         help="SC-9 (#27): root AGENTS.md names the four engine-tooling routes")
     parser.add_argument("--issues", type=Path, default=REPO / ".issues", help="issue-store root (session-local mount; default: the repo-root store)")
@@ -274,6 +395,7 @@ def main() -> int:
         (lambda: sc3(args.issues, args.ticket), args.sc3),
         (agents_surface, args.agents_surface),
         (lambda: prose_state(args.issues), args.prose),
+        (lambda: roadmap_store(args.issues), args.roadmap_store),
     ) if requested]
     if not selected:
         selected = [sc1, lambda: sc2(args.issues, args.ticket), lambda: sc3(args.issues, args.ticket)]
