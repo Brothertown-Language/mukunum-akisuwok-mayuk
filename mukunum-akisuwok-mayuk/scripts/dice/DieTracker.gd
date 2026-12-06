@@ -105,20 +105,20 @@ func set_chained_explosion_count(value:int):
 func in_play()->int:
 	var sum:int = 0
 	for die in get_tree().get_nodes_in_group(Consts.GROUP_DICE):
-		if die.name == "DieNode" or die.name.begins_with("@DieNode@"):
+		if die is DieNode:
 			sum += die.value
 	return sum
 	
 func in_play_count()->int:
 	var count:int = 0
 	for die in get_tree().get_nodes_in_group(Consts.GROUP_DICE):
-		if die.name == "DieNode" or die.name.begins_with("@DieNode@"):
+		if die is DieNode:
 			count += 1
 	return count
 
 func has_in_play(value:int)->bool:
 	for die in get_tree().get_nodes_in_group(Consts.GROUP_DICE):
-		if die.name == "DieNode" or die.name.begins_with("@DieNode@"):
+		if die is DieNode:
 			if die.value==value:
 				return true
 	return false
@@ -126,7 +126,7 @@ func has_in_play(value:int)->bool:
 func in_play_set()->Dictionary:
 	var dict:Dictionary={}
 	for die in get_tree().get_nodes_in_group(Consts.GROUP_DICE):
-		if die.name == "DieNode" or die.name.begins_with("@DieNode@"):
+		if die is DieNode:
 			dict[die.value]=die.value
 	return dict
 
