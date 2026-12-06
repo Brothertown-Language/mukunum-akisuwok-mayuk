@@ -1,0 +1,99 @@
+topic: Godot 4.5→4.6→4.7 curated delta — breaking changes, deprecations, current practices (engine-reference facts)
+date: 2026-12-05
+trigger: >-
+  authoring of repo#15 docs/engine-reference (curated Godot 4.7+ reference; R-1/SC-1) — the topic docs need
+  the 4.6→4.7 delta from live upstream sources (KDD-3: original curation citing upstream sources)
+verified_against: >-
+  https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html (fetched in full,
+  2026-12-05), https://godotengine.org/releases/4.7/, https://github.com/godotengine/godot/releases/tag/4.7-stable
+  (+4.7.1/-stable, 4.7.2-stable tag pages), 4.7-stable CHANGELOG.md (read in full), class-doc pages (TileMap,
+  Control, ShaderMaterial), 4.x migration guides for 4.4 (fetched in full) and 4.5/4.6 release pages —
+  research sub-agent ses_db686f796ffepz6vHeHR2BtgGe
+
+findings:
+  - fact: >-
+      Godot 4.7-stable released 2026-06-18 (commit 5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88 — matches this repo's
+      binary pin 4.7.stable.official.5b4e0cb0f); 4.7.1-stable 2026-07-14; 4.7.2-stable 2026-08-18 (current latest,
+      GitHub 'Latest' tag). docs.godotengine.org/en/stable renders "Godot Engine 4.7 documentation".
+    confidence: high
+    source: https://github.com/godotengine/godot/releases/tag/4.7-stable ; https://godotengine.org/releases/4.7/
+  - fact: >-
+      4.6→4.7 breaking changes (official migration guide, grouped Core/GUI/Animation/Text/Physics/Audio/XR/Editor):
+      Object.is_class() class param String→StringName (GH-118582); OptimizedTranslation.generate() void→bool
+      (C# binary, GH-119563); RichTextLabel add_image/update_image width+height int→float with
+      width_unit/height_unit RichTextLabel.ImageUnit (was bool width_in_percent/height_in_percent) and enum
+      UPDATE_WIDTH_IN_PERCENT renamed UPDATE_WIDTH_UNIT (GDScript-incompatible, GH-112617);
+      Control.accessibility_live type DisplayServer.AccessibilityLiveMode→AccessibilityServer.AccessibilityLiveMode
+      as part of the DisplayServer→AccessibilityServer accessibility-API move (C# binary+source, GH-116839);
+      Animation.length float→double (C# binary+source, GH-116394); EditorSceneFormatImporter's 7 IMPORT_*
+      constants moved into new enum ImportFlags (GH-115788); PhysicsServer2DExtension
+      _body_set_shape_as_one_way_collision() virtual gains required 'direction' param (GH-104736);
+      EditorVCSInterface._commit() virtual gains required 'amend' (GH-117968); OpenXRExtensionWrapper
+      _on_register_metadata() virtual gains required 'interaction_profile_metadata' (GH-117399);
+      AudioEffectSpectrumAnalyzer property tap_back_pos REMOVED (GH-114355); GDExtension object_cast_to and
+      classdb_get_class_tag deprecated in favor of is_class-based casts (GH-119254); type_exists() global
+      deprecated (replacement not stated in fetched sources, GH-116899); TabContainer.all_tabs_in_front
+      useless/deprecated (GH-118623); Android OBB support REMOVED (GH-118283); Android Gradle 'dev' buildtype
+      dropped (GH-113469); GDScript LSP direct connections deprecated (LSP now editor-brokered, GH-105016).
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html
+  - fact: >-
+      4.6→4.7 behavior changes: AudioStreamPlayer default area_mask 1→0 (bus overrides silently stop when
+      area_mask left at default and areas override the bus — HIGH impact, GH-107679); LinearToSRGB visual shader
+      node no longer clamps to [0,1] in Mobile/Forward+ (HDR output prep, GH-113956); CanvasItem.draw_line-style
+      lines no longer get antialiasing feather (GH-105122); Jolt WorldBoundaryShape3D plane.d sign convention now
+      Godot's — OPPOSITE of 4.6 (GH-118948); Jolt SoftBody3D default mass 0→1 kg whole-body and linear_stiffness
+      applied differently — re-tune stiffness/damping (GH-116041); Jolt Area3D now reports SoftBody3D overlaps
+      (GH-114198); keyboard/mouse InputEvents no longer report device ID 0 — compare against
+      InputEvent.DEVICE_ID_MOUSE/DEVICE_ID_KEYBOARD constants (GH-116274); GDScript packed-array element writes no
+      longer invoke the whole-property setter (GH-113228); GDScript overrides methods with typed returns INHERIT
+      the return type and an explicit return statement is required in the override (_get_property_list excepted)
+      (GH-115763). 4.7 changed defaults: new projects stretch mode canvas_items/aspect expand (GH-118815);
+      LookAtModifier3D.relative true→false; sky_reflections roughness_layers 7→8 (GH-116154);
+      ResourceImporterDynamicFont.hinting 1→3.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html
+  - fact: >-
+      4.7 new practice classes: HDR output (display/window/hdr/request_hdr_output + window_is_hdr_output_supported()
+      + Image.save_exr HDR screenshots, GH-118355/119091); AccessibilityServer singleton with landmark navigation
+      and Control.focus_mode FOCUS_ACCESSIBILITY (GH-114449); Tween.tween_await(signal) (GH-79712); built-in
+      VirtualJoystick Control node (GH-110933); CollisionShape2D.one_way_collision_direction (any direction,
+      shape-local, GH-104736); Container-friendly Control offset_transform_* family, default visual_only=true
+      (GH-87081); font-size-aware RTL images ([img height=1em], GH-112617); DrawableTexture2D (GH-105701);
+      AreaLight3D rectangular lights (GH-108219); Viewport Scaling3D 'nearest' (GH-79731) + CSG autosmooth
+      (GH-116749); export-template per-platform downloads (GH-117072); new XR projects recommended on the Mobile
+      renderer (GH-116220); Android Perfetto default tracing + GABE on-device export (GH-118401/118417);
+      GDScript CONFUSABLE_TEMPORARY_MODIFICATION warning (GH-118002); editor: monospace editor-symbol font,
+      3D vertex snapping (B), Path3D snap, 2D Scene Paint Mode (B), unified View3DController (GH-115957).
+    confidence: high
+    source: https://godotengine.org/releases/4.7/
+  - fact: >-
+      Sibling (catacomb-paws 4.6-era snapshot) fact re-check at 4.7: Jolt default (STILL HOLDS — new projects
+      only; 2D untouched); D3D12 default on Windows (HOLDS — new projects, existing unchanged); glow before
+      tonemapping (HOLDS); 4.6 IK via SkeletonModifier3D (HOLDS — class names carry 3D suffix: TwoBoneIK3D,
+      SplineIK3D, FABRIK3D, CCDIK3D, JacobianIK3D); variadic args since 4.5 (HOLDS); @abstract since 4.5
+      (HOLDS); duplicate_deep() since 4.5 (HOLDS); dedicated NavigationServer2D since 4.5 (HOLDS);
+      FoldableContainer since 4.5 (HOLDS); AccessKit since 4.5 (HOLDS — AMENDED at 4.7: dedicated
+      AccessibilityServer move, FOCUS_ACCESSIBILITY); dual-focus since 4.6 (HOLDS — verified in stable Control
+      doc); TileMap deprecated → TileMapLayer (HOLDS — banner verified in 4.7 stable docs; moved-to-module noted
+      upstream GH-121548); shader param Texture2D→Texture since 4.4 (VERIFIED against the 4.4 migration guide:
+      Shader.get_default_texture_parameter return and set_default_texture_parameter param Texture2D→Texture,
+      GH-95126; plus VisualShaderNodeCubemap.cube_map and VisualShaderNodeTexture2DArray.texture_array →
+      TextureLayered) — the one low-confidence gap in the research dispatch, closed by direct fetch.
+    confidence: high (each verdict individually cited in the reference docs)
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.4.html ; https://godotengine.org/releases/4.6/
+  - fact: >-
+      4.4 additions surfaced by the migration-guide fetch beyond the sibling's row: @export_file stores/returns
+      uid:// refs from the Inspector (BREAKING, GH-97912) — @export_file_path retains res:// since 4.5; Curve
+      now enforces min/max_value ranges; CSG now uses the Manifold library (non-manifold meshes unsupported,
+      GH-94321); Android sensor events disabled by default (GH-94799).
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.4.html
+
+gaps:
+  - >-
+    type_exists()'s replacement is not stated in fetched upstream text (GH-116899) — carried in the reference's
+    deprecation list with a consult-PR note.
+  - >-
+    4.7.1/4.7.2 dates verified from GitHub tag-page timestamps only (blog articles not fetched) — high confidence
+    but single-sourced.
