@@ -1,5 +1,16 @@
 # AGENTS.md
 
+## AGENTS.md — living guidance, always in scope
+
+AGENTS.md files exist per folder so that this repo's docs and SOPs are in
+the agent's scope based on what it is reading or doing; each one's current
+coverage is listed in its own section below where useful. They are always in
+scope for updates: any work touching a folder updates its AGENTS.md in the
+same change — updating one is never deferred, never fenced off by another
+document's scope statement, and no work declines an AGENTS.md update. The
+single exclusion is the `.opencode/` deck checkout, which is read-only in
+this repo by design (deck changes go through the deck's own governance).
+
 ## Agent floor
 
 The agent instruction floor is the repo's `.opencode/` deck checkout — a
@@ -31,8 +42,9 @@ out of every non-director session.
 
 ## Build and check commands
 
-Commands run from the repo root. The Godot project itself is not yet created
-in this repo; its build/test commands will be pointed here when it is.
+Commands run from the repo root. The Godot project lives in
+`mukunum-akisuwok-mayuk/` — see its own [AGENTS.md](mukunum-akisuwok-mayuk/AGENTS.md)
+for the project's layout, authoring rules, and harness.
 
 - `bash .agents/scripts/validate-assets.sh` — asset naming/format checks
 - `bash .agents/scripts/validate-commit.sh` — staged-commit checks
@@ -50,6 +62,11 @@ owns the full contract (gdmcp-primary developer ruling, 2026-11-30 — the
 `gdmcp` CLI is the agent's **primary interaction path** with the Godot
 project; the binary is never invoked ad-hoc over that path):
 
+- `docs/engine-reference/` — the curated Godot 4.7+ engine reference (#15):
+  consult it before suggesting or writing any engine API — entrypoint: its
+  README; version pin: `docs/engine-reference/VERSION.md`; deprecated API
+  lookups: `docs/engine-reference/deprecated-apis.md`; validate its links
+  after changes: `python3 scripts/check_engine_reference.py`
 - `bash scripts/provision-godot.sh` — idempotent provisioning of the vendored
   Godot 4.7-stable binary (`.godotengine/`) and the `gdmcp` CLI
   (`.tools/gdmcp/bin/gdmcp`); run on any fresh clone before engine work
