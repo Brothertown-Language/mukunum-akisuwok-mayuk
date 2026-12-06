@@ -1,18 +1,20 @@
 validation:
   artifact-spec:
     loop: spec validation dispatch
+    rounds:
     - round: 1
       date: "2026-12-06"
       reviewer: "fresh-context subagent (ses_db61a1115ffeKRT6gC3GgJSjFu)"
       verdict: FAIL
       findings:
-        - passage: "§1 intent preamble — missing labeled fields"
-          finding: >-
-            structure standard §1 mandates six bold-labeled fields in order; the preamble carried four —
-            Alternatives Considered & Why Discarded absent as a labeled field (content folded inside
-            Approach Chosen), User Intent / Original Prompt absent entirely (provenance only in Root Cause prose)
-          remediation: both fields added as labeled fields in order; alternatives content moved to its
-            owning field; developer direction quoted verbatim in User Intent
+      - passage: "§1 intent preamble — missing labeled fields"
+        finding: >-
+          structure standard §1 mandates six bold-labeled fields in order; the preamble carried four —
+          Alternatives Considered & Why Discarded absent as a labeled field (content folded inside
+          Approach Chosen), User Intent / Original Prompt absent entirely (provenance only in Root Cause prose)
+        remediation: >-
+          both fields added as labeled fields in order; alternatives content moved to its owning field;
+          developer direction quoted verbatim in User Intent
       outcome: one-finding round; remediated in place and synced; remote body unchanged (the §1 prose delta
         does not diverge the summary text); re-dispatch pending
     - round: 2
@@ -20,11 +22,11 @@ validation:
       reviewer: "fresh-context subagent (ses_db6171b34ffecziccehMJaRgUS)"
       verdict: FAIL
       findings:
-        - passage: "§1 intent preamble — field order"
-          finding: >-
-            all six fields present but not in the standard's order — Key Design Decisions placed before
-            Alternatives Considered; the standard binds "exactly these six fields, in this order"
-          remediation: fields swapped to the standard's order (Alternatives field 4, Key Design Decisions field 5)
+      - passage: "§1 intent preamble — field order"
+        finding: >-
+          all six fields present but not in the standard's order — Key Design Decisions placed before
+          Alternatives Considered; the standard binds "exactly these six fields, in this order"
+        remediation: fields swapped to the standard's order (Alternatives field 4, Key Design Decisions field 5)
       outcome: one-finding round; remediated in place and synced; re-dispatch pending
     - round: 3
       date: "2026-12-06"
@@ -33,9 +35,53 @@ validation:
       scope: >-
         round-3 full-artifact validation — structure conformance verified field-by-field against the standard;
         factual claims verified live against the repo (filter code, 3.x sibling at the cited lines, addDie flow,
-        DieNode class name, evidence records); analysis families (traceability, causal sufficiency, instruments)
-        and repo-boundary containment clean — zero findings
+        DieNode class name, evidence records); analysis families and repo-boundary containment clean
       findings: []
       outcome: >-
-        zero-finding terminal cycle — the spec loop is complete; implementation proceeds under the developer's
+        zero-finding terminal cycle — the spec loop is complete; implementation proceeded under the developer's
         remediation directive (2026-12-06: "files specs as needed and remediate defects found")
+  artifact-plan:
+    loop: plan validation dispatch
+    rounds:
+    - round: 1
+      date: "2026-12-06"
+      reviewer: "fresh-context subagent (ses_db612fb60ffeha35YWHxo3YHKS)"
+      verdict: FAIL
+      findings:
+      - passage: "Item 2 — a no-change re-run of Item 1's own instrument"
+        finding: >-
+          the runner's default run collects res://test in full, so Item 1's run already executed SC-3's
+          instrument; Item 2 stated no failing assertion (RED = a precondition), produced no artifact, and
+          was bookkeeping grain — classes 7/11 and structure-red defect
+        remediation: >-
+          folded into a single atomic item whose instrument is the full default-run exit 0; traceability
+          updated to SC-1/SC-2/SC-3 for the one item
+      outcome: one-finding round; remediated in place and synced; re-dispatch pending
+    - round: 2
+      date: "2026-12-06"
+      reviewer: "fresh-context subagent (ses_db61170f4ffe4CLcQnZDzFLEOA)"
+      verdict: FAIL
+      findings:
+      - passage: "Item 1 instrument — the SC-2 grep's stated exit semantics"
+        finding: >-
+          the plan stated the zero-match grep "returns zero matches, exit 0"; GNU grep exits 1 on zero
+          matches — the instrument as written could not produce the stated result
+        remediation: >-
+          instrument restated with real exit semantics (pass condition = the zero-match result,
+          `! grep ...` for an exit-0 form); the asserted fact (zero name-pattern matches) kept
+      outcome: one-finding round; remediated in place and synced; re-dispatch pending
+    - round: 3
+      date: "2026-12-06"
+      reviewer: "fresh-context subagent (ses_db61080a8ffe0sS5rotk797wdH)"
+      verdict: PASS
+      scope: >-
+        round-3 full-artifact validation — all sixteen defect classes applied; coverage/ordering/instruments/
+        scope/derivation/feasibility/atomicity/instrument-nature/approach/surface-coverage/safety/structure all
+        judged clean; the round-2 remediation verified genuinely fixed
+      findings: []
+      outcome: >-
+        zero-finding terminal cycle — the plan loop is complete; implementation executed in the same session
+        (2026-12-06): DieTracker.gd's four selectors carry `die is DieNode` (SC-2 zero-match grep verified);
+        CorridorTraversalTest.gd fully green; full default run `scripts/run-tests.sh` exit 0, 29/29 cases
+        (SC-1/SC-3); `.uid` sidecar generated and committed with the change; repair landed on
+        feature/40-p5-harness-parity-regression as #41's per-issue commit
