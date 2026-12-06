@@ -59,3 +59,29 @@ spec:
     outcome: >-
       single-finding round; remediation applied in place and synced; remote body carries no change for this
       delta (the §7 table is local-only); re-dispatch round 3 pending
+  - round: 3
+    date: "2026-12-06"
+    reviewer: "fresh-context subagent (ses_db6406a0fffeTpAyWBNP71L32j)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs)"
+    scope: >-
+      round-3 full-artifact validation after the round-2 remedy (all round-2 grounds re-verified resolved:
+      the #23 row now cites the three store files for their actual content), plus live spot-checks across
+      every load-bearing claim (hash-guarded instrument runs, store bytes clean, rider branches read,
+      PR merge facts, layout conformance)
+    findings:
+      - class: "incapable instrument (same class family as the round-1 sibling element)"
+        passage: "R-6/SC-6 — the docs/migration/roadmap.md phase-graph cell repair element"
+        finding: >-
+          R-6 SHALLs a phase-graph-cell re-derivation but no instrument in the criteria set could fail on
+          it: SC-6's criterion omitted the cell; the --sc2 marker-parse row grammar skips phase-graph rows
+          (reviewer-verified by grammar read + live run); the new root-ROADMAP mode's charter is
+          root-ROADMAP-scoped — the element was satisfiable-or-skippable with no gate
+        remediation: >-
+          R-6/SC-6/decision 6/approach/cost-frame/docs-source revised in place — the marker-parse mode gains
+          the phase-graph-cell class, the cell targets are enumerated in the criterion (P4 to the delivered
+          form, P5 ticketed), and the checker-green claim covers both extensions
+    outcome: >-
+      single-finding round; remediation applied in place and synced; remote body carries no change for this
+      delta (the §3/§4 summary text updated only if divergent — checked, the R-6/SC-6 summary rows are
+      superseded this time: remote reconciled); re-dispatch round 4 pending
