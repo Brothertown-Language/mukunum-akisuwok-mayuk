@@ -18,7 +18,7 @@ This plan implements the #41 spec: `DieTracker`'s four in-play accounting select
 - **RED**: the live run already recorded — `in_play()` fixed at `5` across three real-flow spawns (values 1/20/4, `group=true`), `has_in_play(20)` false with the die in the group, name-pattern filter verbatim at the four sites (report_69, 2026-12-06); the corridor suite's accounting scenario fails on exactly these asserts.
 - **GREEN**: the gdmcp selector edit + the suite de-diagnosis; the accounting anchors pass and the full default run exits 0 (the same run covers the committed level-1 suites' anchors — the no-regression half of SC-3).
 - **Tier marks**: no new test authored in this item — the finding suite's anchors are the instrument (marked `regression` at their creation under #40 item 1).
-- **Instrument**: `bash scripts/run-tests.sh` — overall summary exit 0 with the corridor suite's accounting scenario green (SC-1); plus the SC-2 grep — `grep -n "@DieNode@\|name == \"DieNode\"" mukunum-akisuwok-mayuk/scripts/dice/DieTracker.gd` returns zero matches, exit 0.
+- **Instrument**: `bash scripts/run-tests.sh` — overall summary exit 0 with the corridor suite's accounting scenario green (SC-1); plus the SC-2 grep — `grep "@DieNode@\|name == \"DieNode\"" mukunum-akisuwok-mayuk/scripts/dice/DieTracker.gd` matches nothing (GNU grep exits 1 on zero matches, so the pass condition is the zero-match result, run as `! grep ...` for an exit-0 form) — asserting zero name-pattern dice selection (SC-2).
 
 ## 4. Dependency order
 
