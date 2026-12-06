@@ -1,4 +1,4 @@
-
+spec:
   - round: 6
     date: "2026-12-01"
     reviewer: "fresh-context subagent (ses_dcb9392a4ffemqWEiqmwX6EOTv)"
@@ -6,3 +6,23 @@
     repo_boundary_containment: "PASS (scope + home)"
     findings: []
     outcome: "zero findings - re-anchored resolution cells verified; terminal cycle"
+plan:
+  - round: 1
+    date: "2026-12-05"
+    reviewer: "fresh-context subagent (ses_db68d5444ffeyNu700EZVXjQyZ)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "initial plan validation (full read; live spot-checks over the sibling structure, repo facts, the checker-precedent docstring, trunk tip; SC-1 coverage and instrument runnability verified)"
+    findings:
+      - class: "factual defect (execution-surface statement)"
+        ground: "the plan stated 'git submodule status' produced empty output; the live run exits 128 (fatal: no submodule mapping found in .gitmodules for path '.issues') on the repo's unregistered .issues gitlink - the operative fact (zero registered submodules) was true, the parenthetical as written was not"
+        remediation: "the parenthetical restated to the command's real behavior (exit-128 fatal naming the .issues unregistered gitlink; .gitmodules absent)"
+    outcome: "one finding remediated in place; re-validation dispatch follows"
+  - round: 2
+    date: "2026-12-05"
+    reviewer: "fresh-context subagent (ses_db68a8c55ffea4BG8S9B5mclcp)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "plan re-validation round 2 (full read across all 16 defect classes; round-1 remediation site verified; live spot-checks: RED truth, checker precedent, trunk tip 66e9662, submodule-status behavior, sibling tree, python3 availability, local-issues subcommands)"
+    findings: []
+    outcome: "zero findings - terminal cycle; coverage both directions clean (SC-1 to Item 1, no orphans); single-item ordering honest with no cycles; instrument runnable and nature-matched (structural fact check plus the declared read comparison); scope, safety, and structure conformant"
