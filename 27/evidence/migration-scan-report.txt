@@ -11,3 +11,13 @@ collision-evidence: 0
 mapping-evidence: 0
 body-sites: 0
 code-mapping-match: 0
+shape-extents: 0
+mode-character: 0
+steering-form: 0
+lock-rotation: 0
+face-guard: 0
+spawn-stub: 0
+apply-impulse-order: 0
+array-renames: 0
+json-class: 0
+connect-style: 0
