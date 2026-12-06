@@ -1,0 +1,22 @@
+Trap-table regression sweep — #40 SC-2 (R-2), 2026-12-06
+Shipped corpus: branch feature/40-p5-harness-parity-regression, trunk base tip 7afdf87 (verified = origin/main at branch creation).
+Runner: the vendored Godot 4.7-stable binary through `bash scripts/run-tests.sh`.
+Scan wiring: `scripts/check_p1_spine.py --migration-scan --ticket 27` (the P2 evidence classes live under #27 — the recorded wiring; every class PASS, 0 findings, exit 0).
+Suites: 32/32 cases green, 8/8 suites, exit 0 (run output: CorridorTraversalTest 6, P5LaunchProbeTest 1, GameLoopTest 8, DieFaceTest 3, LevelSpineTest 3, P4WiredLoopProbe 6, plus the registration/probe suites).
+
+| Row | 3.x fact | 4.x fix owner phase | Instrument(s) | Verdict |
+|---|---|---|---|---|
+| 1 | `map_to_world` top-left → 4.x `map_to_local` center | P2 | scan27 `half-cell-offsets` 0 findings; LevelSpineTest `test_portal_world_positions_are_cell_centers`; CorridorTraversalTest portal cell-center anchors (level-16 corridor) | PASS |
+| 2 | collision signals report the TileMap node; TileMapLayer identity | P2 | scan27 `body-sites` 0 findings (recorded TileMapLayer answer); CollisionBodyProbeTest green in the default run | PASS |
+| 3 | `RectangleShape2D.extents` half-size → `size` full-size | P3 | scan27 `shape-extents` 0 findings; DieFaceTest texture-sized collider (size == texture size); GameLoopTest spawn collider anchor | PASS |
+| 4 | `Vector2.angle_to_point` direction flip | P3 | scan27 `steering-form` 0 findings (repaired call shape at both aim sites); GameLoopTest `test_steering_sites_point_toward_their_waypoints` | PASS |
+| 5 | `apply_impulse(offset, impulse)` argument order | P3 | scan27 `apply-impulse-order` 0 findings; GameLoopTest fireball chain (`apply_impulse(Vector2.LEFT * 1000, Vector2.ZERO)` exercised in live traffic) | PASS |
+| 6 | `RigidBody2D.MODE_CHARACTER` removed | P3 | scan27 `mode-character` 0 findings + `lock-rotation` 0 findings (both parked sites carry the replacement); GameLoopTest spin-lock anchor | PASS |
+| 7 | collision layer/mask live on TileSet physics layers | P2 | scan27 `physics-mask` 0 findings + `node-collision-rows` 0 findings; CollisionBodyProbeTest wall-contact green | PASS |
+| 8 | project settings — `canvas_items`, size/mode enum, dropped keys, import keys | P1 | `check_p1_spine.py --settings --input-map --formats` exit 0 (settings mapping + input-map + import/format keys) | PASS |
+
+Closure battery — #40 SC-4 (R-4), 2026-12-06 (executed same session, exit codes recorded):
+- `python3 scripts/check_p1_spine.py --migration-scan --ticket 27` — exit 0 (23 classes PASS; includes the TileMap-class re-zero: `tilemap-scene-rows` 0 findings, `map-code-refs` 0 findings — SC-5's #23-constraint re-verified on the shipped tree, the record stays closed, no ticket action)
+- `python3 scripts/check_p1_spine.py --settings --input-map --formats --autoloads --converter-evidence` — exit 0
+- `python3 scripts/check_p4_presentation.py --sc2 --sc4 --sc8` — exit 0 ("OK: selected P4 structural gates pass")
+- `bash scripts/run-tests.sh` — exit 0, 32/32 cases, 8/8 suites, 0 orphans
