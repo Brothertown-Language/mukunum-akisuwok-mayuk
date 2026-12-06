@@ -8,14 +8,14 @@
 
 **Approach Chosen.** Rewrite the four selector loops to select dice through `Consts.GROUP_DICE` membership and `DieNode` class identity (`die is DieNode`) — the parity equivalent of 3.x accounting (every die in play counted), matching the group contract `addDie` already maintains. The alternatives examined are enumerated in the Alternatives Considered field below.
 
-**Key Design Decisions.**
-1. **Class identity over names.** The die inventory's real contract is the group (`add_to_group(Consts.GROUP_DICE)` in `addDie`) plus the `DieNode` class; 3.x's name filter was an approximation of that contract made necessary by 3.x's naming. Class selection states the contract directly. Trade-off: none within `DieTracker.gd` — bought for an accounting that no longer depends on engine naming behavior.
-2. **The finding suite is the behavioral instrument.** The corridor traversal suite (#40's SC-1 family, currently RED on exactly these anchors) evidences the repair at multi-die scale; the committed level-1 suites are the no-regression instrument. Trade-off: two suites ride — bought for evidence at the scale where the defect lives.
-
 **Alternatives Considered & Why Discarded.**
 - *Re-naming spawned dice in `addDie` to readable `DieNode`-shaped names* — discarded: it re-engineers the spawn inventory (node names, ordering) to satisfy a legacy filter; the wider blast radius re-opens the delivered P3 surface for a defect whose surface is the accounting, not the flow.
 - *Adding the 4.x dummy-name pattern (`@RigidBody2D@`) to the filter* — discarded: it re-couples the accounting to the engine's auto-name format — the same premise-dependence (engine naming behavior) that just lapsed; the next rename-shape change would re-break it.
 - *Leaving the filter and restricting #40's corridor asserts to the first named die* — discarded: weakening the SC-1 anchors to pass them over a discovered break is prohibited by SC fidelity, and the anchors assert multi-die accounting by definition.
+
+**Key Design Decisions.**
+1. **Class identity over names.** The die inventory's real contract is the group (`add_to_group(Consts.GROUP_DICE)` in `addDie`) plus the `DieNode` class; 3.x's name filter was an approximation of that contract made necessary by 3.x's naming. Class selection states the contract directly. Trade-off: none within `DieTracker.gd` — bought for an accounting that no longer depends on engine naming behavior.
+2. **The finding suite is the behavioral instrument.** The corridor traversal suite (#40's SC-1 family, currently RED on exactly these anchors) evidences the repair at multi-die scale; the committed level-1 suites are the no-regression instrument. Trade-off: two suites ride — bought for evidence at the scale where the defect lives.
 
 **User Intent / Original Prompt.** (verbatim, dated)
 - "files specs as needed and remediate defects found" (2026-12-06 — the developer's direction selecting this defect record as the remediation route for #40's routed finding, and authorizing the repair's implementation)
