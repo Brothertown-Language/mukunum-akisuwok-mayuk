@@ -1,0 +1,36 @@
+spec:
+  - round: 1
+    date: "2026-12-05"
+    reviewer: "fresh-context subagent (ses_db651b1ccffewigKeI31gP700E)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope + home — both prongs verified)"
+    scope: >-
+      initial spec validation (full-artifact read; executed live spot-checks: roadmap P5/trap-table text,
+      TestScene.gd, suite inventory, P4WiredLoopProbe composition, check_p1_spine/check_p4_presentation
+      mode lists + green runs, migration-scan --ticket wiring, checker --sc2 divergence and --sc3/--prose
+      blindness, store states, PR merge facts, sweep namesake, referent grep)
+    findings:
+      - class: "incapable instrument"
+        passage: "SC-6/R-6 instrument cell (root-ROADMAP repairs unobservable)"
+        finding: >-
+          the named instruments could not observe the root ROADMAP.md row repairs the criterion enumerates:
+          check_migration_doc.py --sc3/--prose are blind to every enumerated state claim (executed live —
+          both exit 0 against the live #15/#18/#33/#30-row and staging divergences), and the named
+          "+ scripted prose-state scan" denoted no committed script or requirement creating one
+        remediation: >-
+          R-6/SC-6 revised in place — the checker extension (a committed root-ROADMAP extraction mode) is
+          now the phase's deliverable (approach + decision 6), the instrument runs all modes including the
+          new one, and the target set enumerates the #15/#18/#30/#33 rows, the staging line, and the
+          not-yet-spec'd ladder line
+      - class: "gap analysis (with blast-radius component)"
+        passage: "Problem/Not Included/R-1/R-2 scope vs #30's delivered record"
+        finding: >-
+          #30's delivered record routes two corridor riders to this phase as recorded, never-silent pledges
+          (its §9 — the Challenges wrap branch past level 1000 and the player's 4-item carry-cap growl
+          branch) and the spec exercised neither criterion over them
+        remediation: >-
+          R-1 revised and SC-7 added — the riders land as their own suite scenarios (approach + decision 5,
+          cost frame SC-7 entry, deps row, §7 rider-row source, completion gate six-to-seven SCs updated)
+    outcome: >-
+      remediation applied in place and synced; remote body reconciled in the same workflow (currency
+      trigger); re-dispatch round 2 pending
