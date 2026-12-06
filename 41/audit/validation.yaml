@@ -1,0 +1,41 @@
+validation:
+  artifact-spec:
+    loop: spec validation dispatch
+    - round: 1
+      date: "2026-12-06"
+      reviewer: "fresh-context subagent (ses_db61a1115ffeKRT6gC3GgJSjFu)"
+      verdict: FAIL
+      findings:
+        - passage: "§1 intent preamble — missing labeled fields"
+          finding: >-
+            structure standard §1 mandates six bold-labeled fields in order; the preamble carried four —
+            Alternatives Considered & Why Discarded absent as a labeled field (content folded inside
+            Approach Chosen), User Intent / Original Prompt absent entirely (provenance only in Root Cause prose)
+          remediation: both fields added as labeled fields in order; alternatives content moved to its
+            owning field; developer direction quoted verbatim in User Intent
+      outcome: one-finding round; remediated in place and synced; remote body unchanged (the §1 prose delta
+        does not diverge the summary text); re-dispatch pending
+    - round: 2
+      date: "2026-12-06"
+      reviewer: "fresh-context subagent (ses_db6171b34ffecziccehMJaRgUS)"
+      verdict: FAIL
+      findings:
+        - passage: "§1 intent preamble — field order"
+          finding: >-
+            all six fields present but not in the standard's order — Key Design Decisions placed before
+            Alternatives Considered; the standard binds "exactly these six fields, in this order"
+          remediation: fields swapped to the standard's order (Alternatives field 4, Key Design Decisions field 5)
+      outcome: one-finding round; remediated in place and synced; re-dispatch pending
+    - round: 3
+      date: "2026-12-06"
+      reviewer: "fresh-context subagent (ses_db6149350ffe23C5h1N7hBo5NG)"
+      verdict: PASS
+      scope: >-
+        round-3 full-artifact validation — structure conformance verified field-by-field against the standard;
+        factual claims verified live against the repo (filter code, 3.x sibling at the cited lines, addDie flow,
+        DieNode class name, evidence records); analysis families (traceability, causal sufficiency, instruments)
+        and repo-boundary containment clean — zero findings
+      findings: []
+      outcome: >-
+        zero-finding terminal cycle — the spec loop is complete; implementation proceeds under the developer's
+        remediation directive (2026-12-06: "files specs as needed and remediate defects found")
