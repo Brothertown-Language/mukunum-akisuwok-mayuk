@@ -85,3 +85,19 @@ spec:
       single-finding round; remediation applied in place and synced; remote body carries no change for this
       delta (the §3/§4 summary text updated only if divergent — checked, the R-6/SC-6 summary rows are
       superseded this time: remote reconciled); re-dispatch round 4 pending
+  - round: 4
+    date: "2026-12-06"
+    reviewer: "fresh-context subagent (ses_db638c855ffenHVc7LSAbpfi50)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs — requirement surfaces inside this repo's path prefix; filed at .issues/40/)"
+    scope: >-
+      round-4 full-artifact validation after the round-3 remedy (all round-3 grounds re-verified resolved:
+      the phase-graph cell now has a capable instrument — marker-parse grammar extension enumerated in
+      SC-6, verified blind-to-fixed at grammar level and by execution). Layout conformant (ten sections,
+      six intent fields, bidirectional traceability, atomic binary criteria with capable instruments);
+      every enumerated repair target matches a live divergence; candidate observations weighed against the
+      finding bar each resolved to not-a-defect with zero remaining
+    findings: []
+    outcome: >-
+      zero-finding terminal cycle — the spec loop is complete; the artifact waits at the developer approval
+      gate (remote #40 carries needs-approval); next stage on approval is plan
