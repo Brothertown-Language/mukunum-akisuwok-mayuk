@@ -34,3 +34,28 @@ spec:
     outcome: >-
       remediation applied in place and synced; remote body reconciled in the same workflow (currency
       trigger); re-dispatch round 2 pending
+  - round: 2
+    date: "2026-12-06"
+    reviewer: "fresh-context subagent (ses_db647df45ffer2gi9K70B5MqGp)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs — requirements touch only this repo's files; filed in this repo's store at #40)"
+    scope: >-
+      round-2 full-artifact validation after the round-1 remediation (no delta scoping): all round-1 grounds
+      re-verified resolved (checker-extension instrument capable, corridor riders SC-7 owned), plus live
+      spot-checks across every load-bearing claim (line numbers, executed instrument runs incl. hash-guarded
+      migration-scan, store states, rider quotes verbatim, rider-branch existence Challenges.gd:39 /
+      Player.gd:139-140, referent grep, PR merge facts)
+    findings:
+      - class: "cross-reference sufficiency"
+        passage: "§7 Documentation Sources, the #23 row"
+        finding: >-
+          the row cited .issues/23/spec.md for the closure facts ("closed 2026-12-03, close_reason:
+          completed") that actually live in .issues/23/issue.yaml, with the closure grounds in
+          .issues/23/comments.yaml — a load-bearing fact (R-5/decision 7) cited to a source not stating it
+        remediation: >-
+          row revised in place to cite all three store files for their actual content (issue.yaml closure
+          facts, comments.yaml triage grounds, spec.md promotion path); the cited contents verified by the
+          writer before the revision (grep live 2026-12-06)
+    outcome: >-
+      single-finding round; remediation applied in place and synced; remote body carries no change for this
+      delta (the §7 table is local-only); re-dispatch round 3 pending
