@@ -35,3 +35,12 @@ implementation:
     scope: "single-cycle verify pass (full SC-1 clause grounding; live instrument re-execution exit 0; both-sides substance reads across all 13 docs + fragment spot-check, deprecated-apis row diff, 4.7 delta citation consistency, pin-record check)"
     findings: []
     outcome: "zero findings - SC-1 every clause passes; completion gate met; terminal cycle for the implementation"
+implementation:
+  - round: 2
+    date: "2026-12-06"
+    reviewer: "fresh-context verify reviewer (ses_db66ca21cffetRq6Rs2ooUgoIj)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (scope + home)"
+    scope: "amend re-verification (review-feedback scope extension, PR #39): AGENTS.md pointer + four godot-* consumer-role path repairs; per-clause grounds, live path walks, stale-path sweep, committed-tree shape check (20 files, one per-issue commit), checker re-run exit 0"
+    findings: []
+    outcome: "zero findings - extension done-check holds (agent loading AGENTS.md sees the reference; every agent-facing consumption path resolves); prior PASS state confirmed at the amended tip; terminal for the extension"
