@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="1"]
 [ext_resource type="Script" uid="uid://boi47hc0gpvc8" path="res://ui/menus/OptionsMenu.gd" id="2"]
-[ext_resource type="StyleBox" path="res://ui/menus/title-bar-style-box.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="3"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="4"]
 [ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="5"]
 [ext_resource type="Texture2D" uid="uid://65y10208ixu7" path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" id="6"]
@@ -10,6 +10,12 @@
 [ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="8"]
 [ext_resource type="Texture2D" uid="uid://nyg1q7twm55d" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="9"]
 [ext_resource type="Texture2D" uid="uid://05ewu2d0qwhu" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="10"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oo74s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jxnrc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ww3px"]
 
 [node name="OptionsMenu" unique_id=2083460890 instance=ExtResource("1")]
 grow_horizontal = 2
@@ -62,6 +68,8 @@ size_flags_horizontal = 3
 size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 theme_override_colors/font_color = Color(0, 0, 0, 0)
+theme_override_styles/background = SubResource("StyleBoxEmpty_oo74s")
+theme_override_styles/fill = ExtResource("3")
 step = 5.0
 value = 100.0
 
@@ -99,6 +107,8 @@ size_flags_horizontal = 3
 size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 theme_override_colors/font_color = Color(0, 0, 0, 0)
+theme_override_styles/background = SubResource("StyleBoxEmpty_jxnrc")
+theme_override_styles/fill = ExtResource("3")
 step = 5.0
 value = 100.0
 
@@ -136,6 +146,8 @@ size_flags_horizontal = 3
 size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 theme_override_colors/font_color = Color(0, 0, 0, 0)
+theme_override_styles/background = SubResource("StyleBoxEmpty_ww3px")
+theme_override_styles/fill = ExtResource("3")
 step = 5.0
 value = 100.0
 

@@ -53,6 +53,10 @@ window/vsync/vsync_mode=0
 
 enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg", "res://addons/maaacks_game_template/plugin.cfg", "res://addons/gdUnit4/plugin.cfg")
 
+[gui]
+
+gui/theme/custom="res://themes/menu-theme.tres"
+
 [importer_defaults]
 
 ogg_vorbis={

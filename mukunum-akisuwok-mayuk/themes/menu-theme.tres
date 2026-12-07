@@ -5,6 +5,10 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_raex7"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5gopx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w723r"]
+
 [sub_resource type="StyleBoxTexture" id="4"]
 content_margin_left = 24.0
 content_margin_top = 24.0
@@ -16,10 +20,6 @@ texture_margin_top = 24.0
 texture_margin_right = 24.0
 texture_margin_bottom = 16.0
 region_rect = Rect2(0, 0, 128, 128)
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w723r"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5gopx"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ddn3"]
 
@@ -8773,29 +8773,9 @@ color = Color(1, 1, 1, 0.1)
 grow_begin = 7.0
 grow_end = 7.0
 
-[sub_resource type="StyleBoxTexture" id="1430"]
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-texture = SubResource("561")
-texture_margin_left = 4.0
-texture_margin_top = 4.0
-texture_margin_right = 4.0
-texture_margin_bottom = 4.0
-region_rect = Rect2(0, 0, 16, 16)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_arr31"]
 
-[sub_resource type="StyleBoxTexture" id="1431"]
-content_margin_left = 2.0
-content_margin_top = 1.0
-content_margin_right = 2.0
-content_margin_bottom = 1.0
-texture = SubResource("563")
-texture_margin_left = 6.0
-texture_margin_top = 6.0
-texture_margin_right = 6.0
-texture_margin_bottom = 6.0
-region_rect = Rect2(0, 0, 16, 16)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3x1gq"]
 
 [sub_resource type="StyleBoxEmpty" id="1432"]
 
@@ -8994,7 +8974,7 @@ shadow_size = 4
 default_font = ExtResource("1")
 default_font_size = 96
 BoxContainer/constants/separation = 4
-Button/colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+Button/colors/font_color = Color(0.74902, 0.74902, 0.74902, 1)
 Button/colors/font_color_disabled = Color(0.247059, 0.247059, 0.247059, 1)
 Button/colors/font_color_hover = Color(0.88, 0.8845, 0.8965, 1)
 Button/colors/font_color_pressed = Color(0.41, 0.61, 0.91, 1)
@@ -9002,9 +8982,9 @@ Button/colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
 Button/colors/icon_color_hover = Color(1.15, 1.15, 1.15, 1)
 Button/colors/icon_color_pressed = Color(0.4715, 0.7015, 1.0465, 1)
 Button/styles/disabled = SubResource("StyleBoxEmpty_raex7")
-Button/styles/focus = SubResource("4")
+Button/styles/focus = SubResource("StyleBoxEmpty_5gopx")
 Button/styles/hover = SubResource("StyleBoxEmpty_w723r")
-Button/styles/normal = SubResource("StyleBoxEmpty_5gopx")
+Button/styles/normal = SubResource("4")
 Button/styles/pressed = SubResource("StyleBoxEmpty_3ddn3")
 CheckBox/colors/font_color = Color(0.8, 0.8075, 0.8275, 1)
 CheckBox/colors/font_color_disabled = Color(1, 1, 1, 0.3)
@@ -9943,8 +9923,10 @@ PopupMenu/styles/pressed = SubResource("21")
 PopupMenu/styles/separator = SubResource("1429")
 PopupPanel/styles/panel = SubResource("1425")
 ProgressBar/colors/font_color = Color(0.8, 0.8075, 0.8275, 1)
-ProgressBar/styles/bg = SubResource("1430")
-ProgressBar/styles/fg = SubResource("1431")
+ProgressBar/styles/background = SubResource("StyleBoxEmpty_arr31")
+ProgressBar/styles/bg = null
+ProgressBar/styles/fg = null
+ProgressBar/styles/fill = SubResource("StyleBoxEmpty_3x1gq")
 ProjectSettingsEditor/styles/panel = SubResource("31")
 RichTextLabel/colors/default_color = Color(0.8, 0.8075, 0.8275, 1)
 RichTextLabel/colors/font_color_shadow = Color(0, 0, 0, 0)

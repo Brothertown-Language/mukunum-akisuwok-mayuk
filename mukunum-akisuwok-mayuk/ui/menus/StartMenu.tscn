@@ -1,108 +1,70 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cylh2w5ike86o"]
 
-[ext_resource type="StyleBox" path="res://ui/menus/title-bar-style-box.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="1"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="3"]
-[ext_resource type="Script" path="res://ui/menus/StartMenu.gd" id="6"]
-[ext_resource type="PackedScene" path="res://ui/menus/BaseMenu.tscn" id="8"]
+[ext_resource type="Script" uid="uid://b3jpdbedmgrcp" path="res://ui/menus/StartMenu.gd" id="6"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="8"]
 
-[node name="StartMenu" instance=ExtResource("8")]
+[node name="StartMenu" unique_id=1158928428 instance=ExtResource("8")]
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("6")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." index="1"]
+[node name="VBoxContainer" type="VBoxContainer" parent="." index="1" unique_id=2087436412]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 alignment = 1
-__meta__ = {
-"_edit_group_": true,
-"_edit_use_anchors_": false
-}
 
-[node name="Spacer_0" type="VSeparator" parent="VBoxContainer" index="0"]
-offset_right = 1920.0
-offset_bottom = 67.0
+[node name="Spacer_0" type="VSeparator" parent="VBoxContainer" index="0" unique_id=982588120]
+layout_mode = 2
 size_flags_vertical = 3
 
-[node name="GameTitle" type="Label" parent="VBoxContainer" index="1"]
-offset_left = 226.0
-offset_top = 71.0
-offset_right = 1694.0
-offset_bottom = 246.0
+[node name="GameTitle" type="Label" parent="VBoxContainer" index="1" unique_id=2069148799]
+layout_mode = 2
 size_flags_horizontal = 4
-theme_override_styles/normal = ExtResource("1")
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 128
+theme_override_styles/normal = ExtResource("1")
 text = "Cherokee Numbers Maze"
-align = 1
+horizontal_alignment = 1
 
-[node name="Spacer_1" type="VSeparator" parent="VBoxContainer" index="2"]
-offset_top = 250.0
-offset_right = 1920.0
-offset_bottom = 253.0
+[node name="Spacer_1" type="VSeparator" parent="VBoxContainer" index="2" unique_id=1845538424]
+layout_mode = 2
 size_flags_vertical = 2
 size_flags_stretch_ratio = 1.5
 
-[node name="PlayGame" type="Button" parent="VBoxContainer" index="3"]
-offset_left = 721.0
-offset_top = 355.0
-offset_right = 1199.0
-offset_bottom = 469.0
+[node name="PlayGame" type="Button" parent="VBoxContainer" index="3" unique_id=336426975]
+layout_mode = 2
 size_flags_horizontal = 4
 text = "Play Game"
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="Options" type="Button" parent="VBoxContainer" index="4"]
-offset_left = 784.0
-offset_top = 473.0
-offset_right = 1135.0
-offset_bottom = 587.0
+[node name="Options" type="Button" parent="VBoxContainer" index="4" unique_id=847829837]
+layout_mode = 2
 size_flags_horizontal = 4
 disabled = true
 text = "Options"
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="HowToPlay" type="Button" parent="VBoxContainer" index="5"]
-offset_left = 692.0
-offset_top = 591.0
-offset_right = 1227.0
-offset_bottom = 705.0
+[node name="HowToPlay" type="Button" parent="VBoxContainer" index="5" unique_id=1510369206]
+layout_mode = 2
 size_flags_horizontal = 4
 disabled = true
 text = "How to Play"
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="About" type="Button" parent="VBoxContainer" index="6"]
-offset_left = 807.0
-offset_top = 709.0
-offset_right = 1113.0
-offset_bottom = 823.0
+[node name="About" type="Button" parent="VBoxContainer" index="6" unique_id=119137067]
+layout_mode = 2
 size_flags_horizontal = 4
 disabled = true
 text = "About"
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="Quit" type="Button" parent="VBoxContainer" index="7"]
-offset_left = 844.0
-offset_top = 827.0
-offset_right = 1075.0
-offset_bottom = 941.0
+[node name="Quit" type="Button" parent="VBoxContainer" index="7" unique_id=823248970]
+layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
 disabled = true
 text = "Quit"
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="Spacer_2" type="VSeparator" parent="VBoxContainer" index="8"]
-offset_top = 945.0
-offset_right = 1920.0
-offset_bottom = 1080.0
+[node name="Spacer_2" type="VSeparator" parent="VBoxContainer" index="8" unique_id=1893726891]
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
