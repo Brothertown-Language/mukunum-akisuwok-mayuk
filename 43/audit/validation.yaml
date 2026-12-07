@@ -240,6 +240,44 @@ spec:
       one finding, remediated in place and synced; re-dispatch round 7 pending; the Xvfb triage
       evidence (six pre-fix pair grounds, render-parity-triage-20261207.md) recorded under
       evidence/ during the same workflow
+  - round: 7
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_daed09b3affeZyjWtoBzQQnN6e)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs - the spec's change targets are this repo's paths; the record stays filed here)"
+    scope: >-
+      round-7 full-artifact validation after the round-6 remediation (the finding resolved
+      exactly so: the two label scripts cited at their actual base/nodes/labels/ paths, verified
+      live all three ways), plus the no-regression sweep: layout conformance, traceability both
+      directions (17 R x 20 SC), instrument capability (the SC-16/17 ground doctrine re-checked
+      against the executed triage evidence), 20+ factual spot-checks (the 3.x title/labels,
+      backdrop wash, theme fonts, fade shape, the template shell, run/main_scene, the probe's
+      pins, the example-layer machinery, the GameSlot defaults), and the judgment families
+    findings: []
+    outcome: >-
+      zero-finding terminal cycle for the amended spec - the loop completed (7 to 4 to 2 to 0 to
+      the amendment's 7-to-1 to 0); the amendment proceeds under the developer's carried
+      file-and-remediate authorization
+  - round: 8
+    date: "2026-12-07"
+    reviewer: "self (the record split's recording)"
+    verdict: "recomposition — the render-parity amendment's scope routes to mukunum-akisuwok-mayuk#46"
+    scope: >-
+      the delivered-record gate's remedy: the amendment's requirements were authored into this
+      record's spec/plan/Evidence while the ticket was already delivered and closed (PR #45
+      merged 2026-12-07T15:21:42Z, commit 84c7121; the local record's phase text had been
+      reconciled only after the revision work). The amendment's scope (the requirements the
+      2026-12-07 dev-review directives named) now files as #46 — its spec, its landing PR, and
+      its own loop rounds are #46's records. This record is restored to its delivered state
+      (the spec/plan bytes at the round-4 terminal cycle, restored from the store's history at
+      c9c9b81); the amendment rounds above (spec rounds 5-7, the plan amendment rounds 5-7, and
+      the implementation/verify entries) remain the executed loop history — their receipts
+      (43/evidence/render-parity-triage-20261207.md + the frame set) stay physically on this
+      record as the binding receipts #46's criteria cite.
+    findings: []
+    outcome: >-
+      the split recorded on both records; the stakeholder notification posts on the recomposed
+      record in the same workflow
 artifact-plan:
   - round: 1
     date: "2026-12-07"

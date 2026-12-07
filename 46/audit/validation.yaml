@@ -1,0 +1,32 @@
+spec:
+  - round: "split (record seed)"
+    date: "2026-12-07"
+    reviewer: "self (the record's author, per the recomposition's split)"
+    verdict: "record filed - the criteria set carries invariant from the pre-split validated set (the #43 record's spec rounds 5-7 + the plan amendment rounds + the round-4 verify PASS bind as the executed receipts); a fresh-context validation dispatch runs before the record's approval gate per the spec card"
+    repo_boundary_containment: "PASS (both prongs - the change targets are this repo's paths; the record files here)"
+    scope: >-
+      the render-parity amendment's requirements, delivered-record-gate-routed from the #43
+      record (its 2026-12-07 amendment was authored there while the ticket was delivered and
+      closed); the spec's criteria set is the validated set, carried verbatim-invariant; the
+      pre-split loop receipts (the executed captures under 43/evidence/, the validation rounds
+      on the 43 record) bind as this record's grounding
+    findings: []
+    outcome: >-
+      record filed and synced; the fresh-context validation dispatch (round 1) pending
+implementation:
+  verify:
+    round: "verify (deliverable)"
+    rounds:
+      - round: "pre-split (the executed verify receipts)"
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (its response recorded on the #43 record's session narrative + the chat record)"
+        verdict: PASS
+        scope: >-
+          the amendment deliverable verified against this record's criteria set pre-split:
+          SC-16 recomputed 12.31 + own fresh capture 14.10; the family pairs; the five fade
+          edge classes; the audio reads; the chrome/composition; the zero-ERROR round trip;
+          the gate 32/32
+        findings: []
+        outcome: >-
+          zero-finding terminal verify on the executed content; the landing PR consumes the
+          receipts (post-verify rounds, if any, accrue here)
