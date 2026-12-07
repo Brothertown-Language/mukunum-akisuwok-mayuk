@@ -10,8 +10,9 @@ class_name MainMenuGameFlow
 @onready var how_to_play_button: Button = %HowToPlayButton
 
 func _ready() -> void:
-	# the example layer's _ready shape without the dead-state checks (R-8):
-	# the base's wiring runs, the Continue/Level-Select machinery never does
+	# the example layer's _ready shape with the dead-state checks left inert
+	# (R-8: confirm_new_game=false and the buttons hidden and unwired keep
+	# their guards early-returning)
 	super._ready()
 	how_to_play_button.pressed.connect(_on_how_to_play_button_pressed)
 	if how_to_play_packed_scene == null:
@@ -21,5 +22,18 @@ func new_game() -> void:
 	# R-1: the play action routes the game's slot-select surface
 	SceneLoader.load_scene("res://ui/menus/SelectGameSlot.tscn")
 
+# the sub-menu opens defer a frame after the prior sub-menu's teardown so a
+# mid-setup controller clone cannot race the freed menu's removal (R-9)
+func _on_options_button_pressed() -> void:
+	_open_sub_menu_deferred(options_packed_scene)
+
+func _on_credits_button_pressed() -> void:
+	_open_sub_menu_deferred(credits_packed_scene)
+
 func _on_how_to_play_button_pressed() -> void:
-	_open_sub_menu(how_to_play_packed_scene)
+	_open_sub_menu_deferred(how_to_play_packed_scene)
+
+func _open_sub_menu_deferred(menu: PackedScene) -> void:
+	_close_sub_menu()
+	await get_tree().process_frame
+	_open_sub_menu(menu)
