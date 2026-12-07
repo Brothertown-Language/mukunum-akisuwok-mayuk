@@ -333,6 +333,32 @@ artifact-plan:
       revision applied in place and synced; the fresh-context plan-validation dispatch (round 6)
       runs next; implementation consumes the plan only after its zero-finding verdict, per the
       plan card's validate-before-implement ordering
+  - round: 6
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_daecb63a6ffeIWqvlDjVAlFYY7)"
+    verdict: FAIL
+    scope: >-
+      round-6 full-artifact validation of the plan revision (the round-5 entry above): structure,
+      traceability both directions across all 20 SCs, dependency order, RED/GREEN executability
+      against the working tree, instrument capability, tier marks, factual spot-checks across the
+      override tscn, BaseMenu theme, the fade edge sites, the music assets, the gdmcp/fixture/
+      launcher surfaces, and the delivered ground values
+    findings:
+      - class: "incomplete derivation - Item 10's title fix omits the title auto-fill neutralization (ineffective GREEN)"
+        passage: "Item 10 deliverable/GREEN and its instrument's in-trace leg"
+        finding: >-
+          the template base carries config_name_label.gd on TitleLabel with auto_update defaulting
+          true, so the override's TitleLabel.text key alone is re-filled at runtime from
+          project.godot config/name ("Mukunum Akisuwok Mayuk") - the presented title stays
+          divergent while the structural instrument greens on the landed tscn key; the
+          auto-fill-neutralization decision and the runtime title read appear nowhere else in
+          the plan
+        remediation: >-
+          Item 10's deliverable/GREEN gains the neutralization key (auto_update = false on the
+          override's TitleLabel) with the runtime re-fill ground stated; the instrument's in-trace
+          leg adds the presented title control's text read
+    outcome: >-
+      one finding, remediated in place and synced; re-dispatch round 7 pending
   - round: 4
     date: "2026-12-07"
     reviewer: "self (writer duty-of-care)"
