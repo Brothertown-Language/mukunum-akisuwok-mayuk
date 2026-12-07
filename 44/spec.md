@@ -58,7 +58,7 @@
 |---|---|---|---|
 | 3.x Backdrop render contract (`stretch_mode=2` = TILE) | code | `/home/muksihs/git/NumbersMaze.godot/levels/LevelMap.tscn` (Backdrop node) | read 2026-12-07 |
 | 4.7 enum truth (`SCALE=0, TILE=1, KEEP=2`) | engine probe | vendored 4.7 editor (`ClassDB` read via the editor script surface) | executed 2026-12-07 |
-| The floor-render divergence (measured values) | executed evidence | this ticket's evidence root (`graphics-parity` verification record + the live diff metrics) | executed 2026-12-07 |
+| The floor-render divergence (measured values) | executed evidence | `.issues/44/evidence/render-parity.md` (this ticket's instrument run: pre-fix vs post-fix diff metrics, both frames recorded) | executed 2026-12-07 |
 | Floor assets (identical bytes both trees) | asset hash | `graphics/floor-tiles/*` (`md5sum` pairs) | executed 2026-12-07 |
 
 ## Cost Frame
