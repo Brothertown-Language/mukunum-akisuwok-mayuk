@@ -28,7 +28,7 @@ func _init() -> void:
 	if not already_wired:
 		main_menu.connect(_on_main_menu_requested)
 
-func _on_main_menu_requested()->void:
+func _on_main_menu_requested() -> void:
 	# #43 R-2/R-6: a sub-menu presented by the template menu closes in place;
 	# standalone edges route the template main menu
 	var presenting := _find_presenting_main_menu()
@@ -45,13 +45,13 @@ func _find_presenting_main_menu() -> MainMenu:
 			return n
 	return null
 
-func _nav_to_start_menu()->void:
+func _nav_to_start_menu() -> void:
 	SceneLoader.load_scene(MAIN_MENU_SCENE)
 
 func _ready() -> void:
 	screen_size = DisplayServer.screen_get_size()
 	
-func menu_music()->void:
+func menu_music() -> void:
 	_music.stop()
 	_music.list=["res://audio/music/DoKashiteru_-_Yiourgh.ogg"]
 	_music.play()
@@ -59,13 +59,13 @@ func menu_music()->void:
 func _connect(sig:String, target:Object, method:String, binds: Array=[], flags: int =0) -> void:
 	if not has_signal(sig):
 		return
-	var _x = super.connect(sig, Callable(target, method).bind(binds), flags)
+	var _x: Error = super.connect(sig, Callable(target, method).bind(binds), flags)
 
-func _physics_process(_delta):
+func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("btn_select"):
 		emit_signal("main_menu")
 
-func sfx()->void:
+func sfx() -> void:
 	_sfx.effect(Consts.fx.box_moved)
 
 func _exit_tree() -> void:
