@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://cwt4p3bufkke5" path="res://addons/maaacks_game_template/base/nodes/windows/confirmation_overlaid_window.tscn" id="5_qhsni"]
 [ext_resource type="AudioStream" uid="uid://bnp88ts0xvqgm" path="res://audio/music-startmenu/George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg" id="7_7j6ce"]
 [ext_resource type="Texture2D" uid="uid://01flewx7q66m" path="res://ui/backdrops/background-1.png" id="7_627ab"]
+[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="9_qwqm5"]
+[ext_resource type="StyleBox" path="res://ui/menus/title-bar-style-box.tres" id="10_q0yg5"]
 
 [node name="MainMenu" unique_id=869232425 instance=ExtResource("1_pss7b")]
 theme = ExtResource("2_m0ubd")
@@ -34,37 +36,76 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 color = Color(1, 1, 1, 0.627451)
 
+[node name="TitleMargin" parent="MenuContainer" parent_id_path=PackedInt32Array(396616752) index="0" unique_id=2112060331]
+theme_override_constants/margin_top = 71
+theme_override_constants/margin_bottom = 834
+
 [node name="TitleLabel" parent="MenuContainer/TitleMargin/TitleContainer" parent_id_path=PackedInt32Array(556427956) index="0" unique_id=359406872]
+offset_left = 226.0
+offset_right = -226.0
+offset_bottom = 175.0
+theme_override_fonts/font = ExtResource("9_qwqm5")
+theme_override_font_sizes/font_size = 128
+theme_override_styles/normal = ExtResource("10_q0yg5")
 text = "Cherokee Numbers Maze"
 auto_update = false
 
 [node name="SubTitleMargin" parent="MenuContainer" parent_id_path=PackedInt32Array(396616752) index="1" unique_id=1510335937]
 visible = false
 
-[node name="NewGameButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="0" unique_id=2044537792]
+[node name="MenuButtonsMargin" parent="MenuContainer" parent_id_path=PackedInt32Array(396616752) index="2" unique_id=210553886]
+theme_override_constants/margin_top = 355
+theme_override_constants/margin_bottom = 139
+
+[node name="MenuButtonsBoxContainer" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer" parent_id_path=PackedInt32Array(116448484) index="0" unique_id=2017477786]
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme_override_constants/separation = 4
+alignment = 0
+
+[node name="NewGameButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="0" unique_id=2044537792]
+custom_minimum_size = Vector2(478, 114)
+size_flags_horizontal = 4
 text = "Play Game"
 
-[node name="ContinueGameButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="1" unique_id=1495566523]
+[node name="ContinueGameButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="1" unique_id=1495566523]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 text = "Continue"
 
-[node name="LevelSelectButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="2" unique_id=1348895676]
+[node name="LevelSelectButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="2" unique_id=1348895676]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 text = "Level Select"
 
-[node name="HowToPlayButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="4" unique_id=1586553591]
+[node name="OptionsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="3" unique_id=1486236076]
+custom_minimum_size = Vector2(351, 114)
+size_flags_horizontal = 4
+
+[node name="HowToPlayButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="4" unique_id=1586553591]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(535, 114)
 layout_mode = 2
+size_flags_horizontal = 4
 text = "How to Play"
 
-[node name="CreditsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="5" unique_id=301223169]
+[node name="CreditsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="5" unique_id=301223169]
+custom_minimum_size = Vector2(306, 114)
+size_flags_horizontal = 4
 text = "About"
 
-[node name="ExitButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="6" unique_id=1750454379]
+[node name="ExitButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="6" unique_id=1750454379]
+custom_minimum_size = Vector2(231, 114)
+size_flags_horizontal = 4
 text = "Quit"
 
 [node name="VersionMargin" parent="." index="4" unique_id=1732528471]

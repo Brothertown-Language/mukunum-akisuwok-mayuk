@@ -92,4 +92,3 @@ func update_buttons() -> void:
 	for button in buttons:
 		(button as Button).disabled=true
 	(buttons[ix] as Button).disabled=false
-

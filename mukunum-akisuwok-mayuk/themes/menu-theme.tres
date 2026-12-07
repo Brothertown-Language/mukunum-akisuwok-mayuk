@@ -3,17 +3,21 @@
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-96.tres" id="1"]
 [ext_resource type="Texture2D" uid="uid://cthla7003mov5" path="res://ui/9patch/Blocks_01_128x128_Alt_04_003x.png" id="2"]
 
-[sub_resource type="StyleBoxEmpty" id="1"]
-
-[sub_resource type="StyleBoxEmpty" id="2"]
-
-[sub_resource type="StyleBoxEmpty" id="3"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_raex7"]
 
 [sub_resource type="StyleBoxTexture" id="4"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
 texture = ExtResource("2")
 region_rect = Rect2(0, 0, 128, 128)
 
-[sub_resource type="StyleBoxEmpty" id="5"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w723r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5gopx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ddn3"]
 
 [sub_resource type="Image" id="Image_raex7"]
 data = {
@@ -8936,11 +8940,11 @@ Button/colors/font_color_hover = Color(0.88, 0.8845, 0.8965, 1)
 Button/colors/font_color_pressed = Color(0.41, 0.61, 0.91, 1)
 Button/colors/icon_color_hover = Color(1.15, 1.15, 1.15, 1)
 Button/colors/icon_color_pressed = Color(0.4715, 0.7015, 1.0465, 1)
-Button/styles/disabled = SubResource("1")
-Button/styles/focus = SubResource("2")
-Button/styles/hover = SubResource("3")
-Button/styles/normal = SubResource("4")
-Button/styles/pressed = SubResource("5")
+Button/styles/disabled = SubResource("StyleBoxEmpty_raex7")
+Button/styles/focus = SubResource("4")
+Button/styles/hover = SubResource("StyleBoxEmpty_w723r")
+Button/styles/normal = SubResource("StyleBoxEmpty_5gopx")
+Button/styles/pressed = SubResource("StyleBoxEmpty_3ddn3")
 CheckBox/colors/font_color = Color(0.8, 0.8075, 0.8275, 1)
 CheckBox/colors/font_color_disabled = Color(1, 1, 1, 0.3)
 CheckBox/colors/font_color_hover = Color(0.88, 0.8845, 0.8965, 1)
