@@ -1,10 +1,11 @@
 title: '[SPEC] Level floor render parity — Backdrop stretch-mode mapping (3.x TILE
   → 4.x TILE)'
-status: open
-labels:
-- needs-approval
+status: closed
+labels: []
 body: ''
 created_at: '2026-12-07T14:52:44+00:00'
-updated_at: '2026-12-07T16:46:51+00:00'
+updated_at: '2026-12-07T16:47:37+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/44
 phase: 'delivered (merged PR #45 / commit 84c7121; auto-closed 2026-12-07T15:21:44Z)'
+closed_at: '2026-12-07T16:47:37+00:00'
+close_reason: completed
