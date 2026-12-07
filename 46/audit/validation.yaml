@@ -32,17 +32,30 @@ classified rows and its Class cell falls outside the two-term vocabulary"
         remediation: "entered with the evidence record (46/evidence/4k-component-comparison.md) and the executed fixes"
     outcome: >-
       four findings plus the triage additions, remediated in place and synced; re-dispatch
-      round 2 pending
+      round 2 executed
   - round: 2
     date: "2026-12-07"
-    reviewer: "fresh-context dispatch pending"
-    verdict: "pending"
+    reviewer: "fresh-context subagent (ses_dae857e37ffeu6G9ZthxcDLCP3)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs)"
     scope: >-
-      round-2 full-artifact validation of the revised record (the corrected set + the
-      component-dimension criteria)
-    findings: []
+      round-2 full-artifact validation of the revised record: all four round-1 remediations
+      verified resolved exactly so; the no-regression sweep across every section; the factual
+      spot-checks (the theme's font-size row, the project.godot mode row, the trunk, the
+      working chain's amendment); the additions' receipt (the 4K component-dimension table)
+      verified to exist and to match every claim it carries
+    findings:
+      - class: "layout non-conformance (Class vocabulary) + decomposition - the round-1 adjudicated class recurring in a new row"
+        passage: "SC-6 (the new R-4 row): the Class cell structural + behavioral, the two legs bundled"
+        finding: "the compound Class cell sits outside the two-term vocabulary and the row bundles a static
+config leg with a behavioral render leg - partial satisfaction possible either way; the
+same class round 1 adjudicated, classified the same way per the class-determined bar"
+        remediation: >-
+          classify per R-4's class (behavioral, the SC-1/SC-2 capture-instrument precedent) -
+          the criterion states the rendered component-dimension outcome; the config read chains
+          into the instrument as its first leg
     outcome: >-
-      pending
+      one finding, remediated in place and synced; re-dispatch round 3 pending
 implementation:
   verify:
     round: "verify (deliverable)"
