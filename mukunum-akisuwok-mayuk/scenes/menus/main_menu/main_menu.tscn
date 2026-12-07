@@ -9,7 +9,7 @@
 [node name="MainMenu" unique_id=869232425 instance=ExtResource("1_pss7b")]
 script = ExtResource("2_lk0wa")
 level_select_packed_scene = null
-confirm_new_game = true
+confirm_new_game = false
 game_scene_path = "res://main/Main.tscn"
 options_packed_scene = ExtResource("3_qhsni")
 credits_packed_scene = ExtResource("4_qhsni")
@@ -43,6 +43,4 @@ text = "Are you sure you want to start a new game?
 
 All progress in the current game will be lost."
 
-[connection signal="pressed" from="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer/ContinueGameButton" to="." method="_on_continue_game_button_pressed"]
-[connection signal="pressed" from="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer/LevelSelectButton" to="." method="_on_level_select_button_pressed"]
 [connection signal="confirmed" from="NewGameConfirmation" to="." method="_on_new_game_confirmation_confirmed"]
