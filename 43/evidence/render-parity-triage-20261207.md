@@ -70,7 +70,8 @@ baseline/postcheck files (`tri-3x-baseline.txt` / `tri-3x-after.txt`, equal).
 | about | 7.09 / 6.06 | 6.53 / 5.82 | 40 | PASS |
 | pause | 17.99 / 13.90 | 17.98 / 13.90 | 40 | PASS (unchanged surface; standing ground re-verified) |
 
-Post-fix frames: `port-startmenu-render.jpg` (Item 10's capture), `port-slotselect-postfix.png`,
+Post-fix frames: `port-startmenu-postfix.png` (Item 10's capture; the pre-fix frame remains
+`port-startmenu-render.jpg`), `port-slotselect-postfix.png`,
 `port-options-postfix.png`, `port-howto-postfix.png`, `port-about-postfix.png`,
 `port-pause-postfix.png` — stored alongside. In-trace carrier reads (Item 11): the presented
 menu/slot-select/options/how-to-play/about surfaces each resolve `res://themes/menu-theme.tres`;
