@@ -46,3 +46,35 @@ func _open_sub_menu_deferred(menu: PackedScene) -> void:
 	_close_sub_menu()
 	await get_tree().process_frame
 	_open_sub_menu(menu)
+
+func _physics_process(_delta: float) -> void:
+	# the 3.x StartMenu's input semantics on the framework's focus model (R-2's
+	# gamepad carry): the pad navigates the menu and activates the focused entry
+	# (up/down wrap as the source did), and btn_select jumps to Quit and quits
+	# from there — the source's select-to-quit behavior carried
+	var buttons: Array[Button] = [%NewGameButton as Button, %OptionsButton as Button, %HowToPlayButton as Button, %CreditsButton as Button, %ExitButton as Button]
+	var focused := get_viewport().gui_get_focus_owner() as Button
+	if focused == null:
+		buttons[0].grab_focus()
+		focused = buttons[0]
+	var ix := buttons.find(focused)
+	if ix < 0:
+		return
+	if Input.is_action_just_pressed("down"):
+		ix = posmod(ix + 1, buttons.size())
+	elif Input.is_action_just_pressed("up"):
+		ix = posmod(ix - 1, buttons.size())
+	elif Input.is_action_just_pressed("btn_select"):
+		if ix + 1 == buttons.size():
+			get_tree().quit()
+			return
+		ix = buttons.size() - 1
+		buttons[ix].grab_focus()
+		return
+	elif Input.is_action_just_pressed("btn_a"):
+		buttons[ix].pressed.emit()
+		return
+	else:
+		return
+	buttons[ix].grab_focus()
+
