@@ -17,7 +17,24 @@ func _init() -> void:
 	# main_menu edge returns to the template main menu
 	if self is StartMenu:
 		return
-	main_menu.connect(_nav_to_start_menu)
+	main_menu.connect(_on_main_menu_requested)
+
+func _on_main_menu_requested()->void:
+	# #43 R-2/R-6: a sub-menu presented by the template menu closes in place;
+	# standalone edges route the template main menu
+	var presenting := _find_presenting_main_menu()
+	if presenting != null:
+		presenting._close_sub_menu()
+		return
+	SceneLoader.load_scene(MAIN_MENU_SCENE)
+
+func _find_presenting_main_menu() -> MainMenu:
+	var n: Node = self
+	while n.get_parent() != null:
+		n = n.get_parent()
+		if n is MainMenu and n.get("sub_menu") == self:
+			return n
+	return null
 
 func _nav_to_start_menu()->void:
 	SceneLoader.load_scene(MAIN_MENU_SCENE)
