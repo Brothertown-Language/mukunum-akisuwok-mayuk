@@ -311,6 +311,28 @@ artifact-plan:
       zero-finding terminal cycle - the plan loop is complete (six findings to zero, no spin); the
       plan proceeds to implementation under the developer's carried file-and-remediate
       authorization; the PR boundary stays outside the carried token
+  - round: 5
+    date: "2026-12-07"
+    reviewer: "self (writer duty-of-care); fresh-context dispatch pending (round 6)"
+    verdict: "revision applied - scoping verdict: whole-artifact; fresh-context validation dispatch pending"
+    scope: >-
+      developer-directed in-place revision (the 2026-12-07 render-parity amendment, from the
+      spec's terminal-cycle round-7 PASS): the plan gains Items 10-13 (SC-16/SC-20 the main-menu
+      composition keys; SC-11/SC-17/SC-20 the family carrier reads; SC-18 the game-owned
+      Tween-based menu-swap fade across the flow edges; SC-19 the start-menu track) with the
+      execution surface's capture-method paragraph, goal/dependency-order/traceability/verification
+      updates, and Item 3's SC-11 leg re-pointed to Items 10/11 (the amended criterion's carrier).
+      Scoping analysis verdict: whole-artifact - the consumers enumerated: Goal (amendment
+      paragraph), Section 2 (the capture method + the branch/PR sentence for the amendment's
+      scope), Section 3 (four new items + Item 3's SC-11 split), Section 4 (entry 9), Section 5
+      (five rows), Section 6 (the captures paragraph + the coverage update), Section 7 unchanged
+      by content (its single-sourcing sentence stands). Layout already conforms to the plan
+      structure standard.
+    findings: []
+    outcome: >-
+      revision applied in place and synced; the fresh-context plan-validation dispatch (round 6)
+      runs next; implementation consumes the plan only after its zero-finding verdict, per the
+      plan card's validate-before-implement ordering
   - round: 4
     date: "2026-12-07"
     reviewer: "self (writer duty-of-care)"
