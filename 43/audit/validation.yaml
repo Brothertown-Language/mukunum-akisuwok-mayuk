@@ -288,3 +288,16 @@ artifact-plan:
         first_round_findings: "F1 Goal stale count+surfaces; F2 Verification summary missing Item 9 accounts"
         round_2_verdict: PASS
         outcome: "terminal cycle for the amended plan; Item 9 implementation proceeds"
+      hook-defect-disposition:
+        discovered: "2026-12-07, Item 9's commit"
+        ground: >-
+          the pre-commit store-reference gate blocks the staged .issues gitlink because
+          git show ":.issues" recurses the pointed store commit's own diff, whose store-internal
+          content carries .issues/\<digit> paths - exactly the content class the gate's own
+          exclusion list protects (paths under .issues/ - the store worktree itself); the bare
+          gitlink path slips the case exclusion
+        disposition: >-
+          pointer capture left unstaged in the working tree (the committed work excludes .issues);
+          recorded here + reported in-chat for the deck's governance (the hook is read-only deck
+          content in this checkout); fresh-checkout store currency recovers via the store's own
+          session-start init/sync per the store guide
