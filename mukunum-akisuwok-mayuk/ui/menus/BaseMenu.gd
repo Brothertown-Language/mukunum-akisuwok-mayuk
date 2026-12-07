@@ -18,8 +18,14 @@ func _init() -> void:
 	if self is StartMenu:
 		return
 	# guarded: a menu re-entering the tree never re-connects the edge (the
-	# duplicate-connect class the #43 trace recorded)
-	if not main_menu.is_connected("main_menu", _on_main_menu_requested):
+	# duplicate-connect class the #43 trace recorded). 4.x is_connected takes
+	# only the signal name — the exact-callable check reads get_connections().
+	var already_wired := false
+	for c in main_menu.get_connections():
+		if c["callable"] == _on_main_menu_requested:
+			already_wired = true
+			break
+	if not already_wired:
 		main_menu.connect(_on_main_menu_requested)
 
 func _on_main_menu_requested()->void:
