@@ -45,3 +45,32 @@ the scale-free form whose recorded values the spec's SC-6/SC-7 bind.
 
 - `81c6b82` fix(#46): the project.godot window mode + the theme's default_font_size.
 - The launcher's 4K Xvfb default: committed (the launch.sh + AGENTS.md + the docs rows).
+
+## The layout finding (2026-12-07, the third dev review) — the component geometry
+
+The dev review after the font/display fixes: the layout itself mismatched. Root causes,
+component-rect instrument (the runtime get_global_rect reads in the design space vs the 3.x
+StartMenu.tscn's ground):
+
+1. the theme's button stylebox had lost the 3.x's content margins (24/24/24/16 on the
+   normal/panel style) — restored, and the 3.x's panel-on-focused visual state class
+   carried (the focused button = the margined 9patch panel; the unfocused = text-only);
+2. the title's custom font (the 3.x's GameTitle carries its own 128 Handone + the
+   title-bar style box) — carried onto the port's TitleLabel;
+3. the button band's geometry — the 3.x's rendered band (y 355-941, the 5x114 buttons at
+   the 4-gap pitch, each shrink-centered at its own width) pinned onto the port's box
+   (the box anchors the band; the per-button min sizes the 3.x rects).
+
+The result (the runtime rects vs the 3.x ground, design space, zero offset on all six):
+
+| component | 3.x ground | port runtime |
+|---|---|---|
+| Title | (226, 71, 1468, 175) | (226, 71, 1468, 175) |
+| Play Game | (721, 355, 478, 114) | (721, 355, 478, 114) |
+| Options | (784, 473, 351, 114) | (784, 473, 351, 114) |
+| How to Play | (692, 591, 535, 114) | (692, 591, 535, 114) |
+| About | (807, 709, 306, 114) | (807, 709, 306, 114) |
+| Quit | (844, 827, 231, 114) | (844, 827, 231, 114) |
+
+(The instrument upgrade: the runtime component-rect reads replaced the image-profile
+analysis — deterministic, scale-free, in design coordinates.)
