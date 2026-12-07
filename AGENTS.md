@@ -72,6 +72,8 @@ project; the binary is never invoked ad-hoc over that path):
   (`.tools/gdmcp/bin/gdmcp`); run on any fresh clone before engine work
 - `./launch.sh` — the engine launcher (#9): starts the Godot editor against
   `mukunum-akisuwok-mayuk/` for the `godot_mcp` plugin that `gdmcp` connects to
+  — under an Xvfb virtual display by default (#43 R-13); `LAUNCH_DISPLAY=live`
+  opts into the caller's display when live display is needed
 - `bash scripts/run-tests.sh` — the committed headless gdUnit4 runner (#3);
   reports land under `mukunum-akisuwok-mayuk/reports/report_N/`
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
