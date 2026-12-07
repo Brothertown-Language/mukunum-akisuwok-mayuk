@@ -251,3 +251,54 @@ implementation:
           zero-finding terminal round with the recorded fringe residual: R-10
           (SC-13) verified by its instruments; the values 10/12/10 on disk; the
           gate 0; the log error rows 0
+      - round: "post-split: the paused menu's look + behavior cycle"
+        date: "2026-12-07"
+        reviewer: "the #43 pause-ground band compare (the pre-state vs the post-state vs the ground) + the on-disk rows' reads + the runtime evaluator's state receipts (the pause/selection/resume flags and ix values, real keys via xdotool) + the direct signal-emit arbiter"
+        verdict: PASS
+        scope: >-
+          the dev-review report ("the paused menu is defective"): two look defects
+          and one receipt chase. Look defect 1: the PAUSED label's title-bar 9patch
+          box never rendered - the source's StyleBoxTexture carried
+          region_rect = Rect2(0,0,128,128), the converter dropped the row and the
+          4.x's zero-sized region default draws nothing, so the label sat bare
+          white-on-glass (the #43 port-pause-postfix band: the label band 212 mean
+          luma with 768 dark px vs the 3.x ground's 142 with 15174 dark; the
+          engine probe: the resolved StyleBoxTexture carried the texture and the
+          margins but region [P(0,0) S(0,0)]). Look defect 2: the HUD's Control
+          theme = the port-authored 2-row game-theme.tres (no Button style rows),
+          so the Resume/Quit buttons drew the 4.x default gray StyleBoxFlat
+          instead of the menu-theme's orange-candy state map (the button band
+          213 mean / 25 dark px vs the ground's 191/6842); the fix: the HUD's
+          theme row = menu-theme.tres (the source's row; the game-theme removed).
+          The post-fix bands: the label 138/14989 (the ground 142/15174), the
+          buttons 173/7168 (the ground 191/6842). Behavior receipts (real keys
+          via xdotool on the game's own Xvfb): the pause flag true on Escape,
+          the selection ix 0->1->0 on the arrows, and Space unpauses (the flag
+          false + the overlay hidden); the wiring's direct arbiter: the HUD's
+          own resume_level emit unpauses (the flag false); note: the simulated
+          InputEventAction's btn_a does not reach is_action_just_pressed while
+          the tree is paused while real keys do - an instrument-quirk note, not
+          a game defect
+        findings:
+          - the gate's transient failure (P5LaunchProbeTest's world.level == 1)
+            was a live-store coupling, not a code regression: GameSlot.new(1)
+            reads the shared user:// slot record, whose level the playing
+            sessions advance (1.json: level 2); the test's assertion now reads
+            the level the request actually carried (slot_rec.level) - the same
+            wiring assertion, store-independent
+        instrument_notes: >-
+          the receipt chasing cost several passes: the Expression class runs
+          single expressions only (no var-statements; compound probes fail),
+          the relative-property chains need single-quoted strings in the
+          args-json, the HUD's real path is /root/Main/PlayerHud (the Main.tscn
+          instance row's parent="." - NOT under the UI CanvasLayer), the
+          get_scene_tree tool probes current_scene only, and the scripts replace
+          route needs the positional path + --apply. The direct
+          call_runtime_node_method on the Resume button was the wrong arbiter
+          (the source's selector never connects the Button's pressed signal -
+          the HUD's input loop owns the menu)
+        outcome: >-
+          zero-finding terminal round: R-11 (SC-14) verified by its instruments;
+          the landing = the region_rect row (title-bar-style-box.tres), the HUD's
+          theme row (menu-theme), the game-theme removal, and the store-coupled
+          test-assertion fix; the gate 0; the log error rows 0
