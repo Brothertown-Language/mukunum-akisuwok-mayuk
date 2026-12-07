@@ -130,3 +130,25 @@ implementation:
           the framework music-controller clone-swap error reported to the developer as the
           not-remediated upstream item; the receipts in the chat narrative +
           reports/report_114 + the game session log
+      - round: "post-split: the total-silence report — the music-controller boot death and the routing verification"
+        date: "2026-12-07"
+        reviewer: "the live-session log + the engine's verbose audio init + the OS-level pactl sink state (Xvfb-only probes after the desktop-probe correction)"
+        verdict: PASS
+        scope: >-
+          the dev-review reported total silence: the framework music controller's
+          clone-swap add_child fired mid-setup at boot and aborted ("Parent node is
+          busy setting up children"), killing playback continuity from entry; fixed
+          with the engine-prescribed deferred add (the clone-repath path); the
+          routing verified end-to-end: the engine detects the USB Logitech device,
+          the pulse stream exists unmuted at 100%, and the sink-input was live
+          during a played boot (the music actively playing); the boot log clean
+          (zero add_child rows post-fix); the gate 0 (the earlier 100 = the
+          transient state of the edited pass, not a suite failure); an audio/driver
+          noise row (the inherited default, already PulseAudio) reverted
+        findings: []
+        outcome: >-
+          zero-finding terminal round: the music continuity restored at boot; the
+          move-audio chain unchanged-green (the earlier round's instruments); the
+          routing layer needs nothing; the correction note: the truncated pactl
+          greps had produced the false no-client negative that led the driver
+          chase; all subsequent audio probes run exclusively under Xvfb
