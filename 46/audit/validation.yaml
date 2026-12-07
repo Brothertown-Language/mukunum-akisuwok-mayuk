@@ -91,3 +91,20 @@ implementation:
         outcome: >-
           zero-finding terminal verify on the executed content; the landing PR consumes the
           receipts (post-verify rounds, if any, accrue here)
+      - round: "post-split: the ninepatch margin cycle"
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_dadebf0edffetZzw3Txvsx15Uc) + the on-disk instrument"
+        verdict: PASS
+        scope: >-
+          the dev-reported ninepatch defect (whole-texture stretch) fixed across the 16
+          texture carriers (the 15 theme subs + the standalone title-bar .tres), the
+          sub-menu font-size landing verified in the same renders, the review at the
+          three SOP sizes (4K/1080p/720p) plus the Options screen, and the gate 32/32 -
+          all under Xvfb after the live-editor state was corrected
+        findings: []
+        outcome: >-
+          zero-finding cycle - the review's verdict PASS (the slicing correct at every
+          size, the defect signature present only in the pre-fix reference frame); the
+          readability note (the pale unfocused option rows) recorded as the 3.x's own
+          authored alpha-0 label states, faithful, no action; receipts in
+          evidence/ninepatch-margin-cycle.md + the four capture frames
