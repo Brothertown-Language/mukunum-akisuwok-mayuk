@@ -127,7 +127,12 @@ func get_stream_player(audio_stream : AudioStream) -> AudioStreamPlayer:
 	var stream_player := AudioStreamPlayer.new()
 	stream_player.stream = audio_stream
 	stream_player.bus = audio_bus
-	add_child(stream_player)
+	# the tracked-player's removal fires mid-setup on scene teardowns; the
+	# in-place add_child aborts there ("Parent node is busy setting up
+	# children"), killing the music continuity at boot. The engine's error
+	# prescribes the deferred add; every play in the clone path is already
+	# deferred, so the playback triggers after this add resolves.
+	add_child.call_deferred(stream_player)
 	return stream_player
 
 func play_stream(audio_stream : AudioStream) -> AudioStreamPlayer:
