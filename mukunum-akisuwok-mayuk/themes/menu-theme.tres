@@ -11,6 +11,10 @@ content_margin_top = 24.0
 content_margin_right = 24.0
 content_margin_bottom = 16.0
 texture = ExtResource("2")
+texture_margin_left = 24.0
+texture_margin_top = 24.0
+texture_margin_right = 24.0
+texture_margin_bottom = 16.0
 region_rect = Rect2(0, 0, 128, 128)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w723r"]
@@ -8555,6 +8559,10 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 texture = SubResource("577")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1406"]
@@ -8563,6 +8571,10 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 texture = SubResource("579")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1407"]
@@ -8571,6 +8583,10 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 texture = SubResource("581")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1408"]
@@ -8579,6 +8595,10 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 texture = SubResource("575")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1409"]
@@ -8587,6 +8607,10 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 texture = SubResource("575")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxLine" id="1410"]
@@ -8600,6 +8624,10 @@ color = Color(1, 1, 1, 0.1)
 
 [sub_resource type="StyleBoxTexture" id="1414"]
 texture = SubResource("18")
+texture_margin_left = 1.0
+texture_margin_top = 1.0
+texture_margin_right = 1.0
+texture_margin_bottom = 1.0
 region_rect = Rect2(0, 0, 32, 32)
 
 [sub_resource type="StyleBoxFlat" id="1415"]
@@ -8751,6 +8779,10 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 texture = SubResource("561")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
 region_rect = Rect2(0, 0, 16, 16)
 
 [sub_resource type="StyleBoxTexture" id="1431"]
@@ -8759,6 +8791,10 @@ content_margin_top = 1.0
 content_margin_right = 2.0
 content_margin_bottom = 1.0
 texture = SubResource("563")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
 region_rect = Rect2(0, 0, 16, 16)
 
 [sub_resource type="StyleBoxEmpty" id="1432"]
@@ -8848,6 +8884,10 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 texture = SubResource("577")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1443"]
@@ -8856,6 +8896,10 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 texture = SubResource("579")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1444"]
@@ -8864,6 +8908,10 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 texture = SubResource("581")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
 region_rect = Rect2(0, 0, 12, 12)
 
 [sub_resource type="StyleBoxTexture" id="1445"]
@@ -8872,6 +8920,10 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 texture = SubResource("575")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
 region_rect = Rect2(0, 0, 48, 48)
 modulate_color = Color(0, 0, 0, 1)
 
@@ -8881,6 +8933,10 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 texture = SubResource("575")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
 region_rect = Rect2(0, 0, 48, 48)
 modulate_color = Color(0, 0, 0, 1)
 
@@ -8913,6 +8969,10 @@ bg_color = Color(0.1, 0.115, 0.155, 1)
 
 [sub_resource type="StyleBoxTexture" id="1451"]
 texture = SubResource("619")
+texture_margin_left = 1.0
+texture_margin_top = 1.0
+texture_margin_right = 1.0
+texture_margin_bottom = 1.0
 region_rect = Rect2(0, 0, 8, 8)
 
 [sub_resource type="StyleBoxFlat" id="1452"]
