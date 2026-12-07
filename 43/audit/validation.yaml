@@ -209,6 +209,37 @@ spec:
       revision applied in place and synced; the fresh-context validation dispatch (round 6) runs
       next; per the developer's methodology directive the Xvfb triage captures (R-17/SC-16..17's
       pre-fix ground on both sides) execute alongside, recorded under evidence/
+  - round: 6
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_daedeb9f8ffeYOIWiktCdRwwVm)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs - change targets are this repo's paths only; amended spec stays filed here)"
+    scope: >-
+      round-6 full-artifact validation of the whole-artifact revision (round-5 entry above), across
+      structure (preamble fields, section inventory, footer allowlist, superseded-row removal),
+      traceability both directions (17 R x 20 SC, no orphans), instruments capable (SC-16..17's
+      dual-Xvfb-diff ground doctrine checked against 44/evidence; the fade/music/chrome instruments
+      against the delivered gdmcp surface), factual spot-checks across the 3.x sibling and the
+      delivered tree (20+ live reads), judgment families (no invented requirements; no orphans; no
+      internal contradictions; cost frame covers every SC exactly once; blast radius complete)
+    findings:
+      - class: "cross-reference sufficiency (factual cited-path mismatch - same class the record's rounds 1 and 2 adjudicated)"
+        passage: "Documentation Sources - the Template surface shell row's parenthetical label-script citations"
+        finding: >-
+          the citations resolve under the row's own base to
+          addons/maaacks_game_template/base/nodes/menus/main_menu/labels/ - no such directory exists;
+          the scripts live at base/nodes/labels/ (verified live both ways: find + ls error +
+          main_menu.tscn's own ext_resource res:// paths)
+        remediation: >-
+          the row's citations re-pointed to the actual
+          addons/maaacks_game_template/base/nodes/labels/config_name_label.gd and
+          .../labels/config_version_label.gd paths in place; adjacent row details re-read clean
+          (config_version_label on VersionLabel; the name auto-fill on TitleLabel per R-14's
+          separate title-text handling)
+    outcome: >-
+      one finding, remediated in place and synced; re-dispatch round 7 pending; the Xvfb triage
+      evidence (six pre-fix pair grounds, render-parity-triage-20261207.md) recorded under
+      evidence/ during the same workflow
 artifact-plan:
   - round: 1
     date: "2026-12-07"
