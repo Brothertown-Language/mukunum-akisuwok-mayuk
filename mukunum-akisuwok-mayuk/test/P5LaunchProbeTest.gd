@@ -47,7 +47,7 @@ func test_assembled_launch_menu_start_game_back_to_menu() -> void:
 		if world.get("map") != null:
 			break
 	assert_int(world.slot).is_equal(1)
-	assert_int(world.level).is_equal(1)
+	assert_int(world.level).is_equal(slot_rec.level)
 	assert_object(world.get("map")).is_not_null()
 	assert_bool(main.playerHud.visible).is_true()
 	assert_bool(world.get("map").visible).is_true()

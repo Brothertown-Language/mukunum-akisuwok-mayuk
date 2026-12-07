@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bctjrnrvidtu5"]
 
 [ext_resource type="Script" uid="uid://bbwf7s24yvnkd" path="res://ui/hud/PlayerHud.gd" id="1"]
-[ext_resource type="Theme" path="res://themes/game-theme.tres" id="2"]
+[ext_resource type="Theme" uid="uid://uln5clc04dsg" path="res://themes/menu-theme.tres" id="2_qhbjo"]
 [ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="3"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128-outlined.tres" id="4"]
 [ext_resource type="FontFile" uid="uid://ntcgh4anmpub" path="res://fonts/CherokeeHandone-64-outlined.tres" id="5"]
@@ -32,7 +32,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2")
+theme = ExtResource("2_qhbjo")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1284391091]
 layout_mode = 0
