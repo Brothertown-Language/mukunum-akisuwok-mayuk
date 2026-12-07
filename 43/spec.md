@@ -1,0 +1,126 @@
+# [SPEC] Menu-system takeover — the maaack main menu owns the app flow; the source menu logic ports onto it; the legacy menu wrappers retire from the flow
+
+**Problem Statement.** The port boots into the maaack template menu and then immediately reveals a *second*, legacy 3.x menu system behind it: template New Game → (confirm dialog) → `Main.tscn` loads for one frame → `Main._ready()` auto-routes through `SceneLoader` into the legacy `StartMenu.tscn`, whose buttons each full-swap the current scene via the template `SceneLoader`. The player faces a menu system inside a menu system, a boot menu that is a permanent dead end (nothing in the flow ever returns to it), a New-Game confirmation dialog speaking for save state the game does not write, and menu edges that engine-logged errors (duplicate `main_menu` connect at `BaseMenu._init`; the template `ProjectMusicController` racing scene teardown with `add_child()` failed + "Playback can only happen when a node is inside the tree").
+
+**Root Cause / Motivation.** P4 (#33, delivered PR #35) wired only the *inward* direction: `game_scene_path = "res://main/Main.tscn"` from the template entry, leaving the game's full legacy menu family downstream of it (R-3's "rebuild on the template framework" landed as the family keeping itself). The template menu therefore wraps a redundant legacy menu system instead of replacing it, and `Main`'s no-`pending_start` fallback pushes every template-menu launch into the legacy start menu. The developer has now directed the takeover: the maaack menu replaces the legacy menu and takes over its job, with the source game's menu logic ported onto the template framework — not the currently broken implementation preserved, no cargo cult, modernized.
+
+**Approach Chosen.** The template `main_menu` becomes the app's only menu system: entry (unchanged `run/main_scene`), source action set (Play Game / Options / How To Play / About / Quit, source-consistent labels and game theme/fonts), the game's slot-select logic riding the framework's sub-menu/window pattern, Options bound to the game's `GameSettings` on a framework window, About/How-To-Play as framework-presented sub-menus carrying source content, app exit acting directly, `Main`'s no-slot fallback and the HUD's quit edge routing back to the template menu, and the retired wrappers (`StartMenu`, the legacy `OptionsMenu`/`AboutMenu`/`HowToPlay` screens as flow references) removed from every active flow path. SceneLoader remains the loader for the two real scene edges (menu → slot select → game; game → menu).
+
+**Alternatives Considered & Why Discarded.**
+- *Fold the 10-slot grid fully into the template main-menu scene* — discarded: it reshapes a player-facing screen away from the source look against the "appearance stays as the source" directive.
+- *Collapse slot selection to the template's single Continue/New-Game model* — discarded: it deletes the game's real 10-slot save model; the developer's directive ports the source logic, not a redesign of it.
+- *Keep the legacy StartMenu as the visible menu but hide the template menu after boot* — discarded: that preserves the broken double-system and the dead-end seam the developer called out; the takeover direction is the template framework owning the job.
+- *Retrofit the legacy screens' scripts in place and leave the template menu's default action set* — discarded: ports nothing; the template default set (New Game/Credits) does not carry the source's Options/How-To-Play/Quit jobs, and the confirm/Continue machinery stays reachable with its dead save state.
+
+**Key Design Decisions.**
+1. **The template menu drives; the game screens keep their look.** The flow controller is the template `MainMenu` (its action/sub-menu/SceneLoader idioms); the player-visible screens it presents (slot select, options, how-to-play, about) carry the game's delivered visuals (game theme + `FontFile` fonts, source content and labels). Trade-off: template surfaces receive game-facing theming — bought for "appearance stays as the source" without re-skining every window.
+2. **The 10-slot `GameSlot` model owns new-game/resume.** Selecting a played slot resumes its level+score; an empty slot starts fresh (source semantics, live-verified in the 3.x source). The template's confirm/Continue machinery is configured out of the flow rather than half-wired to the dead template save state. Trade-off: template save (`GameStateExample`) stays unused by the flow — bought for a single truthful save model.
+3. **Sub-menus ride the framework; scene swaps shrink to the real boundaries.** Options/How-To-Play/About open as framework sub-menus/windows inside the main menu (no scene swap, no teardown race); `SceneLoader` remains for menu→slot-select→game and game→menu. Trade-off: two idioms side by side — bought for source appearance on flow screens and for killing the observed mid-teardown engine errors.
+4. **Exit acts directly, as the source.** The app-exit action quits without the template's exit-confirmation window; hidden on web like the source's `Quit`. Trade-off: no accidental-exit safety — bought for source-parity behavior.
+5. **Modernization mandate rides with the new code.** Current 4.x idiom only (typed scripts, current signal/connect forms, current APIs per the engine reference); no 3.x-era pattern resurrected onto the new surfaces.
+
+**User Intent / Original Prompt.**
+- 2026-12-06 (chat): "the game pretty doesn't work and seems to have a menu system inside a menu system" — the observed failure, after the live flow trace had verified the double-menu chain (`MainMenu → Main → StartMenu → SelectGameSlot → Main`) and the round-trip behavior.
+- 2026-12-07 (chat): "the maack menu needs to be made to replace the original 3.x menu and to take over its job."
+- 2026-12-07 (chat): "file specs and remediate" — the filing and remediation directive.
+- 2026-12-07 (chat): "the app appearance to the end-user should stay pretty much the same so you shouldn't be asking asinine questions of me" — the appearance constraint, with the complaint that inferable choices were not to be re-asked.
+- 2026-12-07 (chat): "appearance stays as the source" — the appearance anchor is the 3.x source's look.
+- 2026-12-07 (chat): "not the currently broken implementation / port the logic into the maack framework / do not cargo cult" — port the source logic onto the framework; do not preserve the broken port wrappers or cargo-cult legacy scripts.
+- 2026-12-07 (chat): "modernize" — current-idiom code only.
+
+## Not Included
+
+- Game HUD (`PlayerHud`), pause-menu, and in-game flow changes beyond the quit→template-menu edge (R-7): the in-game surface is outside the stated problem.
+- Music-system rework beyond the delivered arrangement (per-menu track lists ride; the controller relationship stands): no observed failure names music selection.
+- Save-format re-platforming (GameSlot files stay `user://` JSON; the template save state stays unused, not re-platformed): no source basis.
+- P5 harness work (#40, open) — the corridor sweep, trap-table regression, and the committed launch-probe scenario: aligned with this change's flow (dependency note), not part of this deliverable.
+- Template addon upgrades or changes to template internals beyond game-owned configuration/overriding: the framework is consumed, not forked.
+- Pixel-perfect 3.x reconstruction beyond the delivered theme/fonts/content parity: appearance rides the delivered game surfaces.
+
+## Requirements
+
+- **R-1.** The template `main_menu` SHALL be the app's single menu system: from boot, the player's play action reaches the game's slot-select surface directly — no legacy `StartMenu` screen ever appearing as a current scene in the flow. (Trace: developer statement 2026-12-07 "replace ... take over its job"; observed double-menu failure 2026-12-06.)
+- **R-2.** The main menu's action set SHALL carry the source `StartMenu`'s job set — Play Game (→ slot select), Options, How To Play, About, Quit — each wired to its job, with source-consistent labels. (Trace: "take over its job"; appearance from the source.)
+- **R-3.** The game's slot-select logic SHALL be ported onto the framework as the main menu's play surface: 10 `GameSlot` slots rendered per the delivered slot-select scene's look; a played slot resumes its saved level and score; an empty slot starts at level 1, score 0. (Trace: source logic ported; appearance from the source.)
+- **R-4.** The Options surface SHALL be a framework-presented sub-menu binding the game's audio controls: Master/Fx/Music volume sliders reading and writing `GameSettings` and applying through the game's `Utils.set*Volume` setters; volume changes persist across app restarts. (Trace: OptionsMenu's job taken over; the port's `ui/menus/OptionsMenu.gd` already carries this binding shape live-read 2026-12-07.)
+- **R-5.** How-To-Play (source content, delivered look) and About (source content — the game's about/credits text) SHALL each be reachable from the main menu and return to it. (Trace: source action set; "port the logic into the maack framework".)
+- **R-6.** `Main.tscn` booted with no pending slot request SHALL route to the template main menu via `SceneLoader` — no legacy menu auto-open, no second-menu flash; the direct/dev launch path stays harmless. (Trace: observed one-frame `Main → StartMenu` auto-swap failure, live-verified.)
+- **R-7.** The HUD's quit-level action SHALL return to the template main menu via `SceneLoader`, tearing the game session down (paused=false, HUD cleared) — the template menu no longer a boot-only dead end. (Trace: observed dead-end failure; live-verified `Main → StartMenu` on HUD quit today.)
+- **R-8.** The template's dead-save-state machinery SHALL be out of the flow: no confirmation dialog gates the play action (`confirm_new_game = false`), and the template Continue/Level-Select buttons stay hidden and unwired (the slot list owns new-game/resume). (Trace: observed spurious "All progress in the current game will be lost" dialog, live-fact: the game never writes `GameStateExample` state.)
+- **R-9.** A full menu round trip SHALL emit zero engine errors: the duplicate `main_menu` connect at `BaseMenu._init` fixed; the music-controller mid-teardown `add_child`/playback errors not reproduced at the flow's remaining edges. (Trace: observed engine errors in the live trace window, 2026-12-06/07 launch logs.)
+- **R-10.** Player-visible surfaces SHALL keep the source appearance: the delivered game theme + `FontFile` fonts on every menu surface; the main menu carrying the game's title (as today) and the source action set's look; slot-select/Options/How-To-Play/About content and layout as the source game presented them; no new template-look chrome introduced on player-visible screens. (Trace: developer statements 2026-12-07 "appearance stays as the source" / "pretty much the same".)
+- **R-11.** New flow code SHALL use current Godot 4.x idiom — typed scripts, current signal/connect forms, APIs per the delivered engine reference — and no deprecated or 3.x-era pattern survives on the surfaces this change touches. (Trace: "modernize"; roadmap modernization mandate.)
+
+## Success criteria
+
+| ID | Criterion | Class | Instrument |
+|---|---|---|---|
+| SC-1 | Boot → main menu → play action reaches the slot-select surface with no legacy menu screen ever current; slot press lands in a live game (level 1, HUD visible, challenge text set) | behavioral | gdmcp-driven runtime trace (`tool-call` evaluate/runtime-info sequence recorded in the work session): assert current-scene sequence `MainMenu → <slot-select surface> → Main`; no `StartMenu` node name appears in the sequence |
+| SC-2 | `Main.tscn` launched directly with an empty `pending_start` ends in the template main menu as current scene | behavioral | gdmcp runtime trace on a direct-`Main` launch: `get_tree().current_scene` reports the template menu after settle |
+| SC-3 | Slot resume semantics: a pre-seeded slot (level 3, score 500) resumes at level 3 with HUD score 500; an empty slot starts level 1 score 0 | behavioral | gdmcp trace: runtime expression seeds `GameSlot` at `user://`, the real slot button path drives `start_level`, `world.level`/`playerHud.score.text` asserted per case |
+| SC-4 | HUD pause shows the pause menu; quit-level returns to the template main menu as current scene with the session torn down | behavioral | gdmcp trace: drive `_on_World_pause_level` → `pauseMenu.visible` → `quit_level`; assert current scene + `get_tree().paused == false` |
+| SC-5 | Options reachable from the main menu: a volume change writes `user://global-settings.json` and applies through `Utils.set*Volume`; reopening reads the persisted value | behavioral | gdmcp trace: drive the Options sub-menu's inc path; read the settings state and `GameSettings` re-read after a simulated reopen |
+| SC-6 | How-To-Play and About reachable from the main menu; each displays its source content and returns to the main menu | behavioral | gdmcp trace: open each sub-menu, assert content node presence + returned current context is the main menu |
+| SC-7 | The full round trip (boot → menu → slot select → game → pause → quit → menu → exit app) emits zero `ERROR` lines in the engine log during the trace window | behavioral | gdmcp `debug logs` sweep scoped to the trace window: zero Error-level engine entries |
+| SC-8 | No confirmation dialog gates the play action; the template Continue/Level-Select machinery stays hidden and unwired in the flow | structural | tscn inspection (`confirm_new_game = false`, `level_select_packed_scene = null`) + SC-1's trace passing no-dialog; grep for un-hidden `%ContinueGameButton` wire-up in the menu script, exit 0 |
+| SC-9 | Zero active-flow references to the retired legacy screens; `run/main_scene` unchanged | structural | grep over the loaded-flow code (main/, ui/, scenes/): no `StartMenu.tscn` scene-load references outside the retired scene's own directory; `project.godot` line asserted `run/main_scene="res://scenes/menus/main_menu/main_menu.tscn"` |
+| SC-10 | The main menu's app-exit action terminates the game process | behavioral | gdmcp trace: drive the exit action; `runtime info` reports session termination |
+
+## Dependencies
+
+| Reference | Relationship | Status |
+|---|---|---|
+| #33 (P4, delivered PR #35) | Supplies the template registration, `main_menu.tscn` overrides, delivered fonts/theme, SceneLoader wiring this change re-points | satisfied |
+| #31 (gdmcp authoring mandate) | All engine-file edits (`.gd`, `.tscn`, `.tres`) run exclusively through `gdmcp` against a live editor session; the editor relaunches before implementation | satisfied (mandate live; editor relaunch is an implementation preflight) |
+| #40 (P5, open) | Its committed launch-probe scenario (menu → start → in-game → back to menu) asserts this change's resulting flow; #40's scenario rides the post-takeover shape when it lands | noted (not blocking) |
+| #36 (run-tests resave race, delivered) | Test authoring through `scripts/run-tests.sh` is safe; no race remains | satisfied |
+| `docs/engine-reference/` (#15) | API modernization claims (R-11) verified against the curated reference before writing engine APIs | satisfied |
+| Editor session (vendored Godot 4.7 via `./launch.sh --editor-only`) | `gdmcp` needs the live editor + :9080 service for implementation and runtime instruments | pending (relaunch at implementation start) |
+
+## Traceability
+
+| Requirement | Verified by |
+|---|---|
+| R-1 | SC-1, SC-9 |
+| R-2 | SC-1 (action set exercised), SC-6, SC-10 |
+| R-3 | SC-1, SC-3 |
+| R-4 | SC-5 |
+| R-5 | SC-6 |
+| R-6 | SC-2 |
+| R-7 | SC-4 |
+| R-8 | SC-8 |
+| R-9 | SC-7 |
+| R-10 | SC-1 (label/content assertions in-trace), SC-8 |
+| R-11 | SC-9's structural sweep (legacy pattern grep) + engine-reference conformance at plan/implement review |
+
+## Documentation Sources
+
+| Source | Type | Location | Verification |
+|---|---|---|---|
+| 3.x source flow (`show_ui` overlay chain, slot semantics, quit/exit behavior) | code | `/home/muksihs/git/NumbersMaze.godot` (`main/Main.gd`, `ui/menus/StartMenu.gd`, `ui/menus/SelectGameSlot.gd`) | read 2026-12-06–07 (detailed flow comparison in this session's record) |
+| Port flow + template `SceneLoader` semantics (`change_scene_to_packed` swap) | code | `mukunum-akisuwok-mayuk/main/Main.gd`, `addons/maaacks_game_template/base/nodes/autoloads/scene_loader/scene_loader.gd` | read + live gdmcp trace 2026-12-07 |
+| Template base MainMenu contract (actions, sub-menu `_open_sub_menu`, confirm/Continue machinery, GlobalState opening) | code | `addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd`, `.../autoloads/app_config/app_config.gd`, `.../state/global_state.gd` | read 2026-12-07 |
+| Engine-error observations (duplicate connect, music-controller race) | runtime log | editor session log, launch shell `sh_24d85db77001T6Ob9w6ayzQuQL` (completed 2026-12-07) | executed evidence in the session record |
+| Slot resume/new facts (played slot resumes level+score; empty starts 1/0) | code | `ui/menus/SelectGameSlot.gd` (port + source) | read 2026-12-07 |
+| Godot 4.7 API modernization surfaces | reference | `docs/engine-reference/` | entrypoint read 2026-12-06; per-API claims verified at implementation |
+
+## Cost Frame
+
+- **Per behavioral SC (SC-1..SC-10):** the gdmcp-driven runtime trace costs one scripted editor session + a handful of evaluate calls per claim — minutes; skipping it costs shipping a menu flow whose every edge is user-visible breakage, the exact failure class this ticket remediates. The behavioral instruments are the deliverable's acceptance.
+- **Per structural SC (SC-8/SC-9):** grep/inspection costs seconds; skipping it costs silently resurrected legacy wrappers — the cargo-cult failure the developer prohibited.
+- **The zero-error sweep (SC-7):** one log sweep per trace; costs nothing beyond SC-1/SC-4's own traces — skipping it ships the observed duplicate-connect/music-race class unverified.
+
+## Edge Cases
+
+- **Condition**: a slot's save file is corrupt or unreadable. **Expected behavior**: the slot renders as empty (fresh start), no crash — the delivered `GameSlot.load()` default path. **Resolution**: exercised in SC-3's empty-slot case; corrupt-file tolerance asserts via `load_slots_into_buttons` behavior on a seeded bad file.
+- **Condition**: the player pauses during play and quits from the HUD pause menu. **Expected behavior**: tree unpauses, HUD clears, template menu becomes current (R-7). **Resolution**: SC-4.
+- **Condition**: `pending_start` set while `Main` is already the current scene (harness/dev composition, P5's loader-debug precedent). **Expected behavior**: the pending request still drives `start_level`; the fallback route (R-6) fires only when the scene boots with none. **Resolution**: SC-2 asserts the empty-request path; the seeded path is SC-3's exercised one.
+- **Condition**: web/HTML5 export. **Expected behavior**: the app-exit action hides as the source does (source `is_html` handling); no quit call fires on web. **Resolution**: carried from source logic in R-2's job set; asserted structurally at plan/implement (the delivered source's `is_html` check ports).
+- **Condition**: gamepad/keyboard menu navigation (source `btn_a`/`up/down` flow). **Expected behavior**: navigation works on the framework's main menu as it did on the source screens (the ported action set responds to the same input actions). **Resolution**: SC-1's trace includes a driven button activation; full input-map parity is the delivered input map's standing behavior (out of scope to re-verify beyond the trace's use).
+- **Condition**: mid-trace scene swap lands while `ProjectMusicController` clones its player (the observed race window). **Expected behavior**: zero engine errors at the remaining edges (R-9's fix shape removes or defers the race's trigger). **Resolution**: SC-7's sweep.
+
+## Completion gate
+
+Every success criterion above passes before this deliverable is complete — an all-or-nothing bar; partial implementation is not permitted. The issue's validation record owns the loop history.
+
+🤖 Generated with OpenCode (ollama-cloud/glm-5.3-flash)
