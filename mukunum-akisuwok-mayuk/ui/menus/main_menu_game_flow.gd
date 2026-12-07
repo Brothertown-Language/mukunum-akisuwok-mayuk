@@ -14,6 +14,8 @@ func _ready() -> void:
 	# (R-8: confirm_new_game=false and the buttons hidden and unwired keep
 	# their guards early-returning)
 	super._ready()
+	# the 3.x's boot focus: the source's StartMenu starts focused on Play
+	%NewGameButton.grab_focus()
 	how_to_play_button.pressed.connect(_on_how_to_play_button_pressed)
 	if how_to_play_packed_scene == null:
 		how_to_play_button.hide()
@@ -77,4 +79,3 @@ func _physics_process(_delta: float) -> void:
 	else:
 		return
 	buttons[ix].grab_focus()
-
