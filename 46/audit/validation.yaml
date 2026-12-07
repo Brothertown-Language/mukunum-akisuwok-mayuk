@@ -152,3 +152,25 @@ implementation:
           routing layer needs nothing; the correction note: the truncated pactl
           greps had produced the false no-client negative that led the driver
           chase; all subsequent audio probes run exclusively under Xvfb
+      - round: "post-split: the player's collision-box cycle"
+        date: "2026-12-07"
+        reviewer: "the directed compare instrument (the 3.x's level-1 fixture vs the port's played capture) + the engine's own Shape2D.get_rect() probe"
+        verdict: PASS
+        scope: >-
+          the dev-review report ("the player icon appears to be scaled incorrectly; or
+          the physics box is the wrong size", the screenshot ground): the conversion's
+          capsule carried radius 13.0 against the source's 34.0 (the half-height box,
+          52x26 against the 96px frame; untouched since 038ca42); the semantics probe:
+          the 4.7 height is total-inclusive (the rect(34,94) = 68x94, no clamp - the
+          source's mid-section 26 + 2x34 = 94 total); the faithful rows landed
+          (radius 34.0 / height 94.0, the rect receipt recorded); the compare instrument
+          PASS on the sprite/tile ratio and the ground placement (the sprite block
+          92-96px over the 32px sub-tile rows, the feet flush in all three frames -
+          the idle render unchanged because the sprite was never the defect: the
+          behavior-visible box was); the gate 0
+        findings: []
+        outcome: >-
+          zero-finding terminal round: R-8 (SC-11) verified by its instruments; the
+          intermediate 68-carrier state (the radius set with the stale 26-height, the
+          emitter's clamp) documented; the 3.x fixture pair re-used from the #44
+          record's evidence (3x-level1-render.png)
