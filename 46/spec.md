@@ -26,6 +26,8 @@
 - 2026-12-07 (chat): "the menu move audio has stopped working; is the options screen properly sync'ed with the stored settings? are the stored settings properly applied on app startup?" — the dev-review observed failure and questions (the audio/behavior amendment).
 - 2026-12-07 (chat): "remediate and revise spec and update PR" — the remediation, spec-revision, and PR-update authorization.
 - 2026-12-07 (chat): "the player icon appears to be scaled incorrectly" (+ the in-game screenshot; then) "or b) the physics box is the wrong size" — the dev-review observed failure with its two-candidate framing (the screenshot ground).
+- 2026-12-07 (chat): "there is a weird vertical defect/line" (+ the screenshot; then) "the line does not move with the char" — the dev-review observed failure: a thin dark vertical line through the level view, screen-anchored.
+- 2026-12-07 (chat): "file spec and stack fix into PR" — the spec-amendment and stack-into-PR authorization for the vertical-line fix.
 
 ## Not Included
 
@@ -44,6 +46,7 @@
 - **R-6.** The app's menus SHALL carry the source's menu navigation-audio behavior: every menu selection move plays the source move effect (`box_moved`, the source `Consts.fx.box_moved`) audibly — on the source-mechanism menus through the ported `update_buttons()` cycle, and on the framework's focus-navigated main menu through a delivered move hook; the SoundFx chain resolves with the in-tree 2D listener the source's app root provided (its `Main.tscn` Camera2D), so the positional `AudioStreamPlayer2D` nodes are audible at every presented menu. (Trace: the developer's 2026-12-07 report "the menu move audio has stopped working"; the 3.x-vs-port menu-side scene comparison — the app-root camera present in the source, absent in the port's menu layer.)
 - **R-7.** The app SHALL apply the stored settings to the audio buses at application startup, before any playback: the boot path reads the stored `global-settings.json` and drives Master/Music/Fx with the same setters the source's application entry called at boot (`Utils.setMasterVolume/setMusicVolume/setFxVolume`), so the presented menus play at the stored levels without requiring a level visit. (Trace: the developer's 2026-12-07 question "are the stored settings properly applied on app startup?"; the source `Main.gd:53-55` boot-apply comparison — in the port the applying script is the game host, reached only after a level starts.)
 - **R-8.** The player's physical body SHALL carry the source capsule's dimensions: the source `CapsuleShape2D` (radius 34.0, mid-section 26.0 — a 68-wide, 94-tall total box against the 96px sprite frame) ports as `radius = 34.0` + `height = 94.0` under the 4.7 semantics (the height is total-inclusive; the source mid-section value is the conversion's 13-radius carrier's defect). (Trace: the developer's 2026-12-07 report "the player icon appears to be scaled incorrectly" / "or b) the physics box is the wrong size"; the 3.x-vs-port `Player.tscn` comparison — the only conversion-touched value was the radius, untouched since `038ca42`.)
+- **R-9.** The in-level HUD SHALL render no visible vertical separator line: the source's stretched `VSeparator` carriers drew nothing (the 3.x default theme produced no visible separator line for them — the 3.x fixture's screen-center column is flat), and the port's 4.7 default-theme fallback (`StyleBoxLine color=(0.5,0.5,0.5,1.0) thickness=1 vertical=true`) draws a gray 1px line through each stretched separator's horizontal center (the half-width column). The delivered HUD overrides the visible HUD separators' `separator` stylebox with an empty StyleBox, replicating the source's effective appearance. (Trace: the developer's 2026-12-07 report "there is a weird vertical defect/line" / "the line does not move with the char"; the theme-liveness probe — `game-theme.tres` carries no `VSeparator`/`separator` row, so the HUD fell back to the engine default.)
 
 ## Success criteria
 
@@ -60,6 +63,7 @@
 | SC-9 | A driven menu selection move plays the source move effect audibly: the driven move's Fx-bus peak samples above the audibility bound (−40 dB) at the presented menu, the in-tree `AudioListener2D` resolves on the shared menu base, and the framework main menu's focus moves carry the same hook (the `_SoundFx` instance + the driven focus change's play) | behavioral + structural | the driven-move runtime probe (the play + Fx-bus peak sample through the delivered chain, both a source-mechanism menu and the main menu) + the tscn structural rows (the listener on `BaseMenu.tscn`, the `_SoundFx` instance on the main menu) |
 | SC-10 | The stored settings apply to the buses at application startup, before any playback: the boot receipt records Master/Music/Fx resolved from the stored `global-settings.json`, emitted from the delivered bootstrap before the menus' own audio starts, in a run that never visits a level | behavioral | the bootstrap's logged applied-values receipt at boot (the executed log output, grep-verified) + the startup-session's boot-order evidence (the autoload `_ready` precedes the menu scene entry) |
 | SC-11 | The player's capsule carries the source dimensions under the 4.7 semantics: the on-disk rows `radius = 34.0` / `height = 94.0`, the engine's `get_rect()` returning the 68×94 total box, and the level-1 placement comparing to the 3.x's fixture within the recorded bounds (the sprite-to-tile ratio and the ground placement) | structural + behavioral | the tscn rows' read + the engine's `get_rect()` receipt (the executed probe output) + the directed compare instrument (the 3.x's level-1 fixture vs the port's played capture) |
+| SC-12 | The in-level screen shows no vertical separator line: the screen-center column's mean luminance matches its neighborhood band and carries no >60-px dark run, the frame being otherwise identical to the pre-fix capture (the whole-frame diff confined to the erased column) | behavioral + structural | the center-column probe on the played captures (pre: 159 against band 192 with the 108..569 run; post: 193 against band 194, none) + the on-disk `theme_override_styles/separator` rows' read + the whole-frame diff bbox |
 
 ## Dependencies
 
@@ -81,6 +85,7 @@
 | R-6 | SC-9 |
 | R-7 | SC-10 |
 | R-8 | SC-11 |
+| R-9 | SC-12 |
 
 ## Documentation Sources
 

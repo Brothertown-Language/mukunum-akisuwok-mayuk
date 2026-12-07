@@ -174,3 +174,33 @@ implementation:
           intermediate 68-carrier state (the radius set with the stale 26-height, the
           emitter's clamp) documented; the 3.x fixture pair re-used from the #44
           record's evidence (3x-level1-render.png)
+      - round: "post-split: the HUD's vertical-separator-line cycle"
+        date: "2026-12-07"
+        reviewer: "the theme-liveness probe (ThemeDB.get_default_theme() + the HUD's theme read) + the screen-center column instrument (the played captures) + the whole-frame diff"
+        verdict: PASS
+        scope: >-
+          the dev-review report ("there is a weird vertical defect/line"; then
+          "the line does not move with the char", the screenshot ground): the line
+          sat at the exact half-width of every port capture (x=927 of 1854; -33
+          luma, the y=108..569 run) and rides the #44-era capture too (stable
+          since the conversion); the carrier: PlayerHud's VSeparator_2 (the
+          stretched box 1920x476 at y=113 inside the screen-anchored CanvasLayer
+          — the no-move invariant); neither game-theme nor menu-theme carries a
+          VSeparator/separator row, so the HUD fell back to the 4.7 default
+          StyleBoxLine (color 0.5 gray, thickness 1, vertical) drawn through the
+          stretched separator's horizontal center — the 3.x's default drew
+          nothing (the 3.x fixture's screen-center column is flat 183-189); the
+          fix: the three visible HUD separators' separator styleboxes overridden
+          to StyleBoxEmpty (scene-scoped, PlayerHud.tscn); the render proof: the
+          center column 159 -> 193 against band 192/194 with no dark run in
+          either post-fix frame, and the whole-frame diff confined to x=927
+          (447 px; 9 px noise elsewhere); the gate 0; the first fix pass's
+          aborted scripts (a CanvasLayer root typed as Control) diagnosed from
+          the launch log and corrected — the empty-output discipline caught the
+          empty probe result before any verdict was written
+        findings: []
+        outcome: >-
+          zero-finding terminal round: R-9 (SC-12) verified by its instruments;
+          the carrier's geometry + the 4.7 default-style receipt recorded; the
+          fix is per-scene overrides (the established saver-drop class) keeping
+          menu-theme and every other surface untouched
