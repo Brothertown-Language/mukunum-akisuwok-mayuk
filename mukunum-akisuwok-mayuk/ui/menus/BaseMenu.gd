@@ -10,17 +10,17 @@ var container:Node
 
 signal main_menu
 
-const START_MENU_SCENE := "res://ui/menus/StartMenu.tscn"
+const MAIN_MENU_SCENE := "res://scenes/menus/main_menu/main_menu.tscn"
 
 func _init() -> void:
-	# loader-routed menu↔menu edge (#33 R-2): every sub-menu's main_menu
-	# returns to the StartMenu scene; StartMenu handles its own selection
+	# loader-routed menu↔menu edge (#33 R-2 → #43 R-2/R-6): every sub-menu's
+	# main_menu edge returns to the template main menu
 	if self is StartMenu:
 		return
 	main_menu.connect(_nav_to_start_menu)
 
 func _nav_to_start_menu()->void:
-	SceneLoader.load_scene(START_MENU_SCENE)
+	SceneLoader.load_scene(MAIN_MENU_SCENE)
 
 func _ready() -> void:
 	screen_size = DisplayServer.screen_get_size()
