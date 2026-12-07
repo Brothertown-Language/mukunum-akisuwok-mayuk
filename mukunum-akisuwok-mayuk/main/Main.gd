@@ -3,7 +3,7 @@ extends Node
 #class_name Main
 
 @onready var world:WorldNode = $World
-@onready var ui = $UI
+@onready var ui: CanvasLayer = $UI
 #onready var map:LevelMap = $World/LevelMap
 @onready var player:PlayerNode = $World/Player
 @onready var camera:Camera2D = $Camera2D
@@ -13,7 +13,7 @@ var game_settings:GameSettings
 
 var is_tv:bool = false
 
-func _notification(what):
+func _notification(what: int) -> void:
 	if what == Node.NOTIFICATION_WM_CLOSE_REQUEST:
 		event_select()
 		return
@@ -23,7 +23,7 @@ func _notification(what):
 		event_select()
 		return
 
-func event_select():
+func event_select() -> void:
 	var ev:InputEventAction = InputEventAction.new()
 	ev.action="btn_select"
 	ev.pressed=false
@@ -32,7 +32,7 @@ func event_select():
 	ev.pressed=true
 	Input.parse_input_event(ev)
 
-func _ready():
+func _ready() -> void:
 
 	print(" ")
 	print("=== PLATFORM: "+OS.get_model_name()+" ["+OS.get_name()+"]")
@@ -58,12 +58,12 @@ func _ready():
 	addControllerMappings()
 	world.camera=camera
 # warning-ignore:return_value_discarded
-	Input.connect("joy_connection_changed", Callable(self, "joy_connection_changed"))
+	Input.joy_connection_changed.connect(joy_connection_changed)
 	
 # warning-ignore:return_value_discarded
-	playerHud.connect("quit_level", Callable(self, "quit_level"))
+	playerHud.quit_level.connect(quit_level)
 # warning-ignore:return_value_discarded
-	playerHud.connect("resume_level", Callable(self, "resume_level"))
+	playerHud.resume_level.connect(resume_level)
 	
 	playerHud.visible=false
 	playerHud.pauseMenu.visible=false
@@ -78,7 +78,7 @@ func _ready():
 		SelectGameSlotNode.pending_start = {}
 		start_level(req["slot"], req["level"], req["score"])
 	
-func updateInputMap()->void:
+func updateInputMap() -> void:
 	var event: = InputEventKey.new()
 	event.keycode = 183 # the 3.x KEY_PERIODCENTERED middle-dot (value 183 verified against the live 3.6 KeyList; the 4.7 Key enum drops the name) -- TV Remote "enter"
 	InputMap.action_add_event("btn_a", event)
@@ -87,7 +87,7 @@ func updateInputMap()->void:
 Load additionals to the most recent gamecontrollerdb.txt available at time of project build.
 See also: https://github.com/gabomdq/SDL_GameControllerDB/blob/master/gamecontrollerdb.txt
 """
-func addControllerMappings()->void:
+func addControllerMappings() -> void:
 	var count:int = 0
 	var f := FileAccess.open("res://gamepad/controllerdb.txt", FileAccess.READ)
 	if f == null:
@@ -103,15 +103,15 @@ func addControllerMappings()->void:
 	f.close()
 	print("Added/updated %d joypad mappings."%count)
 	
-func joy_connection_changed(index:int, connected:bool)->void:
+func joy_connection_changed(index: int, connected: bool) -> void:
 	if connected:
 		print("Gamepad detected: "+Input.get_joy_guid(index)+", "+Input.get_joy_name(index))
 
-func ui_clear()->void:
+func ui_clear() -> void:
 	for child in ui.get_children():
 		child.queue_free()
 		
-func quit_level():
+func quit_level() -> void:
 	numberAudio.stop()
 # warning-ignore:unsafe_method_access
 	world.clear_level()
@@ -120,15 +120,16 @@ func quit_level():
 	get_tree().paused=false
 	_nav_to_start_menu()
 	
-func resume_level():
+func resume_level() -> void:
 	get_tree().paused=false
 	playerHud.pauseMenu.visible=false
 
-func _nav_to_start_menu()->void:
-	# loader-routed menu↔game edge (#33 R-2/R-3)
-	SceneLoader.load_scene("res://ui/menus/StartMenu.tscn")
+func _nav_to_start_menu() -> void:
+	# loader-routed game↔menu edges (#43 R-6/R-7); the R-15 fade spans the swap
+	MenuSwapFade.fade_to(func() -> void:
+		SceneLoader.load_scene("res://scenes/menus/main_menu/main_menu.tscn"))
 
-func start_level(slot:int, level:int, score:int)->void:	
+func start_level(slot: int, level: int, score: int) -> void:	
 	get_tree().paused=false
 	ui_clear()
 	(world as WorldNode).clear_level() #clear out previous game
@@ -162,8 +163,8 @@ func _on_World_challenge_changed(number:int) -> void:
 		playerHud.challenge.text=ctext
 		print("Challenge: "+ctext)
 
-func _on_World_score_changed(number) -> void:
+func _on_World_score_changed(number: int) -> void:
 	playerHud.score.text=Utils.spaceSep(number)
 
-func _on_World_start_level(slot, level, score) -> void:
+func _on_World_start_level(slot: int, level: int, score: int) -> void:
 	start_level(slot, level, score)

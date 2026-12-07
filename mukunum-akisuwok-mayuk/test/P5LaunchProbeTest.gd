@@ -60,9 +60,13 @@ func test_assembled_launch_menu_start_game_back_to_menu() -> void:
 	# the menu (debug mode keeps the swap suite-safe; _scene_path is the
 	# route's observable) and the session's surfaces clear
 	main.quit_level()
-	await get_tree().process_frame
-	await get_tree().process_frame
-	assert_bool(loader.is_loading_scene("res://ui/menus/StartMenu.tscn")).is_true()
+	# the R-15 fade spans the route: the loader observable lands after the
+	# fade's covered midpoint — the probe settles before the same assertion
+	for i in 120:
+		if loader.is_loading_scene("res://scenes/menus/main_menu/main_menu.tscn"):
+			break
+		await get_tree().process_frame
+	assert_bool(loader.is_loading_scene("res://scenes/menus/main_menu/main_menu.tscn")).is_true()
 	assert_bool(main.playerHud.visible).is_false()
 	assert_bool(main.playerHud.pauseMenu.visible).is_false()
 	assert_bool(get_tree().paused).is_false()

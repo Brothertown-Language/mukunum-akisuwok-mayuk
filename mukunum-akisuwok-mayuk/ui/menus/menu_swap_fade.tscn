@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://433s6yx8pqch"]
+
+[ext_resource type="Script" path="res://ui/menus/menu_swap_fade.gd" id="1_u5hng"]
+
+[node name="menu_swap_fade" type="CanvasLayer" unique_id=29864156]
+script = ExtResource("1_u5hng")
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=1501487667]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

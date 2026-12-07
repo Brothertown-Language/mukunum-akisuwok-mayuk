@@ -29,6 +29,17 @@ this repo's 4.7 baseline (port history and phase state:
   failure of the sanctioned runner routes to a report, never to a different
   toolchain.
 
+## Flow shape (post-#43)
+
+The template `main_menu` is the app's single menu system: its action set
+(Play Game / Options / How to Play / About / Quit) drives the game-owned
+subclass `ui/menus/main_menu_game_flow.gd`; the slot select, Options,
+How-to-Play and About ride the framework (slot select via `SceneLoader`,
+the rest as framework sub-menus); `Main.tscn`'s no-slot fallback and the
+HUD's quit edge route back to the template menu; the legacy menu wrappers
+(`StartMenu`, the legacy Options flow) are retired from every active flow
+path. Godot sessions default to Xvfb via the root launcher.
+
 ## Layout orientation
 
 | Path | What it is |

@@ -1,7 +1,7 @@
-[gd_resource type="Theme" format=3]
+[gd_resource type="Theme" format=3 uid="uid://uln5clc04dsg"]
 
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-96.tres" id="1"]
-[ext_resource type="Texture2D" path="res://ui/9patch/Blocks_01_128x128_Alt_04_003x.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cthla7003mov5" path="res://ui/9patch/Blocks_01_128x128_Alt_04_003x.png" id="2"]
 
 [sub_resource type="StyleBoxEmpty" id="1"]
 
