@@ -1,327 +1,236 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://pjwqmje46v7n"]
 
-[ext_resource type="PackedScene" path="res://ui/menus/BaseMenu.tscn" id="1"]
-[ext_resource type="Script" path="res://ui/menus/OptionsMenu.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://boi47hc0gpvc8" path="res://ui/menus/OptionsMenu.gd" id="2"]
 [ext_resource type="StyleBox" path="res://ui/menus/title-bar-style-box.tres" id="3"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="4"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-64.tres" id="5"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" id="6"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" id="7"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="8"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="9"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="10"]
+[ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://65y10208ixu7" path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://btb7ke4id08jr" path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://nyg1q7twm55d" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://05ewu2d0qwhu" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="10"]
 
-[sub_resource type="StyleBoxEmpty" id="1"]
-
-[sub_resource type="StyleBoxEmpty" id="2"]
-
-[sub_resource type="StyleBoxEmpty" id="3"]
-
-[node name="OptionsMenu" instance=ExtResource("1")]
+[node name="OptionsMenu" unique_id=2083460890 instance=ExtResource("1")]
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("2")
 
-[node name="VBox" type="VBoxContainer" parent="." index="1"]
+[node name="VBox" type="VBoxContainer" parent="." index="1" unique_id=245666114]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 alignment = 1
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="VSeparator_1" type="VSeparator" parent="VBox" index="0"]
-offset_right = 1920.0
-offset_bottom = 92.0
+[node name="VSeparator_1" type="VSeparator" parent="VBox" index="0" unique_id=704850175]
+layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Settings" type="Label" parent="VBox" index="1"]
-offset_left = 711.0
-offset_top = 96.0
-offset_right = 1209.0
-offset_bottom = 271.0
+[node name="Settings" type="Label" parent="VBox" index="1" unique_id=1827653430]
+layout_mode = 2
 size_flags_horizontal = 6
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 128
 theme_override_styles/normal = ExtResource("3")
 text = "Settings"
 
-[node name="VSeparator_2" type="VSeparator" parent="VBox" index="2"]
-offset_top = 275.0
-offset_right = 1920.0
-offset_bottom = 367.0
+[node name="VSeparator_2" type="VSeparator" parent="VBox" index="2" unique_id=1332651242]
+layout_mode = 2
 size_flags_vertical = 3
 
-[node name="HBox_2" type="HBoxContainer" parent="VBox" index="3"]
-offset_top = 371.0
-offset_right = 1920.0
-offset_bottom = 485.0
+[node name="HBox_2" type="HBoxContainer" parent="VBox" index="3" unique_id=191018706]
+layout_mode = 2
 
-[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox_2" index="0"]
-offset_right = 35.0
-offset_bottom = 114.0
+[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox_2" index="0" unique_id=592863851]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="MasterVolume" type="Button" parent="VBox/HBox_2" index="1"]
-offset_left = 39.0
-offset_right = 758.0
-offset_bottom = 114.0
+[node name="MasterVolume" type="Button" parent="VBox/HBox_2" index="1" unique_id=956704032]
+layout_mode = 2
 size_flags_horizontal = 3
 text = "Master Volume:"
-align = 0
 
-[node name="HSeparator_2" type="HSeparator" parent="VBox/HBox_2" index="2"]
-offset_left = 762.0
-offset_right = 798.0
-offset_bottom = 114.0
+[node name="HSeparator_2" type="HSeparator" parent="VBox/HBox_2" index="2" unique_id=1731923368]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="ProgressBar" type="ProgressBar" parent="VBox/HBox_2" index="3"]
-offset_left = 802.0
-offset_right = 1880.0
-offset_bottom = 114.0
+[node name="ProgressBar" type="ProgressBar" parent="VBox/HBox_2" index="3" unique_id=107367480]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 theme_override_colors/font_color = Color(0, 0, 0, 0)
-theme_override_styles/fg = ExtResource("3")
-theme_override_styles/bg = SubResource("1")
 step = 5.0
 value = 100.0
 
-[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox_2" index="4"]
-offset_left = 1884.0
-offset_right = 1920.0
-offset_bottom = 114.0
+[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox_2" index="4" unique_id=1424541778]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="VSeparator_5" type="VSeparator" parent="VBox" index="4"]
-offset_top = 489.0
-offset_right = 1920.0
-offset_bottom = 512.0
+[node name="VSeparator_5" type="VSeparator" parent="VBox" index="4" unique_id=1570167037]
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
-[node name="HBox_3" type="HBoxContainer" parent="VBox" index="5"]
-offset_top = 516.0
-offset_right = 1920.0
-offset_bottom = 630.0
+[node name="HBox_3" type="HBoxContainer" parent="VBox" index="5" unique_id=1132450916]
+layout_mode = 2
 
-[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox_3" index="0"]
-offset_right = 35.0
-offset_bottom = 114.0
+[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox_3" index="0" unique_id=1546945698]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="FxVolume" type="Button" parent="VBox/HBox_3" index="1"]
-offset_left = 39.0
-offset_right = 758.0
-offset_bottom = 114.0
+[node name="FxVolume" type="Button" parent="VBox/HBox_3" index="1" unique_id=1383062343]
+layout_mode = 2
 size_flags_horizontal = 3
 text = "Effects Volume:"
-align = 0
 
-[node name="HSeparator_2" type="HSeparator" parent="VBox/HBox_3" index="2"]
-offset_left = 762.0
-offset_right = 798.0
-offset_bottom = 114.0
+[node name="HSeparator_2" type="HSeparator" parent="VBox/HBox_3" index="2" unique_id=1377975522]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="ProgressBar" type="ProgressBar" parent="VBox/HBox_3" index="3"]
-offset_left = 802.0
-offset_right = 1880.0
-offset_bottom = 114.0
+[node name="ProgressBar" type="ProgressBar" parent="VBox/HBox_3" index="3" unique_id=2065701117]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 theme_override_colors/font_color = Color(0, 0, 0, 0)
-theme_override_styles/fg = ExtResource("3")
-theme_override_styles/bg = SubResource("2")
 step = 5.0
 value = 100.0
 
-[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox_3" index="4"]
-offset_left = 1884.0
-offset_right = 1920.0
-offset_bottom = 114.0
+[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox_3" index="4" unique_id=1884825304]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="VSeparator_6" type="VSeparator" parent="VBox" index="6"]
-offset_top = 634.0
-offset_right = 1920.0
-offset_bottom = 658.0
+[node name="VSeparator_6" type="VSeparator" parent="VBox" index="6" unique_id=1114960803]
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
-[node name="HBox_4" type="HBoxContainer" parent="VBox" index="7"]
-offset_top = 662.0
-offset_right = 1920.0
-offset_bottom = 776.0
+[node name="HBox_4" type="HBoxContainer" parent="VBox" index="7" unique_id=606790368]
+layout_mode = 2
 
-[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox_4" index="0"]
-offset_right = 35.0
-offset_bottom = 114.0
+[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox_4" index="0" unique_id=894854954]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="MusicVolume" type="Button" parent="VBox/HBox_4" index="1"]
-offset_left = 39.0
-offset_right = 758.0
-offset_bottom = 114.0
+[node name="MusicVolume" type="Button" parent="VBox/HBox_4" index="1" unique_id=1779941668]
+layout_mode = 2
 size_flags_horizontal = 3
 text = "Music Volume:"
-align = 0
 
-[node name="HSeparator_2" type="HSeparator" parent="VBox/HBox_4" index="2"]
-offset_left = 762.0
-offset_right = 798.0
-offset_bottom = 114.0
+[node name="HSeparator_2" type="HSeparator" parent="VBox/HBox_4" index="2" unique_id=1577709216]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="ProgressBar" type="ProgressBar" parent="VBox/HBox_4" index="3"]
-offset_left = 802.0
-offset_right = 1880.0
-offset_bottom = 114.0
+[node name="ProgressBar" type="ProgressBar" parent="VBox/HBox_4" index="3" unique_id=1885771543]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
 size_flags_stretch_ratio = 1.5
 theme_override_colors/font_color = Color(0, 0, 0, 0)
-theme_override_styles/fg = ExtResource("3")
-theme_override_styles/bg = SubResource("3")
 step = 5.0
 value = 100.0
 
-[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox_4" index="4"]
-offset_left = 1884.0
-offset_right = 1920.0
-offset_bottom = 114.0
+[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox_4" index="4" unique_id=1006806941]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="VSeparator_7" type="VSeparator" parent="VBox" index="8"]
-offset_top = 780.0
-offset_right = 1920.0
-offset_bottom = 803.0
+[node name="VSeparator_7" type="VSeparator" parent="VBox" index="8" unique_id=1924632612]
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
-[node name="VSeparator_3" type="VSeparator" parent="VBox" index="9"]
-offset_top = 807.0
-offset_right = 1920.0
-offset_bottom = 899.0
+[node name="VSeparator_3" type="VSeparator" parent="VBox" index="9" unique_id=1738174682]
+layout_mode = 2
 size_flags_vertical = 3
 
-[node name="HBox" type="HBoxContainer" parent="VBox" index="10"]
-offset_top = 903.0
-offset_right = 1920.0
-offset_bottom = 983.0
-__meta__ = {
-"_edit_group_": true
-}
+[node name="HBox" type="HBoxContainer" parent="VBox" index="10" unique_id=1044409960]
+layout_mode = 2
 
-[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox" index="0"]
-offset_right = 246.0
-offset_bottom = 80.0
+[node name="HSeparator_1" type="HSeparator" parent="VBox/HBox" index="0" unique_id=668863612]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Back Button" type="TextureRect" parent="VBox/HBox" index="1"]
-offset_left = 250.0
-offset_right = 330.0
-offset_bottom = 80.0
+[node name="Back Button" type="TextureRect" parent="VBox/HBox" index="1" unique_id=321238335]
+layout_mode = 2
 size_flags_horizontal = 0
 texture = ExtResource("10")
 flip_h = true
 flip_v = true
 
-[node name="Instructions_1" type="Label" parent="VBox/HBox" index="2"]
-offset_left = 334.0
-offset_top = 5.0
-offset_right = 454.0
-offset_bottom = 74.0
+[node name="Instructions_1" type="Label" parent="VBox/HBox" index="2" unique_id=1084931977]
+layout_mode = 2
 size_flags_horizontal = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 64
 text = "Exit"
-valign = 1
+vertical_alignment = 1
 
-[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox" index="3"]
-offset_left = 458.0
-offset_right = 704.0
-offset_bottom = 80.0
+[node name="HSeparator_3" type="HSeparator" parent="VBox/HBox" index="3" unique_id=691459150]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Up Button" type="TextureRect" parent="VBox/HBox" index="4"]
-offset_left = 708.0
-offset_right = 788.0
-offset_bottom = 80.0
+[node name="Up Button" type="TextureRect" parent="VBox/HBox" index="4" unique_id=1495399771]
+layout_mode = 2
 size_flags_horizontal = 4
 texture = ExtResource("9")
 
-[node name="Down Button" type="TextureRect" parent="VBox/HBox" index="5"]
-offset_left = 792.0
-offset_right = 872.0
-offset_bottom = 80.0
+[node name="Down Button" type="TextureRect" parent="VBox/HBox" index="5" unique_id=1472165166]
+layout_mode = 2
 size_flags_horizontal = 4
 texture = ExtResource("8")
 
-[node name="Instructions_2" type="Label" parent="VBox/HBox" index="6"]
-offset_left = 876.0
-offset_top = 5.0
-offset_right = 1058.0
-offset_bottom = 74.0
+[node name="Instructions_2" type="Label" parent="VBox/HBox" index="6" unique_id=1090827095]
+layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 64
 text = "Select"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="HSeparator_5" type="HSeparator" parent="VBox/HBox" index="7"]
-offset_left = 1062.0
-offset_right = 1308.0
-offset_bottom = 80.0
+[node name="HSeparator_5" type="HSeparator" parent="VBox/HBox" index="7" unique_id=61698756]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Left Button" type="TextureRect" parent="VBox/HBox" index="8"]
-offset_left = 1312.0
-offset_right = 1392.0
-offset_bottom = 80.0
+[node name="Left Button" type="TextureRect" parent="VBox/HBox" index="8" unique_id=216068970]
+layout_mode = 2
 texture = ExtResource("6")
 flip_v = true
 
-[node name="Right Button" type="TextureRect" parent="VBox/HBox" index="9"]
-offset_left = 1396.0
-offset_right = 1476.0
-offset_bottom = 80.0
+[node name="Right Button" type="TextureRect" parent="VBox/HBox" index="9" unique_id=1478450115]
+layout_mode = 2
 texture = ExtResource("7")
 
-[node name="Instructions_3" type="Label" parent="VBox/HBox" index="10"]
-offset_left = 1480.0
-offset_top = 5.0
-offset_right = 1669.0
-offset_bottom = 74.0
+[node name="Instructions_3" type="Label" parent="VBox/HBox" index="10" unique_id=1829965208]
+layout_mode = 2
 size_flags_horizontal = 8
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 64
 text = "Adjust"
-align = 2
-valign = 1
+horizontal_alignment = 2
+vertical_alignment = 1
 
-[node name="HSeparator_7" type="HSeparator" parent="VBox/HBox" index="11"]
-offset_left = 1673.0
-offset_right = 1920.0
-offset_bottom = 80.0
+[node name="HSeparator_7" type="HSeparator" parent="VBox/HBox" index="11" unique_id=284000464]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="VSeparator_4" type="VSeparator" parent="VBox" index="11"]
-offset_top = 987.0
-offset_right = 1920.0
-offset_bottom = 1080.0
+[node name="VSeparator_4" type="VSeparator" parent="VBox" index="11" unique_id=1172557618]
+layout_mode = 2
 size_flags_vertical = 3
