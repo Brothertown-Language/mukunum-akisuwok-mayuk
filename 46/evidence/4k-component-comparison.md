@@ -74,3 +74,31 @@ The result (the runtime rects vs the 3.x ground, design space, zero offset on al
 
 (The instrument upgrade: the runtime component-rect reads replaced the image-profile
 analysis — deterministic, scale-free, in design coordinates.)
+
+## The menu-inventory, gamepad, and coloration cycle (2026-12-07, the fourth dev review)
+
+The dev-review findings: the menu's option set, the gamepad, and the out-of-focus font
+coloration. The instrument upgraded to a full menu-inventory comparison (every Button with
+its visibility/text live-enumerated on the port side; the 3.x's ground = its StartMenu.tscn
+node set) — the port's visible option set: Play Game / Options / How to Play / About / Quit =
+the 3.x's set (the hidden template machinery: Continue/Level-Select + the confirmation
+dialogs' Cancel/Confirm pairs = the template's own hidden nodes, per R-8's delivered state).
+
+Findings and fixes:
+
+1. **the gamepad was ignored on the menu** — the 3.x's input semantics ported onto the
+   framework's focus model as the game-owned flow bridge (up/down wrap per the source's
+   posmod cycles; btn_a activates the focused entry; btn_select jumps to Quit and quits
+   from there). Executed: the initial focus = Play; down → Options; up×2 wraps to Exit;
+   btn_a on Play lands the slot-select; btn_select returns through the fade.
+2. **the out-of-focus font coloration** — the state coloration carried (the color VALUES
+   unchanged, the 4.x focus items): the unfocused text = the 3.x's disabled coloration
+   (0.247059; the pixel profile p5 = 63) and the focused = the enabled coloration
+   (0.74902; p95 = 191), with the focused's margined panel. Answer to the dev's question:
+   the color VALUES were never changed; the rendered coloration differed because the
+   3.x disables the out-of-focus buttons while the maaack menu never disables — the port
+   now carries the state coloration via the 4.x focus-color items at the 3.x's values.
+
+The coloration evidence: `coloration-clean.png` (the live capture; the per-box pixel
+profile recorded above), `pad-activation.png` (the pad drive's slot-select landing).
+Gate: 32/32 exit 0. Push: a42ef72.
