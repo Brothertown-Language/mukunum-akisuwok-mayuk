@@ -13,6 +13,11 @@
 #                                   directory doc) is health-checked and
 #                                   reported, never assumed.
 # Any other argument is forwarded to `opencode` in the default flow.
+#
+# Xvfb default (#43 R-13, developer directive 2026-12-07): the editor starts
+# under an Xvfb virtual display by default (agent sessions need a headless-
+# class display, not the desktop's); opts into the caller's live display with
+# LAUNCH_DISPLAY=live. The MCP port health-check and reporting are unchanged.
 set -u
 
 EDITOR_ONLY=0
@@ -56,7 +61,19 @@ if [ -n "$RUNNING_PID" ]; then
 	exit 0
 fi
 
-echo "Starting Godot editor..."
+DISPLAY_MODE="${LAUNCH_DISPLAY:-xvfb}"
+if [ "$DISPLAY_MODE" = "xvfb" ]; then
+	XVFB_CMD=(xvfb-run -a --server-args="-screen 0 1920x1080x24")
+	if ! command -v xvfb-run >/dev/null 2>&1; then
+		echo "Error: LAUNCH_DISPLAY defaults to xvfb but xvfb-run is not installed." >&2
+		echo "Install xvfb, or start the live display explicitly with LAUNCH_DISPLAY=live." >&2
+		exit 1
+	fi
+else
+	XVFB_CMD=()
+fi
+
+echo "Starting Godot editor (display: $DISPLAY_MODE)..."
 # `-e` (--editor) is required for the editor to load project plugins — without
 # it the godot_mcp plugin never activates (witnessed 2026-12-03: `--path` alone
 # opens an engine session whose plugins don't load and :9080 never binds).
@@ -65,7 +82,7 @@ echo "Starting Godot editor..."
 # project's persisted mcp_settings.cfg carries auto_start=false) — the
 # gdmcp-primary route (docs/godotengine-directory.md) then answers on :9080
 # with no manual Start-button step.
-"$GODOT_BIN" -e --path "$PROJECT_DIR" -- --mcp-server &
+"${XVFB_CMD[@]}" "$GODOT_BIN" -e --path "$PROJECT_DIR" -- --mcp-server &
 GODOT_PID=$!
 
 # editor health wait + MCP service check (loopback :9080 per the engine

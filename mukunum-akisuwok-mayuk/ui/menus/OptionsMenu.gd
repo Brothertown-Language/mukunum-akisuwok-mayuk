@@ -9,7 +9,6 @@ signal music_volume(percent)
 @onready var master_volume_bar:ProgressBar = $VBox/HBox_2/ProgressBar
 @onready var fx_volume_bar:ProgressBar = $VBox/HBox_3/ProgressBar
 @onready var music_volume_bar:ProgressBar = $VBox/HBox_4/ProgressBar
-@onready var tv_box:HBoxContainer = $VBox/HBox_1
 
 var ix:int = 0
 var count:int = 0

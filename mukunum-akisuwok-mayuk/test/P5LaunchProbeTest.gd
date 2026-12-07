@@ -62,7 +62,7 @@ func test_assembled_launch_menu_start_game_back_to_menu() -> void:
 	main.quit_level()
 	await get_tree().process_frame
 	await get_tree().process_frame
-	assert_bool(loader.is_loading_scene("res://ui/menus/StartMenu.tscn")).is_true()
+	assert_bool(loader.is_loading_scene("res://scenes/menus/main_menu/main_menu.tscn")).is_true()
 	assert_bool(main.playerHud.visible).is_false()
 	assert_bool(main.playerHud.pauseMenu.visible).is_false()
 	assert_bool(get_tree().paused).is_false()

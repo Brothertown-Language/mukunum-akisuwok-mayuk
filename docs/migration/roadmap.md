@@ -132,6 +132,18 @@ landing locations inherit its contract).
 - **Exit evidence**: menus reach a play session; the loop runs with HUD clean
   under the vendored binary.
 
+### P4 residue — menu-system takeover (#43, 2026-12-07)
+
+P4's delivered flow (template entry wrapping the legacy menu family) was
+revised by developer-direction during P5 (#43): the template menu is now the
+app's **single** menu system — the source action set rides it, the slot
+select and content screens ride the framework (sub-menus/SceneLoader edges),
+`Main`'s fallback and the HUD quit route back to the template menu, the dead
+template save machinery is out of the flow, and the legacy wrappers
+(`StartMenu`, the legacy Options flow) retire from every active path. The
+committed P5 launch probe asserts the revised edges. P5's launch-probe scope
+rides these surfaces unchanged (the probe's route pin was aligned in #43).
+
 ### P5 — harness completion + parity regression
 
 - **Scope**: port the source scratch-harness pattern (`misc/TestScene.tscn`
