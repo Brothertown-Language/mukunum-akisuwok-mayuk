@@ -63,7 +63,7 @@ fi
 
 DISPLAY_MODE="${LAUNCH_DISPLAY:-xvfb}"
 if [ "$DISPLAY_MODE" = "xvfb" ]; then
-	XVFB_CMD=(xvfb-run -a --server-args="-screen 0 1920x1080x24")
+	XVFB_CMD=(xvfb-run -a --server-args="-screen 0 3840x2160x24")
 	if ! command -v xvfb-run >/dev/null 2>&1; then
 		echo "Error: LAUNCH_DISPLAY defaults to xvfb but xvfb-run is not installed." >&2
 		echo "Install xvfb, or start the live display explicitly with LAUNCH_DISPLAY=live." >&2

@@ -72,7 +72,9 @@ project; the binary is never invoked ad-hoc over that path):
   (`.tools/gdmcp/bin/gdmcp`); run on any fresh clone before engine work
 - `./launch.sh` — the engine launcher (#9): starts the Godot editor against
   `mukunum-akisuwok-mayuk/` for the `godot_mcp` plugin that `gdmcp` connects to
-  — under an Xvfb virtual display by default (#43 R-13); `LAUNCH_DISPLAY=live`
+  — under an Xvfb virtual display by default (#43 R-13; the 4K default,
+  3840x2160, per the dev-review directive 2026-12-07 so the sessions'
+  displays match the developer's conditions); `LAUNCH_DISPLAY=live`
   opts into the caller's display when live display is needed. **Cleanup rule
   (2026-12-07):** stop editor instances when a session's engine work is done —
   per the engine-instance lifecycle section of `docs/godotengine-directory.md`
