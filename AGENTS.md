@@ -73,7 +73,9 @@ project; the binary is never invoked ad-hoc over that path):
 - `./launch.sh` — the engine launcher (#9): starts the Godot editor against
   `mukunum-akisuwok-mayuk/` for the `godot_mcp` plugin that `gdmcp` connects to
   — under an Xvfb virtual display by default (#43 R-13); `LAUNCH_DISPLAY=live`
-  opts into the caller's display when live display is needed
+  opts into the caller's display when live display is needed. **Cleanup rule
+  (2026-12-07):** stop editor instances when a session's engine work is done —
+  per the engine-instance lifecycle section of `docs/godotengine-directory.md`
 - `bash scripts/run-tests.sh` — the committed headless gdUnit4 runner (#3);
   reports land under `mukunum-akisuwok-mayuk/reports/report_N/`
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
