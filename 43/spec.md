@@ -33,7 +33,7 @@
 - Game HUD (`PlayerHud`), pause-menu, and in-game flow changes beyond the quit→template-menu edge (R-7): the in-game surface is outside the stated problem.
 - Music-system rework beyond the delivered arrangement (per-menu track lists ride; the controller relationship stands): no observed failure names music selection.
 - Save-format re-platforming (GameSlot files stay `user://` JSON; the template save state stays unused, not re-platformed): no source basis.
-- P5 harness work (#40, open) — the corridor sweep, trap-table regression, and the committed launch-probe scenario: not part of this deliverable. Forward relationship (not a dependency — #40 is not a prerequisite of this work): when #40's launch-probe scenario lands, it reads this change's resulting flow.
+- P5's remaining harness scope beyond the committed default-gate suite (the corridor-sweep riders' additional scenarios, trap-table sweep reporting, closure-bar instrumentation): not part of this deliverable. #40's committed default-gate launch probe (`mukunum-akisuwok-mayuk/test/P5LaunchProbeTest.gd`, merged via PR #42) IS an affected consumer of this change — the committed route pins contradict the re-pointed edges, and its alignment is this deliverable's own blast-radius work (R-12/SC-14), not deferred work.
 - Template addon upgrades or changes to template internals beyond game-owned configuration/overriding: the framework is consumed, not forked.
 - Pixel-perfect 3.x reconstruction beyond the delivered theme/fonts/content parity: appearance rides the delivered game surfaces.
 
@@ -49,6 +49,7 @@
 - **R-8.** The template's dead-save-state machinery SHALL be out of the flow: no confirmation dialog gates the play action (`confirm_new_game = false`), and the template Continue/Level-Select buttons stay hidden and unwired (the slot list owns new-game/resume). (Trace: observed spurious "All progress in the current game will be lost" dialog, live-fact: the game never writes `GameStateExample` state.)
 - **R-9.** A full menu round trip SHALL emit zero engine errors: the duplicate `main_menu` connect at `BaseMenu._init` fixed; the music-controller mid-teardown `add_child`/playback errors not reproduced at the flow's remaining edges. (Trace: observed engine errors in the live trace window, 2026-12-06/07 launch logs.)
 - **R-10.** Player-visible surfaces SHALL keep the source appearance: the delivered game theme + `FontFile` fonts on every menu surface; the main menu carrying the game's title (as today) and the source action set's look; slot-select/Options/How-To-Play/About content and layout as the source game presented them; no new template-look chrome introduced on player-visible screens. (Trace: developer statements 2026-12-07 "appearance stays as the source" / "pretty much the same".)
+- **R-12.** The committed default-gate launch-probe regression that pins the pre-takeover edges (`mukunum-akisuwok-mayuk/test/P5LaunchProbeTest.gd` — P4/#40's assembled-flow probe, merged through PR #42) SHALL be aligned to the re-pointed flow within this change: its route pins (the quit→loader route observable and the template-menu pin it makes) assert the post-takeover edges, and the committed default-gate suite passes through `bash scripts/run-tests.sh`. (Trace: blast-radius fact — the committed probe's quit-route pin asserts `StartMenu.tscn` is loading, which R-7's re-point makes false; developer directive to remediate, 2026-12-07.)
 - **R-11.** New flow code SHALL use current Godot 4.x idiom — typed scripts, current signal/connect forms, APIs per the delivered engine reference — and no deprecated or 3.x-era pattern survives on the surfaces this change touches. (Trace: "modernize"; roadmap modernization mandate.)
 
 ## Success criteria
@@ -65,9 +66,10 @@
 | SC-8 | No confirmation dialog gates the play action; the template Continue/Level-Select machinery stays hidden and unwired in the flow | structural | tscn inspection (`confirm_new_game = false`, `level_select_packed_scene = null`) + SC-1's trace passing no-dialog; grep for un-hidden `%ContinueGameButton` wire-up in the menu script, exit 0 |
 | SC-9 | Zero active-flow references to the retired legacy screens; `run/main_scene` unchanged | structural | grep over the loaded-flow code (main/, ui/, scenes/): no `StartMenu.tscn` scene-load references outside the retired scene's own directory; `project.godot` line asserted `run/main_scene="res://scenes/menus/main_menu/main_menu.tscn"` |
 | SC-10 | The main menu's app-exit action terminates the game process | behavioral | gdmcp trace: drive the exit action; `runtime info` reports session termination |
-| SC-11 | Player-visible menu surfaces carry the source appearance: the main menu and each presented sub-menu/window reads the delivered game theme + `FontFile` fonts, and the main menu's button labels are the source action set's texts (Play Game / Options / How to Play / About / Quit) | structural | gdmcp in-trace evaluation reads the menu controls: theme/font resources resolve to the delivered game `FontFile`/theme set; each button's `text` equals the source label — with the tscn/theme grep re-running clean at exit |
+| SC-11 | Player-visible menu surfaces carry the source appearance: the main menu, each presented sub-menu/window, and the slot-select surface read the delivered game theme + `FontFile` fonts; the main menu carries the game's title control; the main menu's and slot-select's button labels are the source action set's texts (Play Game / Options / How to Play / About / Quit; the slot grid's rendered labels) | structural | gdmcp in-trace evaluation reads the controls: theme/font resources resolve to the delivered game `FontFile`/theme set on all three surface classes; the title control's text equals the delivered title; each asserted button's `text` equals its source label — with the tscn/theme grep re-running clean at exit |
 | SC-12 | New/touched flow scripts carry no 3.x-era call forms or removed-API tokens and no deprecated-API reference, and their declarations are typed | structural | grep over the touched files: zero string-callable connect forms and zero deprecated-API tokens (`docs/engine-reference/deprecated-apis.md`) AND zero untyped `var`/@onready-var declarations and zero untyped `func` forms (declarations missing `:`/`->`) — all greps exit 0 |
 | SC-13 | The slot-select surface's back action returns to the main menu, and its slot-erase action resets a seeded played slot to empty (source behavior) | behavioral | gdmcp trace: drive the back action (assert main-menu context); seed a played slot, drive the erase action, re-read the slot (defaults) |
+| SC-14 | The committed default-gate suite runs green with the aligned launch-probe pins (route pins assert the post-takeover edges) | behavioral | `bash scripts/run-tests.sh` from the repo root — exit 0, with the launch-probe scenario's route assertions updated to the re-pointed edges |
 
 ## Dependencies
 
@@ -76,6 +78,7 @@
 | #33 (P4, delivered PR #35) | Supplies the template registration, `main_menu.tscn` overrides, delivered fonts/theme, SceneLoader wiring this change re-points | satisfied |
 | #31 (gdmcp authoring mandate) | All engine-file edits (`.gd`, `.tscn`, `.tres`) run exclusively through `gdmcp` against a live editor session; the editor relaunches before implementation | satisfied (mandate live; editor relaunch is an implementation preflight) |
 | #36 (run-tests resave race, delivered) | Test authoring through `scripts/run-tests.sh` is safe; no race remains | satisfied |
+| #40's committed launch probe (P4/#40, merged PR #42) | `test/P5LaunchProbeTest.gd` exists in the base tree this change builds on; R-12's alignment edits it in place | satisfied (present on the trunk tip after PR #42) |
 | `docs/engine-reference/` (#15) | API modernization claims (R-11) verified against the curated reference before writing engine APIs | satisfied |
 | Editor session (vendored Godot 4.7 via `./launch.sh --editor-only`) | `gdmcp` needs the live editor + :9080 service for implementation and runtime instruments | pending (relaunch at implementation start) |
 
@@ -85,7 +88,7 @@
 |---|---|
 | R-1 | SC-1, SC-9 |
 | R-2 | SC-1 (action set exercised), SC-6, SC-10, SC-11 (labels) |
-| R-3 | SC-1, SC-3, SC-13 |
+| R-3 | SC-1, SC-3, SC-13, SC-11 (delivered look) |
 | R-4 | SC-5 |
 | R-5 | SC-6 |
 | R-6 | SC-2 |
@@ -94,6 +97,7 @@
 | R-9 | SC-7 |
 | R-10 | SC-11 |
 | R-11 | SC-12 |
+| R-12 | SC-14 |
 
 ## Documentation Sources
 
@@ -107,6 +111,7 @@
 | Engine-error observations (duplicate connect, music-controller race) | runtime log | editor session log, launch shell `sh_24d85db77001T6Ob9w6ayzQuQL` (completed 2026-12-07) | executed evidence in the session record |
 | Slot resume/new facts (played slot resumes level+score; empty starts 1/0) | code | `ui/menus/SelectGameSlot.gd` (port + source) | read 2026-12-07 |
 | Corrupt/blank slot tolerance (defaults on bad file) | code | `scripts/classes/GameSlot.gd` (`load()` fallback paths) | read 2026-12-07 |
+| Committed default-gate launch probe (route pins the pre-takeover edges) | code + executed evidence | `mukunum-akisuwok-mayuk/test/P5LaunchProbeTest.gd` (quit-route pin at its return-to-menu section; menu pins at the entry-state section) | read 2026-12-07 (+ PR #42 merge state `MERGED`, live `gh` query) |
 | Godot 4.7 API modernization surfaces | reference | `docs/engine-reference/` | entrypoint read 2026-12-06; per-API claims verified at implementation |
 
 ## Cost Frame
@@ -114,6 +119,7 @@
 - **Per behavioral SC (SC-1..SC-7, SC-10, SC-13):** the gdmcp-driven runtime trace costs one scripted editor session + a handful of evaluate calls per claim — minutes; skipping it costs shipping a menu flow whose every edge is user-visible breakage, the exact failure class this ticket remediates. The behavioral instruments are the deliverable's acceptance.
 - **Per behavioral SC-13's economics:** one more trace section inside SC-1's same editor-session — minutes; skipping it ships the slot surface's back/erase edges undemonstrated (the erase edge is a destructive input — a silent drop is a regression the player would only find by data loss).
 - **Per structural SC (SC-8, SC-9, SC-11, SC-12):** grep/inspection costs seconds; skipping it costs silently resurrected legacy wrappers — the cargo-cult failure the developer prohibited.
+- **SC-14's economics:** the committed suite already runs at every change (the default gate) — the alignment costs the existing run plus the route-pin edits; skipping it costs a red default gate the moment the flow lands (a committed regression failing deterministically).
 - **The zero-error sweep (SC-7):** one log sweep per trace; costs nothing beyond SC-1/SC-4's own traces — skipping it ships the observed duplicate-connect/music-race class unverified.
 
 ## Edge Cases

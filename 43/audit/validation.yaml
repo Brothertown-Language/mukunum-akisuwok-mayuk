@@ -127,3 +127,42 @@ spec:
           into the structural economics entry
     outcome: >-
       four findings, all remediated in place and synced; re-dispatch round 3 pending
+  - round: 3
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_db16df0afffepFZ9gIVazTywHN)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs)"
+    scope: >-
+      round-3 full-artifact validation after the round-2 remediations (all four round-2 grounds
+      verified resolved), plus fresh reads across 20 spot-checks (cited paths, run/main_scene,
+      label sets against both StartMenu.tscn files, SC-12 grep feasibility, contract-layer split,
+      GameStateExample statics, GlobalState.open site, SceneLoader swap, slot semantics, back edge,
+      options persistence chain, source web handling, quit parity, delivered tscn wiring, autoloads,
+      traceability completeness, layout conformance, cost-frame/Not-Included consistency, committed
+      suite dependence, slot look instrumentation)
+    findings:
+      - class: "blast radius (impact enumeration incomplete; factual misstatement in the accounting)"
+        passage: "Not Included - the #40 entry; the plan of record generally"
+        finding: >-
+          the committed default-gate regression test/P5LaunchProbeTest.gd (PR #42 merged) pins
+          the quit-route observable to res://ui/menus/StartMenu.tscn - delivering R-7 as specified
+          makes that committed assertion fail deterministically, and the plan of record accounted
+          for none of it while its Not-Included line described the committed test as future work
+        remediation: >-
+          new R-12 (route-pin alignment within this change; the committed default-gate suite green
+          through scripts/run-tests.sh) with SC-14; traceability row; the Not-Included #40 entry
+          rewritten (the committed probe is an affected consumer whose alignment is this
+          deliverable's own blast-radius work); Dependencies row added (probe present on trunk
+          post-PR-#42); the probe test added to Documentation Sources with its reads dated
+      - class: "incapable instrument (via traceability - remainder inside the round-1 remediation)"
+        passage: "R-3 appearance leg; R-10; SC-11"
+        finding: >-
+          SC-11's subject set excluded the slot-select surface (KDD 3 places it on the scene-swap
+          side, outside the sub-menu/window pattern) and read no title control, so the mapped
+          instruments answered weaker questions for R-3's delivered-look leg and R-10's title leg
+        remediation: >-
+          SC-11's criterion and instrument extended - the slot-select surface's theme/font/labels
+          and the main menu's title control join the asserted subject set; R-3's look leg mapped
+          to SC-11
+    outcome: >-
+      two findings, remediated in place and synced; re-dispatch round 4 pending
