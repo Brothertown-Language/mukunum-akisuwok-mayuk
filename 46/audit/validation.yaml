@@ -1,18 +1,48 @@
 spec:
-  - round: "split (record seed)"
+  - round: 1
     date: "2026-12-07"
-    reviewer: "self (the record's author, per the recomposition's split)"
-    verdict: "record filed - the criteria set carries invariant from the pre-split validated set (the #43 record's spec rounds 5-7 + the plan amendment rounds + the round-4 verify PASS bind as the executed receipts); a fresh-context validation dispatch runs before the record's approval gate per the spec card"
+    reviewer: "fresh-context subagent (ses_dae910e85ffeWHNLchYZVX7vyY)"
+    verdict: FAIL
     repo_boundary_containment: "PASS (both prongs - the change targets are this repo's paths; the record files here)"
     scope: >-
-      the render-parity amendment's requirements, delivered-record-gate-routed from the #43
-      record (its 2026-12-07 amendment was authored there while the ticket was delivered and
-      closed); the spec's criteria set is the validated set, carried verbatim-invariant; the
-      pre-split loop receipts (the executed captures under 43/evidence/, the validation rounds
-      on the 43 record) bind as this record's grounding
+      round-1 full-artifact validation of the record seed against the spec-card standards, with
+      the record's stated receipt-binding posture honored (the pre-split receipts checked for
+      existence and match, not re-executed)
+    findings:
+      - class: "layout non-conformance (Class vocabulary) + decomposition (non-atomic bundled criterion)"
+        passage: "SC-4 (merged the audio and the chrome/composition legs; the Class cell behavioral + structural)"
+        finding: "the row merges the criteria the pre-split validated set carried as separate
+classified rows and its Class cell falls outside the two-term vocabulary"
+        remediation: "split into the two shaped rows (the audio leg behavioral; the composition leg structural)"
+      - class: "fabricated claim (grounding numerals with no receipt)"
+        passage: "SC-3's instrument cell (the 0.267-0.999 numerals)"
+        finding: "the numerals exist in no binding receipt (only the 0.799 sample is on the record)"
+        remediation: "restate with the validated instrument wording + the receipt-binding convention"
+      - class: "incapable instrument via traceability"
+        passage: "R-3 | SC-4, SC-5"
+        finding: "the gate cannot detect the music leg's violation"
+        remediation: "SC-5 re-anchored to R-2 (the fade's game-to-menu edge content)"
+      - class: "fabricated claim (the silently dropped validated leg)"
+        passage: "KDD-1 / R-3 / the audio instrument (the invariant-carry claim)"
+        finding: "the validated UI-sound-feedback leg dropped without disclosure"
+        remediation: "the leg + its instrument restored to the audio row"
+      - class: "(post-validation triage additions, same workflow)"
+        passage: "the 4K dev-review triage (the font-model + display-mode findings)"
+        finding: "the triage's two findings (the cross-generation font model; the display mode) predate the record's revision - entered as R-4/R-5 with SC-6/SC-7 and their instruments per the dev directives"
+        remediation: "entered with the evidence record (46/evidence/4k-component-comparison.md) and the executed fixes"
+    outcome: >-
+      four findings plus the triage additions, remediated in place and synced; re-dispatch
+      round 2 pending
+  - round: 2
+    date: "2026-12-07"
+    reviewer: "fresh-context dispatch pending"
+    verdict: "pending"
+    scope: >-
+      round-2 full-artifact validation of the revised record (the corrected set + the
+      component-dimension criteria)
     findings: []
     outcome: >-
-      record filed and synced; the fresh-context validation dispatch (round 1) pending
+      pending
 implementation:
   verify:
     round: "verify (deliverable)"
