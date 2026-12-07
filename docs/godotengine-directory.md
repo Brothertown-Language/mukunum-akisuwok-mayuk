@@ -76,7 +76,7 @@ The vendored `godot_mcp` plugin (Godot MCP Native v1.0.8, #9) carries these `[mc
 
 | Key | Value | Rationale |
 |---|---|---|
-| `auto_start` | `true` | The MCP server must come up with the editor session, so the `gdmcp` CLI (the agent's primary interaction path) can connect without a manual enable step each launch cycle — the launcher (#9's `launch.sh`) starts the editor unattended, under an Xvfb virtual display by default (#43 R-13; the 4K default 3840x2160; `LAUNCH_DISPLAY=live` opts out). |
+| `auto_start` | `true` | The MCP server must come up with the editor session, so the `gdmcp` CLI (the agent's primary interaction path) can connect without a manual enable step each launch cycle — the launcher (#9's `launch.sh`) starts the editor unattended, under an Xvfb virtual display by default (#43 R-13; the 4K default 3840x2160; the SOP display-check discipline verifies at 4K, 1080p, and 720p via `XVFB_RES` (1080p = the design baseline — the 3.x game was developed against 1080p); `LAUNCH_DISPLAY=live` opts out). |
 | `security_level` | `1` | Single-user desktop: the engine is driven locally by the project's one agent session over loopback (`http://127.0.0.1:9080`), never exposed to a shared network. A stricter level would block the local CLI transport; an auth-token setup (upstream's shared-environment recommendation) is unnecessary on a single-occupant host and deliberately not configured. |
 | `rate_limit` | `100` | Upstream default; comfortable headroom above the CLI's request cadence for scene/tool operations, with no denial-of-service exposure on a loopback-only transport. |
 

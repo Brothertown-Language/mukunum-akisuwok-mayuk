@@ -74,7 +74,12 @@ project; the binary is never invoked ad-hoc over that path):
   `mukunum-akisuwok-mayuk/` for the `godot_mcp` plugin that `gdmcp` connects to
   — under an Xvfb virtual display by default (#43 R-13; the 4K default,
   3840x2160, per the dev-review directive 2026-12-07 so the sessions'
-  displays match the developer's conditions); `LAUNCH_DISPLAY=live`
+  displays match the developer's conditions; `XVFB_RES` overrides for the
+  other SOP sizes); the display-check discipline: engine sessions always
+  verify at the three SOP sizes — 4K, 1080p, 720p
+  (`XVFB_RES=1920x1080` / `1280x720`) — 1080p is the design baseline
+  (the 3.x game was developed against 1080p), 4K/720p check the scaling
+  behavior around it; `LAUNCH_DISPLAY=live`
   opts into the caller's display when live display is needed. **Cleanup rule
   (2026-12-07):** stop editor instances when a session's engine work is done —
   per the engine-instance lifecycle section of `docs/godotengine-directory.md`
