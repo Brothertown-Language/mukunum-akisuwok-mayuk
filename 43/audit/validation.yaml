@@ -333,6 +333,42 @@ artifact-plan:
       revision applied in place and synced; the fresh-context plan-validation dispatch (round 6)
       runs next; implementation consumes the plan only after its zero-finding verdict, per the
       plan card's validate-before-implement ordering
+    implementation-cycles:
+      items_10_13_note: >-
+        Items 10-13 executed per the validated plan after its terminal-cycle verdict (rounds 7 to
+        zero): Item 10's composition keys (the backdrop composition on the template's
+        BackgroundTextureRect - the editor tool surface carries no scene-instance or child-index
+        route, recorded as the mid-cycle amendment covered at the verify gate - the menu-theme
+        carrier, the source title text with the runtime auto-fill neutralized, the chrome hidden);
+        Item 11's BaseMenu carrier re-point with the editor-resave layout_mode=0 backdrop defect
+        repaired on discovery (anchors restored; the standalone slot-select render recovered to
+        6.50); Item 13's menu track; Item 12's game-owned MenuSwapFade (script + scene + the edge
+        wiring + the serialized swap) with the mid-swap overlay alpha sampled live (0.799) and the
+        probe's return-edge drive settled for the fade's covered midpoint (test-contract
+        currency, the observable unchanged). The global-class-registry rescan
+        (reload_project) was required after the new script's creation (the witnessed
+        Could-not-find-type class - recorded); the default gate runs green at the cycle close.
+      verify:
+        round: "verify (deliverable) round 4"
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_daeb21738ffedG0R3NwYJKzk6B)"
+        verdict: PASS
+        scope: >-
+          round-4 verify of the amendment deliverable (five commits on f4c1335) against the
+          amended criteria set (SC-11 amended, SC-16..SC-20) plus the standing blast radius:
+          SC-16 recomputed 12.31 (own fresh capture 14.10), SC-17's five pairs re-verified in
+          range, SC-18's five edge classes driven live (rising/falling alpha sequences, the
+          serialized mid-fade swap, the boot presentation; the R-15 edges' full windows sampled
+          at the real HUD quit), SC-19's track+playing live reads, SC-20's chrome/backdrop com-
+          position, SC-11's carrier + font faithfulness (identical CherokeeHandone resource,
+          no size overrides either side), SC-7's zero-ERROR round trip through the fade-bearing
+          edges (26-entry session log clean; no R-9 class recurrence), SC-14's gate re-run
+          (32/32 exit 0), SC-12/SC-9/SC-8 greps clean
+        findings: []
+        outcome: >-
+          zero-finding terminal cycle - the amendment's verify loop is complete on its first
+          pass; the five verified commits stand on the branch; the PR boundary is the human
+          merge gate on open PR #45
   - round: 6
     date: "2026-12-07"
     reviewer: "fresh-context subagent (ses_daecb63a6ffeIWqvlDjVAlFYY7)"
