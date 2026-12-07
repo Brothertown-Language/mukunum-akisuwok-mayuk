@@ -17,7 +17,10 @@ func _init() -> void:
 	# main_menu edge returns to the template main menu
 	if self is StartMenu:
 		return
-	main_menu.connect(_on_main_menu_requested)
+	# guarded: a menu re-entering the tree never re-connects the edge (the
+	# duplicate-connect class the #43 trace recorded)
+	if not main_menu.is_connected("main_menu", _on_main_menu_requested):
+		main_menu.connect(_on_main_menu_requested)
 
 func _on_main_menu_requested()->void:
 	# #43 R-2/R-6: a sub-menu presented by the template menu closes in place;
