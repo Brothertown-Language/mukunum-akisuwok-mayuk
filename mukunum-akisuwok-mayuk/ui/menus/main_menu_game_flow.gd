@@ -34,6 +34,14 @@ func _on_how_to_play_button_pressed() -> void:
 	_open_sub_menu_deferred(how_to_play_packed_scene)
 
 func _open_sub_menu_deferred(menu: PackedScene) -> void:
+	# R-9: the controller adopts the presented menu's own music player on
+	# entry; before the close frees it, stop it and release the controller's
+	# tracking so the removal pass finds nothing to clone mid-setup
+	var pc: Node = get_node("/root/ProjectMusicController")
+	var tracked: AudioStreamPlayer = pc.music_stream_player
+	if tracked != null and sub_menu != null and tracked.get_parent() == sub_menu:
+		tracked.stop()
+		pc.music_stream_player = null
 	_close_sub_menu()
 	await get_tree().process_frame
 	_open_sub_menu(menu)
