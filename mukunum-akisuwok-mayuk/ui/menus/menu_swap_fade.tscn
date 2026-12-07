@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://433s6yx8pqch"]
 
-[ext_resource type="Script" path="res://ui/menus/menu_swap_fade.gd" id="1_u5hng"]
+[ext_resource type="Script" uid="uid://b7bj5si7b8yum" path="res://ui/menus/menu_swap_fade.gd" id="1_u5hng"]
 
 [node name="menu_swap_fade" type="CanvasLayer" unique_id=29864156]
 script = ExtResource("1_u5hng")
