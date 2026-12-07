@@ -1,0 +1,63 @@
+spec:
+  - round: 1
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_daf0195d2ffeGCocdV8bQuhGBf)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs)"
+    scope: >-
+      round-1 full-artifact read against the spec card's criteria set, with live probes
+      (3.x Backdrop value = 2 at HEAD; port working tree = 1; 4.7 enum probe TILE=1/KEEP=2;
+      3.x enum truth re-probed by the reviewer on the vendored 3.6.2 fixture: SCALE=1/TILE=2/KEEP=3;
+      fixture + floor-asset hashes + layout conformance)
+    findings:
+      - class: "cross-reference sufficiency"
+        passage: "Documentation Sources - the divergence-evidence row"
+        finding: >-
+          the row cited this ticket's evidence root before any record existed there; the
+          measured values persisted nowhere except the spec's own text
+        remediation: >-
+          the SC-1 instrument run executed (parallel-state captures + normalized diff, recorded
+          under .issues/44/evidence/render-parity.md with both frames) and the row re-pointed at it
+    outcome: >-
+      one finding, remediated in place and synced; re-dispatch round 2 pending
+  - round: 2
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_daef9f1fcffe3F4wsSlRSp3q06)"
+    verdict: PASS
+    scope: >-
+      round-2 re-validation after the round-1 remedy, with live spot-checks (the evidence record
+      exists with the recorded metrics + both frames; the branch, the grep, the gate instrument)
+    findings: []
+    outcome: >-
+      zero-finding terminal cycle; the spec proceeds under the carried file-and-remediate
+      authorization
+artifact-plan:
+  - round: 1
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_daef9f1fcffe3F4wsSlRSp3q06)"
+    verdict: PASS
+    scope: >-
+      round-1 validation of the one-item plan against the plan validation standards with live
+      spot-checks (branch, the grep, the evidence files, the gate surface)
+    findings: []
+    outcome: >-
+      zero-finding terminal cycle; Item 1 executes under the carried remediation authorization
+implementation:
+  verify:
+    round: "verify (deliverable)"
+    rounds:
+      - round: 1
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_daef696e1ffenqxLAH0Q6MZp56)"
+        verdict: PASS
+        findings: []
+        scope: >-
+          SC-2 live grep; SC-1 judged on the recorded evidence with the diff independently
+          re-executed from the recorded frames (every recorded metric reproduced exactly;
+          19.40/16.92 <= the 40 bound); the commit payload verified (one file; the riders are
+          live-editor resave normalizations); the default gate consumed from the recorded output
+          (32 tests, 0 failures, exit 0)
+        outcome: >-
+          zero-finding terminal cycle - the implementation's verify loop is complete; the
+          deliverable stands verified on the branch; the PR boundary stays outside the carried
+          authorization
