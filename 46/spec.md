@@ -22,12 +22,16 @@
 - 2026-12-07 (chat): "the display is NOT the same as the 3.x version; all the scaling is wrong and nothing can be read on the main menu." — the 4K-display observed failure (the font-model and display-mode layers).
 - 2026-12-07 (chat): "compare component dimensions not just full screen stretch" — the comparison instrument's component-level bar.
 - 2026-12-07 (chat): "run the app for dev review" → the 4K Xvfb testing directive: "test both 3.x and the 4.x in 4k xvfb (make this xvfb resolution default per sop)".
+- 2026-12-07 (chat): "you wouldn't have these issues if you did a compare check with 3.x screen shot vs 4.x screen shot in a sub-agent" — the directed verification instrument: every view-class verdict = a numeric 3.x-vs-4.x compare in a sub-agent, never an eye-read pass.
+- 2026-12-07 (chat): "the menu move audio has stopped working; is the options screen properly sync'ed with the stored settings? are the stored settings properly applied on app startup?" — the dev-review observed failure and questions (the audio/behavior amendment).
+- 2026-12-07 (chat): "remediate and revise spec and update PR" — the remediation, spec-revision, and PR-update authorization.
 
 ## Not Included
 
 - Anything beyond the amendment's own content: no rework of the delivered #43/#44 surface (the merge's recorded content stands; this record's landing adds the amendment delta only).
 - The loop history's relocation: the pre-split rounds' receipts stay on the #43 record (the record rule); this record's validation record carries its own post-split rounds.
 - Per-control font-size re-authoring on the sub-menu surfaces: their delivered override-carried sizes passed their recorded pairs and are not re-touched.
+- The framework music controller's stream-player clone-swap defect (`add_child()` during setup — the running session's recorded error): an upstream template bug, reported to the developer, remediated in neither this record nor this PR.
 
 ## Requirements
 
@@ -36,6 +40,8 @@
 - **R-3.** The start-menu surface SHALL carry the source's menu-audio behavior: it plays the source menu-music track (the ported `audio/music-startmenu` asset) while presented, and control activation carries the framework's UI sound feedback. (Trace: "behavior is to be replicated"; the source `_Music`/`_SoundFx` arrangement.)
 - **R-4.** The app's display behavior SHALL replicate the 3.x application's: the window mode switches the display to the design resolution (1920x1080; `window/size/mode = 4`, the 4.x equivalent of the source `fullscreen = true`), so the presented content fills the display through the display's own mode. (Trace: the 4K-display observed failure; the 3.x/4.x display-config comparison.)
 - **R-5.** The menu surfaces' theme carrier SHALL carry the source fonts' sizing (the theme's `default_font_size = 96`, the 4.x carrier of the 3.x resource-baked font size), so the theme-default-sized controls render at the source's component dimensions. (Trace: the 4K-display observed failure; the cross-generation font-model comparison.)
+- **R-6.** The app's menus SHALL carry the source's menu navigation-audio behavior: every menu selection move plays the source move effect (`box_moved`, the source `Consts.fx.box_moved`) audibly — on the source-mechanism menus through the ported `update_buttons()` cycle, and on the framework's focus-navigated main menu through a delivered move hook; the SoundFx chain resolves with the in-tree 2D listener the source's app root provided (its `Main.tscn` Camera2D), so the positional `AudioStreamPlayer2D` nodes are audible at every presented menu. (Trace: the developer's 2026-12-07 report "the menu move audio has stopped working"; the 3.x-vs-port menu-side scene comparison — the app-root camera present in the source, absent in the port's menu layer.)
+- **R-7.** The app SHALL apply the stored settings to the audio buses at application startup, before any playback: the boot path reads the stored `global-settings.json` and drives Master/Music/Fx with the same setters the source's application entry called at boot (`Utils.setMasterVolume/setMusicVolume/setFxVolume`), so the presented menus play at the stored levels without requiring a level visit. (Trace: the developer's 2026-12-07 question "are the stored settings properly applied on app startup?"; the source `Main.gd:53-55` boot-apply comparison — in the port the applying script is the game host, reached only after a level starts.)
 
 ## Success criteria
 
@@ -48,7 +54,9 @@
 | SC-5 | The theme carrier's composition resolves structurally: the backdrop behind the content on the main menu and every framework sub-menu; no Subtitle/Version chrome on any player-visible surface; the runtime title text "Cherokee Numbers Maze" | structural | tscn inspection + the in-trace reads (the chrome nodes' hidden states, the backdrop instance per surface, the presented title text) |
 | SC-6 | The app's presented content's component dimensions match the 3.x comparison's recorded fractions at the 4K Xvfb capture conditions (the button stack 39.9% of the frame height vs the 3.x's 40.0%; the content extents per the recorded table) under the 3.x's display behavior (the exclusive-fullscreen mode switch to the design resolution) | behavioral | the chained reads: the project-settings mode check (`display/window/size/mode` = 4) + the 4K dual-capture component-dimension comparison (the recorded table under `46/evidence/4k-component-comparison.md`) |
 | SC-7 | The menu surfaces' theme carrier carries the source default font sizing: `default_font_size = 96`, and the presented start menu's title/button text renders at the source's component scale (the recorded extents) | structural | the theme resource's read (the property) + the component-dimension instrument on the captured frame |
-| SC-8 | The committed default-gate suite passes with the probe's fade-spanned return-edge settle (its observable unchanged) | behavioral | `bash scripts/run-tests.sh` from the repo root — exit 0 (the executed receipts: 32/32) |
+| SC-8 | The committed default-gate suite passes with the probe's fade-spanned return-edge settle (its observable unchanged) | behavioral | `bash scripts/run-tests.sh` from the repo root — exit 0 (the executed receipts: 32/32 at the spec's revision; the amended suite records its own fresh receipt in this record's rounds) |
+| SC-9 | A driven menu selection move plays the source move effect audibly: the driven move's Fx-bus peak samples above the audibility bound (−40 dB) at the presented menu, the in-tree `AudioListener2D` resolves on the shared menu base, and the framework main menu's focus moves carry the same hook (the `_SoundFx` instance + the driven focus change's play) | behavioral + structural | the driven-move runtime probe (the play + Fx-bus peak sample through the delivered chain, both a source-mechanism menu and the main menu) + the tscn structural rows (the listener on `BaseMenu.tscn`, the `_SoundFx` instance on the main menu) |
+| SC-10 | The stored settings apply to the buses at application startup, before any playback: the boot receipt records Master/Music/Fx resolved from the stored `global-settings.json`, emitted from the delivered bootstrap before the menus' own audio starts, in a run that never visits a level | behavioral | the bootstrap's logged applied-values receipt at boot (the executed log output, grep-verified) + the startup-session's boot-order evidence (the autoload `_ready` precedes the menu scene entry) |
 
 ## Dependencies
 
@@ -67,6 +75,8 @@
 | R-3 | SC-4 |
 | R-4 | SC-6 |
 | R-5 | SC-7 (with SC-1's rendered corroboration) |
+| R-6 | SC-9 |
+| R-7 | SC-10 |
 
 ## Documentation Sources
 
