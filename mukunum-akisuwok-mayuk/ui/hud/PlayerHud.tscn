@@ -50,12 +50,15 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 2
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5")
 theme_override_font_sizes/font_size = 64
 
 [node name="Score" type="Label" parent="Control/VBoxContainer/Header" unique_id=67221895]
 layout_mode = 2
 size_flags_horizontal = 6
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
 theme_override_fonts/font = ExtResource("7")
 theme_override_font_sizes/font_size = 96
 text = "000000000"
@@ -76,6 +79,8 @@ size_flags_vertical = 10
 [node name="Challenge" type="Label" parent="Control/VBoxContainer/Footer" unique_id=1062594069]
 layout_mode = 2
 size_flags_horizontal = 6
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5")
 theme_override_font_sizes/font_size = 64
 text = "ᏌᏊ"
