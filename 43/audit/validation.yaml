@@ -1,0 +1,129 @@
+spec:
+  - round: 1
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_db177f477ffejce0ETF7QEY0BF)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs - requirements touch only this repo's files; filed in this repo's store at #43)"
+    scope: >-
+      round-1 full-artifact read against the spec card's criteria set (validation-standards.md +
+      spec-structure-standards.md), with live spot-checks across cited code surfaces (project.godot
+      run/main_scene line, Main.gd fallback + quit_level, template menu contract, SceneLoader swap
+      shape, SelectGameSlot/GameSlot semantics, OptionsMenu/GameSettingsClass bindings, PlayerHud
+      signals, About/HowToPlay sources, source NumbersMaze menus)
+    findings:
+      - class: "cross-reference sufficiency"
+        passage: "Documentation Sources - template save-state row"
+        finding: >-
+          the row cited the nonexistent path .../autoloads/state/global_state.gd (actual location
+          base/nodes/state/) and attached a GlobalState-opening claim the cited main_menu.gd does not
+          carry - the GameStateExample statics live in examples/scripts/game_state.gd
+        remediation: >-
+          row split into two verified rows - the base menu contract row cites main_menu.gd alone; a new
+          save-state row cites app_config.gd, base/nodes/state/global_state.gd, and
+          examples/scripts/game_state.gd for their actual content
+      - class: "incapable instrument"
+        passage: "SC-6 instrument (content node presence)"
+        finding: >-
+          presence cannot verify 'displays its source content' - swapped/wrong content in a present node
+          passes; the verbatim exemplar shape of the class
+        remediation: >-
+          instrument revised to value comparison - the content node's text asserted against the
+          source-derived content strings (AboutTextClass text, delivered How-To-Play text)
+      - class: "incapable instrument"
+        passage: "SC-5 instrument (applied-through-Utils leg unobservable)"
+        finding: >-
+          the instrument observes persistence and re-read but not the applied audio state the criterion
+          claims - half the requirement verified by an instrument answering a weaker question
+        remediation: >-
+          instrument gains the AudioServer bus-volume read for the target bus before/after the change,
+          alongside the persisted-file value
+      - class: "incapable instrument (via traceability)"
+        passage: "R-10 mapped to instruments that cannot observe appearance claims"
+        finding: >-
+          SC-1's instrument asserts scene sequence only (the label/content phrase lived in the mapping
+          cell, not an instrument); SC-8 inspects confirmation-machinery attributes - no instrument
+          observed theme/fonts/labels
+        remediation: >-
+          new SC-11 - structural check reading the menu controls' theme/font resources and button label
+          texts in-trace against the source action set; R-10's mapping re-pointed to SC-11
+      - class: "incapable instrument (via traceability)"
+        passage: "R-11 mapped to SC-9 plus a review activity"
+        finding: >-
+          SC-9's grep observes retired-screen references, not idiom/deprecation conformance; the
+          second leg named a review activity, not a runnable instrument - R-11's completion was
+          assertion, not demonstration
+        remediation: >-
+          new SC-12 - grep over the touched files for 3.x-era call forms and deprecated-API tokens
+          (docs/engine-reference/deprecated-apis.md); R-11's mapping re-pointed to SC-12
+      - class: "layout non-conformance (minor)"
+        passage: "Dependencies - the #40 row"
+        finding: >-
+          the row self-declared 'noted (not blocking)' - not a prerequisite, and its status value sits
+          outside the section's satisfied/pending vocabulary; a forward relationship carried as a
+          dependency row
+        remediation: >-
+          row removed from Dependencies; the Not Included #40 entry now states the forward
+          relationship explicitly (when #40's launch-probe scenario lands, it reads this change's flow)
+      - class: "gap analysis"
+        passage: "slot-select back and erase edges uncovered"
+        finding: >-
+          no criterion exercised the ported slot surface's back-to-menu edge or its slot-erase action
+          (an instant destructive write, both source jobs R-3/R-2 carry); Edge Cases silent on both
+        remediation: >-
+          R-3 extended with both edges (verified live in the source SelectGameSlot read 2026-12-07);
+          new SC-13 drives back-return and erase-resets-seeded-slot; two Edge Cases entries added
+          (destructive input semantics preserved from source, recorded)
+    outcome: >-
+      seven findings, all remediated in place and synced; re-dispatch round 2 pending
+  - round: 2
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_db1732656ffe41Ogg1fzrVFKXR)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs)"
+    scope: >-
+      round-2 full-artifact validation after the round-1 remediations (all round-1 grounds
+      re-verified resolved except the two noted recursions), plus fresh spot-checks: cited addon
+      paths, run/main_scene verbatim, Main.gd fallback, GameSlot defaults, source slot back/erase
+      actions, traceability completeness, GameStateExample negation grep, label casing,
+      contract-layer split, Settings persistence chain
+    findings:
+      - class: "cross-reference sufficiency (factual mismatch)"
+        passage: "SC-11 label list + R-2 prose"
+        finding: >-
+          the asserted label 'How To Play' misstates the grounded value - both the 3.x source
+          (NumbersMaze.godot/ui/menus/StartMenu.tscn:73) and the delivered port copy read
+          'How to Play' (lowercase 'to'); an implementation preserving the source label would fail
+          the instrument as written
+        remediation: >-
+          label casing corrected to the source string 'How to Play' across R-2 and SC-11
+      - class: "incapable instrument"
+        passage: "SC-12 typed-declarations leg"
+        finding: >-
+          the criterion names three legs; the stated instrument greps only banned tokens, so a touched
+          script with untyped declarations fails the criterion and passes the instrument by
+          construction - the round-1 F3 shape recurring inside the round-1 remediation
+        remediation: >-
+          instrument extended with two observing greps - untyped var/@onready-var declarations and
+          untyped func forms (missing ':' / '->') over the touched files, both exit 0
+      - class: "cross-reference sufficiency (round-1 recurrence)"
+        passage: "Documentation Sources - the contract row"
+        finding: >-
+          the round-1 split left the confirm/Continue machinery claim on the base-layer cite
+          alone; the machinery (confirm_new_game, %ContinueGameButton, NewGameConfirmation,
+          GameStateExample wiring) lives in the example-layer script the game's tscn assigns
+        remediation: >-
+          row split by actual content: base-layer row states actions/sub-menu/exit-confirmation;
+          a new example-layer row carries the confirm/Continue machinery citation (verified
+          assigned in the delivered tscn)
+      - class: "stale set-literals surviving the round-1 additions (internal contradiction)"
+        passage: "Cost Frame ranges"
+        finding: >-
+          'Per behavioral SC (SC-1..SC-10)' and 'Per structural SC (SC-8/SC-9)' contradict the
+          artifact's own expanded table (SC-1..SC-7, SC-10, SC-13 behavioral; SC-8/SC-9/SC-11/SC-12
+          structural) and leave SC-13's and SC-11/SC-12's economics unstated
+        remediation: >-
+          ranges re-scoped to the real sets; SC-13's economics stated explicitly (trace section
+          inside SC-1's session; destructive-input drop named as the skip cost); SC-11/SC-12 folded
+          into the structural economics entry
+    outcome: >-
+      four findings, all remediated in place and synced; re-dispatch round 3 pending
