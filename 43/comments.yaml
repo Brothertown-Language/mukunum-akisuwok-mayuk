@@ -1,1 +1,10 @@
-comments: []
+comments:
+- type: internal
+  body: 'Store sweep during this filing ran validate-yaml across all records; one
+    finding: 40/audit/validation.yaml invalid-yaml (mapping/sequence mix at artifact-plan
+    level). Repaired on discovery per issues-card §7 artifact-content-defect trigger
+    — syntax-only (one added rounds: key + uniform two-space dedent of the artifact-plan
+    section; spec section byte-identical; sha of pre-repair bytes at /tmp/opencode/validation.yaml.orig);
+    parse verified 4 spec+2 plan rounds; scoped validator exit 0. Post-repair full
+    sweep exit 0; sync committed the repair.'
+  timestamp: '2026-12-07T03:22:48+00:00'
