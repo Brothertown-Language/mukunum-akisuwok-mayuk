@@ -58,3 +58,27 @@ Drive records: `/tmp/opencode/tri3x/` (per-run traces + `f2.log`: `Start Level: 
 `/tmp/opencode/triport/run.log` (gdmcp calls; per-run session starts/stops), the launcher
 session's trace lines (`Start Level: 3, 1, 0` at the pause redo), and the zero-writes
 baseline/postcheck files (`tri-3x-baseline.txt` / `tri-3x-after.txt`, equal).
+
+## Post-fix re-captures (Items 10–13, executed 2026-12-07, both sides under Xvfb)
+
+| surface | pre-fix ground (mean/grid) | post-fix (mean/grid) | recorded bound | verdict |
+|---|---|---|---|---|
+| start menu | 173.96 / 173.65 | 12.31 / 11.05 | 40 | PASS (the fix's ground: 12.31 ≤ 40, an order of magnitude below ground) |
+| slot-select | 9.21 / 7.28 | 6.50 / 6.03 | 40 | PASS (below its own ground — the backdrop layout restored) |
+| options | 19.88 / 16.49 | 18.72 / 17.18 | 40 | PASS |
+| how to play | 14.49 / 9.53 | 12.78 / 10.08 | 40 | PASS |
+| about | 7.09 / 6.06 | 6.53 / 5.82 | 40 | PASS |
+| pause | 17.99 / 13.90 | 17.98 / 13.90 | 40 | PASS (unchanged surface; standing ground re-verified) |
+
+Post-fix frames: `port-startmenu-render.jpg` (Item 10's capture), `port-slotselect-postfix.png`,
+`port-options-postfix.png`, `port-howto-postfix.png`, `port-about-postfix.png`,
+`port-pause-postfix.png` — stored alongside. In-trace carrier reads (Item 11): the presented
+menu/slot-select/options/how-to-play/about surfaces each resolve `res://themes/menu-theme.tres`;
+the main menu's runtime title reads "Cherokee Numbers Maze" (the auto-fill neutralization holds);
+the Subtitle/Version chrome read hidden at runtime; the music player plays the ported menu track
+(Item 13: stream + playing reads). Item 12: the mid-swap overlay alpha 0.799 sampled live at the
+menu→slot-select edge, the swap lands on settle, and the session's game-error sweep is clean.
+
+Save-state note: the save-store mirroring (the slot files + the settings copy) was removed after
+the capture drives — the default gate's user state restored (the gate runs green at the cycle
+close, exit 0).
