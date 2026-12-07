@@ -301,3 +301,12 @@ artifact-plan:
           recorded here + reported in-chat for the deck's governance (the hook is read-only deck
           content in this checkout); fresh-checkout store currency recovers via the store's own
           session-start init/sync per the store guide
+      implementation-cycles:
+        item_6_note: >-
+          three cycles at Item 6 - (1) the guarded connect landed but the commit raced the
+          gate (5 probe-suite failures from the 2-arg is_connected parse error; verified-before-commit
+          ordering violated on the agent's part and recorded as such), (2) a for/else guard form failed
+          the fresh parse (Python idiom leaking - the cargo-cult class), (3) the flagged-loop form lands
+          and the gate runs green; both instrument-reliability facts recorded (editor-side validate and
+          in-editor reload are unreliable compile authorities - a fresh parse through the sanctioned
+          runner is the compile surface)
