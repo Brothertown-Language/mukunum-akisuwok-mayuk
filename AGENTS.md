@@ -113,3 +113,16 @@ project; the binary is never invoked ad-hoc over that path):
   call: diagnose before any save — and the engine console (`debug logs`,
   or the launch log) is checked for compile and runtime errors after each
   batch.
+- **Theme-item name liveness (2026-12-07, the #46 disabled-ink cycle).** A
+  theme item name is verified against the engine's own reader set before any
+  theme edit or probe trusts it: 3.x-named items (`font_color_disabled`,
+  `font_color_hover`, `font_color_pressed`, `font_color_focus`) are dead rows
+  in 4.x — the renderer reads the renamed items (`font_disabled_color`,
+  `font_hover_color`, `font_pressed_color`, `font_focus_color`), falls through
+  to engine defaults when they are absent, and nothing errors anywhere. A
+  `get_theme_*`/`get_color` probe using a dead name self-confirms whenever the
+  theme carries that row (it reads the stored item, not the widget's
+  rendering), so item liveness is verified by querying
+  `ThemeDB.get_default_theme()` in the live engine for the item's presence in
+  the reader set, and by the rendered pixels — a probe's returned value for a
+  name whose liveness is unverified is never render evidence.
