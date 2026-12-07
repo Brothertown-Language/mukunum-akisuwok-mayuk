@@ -63,7 +63,7 @@
 
 | Source | Type | Location | Verification |
 |---|---|---|---|
-| The pre-split loops' receipts (the spec rounds 5–7, the plan amendment rounds, the verify round 4 PASS; the executed captures + the post-fix tables) | record + executed evidence | `.issues/43/audit/validation.yaml` + `.issues/43/evidence/render-parity-triage-20261207.md` (+ the frame set) | read 2026-12-07 (the receipts bind per the recomposition's split note) |
+| The pre-split loops' receipts (the spec rounds 5–7, the plan amendment rounds, the verify round 4 PASS; the executed captures + the post-fix tables) | record + executed evidence | the #43 record's audit/validation.yaml + its evidence/render-parity-triage-20261207.md (+ the frame set) | read 2026-12-07 (the receipts bind per the recomposition's split note) |
 | The delivered diff (the amendment's five commits, tree-verified content-identical to the reviewed state) | code | the working chain (`4292a02`; the PR's head) | diff + the reviewer's verification 2026-12-07 |
 | The post-merge trunk state | code | `origin/main` @ `84c7121` | fetch + read 2026-12-07 |
 
