@@ -310,3 +310,46 @@ artifact-plan:
           and the gate runs green; both instrument-reliability facts recorded (editor-side validate and
           in-editor reload are unreliable compile authorities - a fresh parse through the sanctioned
           runner is the compile surface)
+
+implementation:
+  verify:
+    round: "verify (deliverable)"
+    rounds:
+      - round: 1
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_db12d4a75ffekoKpe0YR9WSqq0)"
+        verdict: FAIL
+        findings:
+          - class: "SC-11/R-10 appearance non-conformance"
+            finding: "the main-menu surface class carried no delivered game theme/FontFile (slot-select + sub-menus carried game-theme; the main menu rode engine defaults)"
+            remediation: "the menu root wears themes/game-theme.tres (commit with the remediation); live theme/font resolution asserted on boot"
+          - class: "R-9/SC-7-family mid-teardown clone race"
+            finding: "the music-controller clone fired at a close->open same-frame sub-menu transition (once, timing-gated)"
+            remediation: "round-1: deferred opens (commit); round-2 finding showed the defer insufficient at the played-game composition (3/3 repro) - round-2 remediation: the deferred close stops the adopted player and releases the controller's tracking before the free"
+          - class: "receipts-fidelity (evidence mislabel)"
+            finding: "sc15-xvfb.log was a re-copy of the item-1 suite run, not an SC-15 record"
+            remediation: "removed; replaced with the genuine launch-drive record (sc15-xvfb-launch.txt)"
+      - round: 2
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_db11c7737ffeM0lSYH5Z8yCAdN)"
+        verdict: FAIL
+        findings:
+          - class: "R-9 remediation incomplete (factual, 3/3 reproducible)"
+            finding: "the deferred-open remediation left the played-game-composition clone error live at the sub-menu close removal pass; the commit's zero-error claim was contradicted live"
+            remediation: "the release-tracking-before-free fix + the dead tv_box binding removed (Options presentation error class, now flow-owned); zero-error sweep over the full player sequence + three chained transitions"
+          - class: "pre-existing factual defect riding the owned edge"
+            finding: "OptionsMenu's unused tv_box binding produced a Node-not-found error per Options presentation"
+            remediation: "binding removed with the same commit"
+      - round: 3
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_db10105f0ffeneEqgygaMIB5kZ)"
+        verdict: PASS
+        findings: []
+        scope: >-
+          full fresh pass: every SC judged on evidence + live drives (real input edges throughout),
+          the reviewer-matrix composition re-run clean (zero flow-code errors, 6 transitions), the
+          compile gate re-run at HEAD (32 tests, 0 failures, exit 0)
+    outcome: >-
+      zero-finding terminal cycle - the implementation's verify loop is complete (2 findings to
+      2 findings to zero); the deliverable stands verified on its branch; the PR boundary stays
+      outside the carried remediation authorization
