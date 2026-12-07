@@ -182,3 +182,74 @@ spec:
       zero-finding terminal cycle - the spec loop is complete (rounds converged 7 to 4 to 2 to 0, no
       spin, no count trigger); the spec proceeds under the developer's carried file-and-remediate
       authorization to the plan stage; the PR boundary stays outside the carried token
+artifact-plan:
+  - round: 1
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_db162bbd8ffepOlDcdBxXDvteq)"
+    verdict: FAIL
+    scope: >-
+      round-1 full-artifact read against the plan validation standards + structure standards, with
+      live spot-checks across the RED premises (Main.gd routes, BaseMenu connect, tscn keys and
+      connections, probe route pin, untyped declaration forms), GREEN surface existence, the
+      gdmcp tool schemas (run_project, evaluate_runtime_expression), traceability both directions,
+      and structure conformance
+    findings:
+      - class: "broken or implicit ordering / internal inconsistency / incomplete derivation (composite)"
+        passage: "Item 1 deliverable/GREEN/instrument (c) - the SC-13 back edge"
+        finding: >-
+          the slot-select back action routes through BaseMenu.gd's _nav_to_start_menu, not Main.gd's -
+          Item 1 declared one edit site covering two of three edges and the third edge's retarget
+          appeared in no item's deliverable, so instrument (c) could not go green at Item 1's cycle
+        remediation: >-
+          Item 1's deliverable/green re-scoped to both route owners (Main.gd and BaseMenu.gd) - the
+          route-target unit across two files carrying all three edges; instrument (c) valid at Item 1
+      - class: "internal inconsistency (contradictory item allocation)"
+        passage: "Item 3 deliverable vs Items 4/5 REDs - the sub-menu wiring split"
+        finding: >-
+          Item 3 claimed the delivered-game-scene wiring while Items 4/5's REDs premised the
+          delivered scenes not yet wired - two stories about which item lands the wiring
+        remediation: >-
+          allocation cleaned - Item 3 wires the buttons to the delivered scenes via the sub-menu
+          mechanism; Items 4/5 carry the close-path adaptations with REDs premised against Item 3's
+          landed state (full swap on back instead of close)
+      - class: "internal inconsistency (factual misstatement)"
+        passage: "Item 3 RED - the current action set"
+        finding: >-
+          the current template action set is New Game / Options / Credits / Exit (Options visible via
+          non-null options_packed_scene) - the plan said New Game/Credits/Exit
+        remediation: >-
+          the RED enumeration corrected to the live set
+      - class: "internal inconsistency (mapping mismatch)"
+        passage: "Item 3 header vs the traceability table - SC-10"
+        finding: >-
+          the header omitted SC-10 while the table and the instrument both carried it
+        remediation: >-
+          header updated to (SC-1, SC-3, SC-10, SC-11)
+      - class: "surface coverage (incomplete blast radius)"
+        passage: "Execution surface - the working-tree payload enumeration"
+        finding: >-
+          fonts/CherokeeHandone-64.tres carries the same editor-resave uid edit as default_env.tres and
+          was unenumerated in the payload claim
+        remediation: >-
+          the font .tres added to the payload enumeration
+      - class: "structure non-conformance (line number in RED)"
+        passage: "Item 8 RED"
+        finding: >-
+          the RED field stated a line number (line 65), which the standard forbids
+        remediation: >-
+          the line pinpoint dropped; the route string kept as the assertion's subject
+    outcome: >-
+      six findings, remediated in place and synced; re-dispatch round 2 pending
+  - round: 2
+    date: "2026-12-07"
+    reviewer: "fresh-context subagent (ses_db15f7c44ffegh5U0FnJMYrHtV)"
+    verdict: PASS
+    scope: >-
+      round-2 full-artifact validation after the round-1 remediations (all six grounds re-verified
+      resolved live), plus the full sixteen-class fresh pass with live spot-checks across every RED
+      premise, instrument existence, the framework sub-menu contract, traceability, and structure
+    findings: []
+    outcome: >-
+      zero-finding terminal cycle - the plan loop is complete (six findings to zero, no spin); the
+      plan proceeds to implementation under the developer's carried file-and-remediate
+      authorization; the PR boundary stays outside the carried token
