@@ -182,6 +182,33 @@ spec:
       zero-finding terminal cycle - the spec loop is complete (rounds converged 7 to 4 to 2 to 0, no
       spin, no count trigger); the spec proceeds under the developer's carried file-and-remediate
       authorization to the plan stage; the PR boundary stays outside the carried token
+  - round: 5
+    date: "2026-12-07"
+    reviewer: "self (writer duty-of-care); fresh-context dispatch pending (round 6)"
+    verdict: "revision applied - scoping verdict: whole-artifact; fresh-context validation dispatch pending"
+    repo_boundary_containment: "PASS (both prongs - all touched files under this repo's paths; the amended spec stays filed in this repo's store at #43)"
+    scope: >-
+      developer-directed in-place revision (the 2026-12-07 dev-review parity amendment): the app-review
+      finding (the startup menu renders template chrome on an empty background - no backdrop, a literal
+      Subtitle placeholder, a v0.0.0 version label - with the in-game theme where the source menus wore
+      their menu theme, and instant menu swaps where the source faded) plus the directives ("all scenes
+      need to render the same as the 3.x app; but the new maack framework is to be used; behavior is to
+      be replicated; code is NOT to be cargo-culted" and "use the xvfb approach to triage and remediate")
+      enter the spec as R-14..R-17 with SC-16..SC-20. Touched consumers enumerated: R-10 (appearance
+      clause re-anchored to the carried criteria), SC-11 (source menu-theme carrier + source title text),
+      Not Included (the superseded pixel-parity row removed; the HUD/pause row split render-vs-flow; the
+      window-title/app-identity exclusion added), KDD 1 (menu-theme carrier) and KDD 6..8 added
+      (rendered-diff-under-Xvfb instrument doctrine; game-owned modern fade; menu music on the delivered
+      arrangement), Alternatives (+ two parity-shape discards), User Intent (+ three dated quotes),
+      Dependencies (+ the #44 harness row, the carriers row, the relaunched editor row), Traceability
+      (+ four rows; R-10 re-pointed), Documentation Sources (+ six rows), Cost Frame (economics extended
+      for all new SC classes), Edge Cases (+ fade serialization, capture conditions, fade-bearing
+      race-window extension). Layout already conforms to the structure standard.
+    findings: []
+    outcome: >-
+      revision applied in place and synced; the fresh-context validation dispatch (round 6) runs
+      next; per the developer's methodology directive the Xvfb triage captures (R-17/SC-16..17's
+      pre-fix ground on both sides) execute alongside, recorded under evidence/
 artifact-plan:
   - round: 1
     date: "2026-12-07"
