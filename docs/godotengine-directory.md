@@ -57,6 +57,19 @@ If the pinned CLI release is unreachable, download manually from the upstream "C
 
 `.godotengine/` and `.tools/` are gitignored (repo `.gitignore`): the binary is too large for version control, and both artifacts are re-downloadable through the pinned channels — deleting either and re-running the provision script restores it (verified by #8's SC-2 instrument).
 
+## Engine-instance lifecycle (cleanup SOP)
+
+An editor instance is a **session resource, never an idle fixture**: when a session's engine work
+completes — or a stretch of work no longer needs the live editor/MCP service — **stop the editor
+instance** (the launcher's editor pid, or `gdmcp tool-call stop_project '{"allow_window": true}'`
+plus the editor process itself). Rule of thumb, added from #43/#44's session (2026-12-07): at
+every completion report, either hand the still-needed editor to the next work step explicitly or
+stop it — no idle editor (or its `xvfb-run`/`Xvfb` wrapper) survives a report. Runtime game
+sessions stop at each verification cycle's end (the verify/validation reviewers' drives end with
+`stop_project`). Provenance for why it matters: unclaimed editor instances keep the MCP service
+and a Vulkan surface alive, hold stale in-editor buffers, and leak ObjectDB resources at teardown
+(the leak warnings any unclean stop witnesses).
+
 ## godot_mcp plugin security configuration
 
 The vendored `godot_mcp` plugin (Godot MCP Native v1.0.8, #9) carries these `[mcp]` settings in [`mukunum-akisuwok-mayuk/addons/godot_mcp/plugin.cfg`](../mukunum-akisuwok-mayuk/addons/godot_mcp/plugin.cfg), shipped upstream in that release:
