@@ -1,0 +1,1426 @@
+test-runner: isolated copy at /tmp/maa-test-stage.bRtuA3/project
+ERROR: The remote port number must be between 1 and 65535 (inclusive).
+   at: connect_to_host (core/io/stream_peer_tcp.cpp:69)
+ERROR: Remote Debugger: Unable to connect to host '127.0.0.1:0'.
+   at: create_tcp (core/debugger/remote_debugger_peer.cpp:247)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[2J[H[38;2;233;150;122m
+--------------------------------------------------------------------------------------------------
+GdUnit4 Comandline Tool
+--------------------------------------------------------------------------------------------------[0m
+[38;2;0;191;255mDisabled fail fast![0m
+[38;2;218;165;32m
+Headless mode is ignored by option '--ignoreHeadlessMode'"
+
+Please note that tests that use UI interaction do not work correctly in headless mode.
+Godot 'InputEvents' are not transported by the Godot engine in headless mode and therefore
+have no effect in the test!
+[0m
+Scanning for test suites in: res://test
+[38;2;100;149;237mInstalling GdUnit4 session system hooks.[0m
+[38;2;100;149;237mSession hook 'GdUnitHtmlTestReporter' installed.[0m
+[38;2;100;149;237mSession hook 'GdUnitXMLTestReporter' installed.[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+Load level: 16
+map size: 15 x 8
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+map size: 15 x 8
+die:_exit_tree: @RigidBody2D@10 of ItemsGroup
+die:_exit_tree: @RigidBody2D@8 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 306ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_dice_spawn_at_portals_and_the_tracker_accounting_observes_them[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 16
+map size: 15 x 8
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+die:_exit_tree: @RigidBody2D@22 of ItemsGroup
+die:_exit_tree: @RigidBody2D@21 of ItemsGroup
+die:_exit_tree: @RigidBody2D@20 of ItemsGroup
+die:_exit_tree: @RigidBody2D@19 of ItemsGroup
+die:_exit_tree: @RigidBody2D@17 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_dice_spawn_at_portals_and_the_tracker_accounting_observes_them[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 327ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_dice_chain_completes_and_advances_the_corridor_challenge[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 16
+map size: 15 x 8
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+die:_exit_tree: @RigidBody2D@30 of ItemsGroup
+die:_exit_tree: @RigidBody2D@28 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_dice_chain_completes_and_advances_the_corridor_challenge[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 2s 538ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_challenges_wrap_branch_resolves_wrapped_levels_deterministically[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+=== Challenge wrap! New range: 156-170
+=== Challenge wrap! New range: 156-170
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_challenges_wrap_branch_resolves_wrapped_levels_deterministically[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 7ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 16
+map size: 15 x 8
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+die:_exit_tree: @RigidBody2D@56 of ItemsGroup
+die:_exit_tree: @RigidBody2D@54 of ItemsGroup
+die:_exit_tree: @RigidBody2D@52 of ItemsGroup
+die:_exit_tree: @RigidBody2D@50 of ItemsGroup
+die:_exit_tree: @RigidBody2D@48 of ItemsGroup
+die:_exit_tree: @RigidBody2D@47 of ItemsGroup
+die:_exit_tree: @RigidBody2D@45 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 687ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 5 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3s 882ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/GameLoopTest.gd[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_die_spawns_through_the_real_flow_with_texture_sized_collider[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@65 of ItemsGroup
+die:_exit_tree: @RigidBody2D@64 of ItemsGroup
+die:_exit_tree: @RigidBody2D@62 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_die_spawns_through_the_real_flow_with_texture_sized_collider[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 287ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_simulated_pickup_attaches_a_carried_die[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@75 of ItemsGroup
+die:_exit_tree: @RigidBody2D@74 of ItemsGroup
+die:_exit_tree: @RigidBody2D@72 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_simulated_pickup_attaches_a_carried_die[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 495ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_keeps_the_player_spin_locked[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@86 of ItemsGroup
+die:_exit_tree: @RigidBody2D@85 of ItemsGroup
+die:_exit_tree: @RigidBody2D@84 of ItemsGroup
+die:_exit_tree: @RigidBody2D@82 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_keeps_the_player_spin_locked[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 302ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_steering_sites_point_toward_their_waypoints[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+EnemySparklingFireball new path received 1
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@95 of ItemsGroup
+die:_exit_tree: @RigidBody2D@94 of ItemsGroup
+die:_exit_tree: @RigidBody2D@92 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_steering_sites_point_toward_their_waypoints[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 462ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_fireball_chain_advances_challenge_and_score[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@103 of ItemsGroup
+die:_exit_tree: @RigidBody2D@101 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_fireball_chain_advances_challenge_and_score[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 2s 545ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_contact_signal_handlers_receive_the_4x_payload_in_live_traffic[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_contact_signal_handlers_receive_the_4x_payload_in_live_traffic[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 350ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_exit_portal_advance_saves_the_slot_and_loads_the_next_level[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+floor portal body = Player
+player_in_portal
+DIAG portal: file=user:///0.json exists=true content={"level":2,"lives":5,"score":0,"slot":0}
+ world_level=2 next_levels=[1] score=0
+Load level: 2
+map size: 15 x 8
+Challenge total: 73
+Challenges: [5, 6, 3, 7, 4, 6, 7, 1, 5, 7, 1, 2, 6, 3]
+(704.0, 448.0): @RigidBody2D@121:<RigidBody2D#396311402074>
+die:_exit_tree: @RigidBody2D@123 of ItemsGroup
+die:_exit_tree: @RigidBody2D@121 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@131 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_exit_portal_advance_saves_the_slot_and_loads_the_next_level[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 590ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_live_level_teardown_with_dice_in_play_completes_clean[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@140 of ItemsGroup
+die:_exit_tree: @RigidBody2D@139 of ItemsGroup
+die:_exit_tree: @RigidBody2D@137 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_live_level_teardown_with_dice_in_play_completes_clean[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 312ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 8 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 7s 368ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/DieFaceTest.gd[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_d20_face_assigns_texture_sized_shape_and_modulate[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+die:_exit_tree: DieNode of root
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_d20_face_assigns_texture_sized_shape_and_modulate[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 4ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_teardown_completes_without_texture_load[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Resource file not found: res://graphics/dice/d0.png (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] test_face_zero_teardown_completes_without_texture_load (res://test/DieFaceTest.gd:37)
+       [1] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [2] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [3] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [4] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [16] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [17] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_teardown_completes_without_texture_load[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 6ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_reassignment_completes_through_die_teardown[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_reassignment_completes_through_die_teardown[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 6ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 29ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/CollisionBodyProbeTest.gd[0m
+  [38;2;250;235;215mres://test/CollisionBodyProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_collision_body_identity_probe[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CollisionBodyProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_collision_body_identity_probe[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 778ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 1 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 789ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/ProjectLoadTest.gd[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_project_load[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_project_load[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 4ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_exists[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_exists[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_loads_as_packed_scene[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_loads_as_packed_scene[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 22ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 43ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/P5LaunchProbeTest.gd[0m
+  [38;2;250;235;215mres://test/P5LaunchProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_assembled_launch_menu_start_game_back_to_menu[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 1, 0
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@179 of ItemsGroup
+die:_exit_tree: @RigidBody2D@177 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P5LaunchProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_assembled_launch_menu_start_game_back_to_menu[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 331ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 1 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 337ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_close_back_path_reaches_pressed_state[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 1, 0
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@201 of ItemsGroup
+die:_exit_tree: @RigidBody2D@199 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_close_back_path_reaches_pressed_state[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 287ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_music_cycling_rides_project_music_controller[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_music_cycling_rides_project_music_controller[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 19ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_play_session_reaches_game_through_loader[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 1, 0
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@212 of ItemsGroup
+die:_exit_tree: @RigidBody2D@210 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_play_session_reaches_game_through_loader[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 283ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_menu_family_standalone_renders_headless[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+
+[center][b]--- HOW TO PLAY ---[/b][/center]
+
+[center]Collect dice together by picking them up[/center]
+[center]then dropping them into piles equal in[/center]
+[center]value to the challenge and then shooting[/center]
+[center]a fireball into the pile to explode them.[/center]
+
+[center]Your progress is autosaved to the slot[/center]
+[center]you selected everytime a level is completed.[/center]
+
+[center]Navigate by using the left stick or DPAD.[/center]
+[center](Arrow keys on a keyboard).[/center]
+
+[center]Pickup dice by pressing [img=60]res://text/imgs/shadedDark38.png[/img].[/center]
+[center]('D' on a keyboard).[/center]
+
+[center]You may carry up to four dice at one time.[/center]
+
+[center]Drop dice by pressing [img=60]res://text/imgs/shadedDark39.png[/img].[/center]
+[center]('S' on a keyboard).[/center]
+
+[center]Shoot fireballs by pressing [img=60]res://text/imgs/shadedDark36.png[/img].[/center]
+[center]('F' or 'SPACE' on a keyboard).[/center]
+
+[center]Pause or quit a level by pressing [img=60]res://text/imgs/shadedDark45-double-flipped.png[/img] or [img=120]res://text/imgs/shadedDark43.png[/img].[/center]
+[center]('ESC' on a keyboard).[/center]
+
+[center]You can't use the onscreen keyboard on a mobile device![/center]
+
+
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_menu_family_standalone_renders_headless[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 141ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_options_menu_sliders_persist_through_game_settings[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_options_menu_sliders_persist_through_game_settings[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 54ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_save_slot_selection_feeds_the_play_session[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 3, 1, 0
+Load level: 1
+map size: 15 x 8
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@236 of ItemsGroup
+die:_exit_tree: @RigidBody2D@234 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_save_slot_selection_feeds_the_play_session[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 309ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 6 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 113ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_autoloads_register_in_declaration_order[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_autoloads_register_in_declaration_order[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 5ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_game_autoloads_boot_live[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_game_autoloads_boot_live[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 4ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 2 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 21ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/LevelSpineTest.gd[0m
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_painted_inventory_matches_the_recorded_mapping[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+map size: 15 x 8
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:211)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_painted_inventory_matches_the_recorded_mapping (res://test/LevelSpineTest.gd:66)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:212)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_painted_inventory_matches_the_recorded_mapping (res://test/LevelSpineTest.gd:66)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@243 of ItemsGroup
+die:_exit_tree: @RigidBody2D@245 of ItemsGroup
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_painted_inventory_matches_the_recorded_mapping[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 18ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_reports_against_the_layer[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+map size: 15 x 8
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:211)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_wall_contact_reports_against_the_layer (res://test/LevelSpineTest.gd:81)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:212)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_wall_contact_reports_against_the_layer (res://test/LevelSpineTest.gd:81)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@250 of ItemsGroup
+die:_exit_tree: @RigidBody2D@252 of ItemsGroup
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_reports_against_the_layer[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 356ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_world_positions_are_cell_centers[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+map size: 15 x 8
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:211)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_portal_world_positions_are_cell_centers (res://test/LevelSpineTest.gd:118)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:212)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_portal_world_positions_are_cell_centers (res://test/LevelSpineTest.gd:118)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@259 of ItemsGroup
+die:_exit_tree: @RigidBody2D@261 of ItemsGroup
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_world_positions_are_cell_centers[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 15ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 404ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mOverall Summary:[0m[38;2;255;255;255m 32 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m
+[38;2;233;150;122mExecuted test suites: (9/9)[0m
+[38;2;233;150;122mExecuted test cases : (32/32)[0m
+[38;2;233;150;122mTotal execution time: 14s 986ms[0m
+[38;2;255;255;255m [0m[38;2;100;149;237mOpen XML Report at: file:///tmp/maa-test-stage.bRtuA3/project/reports/report_1/results.xml[0m
+[38;2;100;149;237mOpen HTML Report at: file:///tmp/maa-test-stage.bRtuA3/project/reports/report_1/index.html[0m
+[38;2;233;150;122mExit code: 0[0m
+Run dispose test resources
+ERROR: Parent node is busy setting up children, `add_child()` failed. Consider using `add_child.call_deferred(child)` instead.
+   at: add_child (scene/main/node.cpp:1721)
+   GDScript backtrace (most recent call first):
+       [0] get_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:130)
+       [1] _clone_music_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:142)
+       [2] _on_removed_music_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:160)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+WARNING: 4900 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+ERROR: 7 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+Run tests ends with 0
+Run tests ends with 0
