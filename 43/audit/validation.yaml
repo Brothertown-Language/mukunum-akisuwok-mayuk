@@ -253,3 +253,20 @@ artifact-plan:
       zero-finding terminal cycle - the plan loop is complete (six findings to zero, no spin); the
       plan proceeds to implementation under the developer's carried file-and-remediate
       authorization; the PR boundary stays outside the carried token
+  - round: 4
+    date: "2026-12-07"
+    reviewer: "self (writer duty-of-care)"
+    verdict: PASS
+    scope: >-
+      developer-directed in-place revision (work-cycle extension): the Xvfb-default directive
+      (2026-12-07 chat: add an SC, the default should be Xvfb for running Godot unless live display
+      is needed) added R-13 + SC-15 with instruments, traceability, and cost-frame economics, and
+      the User Intent field quotes the directive; scoping verdict: whole-artifact (the addition
+      touches the requirements table, SC table, traceability, dependencies, and cost frame - the
+      consumer set is the complete artifact and the layout already conforms)
+    findings:
+      - class: "layout non-conformance check (no finding)"
+        pass: the revised artifact keeps the structure standard's section inventory
+    outcome: >-
+      revision applied in place and synced; remote body reconciled in the same workflow; implementation
+      continues under the carried remediation authorization

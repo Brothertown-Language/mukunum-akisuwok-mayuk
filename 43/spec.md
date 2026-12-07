@@ -27,6 +27,7 @@
 - 2026-12-07 (chat): "appearance stays as the source" — the appearance anchor is the 3.x source's look.
 - 2026-12-07 (chat): "not the currently broken implementation / port the logic into the maack framework / do not cargo cult" — port the source logic onto the framework; do not preserve the broken port wrappers or cargo-cult legacy scripts.
 - 2026-12-07 (chat): "modernize" — current-idiom code only.
+- 2026-12-07 (chat): "add an SC, the default should be Xvfb for running Godot unless live display is needed" — the operational default for the session surfaces this work launches.
 
 ## Not Included
 
@@ -50,6 +51,7 @@
 - **R-9.** A full menu round trip SHALL emit zero engine errors: the duplicate `main_menu` connect at `BaseMenu._init` fixed; the music-controller mid-teardown `add_child`/playback errors not reproduced at the flow's remaining edges. (Trace: observed engine errors in the live trace window, 2026-12-06/07 launch logs.)
 - **R-10.** Player-visible surfaces SHALL keep the source appearance: the delivered game theme + `FontFile` fonts on every menu surface; the main menu carrying the game's title (as today) and the source action set's look; slot-select/Options/How-To-Play/About content and layout as the source game presented them; no new template-look chrome introduced on player-visible screens. (Trace: developer statements 2026-12-07 "appearance stays as the source" / "pretty much the same".)
 - **R-12.** The committed default-gate launch-probe regression that pins the pre-takeover edges (`mukunum-akisuwok-mayuk/test/P5LaunchProbeTest.gd` — P4/#40's assembled-flow probe, merged through PR #42) SHALL be aligned to the re-pointed flow within this change: its route pins (the quit→loader route observable and the template-menu pin it makes) assert the post-takeover edges, and the committed default-gate suite passes through `bash scripts/run-tests.sh`. (Trace: blast-radius fact — the committed probe's quit-route pin asserts `StartMenu.tscn` is loading, which R-7's re-point makes false; developer directive to remediate, 2026-12-07.)
+- **R-13.** The Godot session surfaces this work launches (the editor session behind `gdmcp`, and any in-work game sessions) SHALL default to Xvfb virtual display(s); a live display ride is opt-in only when live display is needed. (Trace: developer directive 2026-12-07; the harness container's Xvfb display affordance is the deck's precedent class.)
 - **R-11.** New flow code SHALL use current Godot 4.x idiom — typed scripts, current signal/connect forms, APIs per the delivered engine reference — and no deprecated or 3.x-era pattern survives on the surfaces this change touches. (Trace: "modernize"; roadmap modernization mandate.)
 
 ## Success criteria
@@ -70,6 +72,7 @@
 | SC-12 | New/touched flow scripts carry no 3.x-era call forms or removed-API tokens and no deprecated-API reference, and their declarations are typed | structural | grep over the touched files: zero string-callable connect forms and zero deprecated-API tokens (`docs/engine-reference/deprecated-apis.md`) AND zero untyped `var`/@onready-var declarations and zero untyped `func` forms (declarations missing `:`/`->`) — all greps exit 0 |
 | SC-13 | The slot-select surface's back action returns to the main menu, and its slot-erase action resets a seeded played slot to empty (source behavior) | behavioral | gdmcp trace: drive the back action (assert main-menu context); seed a played slot, drive the erase action, re-read the slot (defaults) |
 | SC-14 | The committed default-gate suite runs green with the aligned launch-probe pins (route pins assert the post-takeover edges) | behavioral | `bash scripts/run-tests.sh` from the repo root — exit 0, with the launch-probe scenario's route assertions updated to the re-pointed edges |
+| SC-15 | The launcher wraps the Godot editor session in Xvfb by default (live display only via explicit opt-in), and the wrapped editor's MCP service answers | behavioral | drive `./launch.sh --editor-only` under the default path: the MCP service on :9080 answers and a `gdmcp project run` boots a session on the virtual display; the live-display opt-out is a launcher flag, its presence asserted by the launcher's own help/source |
 
 ## Dependencies
 
@@ -80,7 +83,7 @@
 | #36 (run-tests resave race, delivered) | Test authoring through `scripts/run-tests.sh` is safe; no race remains | satisfied |
 | #40's committed launch probe (P4/#40, merged PR #42) | `test/P5LaunchProbeTest.gd` exists in the base tree this change builds on; R-12's alignment edits it in place | satisfied (present on the trunk tip after PR #42) |
 | `docs/engine-reference/` (#15) | API modernization claims (R-11) verified against the curated reference before writing engine APIs | satisfied |
-| Editor session (vendored Godot 4.7 via `./launch.sh --editor-only`) | `gdmcp` needs the live editor + :9080 service for implementation and runtime instruments | pending (relaunch at implementation start) |
+| Editor session (vendored Godot 4.7 via `./launch.sh --editor-only`) | `gdmcp` needs the live editor + :9080 service for implementation and runtime instruments; R-13 wraps it in Xvfb by default | satisfied (relaunched under the default path at Item 3's cycle) |
 
 ## Traceability
 
@@ -98,6 +101,7 @@
 | R-10 | SC-11 |
 | R-11 | SC-12 |
 | R-12 | SC-14 |
+| R-13 | SC-15 |
 
 ## Documentation Sources
 
@@ -120,6 +124,7 @@
 - **Per behavioral SC-13's economics:** one more trace section inside SC-1's same editor-session — minutes; skipping it ships the slot surface's back/erase edges undemonstrated (the erase edge is a destructive input — a silent drop is a regression the player would only find by data loss).
 - **Per structural SC (SC-8, SC-9, SC-11, SC-12):** grep/inspection costs seconds; skipping it costs silently resurrected legacy wrappers — the cargo-cult failure the developer prohibited.
 - **SC-14's economics:** the committed suite already runs at every change (the default gate) — the alignment costs the existing run plus the route-pin edits; skipping it costs a red default gate the moment the flow lands (a committed regression failing deterministically).
+- **SC-15's economics:** the Xvfb wrap is a launcher-level change asserted once per relaunch — minutes; skipping it costs every session surfacing display dependencies and uncontrolled window state on the developer's desktop.
 - **The zero-error sweep (SC-7):** one log sweep per trace; costs nothing beyond SC-1/SC-4's own traces — skipping it ships the observed duplicate-connect/music-race class unverified.
 
 ## Edge Cases
