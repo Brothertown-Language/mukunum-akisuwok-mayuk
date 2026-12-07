@@ -12,6 +12,8 @@
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="9_qwqm5"]
 [ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="10_q0yg5"]
 [ext_resource type="StyleBox" uid="uid://bud6jderyuvtk" path="res://ui/menus/focus-bar-style-box.tres" id="11_q0yg5"]
+[ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="13_dc6ug"]
+[ext_resource type="Script" uid="uid://dw8ucu1a5x1m1" path="res://audio/SoundFx.gd" id="14_3nv00"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_88r3n"]
 
@@ -167,5 +169,10 @@ title = "New Game"
 text = "Are you sure you want to start a new game?
 
 All progress in the current game will be lost."
+
+[node name="MenuListener" type="AudioListener2D" parent="." index="7" unique_id=1802243453]
+
+[node name="_SoundFx" type="AudioStreamPlayer2D" parent="." index="8" unique_id=770099264 instance=ExtResource("13_dc6ug")]
+script = ExtResource("14_3nv00")
 
 [connection signal="confirmed" from="NewGameConfirmation" to="." method="_on_new_game_confirmation_confirmed"]

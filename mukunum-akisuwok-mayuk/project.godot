@@ -30,6 +30,7 @@ dieTracker="*res://scripts/dice/DieTracker.tscn"
 consts="*res://scripts/Consts.gd"
 numberAudio="*res://audio/NumberAudio.tscn"
 PackedScenes="*res://nodes/PackedScenes.gd"
+SettingsBootstrap="*res://scripts/SettingsBootstrap.gd"
 
 [debug]
 

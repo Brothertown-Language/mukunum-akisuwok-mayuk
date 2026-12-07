@@ -8,6 +8,7 @@ class_name MainMenuGameFlow
 @export var how_to_play_packed_scene: PackedScene
 
 @onready var how_to_play_button: Button = %HowToPlayButton
+@onready var _sfx: SoundFx = $_SoundFx
 
 func _ready() -> void:
 	# the example layer's _ready shape with the dead-state checks left inert
@@ -63,13 +64,16 @@ func _physics_process(_delta: float) -> void:
 	if ix < 0:
 		return
 	if Input.is_action_just_pressed("down"):
+		_r6_move_sfx()
 		ix = posmod(ix + 1, buttons.size())
 	elif Input.is_action_just_pressed("up"):
+		_r6_move_sfx()
 		ix = posmod(ix - 1, buttons.size())
 	elif Input.is_action_just_pressed("btn_select"):
 		if ix + 1 == buttons.size():
 			get_tree().quit()
 			return
+		_r6_move_sfx()
 		ix = buttons.size() - 1
 		buttons[ix].grab_focus()
 		return
@@ -79,3 +83,9 @@ func _physics_process(_delta: float) -> void:
 	else:
 		return
 	buttons[ix].grab_focus()
+
+func _r6_move_sfx() -> void:
+	# R-6: the source's move blip on every selection move (the 3.x's
+	# update_buttons() cycle carried the sound through its own model)
+	if _sfx != null:
+		_sfx.effect(Consts.fx.box_moved)
