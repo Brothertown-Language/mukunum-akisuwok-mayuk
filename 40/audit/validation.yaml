@@ -101,37 +101,38 @@ spec:
     outcome: >-
       zero-finding terminal cycle — the spec loop is complete; the artifact waits at the developer approval
       gate (remote #40 carries needs-approval); next stage on approval is plan
-  artifact-plan:
-    loop: plan validation dispatch
-    - round: 1
-      date: "2026-12-06"
-      reviewer: "fresh-context subagent (ses_db62b20fbffeDZeTFRfRAl9Q2t)"
-      verdict: FAIL
-      findings:
-        - passage: "Item 1 Instrument — the un-scoped referent grep"
-          finding: >-
-            `grep -rn "TestScene\|TestMarker" mukunum-akisuwok-mayuk/` cannot return zero: the vendored
-            gdUnit4 addon's doc-comment example (GdUnitTestSuite.gd:217) is a permanent hit the retirement
-            cannot remove — the instrument was unrunnable-as-written without scoping the plan never gave
-          remediation: instrument scoped (--exclude-dir=addons --exclude-dir=reports) with the addon
-            doc-comment recorded as the sole remaining hit
-        - passage: "Item 6 Deliverable — the #5 umbrella row clause"
-          finding: >-
-            "the #5 umbrella row updated as its parts stand" has no spec trace (R-6 enumerates #33/#15/#18
-            + wording + staging rows only) and is evadable as written (any outcome satisfies it) — scope
-            enlargement + escape hatch
-          remediation: clause removed; the extraction mode parses only the spec-enumerated elements, with
-            the out-of-set exclusion (#5/#14) stated explicitly
-      outcome: two-finding round; both remediated in place and synced; re-dispatch pending
-    - round: 2
-      date: "2026-12-06"
-      reviewer: "fresh-context subagent (ses_db628abf7ffeHhOYT5M8eWGF5t)"
-      verdict: PASS
-      scope: >-
-        round-2 full-artifact validation after both round-1 grounds re-verified resolved live (grep scoping
-        matches the tree's real hit set; #5/#14 excluded from the parse charter with the exclusion stated);
-        all sixteen defect classes applied — zero remaining findings
-      findings: []
-      outcome: >-
-        zero-finding terminal cycle — the plan loop is complete; the plan proceeds to implementation under
-        the carried `approved for pr` authorization
+artifact-plan:
+  loop: plan validation dispatch
+  rounds:
+  - round: 1
+    date: "2026-12-06"
+    reviewer: "fresh-context subagent (ses_db62b20fbffeDZeTFRfRAl9Q2t)"
+    verdict: FAIL
+    findings:
+      - passage: "Item 1 Instrument — the un-scoped referent grep"
+        finding: >-
+          `grep -rn "TestScene\|TestMarker" mukunum-akisuwok-mayuk/` cannot return zero: the vendored
+          gdUnit4 addon's doc-comment example (GdUnitTestSuite.gd:217) is a permanent hit the retirement
+          cannot remove — the instrument was unrunnable-as-written without scoping the plan never gave
+        remediation: instrument scoped (--exclude-dir=addons --exclude-dir=reports) with the addon
+          doc-comment recorded as the sole remaining hit
+      - passage: "Item 6 Deliverable — the #5 umbrella row clause"
+        finding: >-
+          "the #5 umbrella row updated as its parts stand" has no spec trace (R-6 enumerates #33/#15/#18
+          + wording + staging rows only) and is evadable as written (any outcome satisfies it) — scope
+          enlargement + escape hatch
+        remediation: clause removed; the extraction mode parses only the spec-enumerated elements, with
+          the out-of-set exclusion (#5/#14) stated explicitly
+    outcome: two-finding round; both remediated in place and synced; re-dispatch pending
+  - round: 2
+    date: "2026-12-06"
+    reviewer: "fresh-context subagent (ses_db628abf7ffeHhOYT5M8eWGF5t)"
+    verdict: PASS
+    scope: >-
+      round-2 full-artifact validation after both round-1 grounds re-verified resolved live (grep scoping
+      matches the tree's real hit set; #5/#14 excluded from the parse charter with the exclusion stated);
+      all sixteen defect classes applied — zero remaining findings
+    findings: []
+    outcome: >-
+      zero-finding terminal cycle — the plan loop is complete; the plan proceeds to implementation under
+      the carried `approved for pr` authorization
