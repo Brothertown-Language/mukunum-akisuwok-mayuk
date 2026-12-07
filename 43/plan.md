@@ -2,7 +2,7 @@
 
 ## 1. Goal
 
-This plan implements the #43 spec ([`43/spec.md`](43/spec.md)): the maaack template main menu becomes the app's single menu system and takes over the legacy 3.x menu's job — the source action set (Play Game / Options / How to Play / About / Quit) with game theming; the game's slot select riding the framework as the flow's play surface; Options/How-to-Play/About presented as framework sub-menus; the game→template-menu edges re-pointed; the dead template save machinery out of the flow; the duplicate-connect error fixed; the committed launch probe aligned. Eight items' change surfaces: `mukunum-akisuwok-mayuk/` game content (`scenes/menus/main_menu/`, `ui/menus/`, `main/Main.gd`, a new game-owned main-menu script, `test/P5LaunchProbeTest.gd`), and the root runner `scripts/run-tests.sh` as SC-14's instrument. Store artifacts for this ticket carry the executed probe evidence.
+This plan implements the #43 spec ([`43/spec.md`](43/spec.md)): the maaack template main menu becomes the app's single menu system and takes over the legacy 3.x menu's job — the source action set (Play Game / Options / How to Play / About / Quit) with game theming; the game's slot select riding the framework as the flow's play surface; Options/How-to-Play/About presented as framework sub-menus; the game→template-menu edges re-pointed; the dead template save machinery out of the flow; the duplicate-connect error fixed; the committed launch probe aligned. Nine items' change surfaces: `mukunum-akisuwok-mayuk/` game content (`scenes/menus/main_menu/`, `ui/menus/`, `main/Main.gd`, a new game-owned main-menu script, `test/P5LaunchProbeTest.gd`), the root launcher `launch.sh` with its doc rows (Item 9's Xvfb-default wrap, SC-15), and the root runner `scripts/run-tests.sh` as SC-14's instrument. Store artifacts for this ticket carry the executed probe evidence.
 
 ## 2. Execution surface
 
@@ -70,6 +70,13 @@ This plan implements the #43 spec ([`43/spec.md`](43/spec.md)): the maaack templ
 - **Tier marks**: this item modifies an existing committed **regression** test (the P5 launch probe, default gate) — the tier marker on the file states `regression (default gate)` on modification too; no new test files authored.
 - **Instrument**: `bash scripts/run-tests.sh` from the repo root — exit 0 (SC-14); the run's report records under `.issues/43/evidence/`.
 
+**Item 9 — the Xvfb default for the session surfaces (SC-15).**
+- **Deliverable**: `launch.sh` (repo root) — the editor launch line wraps in `xvfb-run` by default (`LAUNCH_DISPLAY=xvfb`, an explicit `-screen 0 1920x1080x24` server), with the live display by `LAUNCH_DISPLAY=live`; the MCP health-check/reporting unchanged; the root `AGENTS.md` launcher row and `docs/godotengine-directory.md`'s launcher mentions re-point to the default; the wrap's own live evidence records under this ticket's store evidence root.
+- **RED**: the launcher starts the editor on the caller's live display today (the pre-R-13 form) — observable from the launcher source and from the developer's desktop window presence (the directive's stated problem).
+- **GREEN**: the env-checked wrapper + the doc rows; the wrapped editor answers :9080 and a `gdmcp project run` boots a session on the virtual display.
+- **Tier marks**: scratch runtime probes (ephemeral); no test authored.
+- **Instrument**: drive `./launch.sh --editor-only` under the default path → MCP :9080 answers + `gdmcp project run` boots `/root/MainMenu` (SC-15); the launcher's own source carries the opt-out flag.
+
 ## 4. Dependency order
 
 1. Item 1 precedes everything: the edges' target is the substrate Items 2–7's instruments walk; the slot back edge's new behavior (SC-13) exists only once the re-point lands.
@@ -78,7 +85,8 @@ This plan implements the #43 spec ([`43/spec.md`](43/spec.md)): the maaack templ
 4. Item 5 follows Item 4 only for sequencing cleanliness (same close-path mechanism, one adaptation landed first) — no cyclical dependency.
 5. Item 6 follows Items 1–5: its round-trip instrument walks the assembled flow; its GREEN (the guarded connect) stands alone but the SC-7 sweep asserts on the whole flow.
 6. Item 7 follows Items 1–6: the residue greps read the final flow state (the Main.gd reference disappears in Item 1's edit; typed declarations land with Items 1–6's script edits).
-7. Item 8 precedes nothing and follows Item 1: the probe's route pin breaks when Item 1 lands; the suite run closes the cycle after all flow items — executed as the last item (the default gate rides the completed flow).
+7. Item 8 precedes nothing and follows Item 1: the probe's route pin breaks when Item 1 lands; the suite run closes the cycle after all flow items (executed when Item 1 landed — the gate's disposition; the suite re-runs at the cycle's close).
+8. Item 9 is launcher infrastructure the other items' instruments ride (the editor session): it executes at the developer's mid-cycle directive (2026-12-07), independent of Items 1–8's flow order.
 
 ## 5. Traceability
 
@@ -94,13 +102,14 @@ Items map to multiple SCs only where one atomic edit unit carries them (Item 1: 
 | Item 6 | SC-7 |
 | Item 7 | SC-9, SC-12 |
 | Item 8 | SC-14 |
+| Item 9 | SC-15 |
 
 ## 6. Verification summary
 
-- **Runtime instruments** (Items 1–6): `gdmcp`-driven live-editor probes — scratch observation, `ephemeral`, never test files; outcomes recorded as executed evidence under `.issues/43/evidence/` (probe commands + observed values per SC).
-- **Fact checks** (Items 2, 7): grep/inspection instruments — run locally, no harness.
+- **Runtime instruments** (Items 1–6, 9): `gdmcp`-driven live-editor probes — scratch observation, `ephemeral`, never test files; outcomes recorded as executed evidence under `.issues/43/evidence/` (probe commands + observed values per SC; Item 9's launch drive + `gdmcp project run` boot on the virtual display record to the same root).
+- **Fact checks** (Items 2, 7, 9's flag leg): grep/inspection instruments — run locally, no harness.
 - **Authored tests**: none new; Item 8 **modifies** one committed `regression (default gate)` test file (`test/P5LaunchProbeTest.gd`) in place — its existing tier marker stays.
-- **Cycle-time runs**: `bash scripts/run-tests.sh` (Item 8's instrument; also every commit's default gate). **PR-check runs**: the same default-gate suite from the PR's clean checkout; the runtime probes re-runnable per their recorded commands when a live editor session exists.
+- **Cycle-time runs**: `bash scripts/run-tests.sh` (Item 8's instrument; also every commit's default gate). **PR-check runs**: the same default-gate suite from the PR's clean checkout; the runtime probes re-runnable per their recorded commands when a live editor session exists (Item 9's Xvfb default makes that session self-hosting).
 
 ## 7. Status boundary
 

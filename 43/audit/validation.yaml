@@ -270,3 +270,21 @@ artifact-plan:
     outcome: >-
       revision applied in place and synced; remote body reconciled in the same workflow; implementation
       continues under the carried remediation authorization
+    plan-amendment:
+      round: "mid-cycle amendment"
+      date: "2026-12-07"
+      ground: >-
+        developer directive mid-cycle ("add an SC, the default should be Xvfb for running Godot
+        unless live display is needed") added spec R-13/SC-15 (recorded in the spec loop's entry
+        above) and plan Item 9 (launcher Xvfb default + doc rows); the implementation executed under
+        the remediation authorization, one commit; a fresh plan-validation dispatch covers the
+        amended plan at the cycle's verify gate
+      plan-amendment-validation:
+        round: "post-amendment"
+        date: "2026-12-07"
+        reviewer: "fresh-context subagent (ses_db146e99effeuF5U3sofC3Jjzn)"
+        round_2_reviewer: "fresh-context subagent (ses_db144a44bffehijQ0YlueyL9Ex)"
+        verdict_first_round: FAIL
+        first_round_findings: "F1 Goal stale count+surfaces; F2 Verification summary missing Item 9 accounts"
+        round_2_verdict: PASS
+        outcome: "terminal cycle for the amended plan; Item 9 implementation proceeds"
