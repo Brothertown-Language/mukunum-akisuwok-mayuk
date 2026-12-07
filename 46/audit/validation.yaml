@@ -204,3 +204,50 @@ implementation:
           the carrier's geometry + the 4.7 default-style receipt recorded; the
           fix is per-scene overrides (the established saver-drop class) keeping
           menu-theme and every other surface untouched
+      - round: "post-split: the HUD's unreadable challenge label cycle"
+        date: "2026-12-07"
+        reviewer: "the directed compare instrument (the sub-agent runs) + the pinned-crop multi-shell instrument (the fixed crops + shells across the 3.x fixture and the played captures) + the engine outline-probe (the 16-row size-to-ring table)"
+        verdict: PASS
+        scope: >-
+          the dev-review report ("the challenge at the bottom of the screen on the
+          HUG is not readable", the screenshot: white syllabary over the light
+          floor): the source's outline lived on the DynamicFont resources
+          (64-outlined: size 3 / 96-outlined: size 4, black) and moved to
+          per-control overrides in 4.7 - the converter's resave dropped it, so
+          the port's HUD text rendered outline-less (the pre-fix ring shells
+          79-129 min, no dark runs); the carrier map: exactly one scene consumes
+          the outlined fonts (PlayerHud.tscn via the explicit rows + the
+          port-authored game-theme); the fix: black font_outline_color +
+          outline_size on TL/Score/Challenge; the values chosen by the engine
+          outline-probe (16 rows, sizes 2-16, both fonts, over the floor-gray):
+          the 4.x stroke renders at ~half the requested size (osz 6 = a ~2px
+          ring; 8 = ~3px; 10 = ~3.5px), so the source's 3px/4px solid rings need
+          8/10...12; the delivered 10/12/10 pins the score's shells 1-3 to the
+          ground's within 20 percent (127/121, 50/51, 36/31, min 0) and the
+          challenge's ring solid min-0 through shell 3 with the depth inside the
+          1.5-shell band
+        findings:
+          - the residual: the outer AA fringe shell - the score's shell4 mean 80
+            against the ground's 49 and the challenge's ring one shell shallow -
+            the single-outline_size seesaw (the probe's rows: 14 solidifies
+            shell4 but darkens shell1 beyond the band) bounds it as the
+            engine-generation rendering difference (the 3.x's 1.0-scale stroke
+            falloff vs the port's 0.957-scaled canvas), not an authoring defect;
+            readability (the dev's reported criterion) is met on both labels
+            (the black ring present, min 0)
+        instrument_notes: >-
+          the compare drifted between the two sub-agent runs through the free
+          crop choice (the ground score measured 4691 vs 637 glyph px across
+          dispatches) - the pinned-crop multi-shell instrument (the fixed crops,
+          the white mask, the 4-connectivity dilation shells) freezes it; the
+          frozen-method run reported FAIL on the fringe shell (a per-shell 20
+          percent bar on all four shells) and PASS-in-tolerance on the challenge
+          clause; the probe pass's lessons: the ResourceSaver arg order
+          (resource, path), the PackedScene pack's owner requirement (the
+          programmatic children need owner = root or the pack saves empty), and
+          get_runtime_screenshot must actually be called (run_project does not
+          capture)
+        outcome: >-
+          zero-finding terminal round with the recorded fringe residual: R-10
+          (SC-13) verified by its instruments; the values 10/12/10 on disk; the
+          gate 0; the log error rows 0

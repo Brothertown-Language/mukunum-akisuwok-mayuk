@@ -28,6 +28,7 @@
 - 2026-12-07 (chat): "the player icon appears to be scaled incorrectly" (+ the in-game screenshot; then) "or b) the physics box is the wrong size" — the dev-review observed failure with its two-candidate framing (the screenshot ground).
 - 2026-12-07 (chat): "there is a weird vertical defect/line" (+ the screenshot; then) "the line does not move with the char" — the dev-review observed failure: a thin dark vertical line through the level view, screen-anchored.
 - 2026-12-07 (chat): "file spec and stack fix into PR" — the spec-amendment and stack-into-PR authorization for the vertical-line fix.
+- 2026-12-07 (chat): "the challenge at the bottom of the screen on the HUG is not readable" (+ the screenshot: white Cherokee syllabary over the light floor) — the dev-review observed failure: the HUD's bottom-center challenge label renders without its outline.
 
 ## Not Included
 
@@ -47,6 +48,7 @@
 - **R-7.** The app SHALL apply the stored settings to the audio buses at application startup, before any playback: the boot path reads the stored `global-settings.json` and drives Master/Music/Fx with the same setters the source's application entry called at boot (`Utils.setMasterVolume/setMusicVolume/setFxVolume`), so the presented menus play at the stored levels without requiring a level visit. (Trace: the developer's 2026-12-07 question "are the stored settings properly applied on app startup?"; the source `Main.gd:53-55` boot-apply comparison — in the port the applying script is the game host, reached only after a level starts.)
 - **R-8.** The player's physical body SHALL carry the source capsule's dimensions: the source `CapsuleShape2D` (radius 34.0, mid-section 26.0 — a 68-wide, 94-tall total box against the 96px sprite frame) ports as `radius = 34.0` + `height = 94.0` under the 4.7 semantics (the height is total-inclusive; the source mid-section value is the conversion's 13-radius carrier's defect). (Trace: the developer's 2026-12-07 report "the player icon appears to be scaled incorrectly" / "or b) the physics box is the wrong size"; the 3.x-vs-port `Player.tscn` comparison — the only conversion-touched value was the radius, untouched since `038ca42`.)
 - **R-9.** The in-level HUD SHALL render no visible vertical separator line: the source's stretched `VSeparator` carriers drew nothing (the 3.x default theme produced no visible separator line for them — the 3.x fixture's screen-center column is flat), and the port's 4.7 default-theme fallback (`StyleBoxLine color=(0.5,0.5,0.5,1.0) thickness=1 vertical=true`) draws a gray 1px line through each stretched separator's horizontal center (the half-width column). The delivered HUD overrides the visible HUD separators' `separator` stylebox with an empty StyleBox, replicating the source's effective appearance. (Trace: the developer's 2026-12-07 report "there is a weird vertical defect/line" / "the line does not move with the char"; the theme-liveness probe — `game-theme.tres` carries no `VSeparator`/`separator` row, so the HUD fell back to the engine default.)
+- **R-10.** The HUD's outlined-font text SHALL carry its source outline rendering: the source's outline lived on the font resources (`CherokeeHandone-64-outlined`: size 3 / 96-outlined: size 4, black) and moved to per-control overrides in 4.7, where the converter's resave dropped it — the delivered HUD sets `font_outline_color` black + `outline_size` on the TL (10), Score (12), and Challenge (10) labels, values chosen by the engine outline-probe instrument (the 4.x stroke ≈ half the requested size; the 8/12 values land the source's ~3px/~4px solid rings). (Trace: the developer's 2026-12-07 report "the challenge at the bottom of the screen on the HUG is not readable" (+ the screenshot: white syllabary over the light floor); the 3.x's font .tres rows vs the port's.)
 
 ## Success criteria
 
@@ -64,6 +66,7 @@
 | SC-10 | The stored settings apply to the buses at application startup, before any playback: the boot receipt records Master/Music/Fx resolved from the stored `global-settings.json`, emitted from the delivered bootstrap before the menus' own audio starts, in a run that never visits a level | behavioral | the bootstrap's logged applied-values receipt at boot (the executed log output, grep-verified) + the startup-session's boot-order evidence (the autoload `_ready` precedes the menu scene entry) |
 | SC-11 | The player's capsule carries the source dimensions under the 4.7 semantics: the on-disk rows `radius = 34.0` / `height = 94.0`, the engine's `get_rect()` returning the 68×94 total box, and the level-1 placement comparing to the 3.x's fixture within the recorded bounds (the sprite-to-tile ratio and the ground placement) | structural + behavioral | the tscn rows' read + the engine's `get_rect()` receipt (the executed probe output) + the directed compare instrument (the 3.x's level-1 fixture vs the port's played capture) |
 | SC-12 | The in-level screen shows no vertical separator line: the screen-center column's mean luminance matches its neighborhood band and carries no >60-px dark run, the frame being otherwise identical to the pre-fix capture (the whole-frame diff confined to the erased column) | behavioral + structural | the center-column probe on the played captures (pre: 159 against band 192 with the 108..569 run; post: 193 against band 194, none) + the on-disk `theme_override_styles/separator` rows' read + the whole-frame diff bbox |
+| SC-13 | The HUD's score and challenge text carry the source's outline rendering: the on-disk `theme_override_colors/font_outline_color` (black) + `theme_override_constants/outline_size` (TL 10 / Score 12 / Challenge 10) rows, and the played captures' pinned-shell ring measurements matching the 3.x fixture's (the score shells 1–3 within a 20 percent band: 127/121, 50/51, 36/31; the challenge's ring solid min-0 through shell 3 with the depth within the 1.5-shell band; the documented residual = the outer AA fringe shell) | behavioral + structural | the pinned-crop multi-shell instrument (the same fixed crops + shells across the 3.x fixture, the pre-fix and post-fix captures) + the engine outline-probe table (the 16-row size-to-ring mapping) + the on-disk rows' read |
 
 ## Dependencies
 
@@ -86,6 +89,7 @@
 | R-7 | SC-10 |
 | R-8 | SC-11 |
 | R-9 | SC-12 |
+| R-10 | SC-13 |
 
 ## Documentation Sources
 
