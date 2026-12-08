@@ -79,11 +79,10 @@ func test_play_session_reaches_game_through_loader() -> void:
 
 func test_menu_family_standalone_renders_headless() -> void:
 	for path in [
-		"res://ui/menus/StartMenu.tscn",
-		"res://ui/menus/SelectGameSlot.tscn",
-		"res://ui/menus/OptionsMenu.tscn",
-		"res://ui/menus/HowToPlay.tscn",
-		"res://ui/menus/AboutMenu.tscn",
+		"res://scenes/menus/slot_select/slot_select.tscn",
+		"res://scenes/menus/options/options_menu.tscn",
+		"res://scenes/menus/how_to_play/how_to_play.tscn",
+		"res://scenes/menus/about/about_menu.tscn",
 	]:
 		var menu: Node = auto_free((load(path) as PackedScene).instantiate())
 		get_tree().root.add_child(menu)
@@ -106,7 +105,7 @@ func test_menu_family_standalone_renders_headless() -> void:
 
 func test_options_menu_sliders_persist_through_game_settings() -> void:
 	# writes land through the GameSettingsClass surface and survive a reopen
-	var menu: Node = auto_free((load("res://ui/menus/OptionsMenu.tscn") as PackedScene).instantiate())
+	var menu: Node = auto_free((load("res://scenes/menus/options/options_menu.tscn") as PackedScene).instantiate())
 	get_tree().root.add_child(menu)
 	await get_tree().process_frame
 	await get_tree().process_frame
@@ -117,7 +116,7 @@ func test_options_menu_sliders_persist_through_game_settings() -> void:
 	assert_float(saved["volume_master"]).is_equal(25.0)
 	menu.queue_free()
 	await get_tree().process_frame
-	var reload: Node = auto_free((load("res://ui/menus/OptionsMenu.tscn") as PackedScene).instantiate())
+	var reload: Node = auto_free((load("res://scenes/menus/options/options_menu.tscn") as PackedScene).instantiate())
 	get_tree().root.add_child(reload)
 	await get_tree().process_frame
 	await get_tree().process_frame
@@ -136,7 +135,7 @@ func test_save_slot_selection_feeds_the_play_session() -> void:
 	# tree, while the request holder crossing is the real one
 	var loader := get_tree().root.get_node("SceneLoader")
 	loader.debug_enabled = true
-	var menu: Node = auto_free((load("res://ui/menus/SelectGameSlot.tscn") as PackedScene).instantiate())
+	var menu: Node = auto_free((load("res://scenes/menus/slot_select/slot_select.tscn") as PackedScene).instantiate())
 	get_tree().root.add_child(menu)
 	await get_tree().process_frame
 	await get_tree().process_frame

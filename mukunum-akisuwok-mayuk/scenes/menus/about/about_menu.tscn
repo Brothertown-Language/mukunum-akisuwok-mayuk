@@ -1,12 +1,10 @@
 [gd_scene format=3 uid="uid://qdn1ex4sh8v1"]
 
-[ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="1"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-48.tres" id="2"]
-[ext_resource type="Script" uid="uid://cmd062a1fh7ga" path="res://ui/menus/AboutMenu.gd" id="3"]
+[ext_resource type="Script" uid="uid://cmd062a1fh7ga" path="res://scenes/menus/about/about_menu.gd" id="3"]
 [ext_resource type="Texture2D" uid="uid://nyg1q7twm55d" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="4"]
 [ext_resource type="Texture2D" uid="uid://05ewu2d0qwhu" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="5"]
 [ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="6"]
-[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://scenes/menus/menu_shell/menu_shell.tscn" id="8"]
 
 [node name="About" unique_id=1530819351 instance=ExtResource("8")]
 grow_horizontal = 2
@@ -34,11 +32,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Label" type="Label" parent="VBoxContainer/ScrollContainer/VBoxContainer" index="0" unique_id=1554848735]
+	theme_type_variation = &"Body"
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("2")
-theme_override_font_sizes/font_size = 64
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -61,11 +58,10 @@ flip_h = true
 flip_v = true
 
 [node name="Exit" type="Label" parent="VBoxContainer/HBox" index="2" unique_id=358447581]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1")
-theme_override_font_sizes/font_size = 48
 text = "Exit"
 vertical_alignment = 1
 
@@ -85,11 +81,10 @@ size_flags_horizontal = 4
 texture = ExtResource("6")
 
 [node name="Scroll" type="Label" parent="VBoxContainer/HBox" index="6" unique_id=2114201094]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1")
-theme_override_font_sizes/font_size = 64
 text = "Scroll up/down"
 horizontal_alignment = 1
 vertical_alignment = 1

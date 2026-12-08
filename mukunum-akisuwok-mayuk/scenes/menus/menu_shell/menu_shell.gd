@@ -1,6 +1,6 @@
 extends Control
 
-class_name BaseMenu
+class_name GameMenuShell
 
 @onready var _sfx:SoundFx = $_SoundFx
 @onready var _music:Music = $_Music
@@ -15,8 +15,6 @@ const MAIN_MENU_SCENE := "res://scenes/menus/main_menu/main_menu.tscn"
 func _init() -> void:
 	# loader-routed menu↔menu edge (#33 R-2 → #43 R-2/R-6): every sub-menu's
 	# main_menu edge returns to the template main menu
-	if self is StartMenu:
-		return
 	# guarded: a menu re-entering the tree never re-connects the edge (the
 	# duplicate-connect class the #43 trace recorded). 4.x is_connected takes
 	# only the signal name — the exact-callable check reads get_connections().
@@ -31,23 +29,6 @@ func _init() -> void:
 func _on_main_menu_requested() -> void:
 	# #43 R-2/R-6: a sub-menu presented by the template menu closes in place;
 	# standalone edges route the template main menu
-	var presenting := _find_presenting_main_menu()
-	if presenting != null:
-		MenuSwapFade.fade_to(func() -> void:
-			presenting._close_sub_menu())
-		return
-	MenuSwapFade.fade_to(func() -> void:
-		SceneLoader.load_scene(MAIN_MENU_SCENE))
-
-func _find_presenting_main_menu() -> MainMenu:
-	var n: Node = self
-	while n.get_parent() != null:
-		n = n.get_parent()
-		if n is MainMenu and n.get("sub_menu") == self:
-			return n
-	return null
-
-func _nav_to_start_menu() -> void:
 	MenuSwapFade.fade_to(func() -> void:
 		SceneLoader.load_scene(MAIN_MENU_SCENE))
 

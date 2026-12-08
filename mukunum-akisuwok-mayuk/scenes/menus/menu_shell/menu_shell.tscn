@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://bndxboa5slaw4"]
 
-[ext_resource type="Script" uid="uid://du8b3uawoms4b" path="res://ui/menus/BaseMenu.gd" id="1"]
-[ext_resource type="Theme" uid="uid://uln5clc04dsg" path="res://themes/menu-theme.tres" id="1_28ea1"]
-[ext_resource type="PackedScene" path="res://ui/backdrops/backdrop.tscn" id="2"]
+[ext_resource type="Script" uid="uid://du8b3uawoms4b" path="res://scenes/menus/menu_shell/menu_shell.gd" id="1"]
+[ext_resource type="Theme" uid="uid://fehfkeagche4" path="res://themes/game_theme.tres" id="1_k24ry"]
+[ext_resource type="PackedScene" path="res://scenes/menus/menu_shell/backdrop.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="4"]
 [ext_resource type="PackedScene" path="res://audio/Music.tscn" id="5"]
 
-[node name="BaseMenu" type="Control" unique_id=1373658872]
+[node name="GameMenuShell" type="Control" unique_id=1373658872]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("1_28ea1")
+theme = ExtResource("1_k24ry")
 script = ExtResource("1")
 
 [node name="backdrop" parent="." unique_id=821501464 instance=ExtResource("2")]

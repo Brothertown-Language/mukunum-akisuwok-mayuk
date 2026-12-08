@@ -24,7 +24,7 @@ static func fade_to(swap: Callable) -> void:
 
 static func _spawn() -> MenuSwapFade:
 	var tree := Engine.get_main_loop() as SceneTree
-	var layer: MenuSwapFade = (load("res://ui/menus/menu_swap_fade.tscn") as PackedScene).instantiate()
+	var layer: MenuSwapFade = (load("res://scenes/menus/menu_swap_fade.tscn") as PackedScene).instantiate()
 	tree.root.add_child(layer)
 	return layer
 

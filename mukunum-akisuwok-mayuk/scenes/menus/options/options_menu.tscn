@@ -1,10 +1,8 @@
 [gd_scene format=3 uid="uid://pjwqmje46v7n"]
 
-[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="1"]
-[ext_resource type="Script" uid="uid://boi47hc0gpvc8" path="res://ui/menus/OptionsMenu.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://scenes/menus/menu_shell/menu_shell.tscn" id="1"]
+[ext_resource type="Script" uid="uid://boi47hc0gpvc8" path="res://scenes/menus/options/options_menu.gd" id="2"]
 [ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="3"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="4"]
-[ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="5"]
 [ext_resource type="Texture2D" uid="uid://65y10208ixu7" path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" id="6"]
 [ext_resource type="Texture2D" uid="uid://btb7ke4id08jr" path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" id="7"]
 [ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="8"]
@@ -33,11 +31,9 @@ layout_mode = 2
 size_flags_vertical = 3
 
 [node name="Settings" type="Label" parent="VBox" index="1" unique_id=1827653430]
+	theme_type_variation = &"Title"
 layout_mode = 2
 size_flags_horizontal = 6
-theme_override_fonts/font = ExtResource("4")
-theme_override_font_sizes/font_size = 128
-theme_override_styles/normal = ExtResource("3")
 text = "Settings"
 
 [node name="VSeparator_2" type="VSeparator" parent="VBox" index="2" unique_id=1332651242]
@@ -181,11 +177,10 @@ flip_h = true
 flip_v = true
 
 [node name="Instructions_1" type="Label" parent="VBox/HBox" index="2" unique_id=1084931977]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 64
 text = "Exit"
 vertical_alignment = 1
 
@@ -205,11 +200,10 @@ size_flags_horizontal = 4
 texture = ExtResource("8")
 
 [node name="Instructions_2" type="Label" parent="VBox/HBox" index="6" unique_id=1090827095]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 64
 text = "Select"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -229,11 +223,10 @@ layout_mode = 2
 texture = ExtResource("7")
 
 [node name="Instructions_3" type="Label" parent="VBox/HBox" index="10" unique_id=1829965208]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 8
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 64
 text = "Adjust"
 horizontal_alignment = 2
 vertical_alignment = 1
