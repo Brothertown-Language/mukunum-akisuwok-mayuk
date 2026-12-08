@@ -10,7 +10,7 @@
 
 **Alternatives Considered & Why Discarded.**
 - *Deck-level adoption only* — discarded: the `.opencode/` deck checkout is read-only in this repo by design; deck changes route through the deck's upstream governance (a separate work order). The repo's own AGENTS.md files are the living-guidance surfaces this repo carries today.
-- *Extend the pre-commit hook (`scripts/validate-commit.sh`) with a working-tree check* — discarded for this change: the developer's directive marks the SOP in agent guidance; a hook change alters the enforcement surface (the `ci-boundary`/commit gate machinery) and was not asked for; the commit-time `git status` review is the standing mechanical check agents run now.
+- *Extend the pre-commit hook (`.agents/scripts/validate-commit.sh`) with a working-tree check* — discarded for this change: the developer's directive marks the SOP in agent guidance; a hook change alters the enforcement surface (the `ci-boundary`/commit gate machinery) and was not asked for; the commit-time `git status` review is the standing mechanical check agents run now.
 - *One combined section in the root file only* — discarded: the engine-regeneration class is project-specific content (font caches, theme sub-ids, sidecars, all under the project tree); the Godot project's own AGENTS.md is the surface whose folder's work the class governs, per the repo's AGENTS.md scoping rule (guidance lives per folder so it is in scope where the work happens).
 
 **Key Design Decisions.** The rule is normative at session level rather than mechanical at hook level (the developer's request marked it SOP in agent files); the disposition duality is exactly two states (committed with the owning work, or reverted deliberately with the ground recorded) — "parked unstaged", "left for review", and "deferred to the developer" are dispositions the rule names out; the engine-regen class is enumerated in the project file rather than open-ended ("regenerating files that should be tracked"), so future agents can classify a file against a list, not a judgement without ground.
@@ -20,7 +20,7 @@
 ## 2. Not Included
 
 - The `.opencode/` deck — read-only in this repo; deck-level SOP adoption rides the deck's own upstream governance (a separate work order), and this spec's rule is repo-scoped until then.
-- A pre-commit-hook or CI enforcement extension (`scripts/validate-commit.sh` check row, CI gate) — the SOP's commitment-time `git status` review is the rule's mechanical check now; enforcement machinery was not requested and would change the gate surface.
+- A pre-commit-hook or CI enforcement extension (`.agents/scripts/validate-commit.sh` check row, CI gate) — the SOP's commit-time `git status` review is the rule's mechanical check now; enforcement machinery was not requested and would change the gate surface.
 - Backfilling the two motivating files' historical regen content as separate PRs — the #50 cycle's composition already carried that state tracked (the developer's requirement was applied to that cycle in place; this spec carries the rule forward, not the retroactive PR).
 - Any change to the store's `.issues` pointer handling — pointer currency rides the existing store tooling and the parent's pointer-capture precedent.
 
