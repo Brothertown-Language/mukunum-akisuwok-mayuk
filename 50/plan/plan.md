@@ -33,11 +33,13 @@ template addon, the two style-box `.tres` resources) is out of this plan.
   launched via `./launch.sh` when live sessions are needed (Xvfb display
   SOP); every authoring batch's returned output is reviewed against the
   expected output (an expected-output call returning empty is a failed call)
-  and the engine console checked for compile/runtime errors. Non-engine
-  files (the project doc row, the probe/test file, repo-root checker) route
-  through the normal edit tools. `nodes/PackedScenes.gd` and
-  `test/P4WiredLoopProbe.gd` are engine script files: their edits route
-  through gdmcp too.
+  and the engine console checked for compile/runtime errors. The only
+  non-engine surface the items edit through the normal edit tools is the
+  project doc row (item 7 — `mukunum-akisuwok-mayuk/AGENTS.md`; markdown,
+  not an engine file); every `.gd` file under the project tree — including
+  `nodes/PackedScenes.gd`, `test/P4WiredLoopProbe.gd`, and the P5 probe
+  files — routes through gdmcp. The repo-root checker is a holding state
+  (item 5), not an edit surface: no item edits it.
 - **Theme of record (delivered):** `themes/game_theme.tres` (#49, PR #54) —
   variations: `Body` (Label, 48), `Prompt` (Label, 64, gray ink),
   `SlotButton` (Button, 64), `Title` (Label, 128, `normal` = title-bar
@@ -123,9 +125,11 @@ and revertable.
   item 5) plus grep of the entry's `ext_resource` rows, the flow script's
   loader string, and `PackedScenes.gd`'s preload strings for the migrated
   paths, plus the interior-row leg: grep of every moved scene's
-  `ext_resource` rows for `ui/menus/` and `nodes/SlotButtonNode` literals
+  `ext_resource` rows for the moved-path token class —
+  `ui/menus/…(tscn|gd)` scene/script paths and `nodes/SlotButtonNode` —
   returning no rows (the stale-reference leg of SC-4 verified at the item
-  that owns the move).
+  that owns the move; the retained `ui/menus/*.tres` style-box ext rows and
+  the backdrop PNG row correctly fall outside that class).
 
 ### Item 2 — theme re-point (SC-5)
 
@@ -217,12 +221,15 @@ and revertable.
   strands a class reference in the still-present shell script between
   items, an unparseable window); every StartMenu reference swept and updated
   or removed — the full test-suite surface: `test/P4WiredLoopProbe.gd`'s
-  menu-path list (the retired `res://ui/menus/StartMenu.tscn` row replaced
-  by the migrated slot-select / framework paths per edge case 1) and its
-  run-time `load()` sites outside that list (`res://ui/menus/OptionsMenu.tscn`
+  menu-path list, whose five `ui/menus/` rows resolve as a class — the
+  retired `res://ui/menus/StartMenu.tscn` row replaced per edge case 1 (the
+  route asserting the current flow) and the four family rows
+  (SelectGameSlot/OptionsMenu/HowToPlay/AboutMenu) re-pointed to the
+  migrated paths — together with the probe's run-time `load()` sites
+  outside that list (`res://ui/menus/OptionsMenu.tscn`
   at its slider-persistence rows, `res://ui/menus/SelectGameSlot.tscn` at
-  its save-slot row), plus `test/P5LaunchProbeTest.gd`'s
-  `res://ui/menus/SelectGameSlot.tscn` row and `test/P5MenuAudioProbe.gd`'s
+  its save-slot row), and `test/P5LaunchProbeTest.gd`'s
+  `res://ui/menus/SelectGameSlot.tscn` row, and `test/P5MenuAudioProbe.gd`'s
   `res://ui/menus/BaseMenu.tscn` row — all re-pointed to the migrated paths
   (`BaseMenu.tscn` → the moved `menu_shell.tscn`; `load()` rows fail at run
   time only, so they may wait for this sweep and no compile breakage sits
