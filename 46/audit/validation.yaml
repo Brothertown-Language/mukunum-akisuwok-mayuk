@@ -227,7 +227,8 @@ implementation:
           challenge's ring solid min-0 through shell 3 with the depth inside the
           1.5-shell band
         findings:
-          - the residual: the outer AA fringe shell - the score's shell4 mean 80
+          - >-
+            the residual: the outer AA fringe shell - the score's shell4 mean 80
             against the ground's 49 and the challenge's ring one shell shallow -
             the single-outline_size seesaw (the probe's rows: 14 solidifies
             shell4 but darkens shell1 beyond the band) bounds it as the
@@ -280,7 +281,8 @@ implementation:
           the tree is paused while real keys do - an instrument-quirk note, not
           a game defect
         findings:
-          - the gate's transient failure (P5LaunchProbeTest's world.level == 1)
+          - >-
+            the gate's transient failure (P5LaunchProbeTest's world.level == 1)
             was a live-store coupling, not a code regression: GameSlot.new(1)
             reads the shared user:// slot record, whose level the playing
             sessions advance (1.json: level 2); the test's assertion now reads
