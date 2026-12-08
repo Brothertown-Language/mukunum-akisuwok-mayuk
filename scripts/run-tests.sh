@@ -48,9 +48,13 @@ if [ "$import_status" -ne 0 ]; then
   exit "$import_status"
 fi
 
+# The suite run binds a real audio driver (#53): bare --headless binds the
+# Dummy driver, under which the audibility probes' bus-peak instrument reads
+# only the driver floor — the flag selects the real audio server while the
+# run stays fully headless (no display opened).
 "$STAGE_PROJECT/addons/gdUnit4/runtest.sh" \
   --godot_binary "$GODOT_BIN" \
-  --headless --ignoreHeadlessMode -c \
+  --headless --audio-driver PulseAudio --ignoreHeadlessMode -c \
   -a "res://test"
 exit_code=$?
 
