@@ -192,7 +192,18 @@ is one concern, independently verifiable, committable, and revertable.
   gdUnit suite (R-8's stated test route; unchanged tier) plus fact checks.
 - **Instrument**: `bash scripts/run-tests.sh` (exit code + report file);
   `git diff --name-only <base>..HEAD` swept for `.uid` entries and for the
-  sidecar duty; the SC-1 find inventory compares.
+  sidecar duty; the SC-1 find inventory compares. **Pre-existing-failure
+  carve-out (recorded re-evaluation pass, 2026-12-08):** the trunk baseline
+  runs red in `test/P5MenuAudioProbe.gd` (2 cases) — a pre-existing defect
+  outside this part's scope, root-caused and dispositioned to fix issue
+  `mukunum-akisuwok-mayuk#53` (the harness forces Godot's Dummy audio
+  driver; the probes' bus-peak instrument cannot pass under it — executed
+  A/B evidence on the ticket; the review-capture WAV rides its evidence
+  folder). The gate's bar: every suite green except the two dispositioned
+  probe cases, zero failures in the change's areas (fonts/themes/project
+  setting), and no NEW failure versus the baseline record; the two cases
+  re-verify when #53's fix lands. A failure outside the dispositioned set
+  is a finding to fix before the PR.
 
 ## Dependency order
 

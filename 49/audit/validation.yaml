@@ -137,3 +137,32 @@ plan:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+
+implementation:
+  - round: 1
+    date: "2026-12-08"
+    kind: "re-evaluation pass (implement card rule 4, record-only — no reviewer dispatch)"
+    discovery: >-
+      The pre-implementation baseline (scripts/run-tests.sh, committed runner,
+      clean trunk 5eb6667, four deterministic runs) is red: 2 of 35 cases in
+      test/P5MenuAudioProbe.gd (the audibility assertions read the silence
+      floor). Report_128 precedent (2026-12-07, green) ran the identical
+      content and code; content diff = none.
+    root_cause: >-
+      scripts/run-tests.sh invokes the engine with bare --headless, which
+      binds Godot's Dummy audio driver; under it get_bus_peak_volume_left_db
+      reads the silence floor while streams play (executed A/B evidence:
+      with --audio-driver PulseAudio forced, same headless invocation, the
+      identical suite reads the blip at -17.38 dB and test 1 passes). The
+      probes' instrument is incapable of passing under the committed
+      harness — an instrument/environment capability gap, not a content
+      regression.
+    plan_amendment: >-
+      Item 6's instrument gained the pre-existing-failure carve-out: the two
+      P5MenuAudioProbe cases are dispositioned to fix issue #53 (filed
+      2026-12-08, root cause + review-capture WAV attached to the ticket's
+      evidence folder); the gate's green bar applies to every other suite
+      and to the change's areas; the dispositioned cases re-verify when
+      #53's fix lands.
+    spec_amendment: "no-revision — SC-7's text stands; the pre-existing-failure disposition is the PR gate's own remediated-or-filed-fix rule applied at the gate, evidenced by the filed #53"
+    blocker_disposition: "dispositioned; the #49 cycle proceeds (items 1-6) with the carve-out in force"
