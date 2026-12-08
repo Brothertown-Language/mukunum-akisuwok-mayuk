@@ -1,0 +1,92 @@
+# [SPEC] Part 4 — assembly: the dead-file deletions, the whole-tree gates, the display-parity capture suite, and the parity record
+
+## 1. Intent and Executive Summary
+
+**Problem Statement.** After #49/#50/#51, the point's work is scattered across parallel parts and two classes of residue remain: (a) the dead files — the 9 per-size wrapper font resources plus the predecessor theme — still exist though no live surface references them, and (b) no corpus-level instrument has demonstrated the point's display contract: the delivered chrome preserved, the design's size ladder rendered at the donor art values through the new system, and the whole tree carrying zero per-node font overrides and zero dead references.
+
+**Root Cause / Motivation.** The distributed ownership deliberately parked deletions here (no mid-chain dangling-reference window for parts running in parallel) and the developer's process contract ends with the directing agent reviewing assembled results — instruments must exist for that review to be evidence rather than assertion. The developer's display-parity contract ("display parity based on the modern 4.x recommendations", minor pixel deltas accepted) needs one executed record stating per-site parity and the accepted deltas.
+
+**Approach Chosen.** This part executes on the assembled chain: it deletes the dead files (`themes/menu-theme.tres`, the 8 wrapper `.tres` resources, `fonts/data/`'s wrapper `.tres`), runs the whole-tree structural gates (zero font references, zero per-node font/size/outline-stylebox rows in game-owned surfaces, `fonts/` holding exactly the `.ttf` + `.import`), captures the five presentation screens at the 1080p design baseline under the launcher (with 4K and 720p presence checks per the SOP display discipline), executes the per-site parity record (donor art values ↔ live engine read-backs ↔ captured pixels ↔ accepted deltas), and runs the full committed suite as the point's closing bar.
+
+**Alternatives Considered & Why Discarded.**
+- *Each part deletes the resources it references* — discarded: `-48` is referenced by both #50's and #51's surfaces; split deletion collides or double-deletes; single ownership here is the clean seam.
+- *Defer deletion to general hygiene* — discarded: dead files ship in the PR and the mandate says dead code is deleted as part of the change that orphans it; the point is that change.
+- *1080p-only captures* — discarded: the SOP display-check discipline verifies 4K/1080p/720p; `canvas_items` scaling behavior is part of the display contract #46's 4K triage already caught once.
+
+**Key Design Decisions.** The gate scope for "zero per-node overrides" is the game-owned trees (`scenes/`, `ui/` minus the content-art dirs, `fonts/`, `themes/`) — the vendored template addon's own internal rows are consumption surface, not this point's files. The parity record's accepted-delta rows record what the point's design already accepts (dropped 3.x spacing compensations; renderer raster/metric differences; `HudOverlay`'s legacy 1px outline). Evidence artifacts (captures, parity table, gate outputs, suite report) store under this record's store evidence root.
+
+**User Intent / Original Prompt.** Dated 2026-12-07, this session: "break this down into a set of proper specs… and when they are all done you review the results for any issues needing additional specs or correction." / "we need display parity that is based on the modern 4.x recommendations for proper modern Godot." / "minor pixel size differences are in scope" / "none of the naming needs to remain the same across all resources and scripts."
+
+## 2. Not Included
+
+- Any scene/theme authoring beyond the deletions this part owns — #49/#50/#51 own every edit before this part runs.
+- New defect repair — gate failures route to the directing agent's review, which files or extends specs (umbrella R-5); this part's own scope is instruments + deletions only.
+- Audio and save-machinery surfaces — the ledger.
+
+## 3. Requirements
+
+- R-1. The dead files SHALL be deleted after #50/#51's gates confirm their surfaces reference none: `themes/menu-theme.tres`, `fonts/CherokeeHandone-{48,64,96,128}{,-outlined}.tres` (8 files), and `fonts/data/`'s wrapper `.tres` — leaving `fonts/` as exactly `cherokee_handone.ttf` (+ its `.import` sidecar, tracked). The `cherokee_handone.ttf.ttf`/data indirection SHALL end as a single direct import.
+- R-2. Whole-tree gates SHALL hold: zero `CherokeeHandone-` wrapper references and zero `menu-theme.tres` references across all game-owned `*.gd|*.tscn|*.tres|project.godot`; zero `theme_override_fonts` and `theme_override_font_sizes` rows across game-owned `*.tscn`; `themes/` holding exactly `game_theme.tres`.
+- R-3. The five presentation surfaces SHALL be captured as rendered pixels under the launcher at the 1080p design baseline — main menu, slot select, how-to-play, about, and the HUD in its game context — with 4K and 720p presence checks at the SOP discipline; each capture is a file stored under this record's evidence root.
+- R-4. A parity record SHALL be executed and stored: per text site, the donor art value, the live engine read-back (liveness-consistent probe), the capture's demonstration, and the accepted-delta rows (spacing-derived line-height shifts, renderer metric/raster differences, `HudOverlay`'s legacy outline absence vs. the donor's 1px default) — the record stating explicitly which deltas the design accepts and why.
+- R-5. The full committed gdUnit suite SHALL run green as the closing bar; engine-file work routes through gdmcp with `.uid` sidecars tracked; the acceptance pack (this record's instruments' outputs) is what the directing agent's final review consumes.
+
+## 4. Success criteria
+
+| ID | Criterion | Class | Instrument |
+|---|---|---|---|
+| SC-1 | `fonts/` holds exactly the `.ttf` and `.import`; `fonts/data/` no longer exists; the 8 wrapper resources and `menu-theme.tres` are absent | structural | `find mukunum-akisuwok-mayuk/fonts -type f` + `test` checks for the deleted paths |
+| SC-2 | Whole-tree gates green: zero wrapper/`menu-theme` references; zero `theme_override_fonts`/`theme_override_font_sizes` rows in game-owned `.tscn`; single theme file | structural | the R-2 grep sweep's outputs stored as gate logs under this record's evidence root |
+| SC-3 | The five surfaces' captures exist at 1080p, with 4K and 720p presence checks, captured via the launcher under gdmcp's engine session | behavioral | the capture files present under the evidence root with the launcher session log; each capture showing the surface at its expected composition |
+| SC-4 | The parity record exists, executed: every text site carries donor value ↔ read-back ↔ capture, and the accepted-delta rows are stated | behavioral | the parity record file under the evidence root; each row's read-back produced by the liveness-consistent probe output |
+| SC-5 | The full committed suite runs green on the assembled chain | behavioral | `bash scripts/run-tests.sh` report under `mukunum-akisuwok-mayuk/reports/report_N/` with zero failing tests |
+
+## 5. Dependencies
+
+| Reference | Relationship | Status |
+|---|---|---|
+| #49 | The theme of record whose file set this part makes final (`menu-theme.tres` deletion) | pending (part of the point) |
+| #50 + #51 | Their zero-reference gates precede this part's deletions; their migrated surfaces are this part's capture subjects | pending |
+| #48 | Umbrella; the directing agent's final review consumes this part's acceptance pack | satisfied |
+| #43/#46 (delivered) | The flow and look contracts the captures verify hold | satisfied |
+| #44 (delivered) | Its capture-methodology precedent (side-by-side rendered evidence) | satisfied |
+
+## 6. Traceability
+
+| Requirement | SC |
+|---|---|
+| R-1 | SC-1 |
+| R-2 | SC-2 |
+| R-3 | SC-3 |
+| R-4 | SC-4 |
+| R-5 | SC-5 |
+
+## 7. Documentation Sources
+
+| Source | Type | Location | Verification |
+|---|---|---|---|
+| Current trunk wrapper-file set (`fonts/*.tres` 8 files + data wrapper; theme file) | code | mukunum-akisuwok-mayuk/fonts, themes | read live 2026-12-07 |
+| SOP display-check discipline (4K default launch, three SOP sizes) | repo doc | AGENTS.md root (engine tooling); docs/godotengine-directory.md | read live 2026-12-07 |
+| #46 delivered record (the accepted-look base its captures hold stable) | store spec | .issues/46/spec.md | read live 2026-12-07 |
+| Donor art values (per-site sizes / outlines / colors) | code (read-only sibling) | ../NumbersMaze.godot/{ui,nodes,fonts} | read live 2026-12-07 (2026-12-07/08 session) |
+
+## 8. Cost Frame
+
+This part is the point's most expensive single step — one launcher session for the capture suite, the grep sweeps, the deletions, and the full suite run (tens of minutes). Every cheaper alternative (sampling captures, skipping a size, deferring deletions) leaves the point's display contract unverified or ships dead files; the developer's contract makes the full pack the acceptance surface.
+
+## 9. Edge Cases
+
+| Condition | Expected behavior | Resolution |
+|---|---|---|
+| A capture shows a chrome delta outside the accepted-delta rows (e.g. a template widget changed where a preserved row was dropped) | The pack flags it; the directing agent triages to a spec (umbrella R-5) — no silent acceptance, no silent repair | R-5 + the acceptance pack's explicit delta rows |
+| A deleted path still resolves at run time (a stale `.godot/` cache row) | The gates grep tree sources; the import cache regenerates headlessly; a residual cache row is cache state, not a source reference | #34's reports/import lifecycle; cache is transient |
+| The capture session's display differs between sizes and reveals a scaling divergence | The SOP discipline's purpose: a finding at review, not a gate failure to negotiate | The dev-review precedent (#46's 4K triage) |
+| The parity record's read-back and the capture disagree (probe says 64, pixels say otherwise) | The pixels rule — a probe's returned value is never render evidence; the mismatch is a finding | The liveness ruling's rendered-pixels clause |
+
+## 10. Completion gate
+
+Every success criterion above passes before this part — and with it the point — is complete; partial implementation is not permitted.
+
+---
+
+🤖 OpenCode (ollama-cloud/glm-5.3-flash)
