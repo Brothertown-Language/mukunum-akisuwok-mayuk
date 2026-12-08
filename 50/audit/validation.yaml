@@ -219,3 +219,31 @@ spec:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+plan:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da91d21c4ffeU10pWHTINgy1HR)"
+    verdict: FAIL
+    findings:
+      - class: "14 / surface coverage — item 1's reference-carriage enumeration and instrument omitted the family scenes' interior ext_resource/script-binding rows (per-scene script rows, BaseMenu instance rows in the four sub-scenes + StartMenu, the shell's backdrop row, the slot scene's packed-scene row, the button scene's own script row); an implementer following the literal GREEN breaks every family scene at item 1"
+        remediation: "item 1's carriage enumerates the interior-row set and its instrument gained the interior-row grep leg"
+      - class: "14 / surface coverage — the test suite's run-time load() rows to moved paths (P4 probe's non-list sites 109/120/139; P5LaunchProbeTest 29; P5MenuAudioProbe 34) sat outside every item's enumerated surface, leaving item 8's suite red by construction"
+        remediation: "item 5's deliverable enumerates the test-surface rows (P4 non-list sites + both P5 files) and its instrument carries the zero-rows test/ leg"
+      - class: "5 / internal inconsistency — item 6's GREEN could not satisfy SC-7's own zero-row BaseMenu grep: the shell scene's root node-name row (name=\"BaseMenu\") is a literal BaseMenu row in scenes/menus/ no named change touched"
+        remediation: "item 6 carries the root node-name reword with its safety ground (no external row references the root by that name)"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da91725c1ffeRz0fuc8F2y3YiY)"
+    verdict: FAIL
+    findings:
+      - class: "3 / unreal instrument — item 1's interior-row leg swept `ui/menus/` broadly, which the retained title-bar style-box ext rows (options scene line 5, entering through the ProgressBars' fills) make unpassable in any required state; the row is permanent by design (the spec forbids moving the .tres)"
+        remediation: "the leg re-scoped to the moved-path token class (`ui/menus/…(tscn|gd)`, `nodes/SlotButtonNode`), matching SC-4's zero-object; the retained .tres ext rows and the backdrop PNG row fall outside it"
+      - class: "5 / internal inconsistency — item 5's deliverable enumerated the probe sweep short of its own zero-rows test/ instrument: the menu-path list's four non-StartMenu rows (SelectGameSlot/OptionsMenu/HowToPlay/AboutMenu, lines 83-86) appear in no named change"
+        remediation: "the deliverable now states the whole list's resolution — StartMenu's row replaced per edge case 1, the four family rows re-pointed as a class"
+      - class: "5 / internal inconsistency — the execution surface's non-engine edit-route bucket carried the probe/test .gd file (already routed to gdmcp two lines earlier) and listed the checker as an edit surface though no item edits it"
+        remediation: "the bucket now names the project doc row as the only non-engine edit surface; every .gd routes through gdmcp; the checker stated as holding state, not an edit surface"
+  - round: 3
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da910f013ffeE6BfEE6utLfY6d)"
+    verdict: PASS
+    findings: []
