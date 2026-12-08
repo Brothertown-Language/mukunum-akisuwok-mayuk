@@ -6,7 +6,7 @@ Implements the validated record `mukunum-akisuwok-mayuk#60`: the committed gdUni
 
 ## 2. Execution surface
 
-Repository: `Brothertown-Language/mukunum-akisuwok-mayuk` (session root `/home/muksihs/git/mukunum-akisuwok-mayuk`). Branch: the `git-workflow-branch` card's feature branch off fresh trunk (naming intent: `feature/60-runner-audio-capture`); base tip recorded at creation. Environment facts the items depend on (verified live 2026-12-08, this session): `pactl`, `pw-record`, `pw-dump` at `/usr/bin`; `pw-dump` libpipewire 1.6.2; no null-sink modules loaded at baseline; the PulseAudio driver binding (#53) in the runner's gdUnit invocation; the #36 copy-back block computing the fresh report number; pipewire's graph carrying the sink's node id. Executed runs of this plan are the documented runner's own runs (never windowed routes, never the main display); each run's teardown gates are the rig's own (no idle module survives). The scratch failing probe (item 5) is an ephemeral-class artifact — created for the run, removed by the same instrument, never committed.
+Repository: `Brothertown-Language/mukunum-akisuwok-mayuk` (session root `/home/muksihs/git/mukunum-akisuwok-mayuk`). Branch: the scope's single feature branch per the git-workflow-branch card's rule 1 — the authorization scope is the developer's one message ('Approved for PR: #56, #51') as extended by the inclusion directive ('the work needs to be included'): issues #56, #51, #60 share one branch (named after the scope's primary issue: `feature/56-launcher-opencode-fence`), carrying one squashed commit per issue at the review surface; the base tip is recorded at creation per the card's provenance step.
 
 ## 3. Items
 

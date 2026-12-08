@@ -6,7 +6,7 @@ Implements the validated record `mukunum-akisuwok-mayuk#56`: `launch.sh`'s bundl
 
 ## 2. Execution surface
 
-Repository: `Brothertown-Language/mukunum-akisuwok-mayuk` (session root `/home/muksihs/git/mukunum-akisuwok-mayuk`). Branch: the `git-workflow-branch` card's feature branch off fresh trunk (naming intent: `feature/56-launcher-opencode-fence`); base tip recorded at creation per the card's provenance step. Environment facts the items depend on: the vendored engine + MCP plugin answer on `:9080` when the launcher runs (`scripts/provision-godot.sh` provisioned — verified this session); the platform's session markers (`OPENCODE`, `OPENCODE_SESSION_ID`) are live in every session child (the #56 record's 2026-12-08 verification); the launcher's engine boot runs under Xvfb by default (#43). Engine boot runs of this plan are controlled launcher sessions, stopped at the plan's own teardown gates (the cleanup ruling keeps no idle editor).
+Repository: `Brothertown-Language/mukunum-akisuwok-mayuk` (session root `/home/muksihs/git/mukunum-akisuwok-mayuk`). Branch: the scope's single feature branch per the git-workflow-branch card's rule 1 — the authorization scope is the developer's one message ('Approved for PR: #56, #51') as extended by the inclusion directive ('the work needs to be included'): issues #56, #51, #60 share one branch (named after the scope's primary issue: `feature/56-launcher-opencode-fence`), carrying one squashed commit per issue at the review surface; the base tip is recorded at creation per the card's provenance step.
 
 ## 3. Items
 
