@@ -99,3 +99,14 @@ spec:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+
+plan:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9a36f3affe7oA8WJC1WE8PvW)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (current-state assertion failing its own exhaustiveness check)"
+        finding: "Item 2's RED grep clause 'any of the seven variation names over the project resolves nothing' false as written - template/plugin text carries unrelated Title/Prompt hits no item removes"
+        remediation: "the clause scoped to the tree's theme resources - the current theme of record menu-theme.tres carries none of the seven names"

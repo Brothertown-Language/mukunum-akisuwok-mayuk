@@ -89,9 +89,10 @@ is one concern, independently verifiable, committable, and revertable.
   carried at its current values (preservation is the change; only R-2..R-4's
   named rows apply their pinned values), with the stylebox sub-resources and
   icons those families reference brought whole.
-- **RED**: `themes/game_theme.tres` does not exist in the tree; a grep for any
-  of the seven variation names over the project resolves nothing; the project
-  setting still names `themes/menu-theme.tres`.
+- **RED**: `themes/game_theme.tres` does not exist in the tree; the current
+  theme of record `themes/menu-theme.tres` carries no variation of any of
+  the seven R-3 names (the variation system exists nowhere in the tree's
+  theme resources); the project setting still names `themes/menu-theme.tres`.
 - **GREEN**: the `gdmcp` resource-authoring call producing the complete
   `Theme`; verification is the instrument set below, remediated in place if
   any named pinned value or consumer-rule row is off.
