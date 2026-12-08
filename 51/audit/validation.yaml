@@ -39,3 +39,16 @@ spec:
       - class: "traceability + incapable instrument (R-3 falsely traced to SC-1)"
         finding: "the theme binding re-point - the batch's central mechanism - verified by existence checks only"
         remediation: "the binding-row grep added to SC-5; the R-3 row re-pointed to SC-5"
+
+  - round: 3
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabc0e37dffe0DiSDARROGa54N)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (round-2 remediation not landed; the binding re-point unverifiable)"
+        finding: "R-3's theme binding had no instrument; a dropped binding row leaves every gate passing (the project setting serves the same rows)"
+        remediation: "SC-1 carries the binding-row grep (game_theme present, menu-theme absent) beside its file gates"
+      - class: "ambiguous criterion (the instruction labels' per-node ink rows with no stated fate)"
+        finding: "the five Instructions labels' theme_override_colors/font_color rows: keep or remove undecidable from the artifact; the Body variation carries the same black so removal preserves the look"
+        remediation: "R-2/SC-2 resolved: all theme_override_colors rows leave (the variations own ink); the grep extended"
