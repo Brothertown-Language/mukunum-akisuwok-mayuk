@@ -113,3 +113,18 @@ spec:
       - class: "incapable instrument + traceability gap (binding re-point objects)"
         finding: "SC-5 grepped options_menu for a binding it does not carry and never grepped menu_shell, the actual named re-point object"
         remediation: "the re-point legs re-scoped to menu_shell + the entry; the options scene's inheritance note stated"
+  - round: 5
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabe87950ffeongeZu0RbQNIci)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (texture-sidecar half of the uid model false)"
+        finding: "the wording claimed no sidecar files exist for textures; tracked .import sidecars exist and the sibling #49 manages one"
+        remediation: "the uid model restated: scene uids embedded (no .tscn.uid anywhere); texture .import sidecars tracked (none moves this part); script .uid sidecars the moved class"
+      - class: "internal contradiction (edge-case row posits a sidecar class the spec says does not exist)"
+        finding: "edge row 4 conditioned on a moved scene's .uid sidecar"
+        remediation: "the row reconditioned on a moved file's uid references"
+      - class: "fabricated claims (shared-reference set overstated)"
+        finding: "the HUD seam bullet said two shared style-box resources; the HUD tree references exactly one (title-bar)"
+        remediation: "the bullet restated to the single shared resource"
