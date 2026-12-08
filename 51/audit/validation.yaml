@@ -68,3 +68,19 @@ spec:
       - class: "fabricated claims (the HudOverlay 1px legacy-delta premise)"
         finding: "the edge row premised a donor-baked 1px outline on Paused; donor and delivered both render none - no delta exists"
         remediation: "the row replaced with the parity-exact statement; #52's accepted-delta list dropped the phantom row in the same workflow"
+
+  - round: 5
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabb92343ffe1X1qJJUhvm7wzx)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (SC-4 misses the segment-form path builder)"
+        finding: "the checker's resolver builds the old path from segments - no ui/hud/PlayerHud literal; the literal sweep misses it; a trailing action-demand clause was not a runnable check"
+        remediation: "a segment-form grep added over the checker script; the action-demand clause removed"
+      - class: "layout non-conformance (cost frame not per-SC)"
+        finding: "section 8 carried grouped costs with one skipping cost"
+        remediation: "per-SC economics stated, acting and skipping per criterion"
+      - class: "decomposition (SC-6 double-covers SC-2's check)"
+        finding: "the retained-row check existed in both SC-2 and SC-6; R-4's verification double-counted"
+        remediation: "SC-6 removed; R-4 maps to SC-2 and SC-3"

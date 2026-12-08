@@ -40,9 +40,8 @@
 | SC-1 | The pinned files exist at `scenes/hud/player_hud.tscn/.gd` (+ the script's `.uid` sidecar; scene uids ride embedded), with the scene's root `theme` binding row pointing at `res://themes/game_theme.tres` and no `menu-theme` row; the HUD scene/script tree vacates `ui/hud/` | structural | `find mukunum-akisuwok-mayuk/scenes/hud -type f`; grep of `scenes/hud/player_hud.tscn` for `themes/game_theme` (rows present) and `menu-theme` (no rows); `find mukunum-akisuwok-mayuk/ui/hud -name 'PlayerHud.tscn' -o -name 'PlayerHud.gd*'` returning an empty set |
 | SC-2 | The migrated scene carries zero per-node font/size/outline rows and states the R-2 variation roles at the named nodes; the R-4 retained rows stand | structural | grep of `scenes/hud/player_hud.tscn` for `theme_override_fonts\|theme_override_font_sizes\|theme_override_colors\|outline_size` (no rows); grep for each `theme_type_variation` (rows at TL, Challenge, Score, Paused, Instructions_1..5); grep for the retained `theme_override_styles/normal` row binding `title-bar-style-box.tres` (a row present) |
 | SC-3 | In a live gdmcp session, each text node's effective size and outline read back at the R-5 delivered values through the engine lookup (liveness-consistent) | behavioral | executed editor-script probe listing each node's read-back size/outline; empty output is a failed call |
-| SC-4 | Zero references to the old HUD paths remain repo-wide (outside store/history and engine-managed cache), across code, scenes, project rows, configs, and the checker scripts | structural | repo-wide grep (excluding `.godot/`, `reports/`, `.issues/`) for `ui/hud/PlayerHud` over `*.gd|*.tscn|*.py|project.godot` returning no rows; the checker scripts (`scripts/check_p4_presentation.py` among them) update their surfaces in the same change |
+| SC-4 | Zero references to the old HUD paths remain repo-wide (outside store/history and engine-managed cache), across code, scenes, project rows, configs, and the checker scripts | structural | repo-wide grep (excluding `.godot/`, `reports/`, `.issues/`) for `ui/hud/PlayerHud` over `*.gd|*.tscn|*.py|project.godot` returning no rows; a segment-form sweep of the checker script — grep of `scripts/check_p4_presentation.py` for `"hud"` (no rows; the run-time resolver builds the path from segments, which the literal sweep misses) |
 | SC-5 | The committed gdUnit suite runs green on the chain carrying this part | behavioral | `bash scripts/run-tests.sh` from the repo root; zero failing tests in the report |
-| SC-6 | The retained styling state stands: the Paused label's `theme_override_styles/normal` row binds `title-bar-style-box.tres` | structural | grep of `scenes/hud/player_hud.tscn` for the retained row + its resource path (rows present) |
 
 ## 5. Dependencies
 
@@ -60,7 +59,7 @@
 | R-1 | SC-1 |
 | R-2 | SC-2, SC-3 |
 | R-3 | SC-1, SC-5 |
-| R-4 | SC-2, SC-6 |
+| R-4 | SC-2, SC-3 |
 | R-5 | SC-3, SC-5 |
 | R-6 | SC-4 |
 
@@ -76,7 +75,13 @@
 
 ## 8. Cost Frame
 
-The instruments are greps (seconds), one live engine session probe (minutes), and one suite run. Skipping the effective-value probe risks landing the HUD on rows that resolve differently than the delivered look (the exact transposition class already observed on menus); the probe is the cheap guard the delivered look needs.
+Per-SC verification economics:
+
+- SC-1 (tree + binding gates): acting costs a find, two greps, and one find-emptiness check (seconds); skipping it risks a scene carrying a stale or absent theme binding — the batch's central mechanism — passing unobserved.
+- SC-2 (row-removal greps + retained row): acting costs a grep pass (seconds); skipping it lets a per-node font/size/ink row or a missing variation row survive unseen — the exact defect class this part fixes.
+- SC-3 (effective-value read-backs): acting costs one launcher-session probe (minutes); skipping it means the delivered outline/size look verified as text only — the delivered values were established by rendered review, and text can lie.
+- SC-4 (reference sweep): acting costs two greps (seconds); skipping it strands an old-path reference until a run-time or checker-run error surfaces it — the checker's resolver crashing is the discovered-late shape.
+- SC-5 (binding + suite): acting costs one grep (in SC-1) plus one suite run (minutes); skipping the run lets a HUD regression into the committed suite pass unobserved.
 
 ## 9. Edge Cases
 
