@@ -6,3 +6,19 @@ comments:
     AGENTS.md. This ticket''s work cycle owns the harness change (scripts/run-tests.sh
     + --audio-driver PulseAudio) and the focus-hook finding''s fix.'
   timestamp: '2026-12-08T16:28:30+00:00'
+- type: internal
+  body: 'Triage 2026-12-08: verdict — actionable work; work-entry conversion executed.
+    The pre-triage freshness gate ran (root repo pulled/checkout at remote trunk tip
+    0ceb8ea; no registered submodules — no .gitmodules; the .issues mount is the store
+    worktree, not a gitlink) and the defect is currency-verified at the post-sync
+    trunk tip (scripts/run-tests.sh gdUnit invocation still bare --headless, no --audio-driver).
+    Search-before-filing: no open spec covers the requirement; harness spec #3 is
+    delivered-closed (delivered-target naming gate — this dispatch names #53, so conversion
+    proceeds on #53 itself); #34/#36 closed records cover different behavior classes.
+    The record converts in place into the governing spec (.issues/53/spec.md rewritten
+    under the spec-structure standard; retitled [SPEC] form; label needs-approval
+    retained per store convention for approval-awaiting specs). One spec warranted:
+    single-repo scope, all touched files under the root repo path prefix. No routing-supersession
+    closure: the converted record IS the governing spec and stays open pending the
+    fix.'
+  timestamp: '2026-12-08T17:00:12+00:00'
