@@ -1,0 +1,40 @@
+{
+  "item": 1,
+  "date": "2026-12-08",
+  "red_receipt": {
+    "pre_exists_src_ttf": "true",
+    "pre_exists_dst_ttf": "false"
+  },
+  "green_receipt": {
+    "tool": "gdmcp tool-call --apply --allow-open-world execute_editor_script",
+    "output": [
+      "pre_exists_src_ttf=true",
+      "pre_exists_dst_ttf=false",
+      "rename_ttf_err=0",
+      "rename_import_err=0",
+      "scan_started"
+    ],
+    "note": "first attempt failed compile (DirAccess.rename() non-static in 4.7 - console parse error: 'Cannot call non-static function rename()'); corrected to DirAccess.rename_absolute per the edit-verification discipline"
+  },
+  "sidecar_after": {
+    "uid": "uid://b6fxanjut6lw4",
+    "source_file": "res://fonts/cherokee_handone.ttf",
+    "dest_files": "res://.godot/imported/cherokee_handone.ttf-685700e1d0beddec52a2a4b8540acac8.fontdata"
+  },
+  "editor_uid_mapping": {
+    "tool": "gdmcp get_resource_uid_info resource_path=res://fonts/cherokee_handone.ttf",
+    "uid": "uid://b6fxanjut6lw4",
+    "has_uid_mapping": true,
+    "resolved_path": "res://fonts/cherokee_handone.ttf"
+  },
+  "console": "errors after the batch: 0 (editor logs checked)",
+  "instrument": {
+    "find_Cherokee": [
+      "fonts/CherokeeHandone-128-outlined.tres", "fonts/CherokeeHandone-128.tres",
+      "fonts/CherokeeHandone-48.tres", "fonts/CherokeeHandone-64-outlined.tres",
+      "fonts/CherokeeHandone-64.tres", "fonts/CherokeeHandone-96-outlined.tres",
+      "fonts/CherokeeHandone-96.tres", "fonts/data/CherokeeHandone-data.tres"
+    ],
+    "find_new": ["fonts/cherokee_handone.ttf", "fonts/cherokee_handone.ttf.import"]
+  }
+}
