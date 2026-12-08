@@ -1,0 +1,67 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac31f27effeAzb1cxGrsEq5jt)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "feasibility (+ fabricated claims, internal contradiction)"
+        finding: "R-2 named a font resource path that does not exist and no requirement created it; the Not Included scope row overclaimed the edit surface"
+        remediation: "the rename operation added to R-2 (fonts/data/CherokeeHandone.ttf -> fonts/cherokee_handone.ttf with sidecar); the assets/fonts duplicate disposition routed to #52"
+      - class: "fabricated claims (wrong counts on current-state assertions)"
+        finding: "the font-inventory counts (9 wrappers, 14 files) misstated the trunk; verified: 8 wrapper .tres (7 fonts/ + 1 data/) and 11 typeface-describing files"
+        remediation: "problem statement restated to the verified inventory"
+      - class: "ambiguous criterion + incapable instrument + completeness prong"
+        finding: "R-1's Editor-prefix-only removal clause left non-Editor editor-derivative families (GraphEdit*, GraphNode*, GraphEditMinimap, FileDialog, ProjectSettingsEditor, ToolButton) undecided"
+        remediation: "R-1(a) rewritten as the consumer rule over shipped-project surfaces; SC-3 re-scoped to per-family consumer sweeps"
+      - class: "traceability + incapable instrument (gap analysis)"
+        finding: "R-1(b) carried-row preservation prong carried no instrument; a dropped or value-changed carried row was undetectable by the SC set"
+        remediation: "SC-6 added: the script-extracted (type,row)->value preservation row-diff"
+      - class: "internal contradiction (sections disagree)"
+        finding: "two edge-case resolutions cited a carried-row inventory SC-2 never stated"
+        remediation: "resolutions re-cited to the row-diff criterion"
+      - class: "traceability + decomposition"
+        finding: "R-7 bundled three mandates (uid tracking, gdmcp routing, test route) with one process-pointer traceability row; two clauses sat outside the completion gate"
+        remediation: "split into R-7 (.uid tracking, instrumented by SC-8) and R-8 (gdmcp route + test route, traceable through SC-5/SC-7)"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac2cf14effebLii2hC1EFFk2s)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "invented requirement (+ fabricated claims, problem fit)"
+        finding: "the Title variation pinned font_color Color(0,0,0,1) — no developer statement, donor fact (light ink on the red 9patch), or delivered fact (theme default ink 0.8/0.8075/0.8275) grounds a title recolor"
+        remediation: "the Title color row dropped; the variation states size + stylebox only, rendering the preserved theme-default ink"
+  - round: 3
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac2681a1ffelUyRO2Lb1aZ6yR)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "self-containment violation (loop history in body)"
+        finding: "a validation-loop progress clause (fresh-context re-verification note) lived inside the section-7 verification cell; the validation record owns loop history, never the spec body"
+        remediation: "the clause removed; the cell states the verification method and date only"
+  - round: 4
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac203a7bffezcZLYi8TopVgkb)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "layout non-conformance (cost frame not per-SC)"
+        finding: "the section-8 economics covered skipping costs for three of the eight SCs only; the standard mandates per-SC statements"
+        remediation: "the cost frame rewritten one entry per SC, acting cost and skipping cost stated for each"
+  - round: 5
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac1a86b1fffzZLYi8To)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (negation claim failing its own exhaustiveness check)"
+        finding: "the residue claim called FileDialog zero-consumed while the spec's own sweep scope finds two in-tree consumers (the template installer dialog, the gdUnit settings hook)"
+        remediation: "the consumer rule pinned to shipped-runtime surfaces (game content trees + flow-consumed template content), editor-time tooling excluded; FileDialog's disposition restated by rule with its consumers named"
+      - class: "fabricated claims (supporting census misstating the reference state)"
+        finding: "the no-dangles claim said all remaining references live in scenes; two classes do not (the old theme's WindowDialog row, wrapper->data internal rows)"
+        remediation: "the census restated to the three reference classes, all held whole until #52's set deletion"
+    structural_reevaluation:
+      outcome: "sound"
+      grounds: "the count trigger fired (fifth revision); the examination found the artifact's structure not the defect - the rounds' findings are each distinct, progressively narrower factual corrections (layout conformance, an invented value, process text, two factual claims), none recurring across rounds; the decomposition, seams, and pinned-vocabulary shape match the point's design; the loop resumes in place"
