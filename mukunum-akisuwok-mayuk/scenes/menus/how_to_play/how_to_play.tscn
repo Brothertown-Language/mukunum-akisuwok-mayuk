@@ -1,10 +1,8 @@
 [gd_scene format=3 uid="uid://bdcthqvl8kmm1"]
 
-[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="1"]
-[ext_resource type="Script" uid="uid://w8h2pxf3r15v" path="res://ui/menus/HowToPlay.gd" id="2"]
-[ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://scenes/menus/menu_shell/menu_shell.tscn" id="1"]
+[ext_resource type="Script" uid="uid://w8h2pxf3r15v" path="res://scenes/menus/how_to_play/how_to_play.gd" id="2"]
 [ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="5"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-48.tres" id="5_58yf2"]
 [ext_resource type="Texture2D" uid="uid://nyg1q7twm55d" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="6"]
 [ext_resource type="Texture2D" uid="uid://05ewu2d0qwhu" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="7"]
 
@@ -42,7 +40,6 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_colors/default_color = Color(0, 0, 0, 1)
-theme_override_fonts/normal_font = ExtResource("4")
 theme_override_styles/normal = SubResource("2")
 theme_override_styles/focus = SubResource("1")
 bbcode_enabled = true
@@ -91,11 +88,10 @@ flip_h = true
 flip_v = true
 
 [node name="Exit" type="Label" parent="VBoxContainer/HBox" index="2" unique_id=1665870750]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_58yf2")
-theme_override_font_sizes/font_size = 48
 text = "Exit"
 vertical_alignment = 1
 
@@ -115,11 +111,10 @@ size_flags_horizontal = 4
 texture = ExtResource("5")
 
 [node name="Scroll" type="Label" parent="VBoxContainer/HBox" index="6" unique_id=1628574184]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_58yf2")
-theme_override_font_sizes/font_size = 64
 text = "Scroll up/down"
 horizontal_alignment = 1
 vertical_alignment = 1

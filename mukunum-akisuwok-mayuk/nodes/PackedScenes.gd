@@ -8,11 +8,10 @@ class_name PackedScenesScript
 
 const FadeOutIn:PackedScene = preload("res://nodes/FadeOutIn.tscn")
 
-const StartMenu:PackedScene = preload("res://ui/menus/StartMenu.tscn")
-const SelectGameSlot:PackedScene = preload("res://ui/menus/SelectGameSlot.tscn")
-const HowToPlay:PackedScene = preload("res://ui/menus/HowToPlay.tscn")
-const OptionsMenu:PackedScene = preload("res://ui/menus/OptionsMenu.tscn")
-const AboutMenu:PackedScene = preload("res://ui/menus/AboutMenu.tscn")
+const SelectGameSlot:PackedScene = preload("res://scenes/menus/slot_select/slot_select.tscn")
+const HowToPlay:PackedScene = preload("res://scenes/menus/how_to_play/how_to_play.tscn")
+const OptionsMenu:PackedScene = preload("res://scenes/menus/options/options_menu.tscn")
+const AboutMenu:PackedScene = preload("res://scenes/menus/about/about_menu.tscn")
 
 const PlayerFireball:PackedScene = preload("res://player/PlayerFireball.tscn")
 const DieExplosion:PackedScene = preload("res://nodes/DieExplosion.tscn")

@@ -1,4 +1,4 @@
-extends BaseMenu
+extends GameMenuShell
 
 class_name OptionsMenu
 

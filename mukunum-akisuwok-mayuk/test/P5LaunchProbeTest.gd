@@ -26,7 +26,7 @@ func test_assembled_launch_menu_start_game_back_to_menu() -> void:
 	# mode — P4's composition — so no live scene swap lands in the test tree)
 	var loader := get_tree().root.get_node("SceneLoader")
 	loader.debug_enabled = true
-	var slot_menu: Node = auto_free((load("res://ui/menus/SelectGameSlot.tscn") as PackedScene).instantiate())
+	var slot_menu: Node = auto_free((load("res://scenes/menus/slot_select/slot_select.tscn") as PackedScene).instantiate())
 	get_tree().root.add_child(slot_menu)
 	await get_tree().process_frame
 	await get_tree().process_frame

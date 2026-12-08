@@ -31,7 +31,7 @@ func test_sfx_chain_audible_through_shared_listener() -> void:
 	# the R-6 chain: the shared menu base carries the listener; the move
 	# effect plays and the Fx bus's peak rides above the audibility bound
 	_controlled_levels()
-	var menu: Node = auto_free((load("res://ui/menus/BaseMenu.tscn") as PackedScene).instantiate())
+	var menu: Node = auto_free((load("res://scenes/menus/menu_shell/menu_shell.tscn") as PackedScene).instantiate())
 	get_tree().root.add_child(menu)
 	await get_tree().process_frame
 	assert_object(menu.get_node_or_null("MenuListener")).is_not_null()

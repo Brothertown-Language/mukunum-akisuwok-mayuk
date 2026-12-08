@@ -15,7 +15,7 @@ func _ready() -> void:
 	# (R-8: confirm_new_game=false and the buttons hidden and unwired keep
 	# their guards early-returning)
 	super._ready()
-	# the 3.x's boot focus: the source's StartMenu starts focused on Play
+	# the 3.x's boot focus: the source's start menu starts focused on Play
 	# (#53 R-4: the boot focus lands before the move hooks connect, so the
 	# menu's opening focus never blips)
 	%NewGameButton.grab_focus()
@@ -35,7 +35,7 @@ func _ready() -> void:
 func new_game() -> void:
 	# R-1: the play action routes the game's slot-select surface; the R-15 fade spans the swap
 	MenuSwapFade.fade_to(func() -> void:
-		SceneLoader.load_scene("res://ui/menus/SelectGameSlot.tscn"))
+		SceneLoader.load_scene("res://scenes/menus/slot_select/slot_select.tscn"))
 
 # the sub-menu opens defer a frame after the prior sub-menu's teardown so a
 # mid-setup controller clone cannot race the freed menu's removal (R-9)
@@ -62,7 +62,7 @@ func _open_sub_menu_deferred(menu: PackedScene) -> void:
 	_open_sub_menu(menu)
 
 func _physics_process(_delta: float) -> void:
-	# the 3.x StartMenu's input semantics on the framework's focus model (R-2's
+	# the 3.x start menu's input semantics on the framework's focus model (R-2's
 	# gamepad carry): the pad navigates the menu and activates the focused entry
 	# (up/down wrap as the source did), and btn_select jumps to Quit and quits
 	# from there — the source's select-to-quit behavior carried

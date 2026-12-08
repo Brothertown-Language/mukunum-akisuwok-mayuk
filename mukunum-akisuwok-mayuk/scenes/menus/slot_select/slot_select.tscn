@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://brjqlfn3km22j"]
 
-[ext_resource type="PackedScene" path="res://nodes/SlotButtonNode.tscn" id="1"]
-[ext_resource type="Script" uid="uid://kebopm1etnf4" path="res://ui/menus/SelectGameSlot.gd" id="2"]
-[ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="3"]
-[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/menus/slot_select/game_slot_button.tscn" id="1"]
+[ext_resource type="Script" uid="uid://kebopm1etnf4" path="res://scenes/menus/slot_select/slot_select.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://scenes/menus/menu_shell/menu_shell.tscn" id="8"]
 
 [node name="SelectGameSlot" unique_id=711695552 instance=ExtResource("8")]
 script = ExtResource("2")
@@ -74,20 +73,18 @@ size_flags_horizontal = 3
 size_flags_vertical = 6
 
 [node name="Select" type="Label" parent="VBoxContainer/HBoxContainer_2" index="0" unique_id=289955694]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
-theme_override_fonts/font = ExtResource("3")
-theme_override_font_sizes/font_size = 64
 text = "[A] Select Slot"
 horizontal_alignment = 1
 
 [node name="Erase" type="Label" parent="VBoxContainer/HBoxContainer_2" index="1" unique_id=1154242761]
+	theme_type_variation = &"Prompt"
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
-theme_override_fonts/font = ExtResource("3")
-theme_override_font_sizes/font_size = 64
 text = "[Y] Erase Slot"
 horizontal_alignment = 1
 
