@@ -127,3 +127,15 @@ spec:
       - class: "internal contradiction + gap analysis (the parity record's Paused row has no producing capture)"
         finding: "the Paused overlay renders only while the game is paused (visible=false at ready; unhidden only in the pause path) while the enumerated six-capture suite exercises only the HUD's gameplay state - the HudOverlay rung's parity row was unproducible and the corpus-level display promise diverged from the criteria for that state (#46's delivered contract carried it as a rendered-parity surface)"
         remediation: "the HUD leg extended to both states (two files): the approach, R-3, and SC-3 name the gameplay and paused captures, the Paused parity row riding the paused-state capture"
+  - round: 10
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9ce22a6ffeWAD8x6UroXhIWz)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (the unhiding mechanism misattributed)"
+        finding: "R-3's parenthetical attributed the overlay's unhiding to PlayerHud.gd (which only hides); the sole unhider is main/Main.gd's pause handler (_on_World_pause_level line 145)"
+        remediation: "the parenthetical restated to the verified mechanism"
+      - class: "layout non-conformance (the cost frame pooled, not per-SC)"
+        finding: "the paragraph aggregate lacked the mandated per-SC economics (SC-4 absent entirely)"
+        remediation: "per-SC statements written for SC-1..SC-5, each with acting and skipping costs, matching the sibling records' validated form"
