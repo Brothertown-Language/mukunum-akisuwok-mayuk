@@ -201,3 +201,15 @@ spec:
       - class: "internal contradiction / ambiguous criterion (the Not-Included flow-script clause vs the comment-token sweep)"
         finding: "the flow-script bullet's 'only path strings and scene references' collides with R-6/SC-4's bare StartMenu token hits in the delivered contract comments (lines 18/54)"
         remediation: "the clause extended to the comments' StartMenu token refresh (the script's behavior contract stands)"
+  - round: 12
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9ef8f70ffe7MlrdGYZDVCerK)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "internal contradiction / self-containment (dangling SC-5..SC-8 references)"
+        finding: "the round-11 remediation's index-sliced SC-4 rewrite cut the SC-5..SC-8 rows from the table while the traceability, cost-frame, and edge-case consumers survived - five requirements traced to undefined instruments"
+        remediation: "the four rows restored byte-exact from the store's own git history (the store rule's agent-owned repair on discovery, preserving content byte-exactly except the defect); the slicing defect noted for the loop's authoring discipline"
+      - class: "incapable instrument (the stylebox binding check cannot run as a bare literal grep)"
+        finding: "the binding rows carry ExtResource(N) ids - the path literal lives only on the ext_resource row, so the stated grep returns the one ext row (excluded by its own expected set) and never the three fill rows; the same mechanism flaw sat in SC-5's clause on every theme_override_styles/normal bind (verified)"
+        remediation: "SC-2's stylebox clauses and SC-5's same-class clause restated as the two-step ext-id resolution (extract the ext id, match binding rows), with the SC-5 fix noted as the finding's verified-ground extension"
