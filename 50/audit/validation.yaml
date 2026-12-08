@@ -189,3 +189,15 @@ spec:
       - class: "internal contradiction (the dependency row carried the superseded parallel wording)"
         finding: "the #51 row's 'parallel after #49' status described an ordering the umbrella's serialized R-3 supersedes (#50 and #51 run serialized through the shared checker-script seam)"
         remediation: "the status cell re-worded: #51 implements after this part; the two seams are unaffected by the ordering; the confirming round follows"
+  - round: 11
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9f56745ffek0sBIMRyHA1Wob)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument + blast radius (the checker surface invisible to the gate, its by-design state unexcepted)"
+        finding: "SC-4's grep set excluded *.py while the root-tooling checker carries registered menu-path and StartMenu rows whose full update is the #51 handoff by the serialized design; R-6/R-7/SC-4 demanded them zero at this part's close with no disposition row and no mention of the file"
+        remediation: "R-6/SC-4 carry the checker-handoff exception (umbrella #48's R-3); SC-4's instrument gained the *.py sweep naming the handoff state plus the verified zero other .py token hits; the dependency row names the third seam; the docs row cites the checker surface"
+      - class: "internal contradiction / ambiguous criterion (the Not-Included flow-script clause vs the comment-token sweep)"
+        finding: "the flow-script bullet's 'only path strings and scene references' collides with R-6/SC-4's bare StartMenu token hits in the delivered contract comments (lines 18/54)"
+        remediation: "the clause extended to the comments' StartMenu token refresh (the script's behavior contract stands)"
