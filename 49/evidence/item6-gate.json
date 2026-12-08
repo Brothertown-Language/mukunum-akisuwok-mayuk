@@ -1,0 +1,28 @@
+{
+  "item": 6,
+  "date": "2026-12-08",
+  "suite_gate": {
+    "instrument": "bash scripts/run-tests.sh (committed runner, import-isolated) from the repo root",
+    "report": "reports/report_133/",
+    "summary": "35 test cases | 0 errors | 2 failures",
+    "failing_classname": "P5MenuAudioProbe",
+    "gate_bar": "green except the two dispositioned pre-existing probe cases (fix issue #53, root-caused: the runner binds Godot's Dummy audio driver; the audibility probes' bus-peak instrument cannot pass under it — executed A/B evidence on the ticket; the review-capture WAV recorded there)",
+    "change_area_failures": 0
+  },
+  "sc1_inventories": {
+    "fonts": [
+      "fonts/CherokeeHandone-128-outlined.tres","fonts/CherokeeHandone-128.tres","fonts/CherokeeHandone-48.tres",
+      "fonts/CherokeeHandone-64-outlined.tres","fonts/CherokeeHandone-64.tres","fonts/CherokeeHandone-96-outlined.tres",
+      "fonts/CherokeeHandone-96.tres","fonts/cherokee_handone.ttf","fonts/cherokee_handone.ttf.import",
+      "fonts/data/CherokeeHandone-data.tres"
+    ],
+    "themes": ["themes/game_theme.tres","themes/menu-theme.tres"],
+    "matches_spec_exact_lists": true
+  },
+  "sc8_sidecar_sweep": {
+    "branch_tracked_files": ["AGENTS.md", ".issues", "mukunum-akisuwok-mayuk/fonts/CherokeeHandone-64-outlined.tres", "mukunum-akisuwok-mayuk/fonts/cherokee_handone.ttf", "mukunum-akisuwok-mayuk/fonts/cherokee_handone.ttf.import", "mukunum-akisuwok-mayuk/project.godot", "mukunum-akisuwok-mayuk/themes/game_theme.tres"],
+    "uid_finding": "no .uid files generated (this codebase's uid convention: .tres uids ride inline in the resource headers — the theme and the backfilled wrapper carry inline uids; the .ttf's uid rides its .import sidecar — both tracked)",
+    "bonus": "the wrapper's engine-backfilled inline uid resolved a pre-existing dangling-uid warning in ui/hud/PlayerHud.tscn:7 (the scene's ext_resource uid now matches the wrapper's recorded uid)"
+  },
+  "editor_lifecycle": "the editor instance stopped at the engine work's end (SOP): godot pid 2547357, xvfb-run 2547326, Xvfb :99 2547341 all terminated; :9080 released; no idle engine survives the report"
+}
