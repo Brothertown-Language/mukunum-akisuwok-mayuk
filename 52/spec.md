@@ -6,14 +6,14 @@
 
 **Root Cause / Motivation.** The distributed ownership deliberately parked deletions here (no mid-chain dangling-reference window for parts running in parallel) and the developer's process contract ends with the directing agent reviewing assembled results — instruments must exist for that review to be evidence rather than assertion. The developer's display-parity contract ("display parity based on the modern 4.x recommendations", minor pixel deltas accepted) needs one executed record stating per-site parity and the accepted deltas.
 
-**Approach Chosen.** This part executes on the assembled chain: it deletes the dead files (`themes/menu-theme.tres`, the 8 wrapper `.tres` resources, `fonts/data/`'s wrapper `.tres`), runs the whole-tree structural gates (zero font references, zero per-node font/size/outline-stylebox rows in game-owned surfaces, `fonts/` holding exactly the `.ttf` + `.import`), captures the six presentation screens (main menu, slot select, how-to-play, about, options, HUD in game) at the 1080p design baseline under the launcher (with 4K and 720p presence checks per the SOP display discipline), executes the per-site parity record (donor art values ↔ live engine read-backs ↔ captured pixels ↔ accepted deltas), and runs the full committed suite as the point's closing bar.
+**Approach Chosen.** This part executes on the assembled chain: it deletes the dead files (`themes/menu-theme.tres`, the seven per-size wrapper `.tres`, `fonts/data/`'s wrapper `.tres`, the unreferenced `assets/fonts/CherokeeHandone.ttf` duplicate, and `ui/hud/PlayerHud-StyleBoxFlat.tres`), runs the whole-tree structural gates (zero font references, zero per-node font/size/outline-stylebox rows in game-owned surfaces, `fonts/` holding exactly the `.ttf` + `.import`), captures the six presentation screens (main menu, slot select, how-to-play, about, options, HUD in game) at the 1080p design baseline under the launcher (with 4K and 720p presence checks per the SOP display discipline), executes the per-site parity record (donor art values ↔ live engine read-backs ↔ captured pixels ↔ accepted deltas), and runs the full committed suite as the point's closing bar.
 
 **Alternatives Considered & Why Discarded.**
 - *Each part deletes the resources it references* — discarded: `-48` is referenced by both #50's and #51's surfaces; split deletion collides or double-deletes; single ownership here is the clean seam.
 - *Defer deletion to general hygiene* — discarded: dead files ship in the PR and the mandate says dead code is deleted as part of the change that orphans it; the point is that change.
 - *1080p-only captures* — discarded: the SOP display-check discipline verifies 4K/1080p/720p; `canvas_items` scaling behavior is part of the display contract #46's 4K triage already caught once.
 
-**Key Design Decisions.** The gate scope for "zero per-node overrides" is the game-owned trees (`scenes/`, `ui/` minus the content-art dirs, `fonts/`, `themes/`) — the vendored template addon's own internal rows are consumption surface, not this point's files. The parity record's accepted-delta rows record what the point's design already accepts (dropped 3.x spacing compensations; renderer raster/metric differences). Evidence artifacts (captures, parity table, gate outputs, suite report) store under this record's store evidence root.
+**Key Design Decisions.** The gate scope for "zero per-node overrides" is the game-owned trees (`scenes/`, `ui/` minus the two PNG-content directories (`ui/backdrops/` — its PNG files, and `ui/9patch/`; the backdrop scene lives under `scenes/menus/menu_shell/` after #50), `fonts/`, `themes/`) — the vendored template addon's own internal rows are consumption surface, not this point's files. The parity record's accepted-delta rows record what the point's design already accepts (dropped 3.x spacing compensations; renderer raster/metric differences). Evidence artifacts (captures, parity table, gate outputs, suite report) store under this record's store evidence root.
 
 **User Intent / Original Prompt.** Dated 2026-12-07, this session: "break this down into a set of proper specs… and when they are all done you review the results for any issues needing additional specs or correction." / "we need display parity that is based on the modern 4.x recommendations for proper modern Godot." / "minor pixel size differences are in scope" / "none of the naming needs to remain the same across all resources and scripts."
 
@@ -21,14 +21,14 @@
 
 - Any scene/theme authoring beyond the deletions this part owns — #49/#50/#51 own every edit before this part runs.
 - New defect repair — gate failures route to the directing agent's review, which files or extends specs (umbrella R-5); this part's own scope is instruments + deletions only.
-- Audio and save-machinery surfaces — the ledger.
+- Audio and save-machinery surfaces — the umbrella #48's recorded ledger (sequenced future points).
 
 ## 3. Requirements
 
 - R-1. (Engine-file work routes through gdmcp with the repo's `.uid` discipline; the acceptance pack is the umbrella #48's final-review consumer, not this part's deliverable.) The dead files SHALL be deleted after #50/#51's gates confirm their surfaces reference none: `themes/menu-theme.tres`, `fonts/CherokeeHandone-{48,64,96,128}.tres` and `fonts/CherokeeHandone-{64,96,128}-outlined.tres` (7 files), and `fonts/data/`'s wrapper `.tres`, and the unreferenced `assets/fonts/CherokeeHandone.ttf` duplicate and `ui/hud/PlayerHud-StyleBoxFlat.tres` — leaving `fonts/` as exactly `cherokee_handone.ttf` (+ its `.import` sidecar, tracked). The `fonts/data/` indirection SHALL end: #49's rename leaves the single direct import at `fonts/cherokee_handone.ttf`, and this part's deletions remove the wrapper set that used to indirection it.
 - R-2. Whole-tree gates SHALL hold: zero `CherokeeHandone-` wrapper references and zero `menu-theme.tres` references across all game-owned `*.gd|*.tscn|*.tres|project.godot`; zero `theme_override_fonts` and `theme_override_font_sizes` rows across game-owned `*.tscn`; `themes/` holding exactly `game_theme.tres`.
-- R-3. The six presentation surfaces SHALL be captured as rendered pixels under the launcher at the 1080p design baseline — main menu, slot select, how-to-play, about, and the HUD in its game context — with 4K and 720p presence checks at the SOP discipline; each capture is a file stored under this record's evidence root.
-- R-4. A parity record SHALL be executed and stored: per text site, the donor art value, the live engine read-back (liveness-consistent probe), the capture's demonstration, and the accepted-delta rows (spacing-derived line-height shifts, renderer metric/raster differences) — the record stating explicitly which deltas the design accepts and why.
+- R-3. The six presentation surfaces SHALL be captured as rendered pixels under the launcher at the 1080p design baseline — main menu, slot select, how-to-play, about, options, and the HUD in its game context — with 4K and 720p presence checks at the SOP discipline; each capture is a file stored under this record's evidence root.
+- R-4. A parity record SHALL be executed and stored: one row per migrated text node (the site universes pinned by #50's and #51's R-2 node enumerations, consuming #49's pinned values by reference), each row carrying the donor art value, the live engine read-back (liveness-consistent probe), the capture's demonstration, and the accepted-delta rows (spacing-derived line-height shifts, renderer metric/raster differences) — the record stating explicitly which deltas the design accepts and why.
 - R-5. The full committed gdUnit suite SHALL run green as the closing bar.
 
 ## 4. Success criteria
@@ -38,7 +38,7 @@
 | SC-1 | `fonts/` holds exactly the `.ttf` and `.import`; `fonts/data/` no longer exists; the 7 wrapper resources, `menu-theme.tres`, the unreferenced `assets/fonts/CherokeeHandone.ttf` duplicate, and `ui/hud/PlayerHud-StyleBoxFlat.tres` are absent | structural | `find mukunum-akisuwok-mayuk/fonts -type f` + `test` checks for the deleted paths |
 | SC-2 | Whole-tree gates green: zero wrapper/`menu-theme` references; zero `theme_override_fonts`/`theme_override_font_sizes` rows in game-owned `.tscn`; single theme file | structural | the R-2 grep sweep's outputs stored as gate logs under this record's evidence root |
 | SC-3 | The six surfaces' captures exist at 1080p, with 4K and 720p presence checks, captured via the launcher under gdmcp's engine session | behavioral | the capture files present under the evidence root with the launcher session log; each capture showing the surface at its expected composition |
-| SC-4 | The parity record exists, executed: every text site carries donor value ↔ read-back ↔ capture, and the accepted-delta rows are stated | behavioral | the parity record file under the evidence root; each row's read-back produced by the liveness-consistent probe output |
+| SC-4 | The parity record exists, executed: one row per migrated text node per R-4's pinned universes, each carrying donor value ↔ read-back ↔ capture, with the accepted-delta rows stated | behavioral | the parity record file under the evidence root, its row count and rows compared against #50's and #51's R-2 node enumerations; each row's read-back produced by the liveness-consistent probe output |
 | SC-5 | The full committed suite runs green on the assembled chain | behavioral | `bash scripts/run-tests.sh` report under `mukunum-akisuwok-mayuk/reports/report_N/` with zero failing tests |
 
 ## 5. Dependencies
@@ -65,7 +65,7 @@
 
 | Source | Type | Location | Verification |
 |---|---|---|---|
-| Current trunk wrapper-file set (`fonts/*.tres` 8 files + data wrapper; theme file) | code | mukunum-akisuwok-mayuk/fonts, themes | read live 2026-12-07 |
+| Current trunk wrapper-file set (`fonts/` seven wrapper `.tres` + `fonts/data/`'s wrapper; theme file) | code | mukunum-akisuwok-mayuk/fonts, themes | read live 2026-12-07 |
 | SOP display-check discipline (4K default launch, three SOP sizes) | repo doc | AGENTS.md root (engine tooling); docs/godotengine-directory.md | read live 2026-12-07 |
 | #46 delivered record (the accepted-look base its captures hold stable) | store spec | .issues/46/spec.md | read live 2026-12-07 |
 | Donor art values (per-site sizes / outlines / colors) | code (read-only sibling) | ../NumbersMaze.godot/{ui,nodes,fonts} | read live 2026-12-07 (2026-12-07/08 session) |
