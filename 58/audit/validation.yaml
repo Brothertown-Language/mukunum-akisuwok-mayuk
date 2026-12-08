@@ -1,0 +1,14 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da835220affevCyIIdQzR97jxe)"
+    verdict: FAIL
+    findings:
+      - class: "9+2 / feasibility + fabricated claims (factual path error, twice)"
+        finding: "the spec cited scripts/validate-commit.sh, which does not exist in the repository; the tracked commit-gate script sits at .agents/scripts/validate-commit.sh (confirmed via git ls-files and the root AGENTS.md's build-command table)"
+        remediation: "both citations (Alternatives Considered, Not Included) corrected to the tracked path; the remote body's Out-of-scope row reconciled in the same workflow per the currency trigger"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da832195effeSWopdqT1yvHWun)"
+    verdict: PASS
+    findings: []
