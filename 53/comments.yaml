@@ -1,1 +1,8 @@
-comments: []
+comments:
+- type: internal
+  body: 'Filed by the #49 baseline diagnosis session 2026-12-08; root cause is executed
+    in-engine evidence (A/B/C variants recorded under .issues/53/evidence/ and the
+    ticket body). The routed-audio review-capture SOP is documented in the repository
+    AGENTS.md. This ticket''s work cycle owns the harness change (scripts/run-tests.sh
+    + --audio-driver PulseAudio) and the focus-hook finding''s fix.'
+  timestamp: '2026-12-08T16:28:30+00:00'

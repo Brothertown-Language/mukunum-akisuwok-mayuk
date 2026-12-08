@@ -1,0 +1,69 @@
+ERROR: The remote port number must be between 1 and 65535 (inclusive).
+   at: connect_to_host (core/io/stream_peer_tcp.cpp:69)
+ERROR: Remote Debugger: Unable to connect to host '127.0.0.1:0'.
+   at: create_tcp (core/debugger/remote_debugger_peer.cpp:247)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SettingsBootstrap: master=25 music=35 fx=100 applied
+[2J[H[38;2;233;150;122m
+--------------------------------------------------------------------------------------------------
+GdUnit4 Comandline Tool
+--------------------------------------------------------------------------------------------------[0m
+[38;2;0;191;255mDisabled fail fast![0m
+[38;2;218;165;32m
+Headless mode is ignored by option '--ignoreHeadlessMode'"
+
+Please note that tests that use UI interaction do not work correctly in headless mode.
+Godot 'InputEvents' are not transported by the Godot engine in headless mode and therefore
+have no effect in the test!
+[0m
+[38;2;100;149;237mInstalling GdUnit4 session system hooks.[0m
+[38;2;100;149;237mSession hook 'GdUnitHtmlTestReporter' installed.[0m
+[38;2;100;149;237mSession hook 'GdUnitXMLTestReporter' installed.[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/DiagFxChain.gd[0m
+  [38;2;250;235;215mres://test/DiagFxChain.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_diag_fx_chain[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+DIAG fx_bus_idx=2 master_idx=0
+DIAG bus 0 name=Master vol_db=-12.0411996841431 muted=false solo=false send=
+DIAG bus 1 name=Music vol_db=-9.11863899230957 muted=false solo=false send=Master
+DIAG bus 2 name=Fx vol_db=0.0 muted=false solo=false send=Master
+DIAG bus 3 name=_BlendMusic vol_db=0.0 muted=false solo=false send=Music
+DIAG stored settings file master=25 music=35 fx=100
+DIAG after controlled: fx_vol=-2.498774766922 master_vol=0.0
+DIAG listener null=false current=false
+DIAG pre-sfx: playing=false stream=<Object#null>
+DIAG output devices=["Default", "alsa_output.pci-0000_01_00.1.pro-output-3", "alsa_output.pci-0000_01_00.1.pro-output-7", "alsa_output.pci-0000_01_00.1.pro-output-8", "alsa_output.pci-0000_01_00.1.pro-output-9", "alsa_output.usb-Logitech_Logi_Z407_00000000-01.analog-stereo", "alsa_output.pci-0000_00_1f.3.pro-output-0", "gdunit_capture"] current=Default
+DIAG routed to sink=gdunit_capture now current=Default
+DIAG post-sfx: playing=true stream=(res://audio/effects/box_moved.ogg):<AudioStreamOggVorbis#-9223371886027602265> bus=Fx vol_db=0.0 max_distance=2000.0 attenuation=1.0 len=0.22768707573414 pos=(0.0, 0.0) max_polyphony=1
+DIAG frame 0 fx_peak=-200.0 master_peak=-200.0 pos=0.00290249427781 playing=true dev=gdunit_capture
+DIAG frame 1 fx_peak=-29.2028770446777 master_peak=-29.2028770446777 pos=0.03773242607713 playing=true dev=gdunit_capture
+DIAG frame 2 fx_peak=-29.2028770446777 master_peak=-29.2028770446777 pos=0.03773242607713 playing=true dev=gdunit_capture
+DIAG frame 3 fx_peak=-29.2028770446777 master_peak=-29.2028770446777 pos=0.03773242607713 playing=true dev=gdunit_capture
+DIAG frame 4 fx_peak=-29.2028770446777 master_peak=-29.2028770446777 pos=0.03773242607713 playing=true dev=gdunit_capture
+DIAG frame 5 fx_peak=-29.2028770446777 master_peak=-29.2028770446777 pos=0.03773242607713 playing=true dev=gdunit_capture
+DIAG frame 6 fx_peak=-29.2028770446777 master_peak=-29.2028770446777 pos=0.03773242607713 playing=true dev=gdunit_capture
+DIAG frame 7 fx_peak=-37.4714584350586 master_peak=-37.4714584350586 pos=0.04934240505099 playing=true dev=gdunit_capture
+DIAG frame 8 fx_peak=-37.4714584350586 master_peak=-37.4714584350586 pos=0.04934240505099 playing=true dev=gdunit_capture
+DIAG frame 9 fx_peak=-37.4714584350586 master_peak=-37.4714584350586 pos=0.04934240505099 playing=true dev=gdunit_capture
+DIAG frame 10 fx_peak=-54.0834007263184 master_peak=-54.0834007263184 pos=0.07256235927343 playing=true dev=gdunit_capture
+DIAG frame 11 fx_peak=-54.0834007263184 master_peak=-54.0834007263184 pos=0.07256235927343 playing=true dev=gdunit_capture
+DIAG frame 12 fx_peak=-54.0834007263184 master_peak=-54.0834007263184 pos=0.07256235927343 playing=true dev=gdunit_capture
+DIAG frame 13 fx_peak=-80.4135818481445 master_peak=-80.4135818481445 pos=0.09578230977058 playing=true dev=gdunit_capture
+DIAG done
+  [38;2;250;235;215mres://test/DiagFxChain.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_diag_fx_chain[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 110ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 1 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 117ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mOverall Summary:[0m[38;2;255;255;255m 1 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m
+[38;2;233;150;122mExecuted test suites: (1/1)[0m
+[38;2;233;150;122mExecuted test cases : (1/1)[0m
+[38;2;233;150;122mTotal execution time: 117ms[0m
+[38;2;255;255;255m [0m[38;2;100;149;237mOpen XML Report at: file:///tmp/opencode/diag49/project/reports/report_8/results.xml[0m
+[38;2;100;149;237mOpen HTML Report at: file:///tmp/opencode/diag49/project/reports/report_8/index.html[0m
+[38;2;233;150;122mExit code: 0[0m
+Run dispose test resources
+WARNING: 4 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+ERROR: 1 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+Run tests ends with 0
