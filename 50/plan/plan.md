@@ -151,7 +151,12 @@ and revertable.
 
 - **Deliverable:** every migrated text node states its style role via the
   #49 vocabulary and carries zero `theme_override_fonts` /
-  `theme_override_font_sizes` rows: slot buttons (`SlotButton`), the
+  `theme_override_font_sizes` rows, with the single designed exception named
+  by the spec's R-2: the entry's `TitleLabel` also carries
+  `theme_override_font_sizes/font_size = 128` (the consumed template's own
+  base scene sets 48 on that node — addons/ base content is unmodifiable —
+  and a base override outranks theme-served sizes, so without the row R-3's
+  donor 128 fails): slot buttons (`SlotButton`), the
   Select/Erase hints plus their donor `custom_fonts` siblings (the Exit/
   Scroll labels, the instruction labels) onto `Prompt` with their delivered
   per-node ink (`theme_override_colors`) rows riding unchanged, menu titles
@@ -175,7 +180,9 @@ and revertable.
 - **Tier marks:** no authored test — the static instrument is a fact check;
   the probe leg is recorded dispatch evidence (below).
 - **Instrument:** SC-2's full clause set — the carrier-class grep returning
-  no rows; the two-step ext-id resolution over the options scene returning
+  exactly the entry's designed TitleLabel row (`theme_override_font_sizes/
+  font_size = 128`) and no others; the two-step ext-id resolution over the
+  options scene returning
   the three `styles/fill` rows (the zero-`theme_override_styles/normal`
   condition completes at item 4, its Settings normal row riding until
   there); the variation-row greps at the named nodes; the retained-class
@@ -198,7 +205,8 @@ and revertable.
   the `OptionsMenu` `Settings` title label's `theme_override_styles/normal`
   row leaves; the Settings label's font/size rows are already gone (item
   3's carrier class); the entry's and other migrated nodes' ink rows and
-  empty-`StyleBox` rows stay per R-4.
+  empty-`StyleBox` rows stay per R-4, the TitleLabel's designed override
+  size row riding (the spec's R-2 exception — not a removal object here).
 - **RED:** the two-step ext-id resolution over the entry scene finds
   `theme_override_styles/normal` bindings of the title-bar ext id; grep of
   the entry finds `focus-bar-style-box` rows (its binding rows and the ext
@@ -211,7 +219,8 @@ and revertable.
   the title-bar ext id via the two-step form), the options scene's greps,
   the three export rows' migrated paths (carried by item 1 — verified as
   prior-carriage state here, not new work), and item 2's re-point state
-  re-read.
+  re-read; the entry's font-class grep reads its designed TitleLabel row as
+  the exception's exactly-one expected row.
 
 ### Item 5 — StartMenu retirement (SC-4, with R-5's `is StartMenu` clause)
 
