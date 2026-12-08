@@ -65,3 +65,13 @@ spec:
     structural_reevaluation:
       outcome: "sound"
       grounds: "the count trigger fired (fifth revision); the examination found the artifact's structure not the defect - the rounds' findings are each distinct, progressively narrower factual corrections (layout conformance, an invented value, process text, two factual claims), none recurring across rounds; the decomposition, seams, and pinned-vocabulary shape match the point's design; the loop resumes in place"
+
+  - round: 6
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac14ff20ffe0GCbS6xqF4LDlf)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (bundled inventory + integrity prong)"
+        finding: "SC-1's third prong (the .ttf parses as the imported resource) rode an existence-only find inventory; a broken import chain passes it identical"
+        remediation: "the prong dropped from SC-1; the import chain's integrity guard re-homed to SC-5's live theme load; the stale-sidecar edge-case resolution re-cited"
