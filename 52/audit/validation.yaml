@@ -20,3 +20,18 @@ spec:
       - class: "gap analysis / blast radius (options missing from the capture set)"
         finding: "#46's delivered contract covers six presentation surfaces; the suite named five, leaving the migrated Options surface with no rendered evidence"
         remediation: "the capture set extended to six surfaces incl. options"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_daba2fa11ffeDTIkvWv8f9ZzeO)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "internal contradiction / ambiguous criterion (capture set unresolved)"
+        finding: "the approach counted five screens while R-3/SC-3 said six and R-3's enumeration named five without options"
+        remediation: "the approach and R-3's enumeration both carry the six-surface set incl. options"
+      - class: "traceability gap / partial-coverage criterion (the assets duplicate deletion unasserted)"
+        finding: "SC-1's absent-paths list omitted the assets/fonts duplicate that R-1 mandates and #49 routes here"
+        remediation: "SC-1's list extended"
+      - class: "decomposition / traceability over-claim (R-5 composite, one clause verified)"
+        finding: "R-5 bundled suite green + gdmcp/uid + the acceptance-pack consumer; SC-5 verifies only the suite; the uid clause had no work object here and the pack clause is the umbrella's process"
+        remediation: "R-5 reduced to the suite clause; the route/discipline stated in R-1; the pack consumer stated in R-1 as the umbrella's process"
