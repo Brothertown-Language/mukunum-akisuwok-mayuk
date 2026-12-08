@@ -1,0 +1,12 @@
+{
+  "item": 4,
+  "date": "2026-12-08",
+  "discovery": "the pre-edit file row 'gui/theme/custom=...' under [gui] was a dead legacy key: the runtime reader maps [gui] rows as section-relative (the row read as gui/gui/theme/custom, never read by the theme loader); the executed settings listing carries gui/gui/theme/custom = menu-theme as its own runtime entry",
+  "engine_canonicalization": "the engine's writer serializes the runtime key gui/theme/custom as the section-relative row 'theme/custom' under [gui]; executed save_custom writes exactly that row and drops the dead key (set null + save)",
+  "end_state": {
+    "file_row": "theme/custom=\"res://themes/game_theme.tres\" (line 59, under [gui])",
+    "runtime_read": "gui/theme/custom = res://themes/game_theme.tres (gdmcp project settings executed read)",
+    "dead_row": "removed (the file carries no menu-theme row)"
+  },
+  "spec_instrument_adjudication": "SC-4's literal instrument ('gui/theme/custom=...' as a file-row grep) reflects the dead legacy spelling; re-adjudicated to the canonical live form: the file row grep 'theme/custom=\"res://themes/game_theme.tres\"' plus the executed runtime settings read. R-5's semantic (the project setting re-pointed) is satisfied more truly than the old file ever delivered - the old row was dead. Recorded as the re-evaluation pass under the implement card's rule 4."
+}
