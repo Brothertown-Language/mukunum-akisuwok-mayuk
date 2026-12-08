@@ -2,7 +2,7 @@
 
 ## 1. Intent and Executive Summary
 
-**Problem Statement.** After #49/#50/#51, the point's work is scattered across parallel parts and two classes of residue remain: (a) the dead files — the 9 per-size wrapper font resources plus the predecessor theme — still exist though no live surface references them, and (b) no corpus-level instrument has demonstrated the point's display contract: the delivered chrome preserved, the design's size ladder rendered at the donor art values through the new system, and the whole tree carrying zero per-node font overrides and zero dead references.
+**Problem Statement.** After #49/#50/#51, the point's work is scattered across parallel parts and two classes of residue remain: (a) the dead files — the 8 dead font resources (seven per-size wrapper `.tres` files plus the `fonts/data/CherokeeHandone-data.tres` wrapper) plus the predecessor theme — still exist though no live surface references them, and (b) no corpus-level instrument has demonstrated the point's display contract: the delivered chrome preserved, the design's size ladder rendered at the donor art values through the new system, and the whole tree carrying zero per-node font overrides and zero dead references.
 
 **Root Cause / Motivation.** The distributed ownership deliberately parked deletions here (no mid-chain dangling-reference window for parts running in parallel) and the developer's process contract ends with the directing agent reviewing assembled results — instruments must exist for that review to be evidence rather than assertion. The developer's display-parity contract ("display parity based on the modern 4.x recommendations", minor pixel deltas accepted) needs one executed record stating per-site parity and the accepted deltas.
 
@@ -25,9 +25,9 @@
 
 ## 3. Requirements
 
-- R-1. The dead files SHALL be deleted after #50/#51's gates confirm their surfaces reference none: `themes/menu-theme.tres`, `fonts/CherokeeHandone-{48,64,96,128}{,-outlined}.tres` (8 files), and `fonts/data/`'s wrapper `.tres`, and the unreferenced `ui/hud/PlayerHud-StyleBoxFlat.tres` — leaving `fonts/` as exactly `cherokee_handone.ttf` (+ its `.import` sidecar, tracked). The `cherokee_handone.ttf.ttf`/data indirection SHALL end as a single direct import.
+- R-1. The dead files SHALL be deleted after #50/#51's gates confirm their surfaces reference none: `themes/menu-theme.tres`, `fonts/CherokeeHandone-{48,64,96,128}.tres` and `fonts/CherokeeHandone-{64,96,128}-outlined.tres` (7 files), and `fonts/data/`'s wrapper `.tres`, and the unreferenced `assets/fonts/CherokeeHandone.ttf` duplicate and `ui/hud/PlayerHud-StyleBoxFlat.tres` — leaving `fonts/` as exactly `cherokee_handone.ttf` (+ its `.import` sidecar, tracked). The `fonts/data/` indirection SHALL end: #49's rename leaves the single direct import at `fonts/cherokee_handone.ttf`, and this part's deletions remove the wrapper set that used to indirection it.
 - R-2. Whole-tree gates SHALL hold: zero `CherokeeHandone-` wrapper references and zero `menu-theme.tres` references across all game-owned `*.gd|*.tscn|*.tres|project.godot`; zero `theme_override_fonts` and `theme_override_font_sizes` rows across game-owned `*.tscn`; `themes/` holding exactly `game_theme.tres`.
-- R-3. The five presentation surfaces SHALL be captured as rendered pixels under the launcher at the 1080p design baseline — main menu, slot select, how-to-play, about, and the HUD in its game context — with 4K and 720p presence checks at the SOP discipline; each capture is a file stored under this record's evidence root.
+- R-3. The six presentation surfaces SHALL be captured as rendered pixels under the launcher at the 1080p design baseline — main menu, slot select, how-to-play, about, and the HUD in its game context — with 4K and 720p presence checks at the SOP discipline; each capture is a file stored under this record's evidence root.
 - R-4. A parity record SHALL be executed and stored: per text site, the donor art value, the live engine read-back (liveness-consistent probe), the capture's demonstration, and the accepted-delta rows (spacing-derived line-height shifts, renderer metric/raster differences) — the record stating explicitly which deltas the design accepts and why.
 - R-5. The full committed gdUnit suite SHALL run green as the closing bar; engine-file work routes through gdmcp with `.uid` sidecars tracked; the acceptance pack (this record's instruments' outputs) is what the directing agent's final review consumes.
 
@@ -37,7 +37,7 @@
 |---|---|---|---|
 | SC-1 | `fonts/` holds exactly the `.ttf` and `.import`; `fonts/data/` no longer exists; the 8 wrapper resources, `menu-theme.tres`, and the unreferenced `ui/hud/PlayerHud-StyleBoxFlat.tres` are absent | structural | `find mukunum-akisuwok-mayuk/fonts -type f` + `test` checks for the deleted paths |
 | SC-2 | Whole-tree gates green: zero wrapper/`menu-theme` references; zero `theme_override_fonts`/`theme_override_font_sizes` rows in game-owned `.tscn`; single theme file | structural | the R-2 grep sweep's outputs stored as gate logs under this record's evidence root |
-| SC-3 | The five surfaces' captures exist at 1080p, with 4K and 720p presence checks, captured via the launcher under gdmcp's engine session | behavioral | the capture files present under the evidence root with the launcher session log; each capture showing the surface at its expected composition |
+| SC-3 | The six surfaces' captures exist at 1080p, with 4K and 720p presence checks, captured via the launcher under gdmcp's engine session | behavioral | the capture files present under the evidence root with the launcher session log; each capture showing the surface at its expected composition |
 | SC-4 | The parity record exists, executed: every text site carries donor value ↔ read-back ↔ capture, and the accepted-delta rows are stated | behavioral | the parity record file under the evidence root; each row's read-back produced by the liveness-consistent probe output |
 | SC-5 | The full committed suite runs green on the assembled chain | behavioral | `bash scripts/run-tests.sh` report under `mukunum-akisuwok-mayuk/reports/report_N/` with zero failing tests |
 
@@ -79,7 +79,7 @@ This part is the point's most expensive single step — one launcher session for
 | Condition | Expected behavior | Resolution |
 |---|---|---|
 | A capture shows a chrome delta outside the accepted-delta rows (e.g. a template widget changed where a preserved row was dropped) | The pack flags it; the directing agent triages to a spec (umbrella R-5) — no silent acceptance, no silent repair | R-5 + the acceptance pack's explicit delta rows |
-| A deleted path still resolves at run time (a stale `.godot/` cache row) | The gates grep tree sources; the import cache regenerates headlessly; a residual cache row is cache state, not a source reference | #34's reports/import lifecycle; cache is transient |
+| A deleted path still resolves at run time (a stale `.godot/` cache row) | The gates grep tree sources; the import cache regenerates headlessly; a residual cache row is cache state, not a source reference | the import-pass lifecycle #36 owns; cache is transient |
 | The capture session's display differs between sizes and reveals a scaling divergence | The SOP discipline's purpose: a finding at review, not a gate failure to negotiate | The dev-review precedent (#46's 4K triage) |
 | The parity record's read-back and the capture disagree (probe says 64, pixels say otherwise) | The pixels rule — a probe's returned value is never render evidence; the mismatch is a finding | The liveness ruling's rendered-pixels clause |
 
