@@ -25,3 +25,16 @@ verify:
     verdict: PASS
     findings: []
     grounds: "SC-1's four rows and SC-2's enumerated class verified by grep+read; scope exact (three paths: the two guidance files + the .issues pointer currency capture, judged consistent with the ride-along precedent); working-tree review empty at verify time"
+spec_revisions:
+  - round: "post-verify correction"
+    date: "2026-12-08"
+    trigger: "the developer's dated rule: .issues is NOT tracked content — an issues-data orphan tree (stated while correcting PR #59's first composition, which had carried pointer-capture commits)"
+    scoping_verdict: "targeted-delta"
+    enumerated_consumers:
+      - "§2 Not-Included: the pointer-handling row re-stated to the untrack rule (the PR carries the untrack)"
+      - "§9 Edge Cases: the store-mount row added (the mount's advance is not a tracked-file disposition)"
+      - "§7 Documentation Sources: the directive row added (verbatim date + supersession statement)"
+      - "§1/§3/§4/§5/§6/§8/§10: untouched — the requirements, SCs, and gates are unchanged by the correction"
+      - "plan: no revision — its execution-surface note kept the pointer advance out of the items' staging all along"
+      - "verify grounds (above): historical; the correction appended here, not rewritten"
+    validation: "the PR (#59) carries the untrack + .gitignore row; the SOP text itself unchanged (the tracked-at-all-times object excludes the mount; the spec record carries the rule's ground)"
