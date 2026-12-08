@@ -84,10 +84,11 @@ project; the binary is never invoked ad-hoc over that path):
   (2026-12-07):** stop editor instances when a session's engine work is done —
   per the engine-instance lifecycle section of `docs/godotengine-directory.md`
 - `bash scripts/run-tests.sh` — the committed headless gdUnit4 runner (#3);
-  reports land under `mukunum-akisuwok-mayuk/reports/report_N/`. Known
-  limitation (root-caused, fix ticket #53): bare `--headless` binds Godot's
-  Dummy audio driver, under which the #46 audibility probes' bus-peak
-  instrument cannot pass — capture/review of test audio routes per the
+  reports land under `mukunum-akisuwok-mayuk/reports/report_N/`. The gdUnit
+  invocation carries `--audio-driver PulseAudio` alongside `--headless`
+  (#53), so every suite run binds a real audio driver while staying fully
+  headless — the #46 audibility probes' bus-peak instrument reads real
+  peaks on every run; capture/review of test audio routes per the
   Test-audio capture SOP below
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
   root (PATH-prefixed), never via system PATH; `--help` lists its surface

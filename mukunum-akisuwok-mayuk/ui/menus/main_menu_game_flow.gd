@@ -16,7 +16,18 @@ func _ready() -> void:
 	# their guards early-returning)
 	super._ready()
 	# the 3.x's boot focus: the source's StartMenu starts focused on Play
+	# (#53 R-4: the boot focus lands before the move hooks connect, so the
+	# menu's opening focus never blips)
 	%NewGameButton.grab_focus()
+	# the 3.x's move blip rides the focus change itself (#53 R-4): every
+	# entry's focus_entered plays the same effect through the delivered
+	# chain (the hook the diagnosis showed missing)
+	_r6_move_hooks = [
+		%NewGameButton, %OptionsButton, %HowToPlayButton,
+		%CreditsButton, %ExitButton,
+	]
+	for b in _r6_move_hooks:
+		b.focus_entered.connect(_r6_move_sfx)
 	how_to_play_button.pressed.connect(_on_how_to_play_button_pressed)
 	if how_to_play_packed_scene == null:
 		how_to_play_button.hide()
@@ -64,16 +75,12 @@ func _physics_process(_delta: float) -> void:
 	if ix < 0:
 		return
 	if Input.is_action_just_pressed("down"):
-		_r6_move_sfx()
 		ix = posmod(ix + 1, buttons.size())
 	elif Input.is_action_just_pressed("up"):
-		_r6_move_sfx()
 		ix = posmod(ix - 1, buttons.size())
 	elif Input.is_action_just_pressed("btn_select"):
-		if ix + 1 == buttons.size():
-			get_tree().quit()
-			return
-		_r6_move_sfx()
+		# the select-to-quit branch: Quit is grabbed below and its own
+		# focus_entered hook carries the move sound
 		ix = buttons.size() - 1
 		buttons[ix].grab_focus()
 		return
@@ -84,8 +91,10 @@ func _physics_process(_delta: float) -> void:
 		return
 	buttons[ix].grab_focus()
 
+var _r6_move_hooks: Array[Button] = []
+
 func _r6_move_sfx() -> void:
-	# R-6: the source's move blip on every selection move (the 3.x's
-	# update_buttons() cycle carried the sound through its own model)
+	# the source's move blip — R-6 carried it on every selection move, #53
+	# R-4 carries it on the focus change the move produces (same chain)
 	if _sfx != null:
 		_sfx.effect(Consts.fx.box_moved)
