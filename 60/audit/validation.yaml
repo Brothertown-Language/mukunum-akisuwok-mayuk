@@ -1,0 +1,23 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da80fd168ffegwePlvXP4mjOud)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "cross-reference sufficiency (a claim cites a source the source does not support)"
+        finding: "the copy-back + fresh-number contract was attributed to #34 (the reports-untracking policy, whose Not-Included explicitly excludes run-tests.sh changes and which carries no copy-back content); the contract's store owner is #36 — its R-3 carries the copy-back requirement, its edge case the fresh-number adding, and its gitground is commit b38df53 fix(#36) (git log -S copy_back_reports); the committed 'Preserve the #34 report contract' comment inside scripts/run-tests.sh is the runner's own wording, not the store attribution"
+        remediation: "every copy-back/fresh-number citation re-anchored to #36 (R-1, R-4, Key Design Decisions, dependencies, docs sources, the red-run edge row); the #34 dependency row reworded to the untracking policy's true role with #36's own dependency-row quote; the #36 dependency row combined (staging + copy-back); the #36 docs-source row added with the b38df53 git ground"
+      - class: "developer-directive addition (the queued retention SC, landed in the same revision)"
+        finding: "the developer's 2026-12-08 directives landed after the dispatch started: 'add an SC, the pre-run WAV files need to be kept cleaned up when no longer needed for immediate review' clarified by 'per-run WAV files'"
+        remediation: "R-1's retention sentence + SC-7 (the cleaned-up gate, behavioral, with the seeded pre-state instrument) + traceability/cost-frame/edge-case/completion-gate consumers updated; the retention alternative recorded in section 1"
+    scoping_verdict:
+      outcome: "targeted-delta"
+      enumerated_consumer_set:
+        - "R-1 (copy-back re-anchor + retention sentence)"
+        - "R-4 (copy-back re-anchor)"
+        - "section 4 SC table (SC-2 instrument re-anchor; SC-7 row added)"
+        - "sections 5, 6, 8, 9, 10 (dependency rows, traceability, cost frame, edge rows, completion range)"
+        - "section 1 preamble (Key Design Decisions copy-back cite + User Intent retention directives)"
+        - "remote body (same-workflow reconciliation)"
+      grounds: "enumeration complete; every consumer is a passage or row restating the touched content; no layout restructuring beyond the touched passages → targeted-delta"
