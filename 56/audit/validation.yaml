@@ -1,0 +1,17 @@
+loops:
+  - id: L1
+    date: "2026-12-08"
+    artifact_revision: "4d269f2 — initial filing; opt-in env (MAA_LAUNCH_OPENCODE) + nesting-guard design"
+    dispatch: fresh-context (creative-director, session ses_da9526253ffeADGwdtH55nnWAT)
+    verdict: PASS (zero findings) — against the then-current artifact
+    superseded_by: developer directive 2026-12-08 ("opencode sets env vars, use them to fence, not manual knobs that are never used") — the opt-in shape discarded; spec revised in place
+  - id: L2
+    date: "2026-12-08"
+    artifact_revision: "38b13d3 — revision: fence on OpenCode's own session env vars (OPENCODE_SESSION_ID primary, OPENCODE=1 fallback); no launcher-namespace knobs; standalone boot preserved as delivered"
+    dispatch: fresh-context full-artifact read (creative-director, session ses_da913d0f3ffe11lldgHlvrQiHn)
+    verdict: PASS (zero findings) — structure, provenance trace, SC/traceability, live-verified load-bearing facts, no residual opt-in content
+    record_content: |
+      validator: fresh-context reviewer per spec card rule 7 (no prior context on #56)
+      standards: spec-structure-standards.md + validation-standards.md
+      findings: none
+    loop_closed: true (zero findings; approval gate next)
