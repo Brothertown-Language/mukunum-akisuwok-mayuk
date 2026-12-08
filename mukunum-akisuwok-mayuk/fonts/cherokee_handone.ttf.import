@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://b6fxanjut6lw4"
-path="res://.godot/imported/CherokeeHandone.ttf-6c9355b99c2e0671b57b64e3557f00cb.fontdata"
+path="res://.godot/imported/cherokee_handone.ttf-685700e1d0beddec52a2a4b8540acac8.fontdata"
 
 [deps]
 
-source_file="res://fonts/data/CherokeeHandone.ttf"
-dest_files=["res://.godot/imported/CherokeeHandone.ttf-6c9355b99c2e0671b57b64e3557f00cb.fontdata"]
+source_file="res://fonts/cherokee_handone.ttf"
+dest_files=["res://.godot/imported/cherokee_handone.ttf-685700e1d0beddec52a2a4b8540acac8.fontdata"]
 
 [params]
 
