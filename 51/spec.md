@@ -68,7 +68,7 @@
 | Source | Type | Location | Verification |
 |---|---|---|---|
 | Current trunk HUD (nine per-node text sites; outline rows 52–53, 60–61, 82–83; size rows; donor-path layout) | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
-| The trunk HUD's binding placement: `theme = ExtResource("2_qhbjo")` (menu-theme) sits on the `Control` child (line 35, node declared 28 — the `CanvasLayer` root carries only the script); the wrapper-font `ext_resource` rows 6–10 and the Paused's anchor row at line 246 | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-08 |
+| The trunk HUD's binding placement: `theme = ExtResource("2_qhbjo")` (menu-theme) sits on the `Control` child (line 35, node declared 28 — the `CanvasLayer` root carries only the script); the wrapper-font `ext_resource` rows 6, 7, 9, 10 (line 8 is the `audio/SoundFx.tscn` row — not a wrapper font) and the Paused's anchor row at line 246 | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-08 |
 | #46 delivered spec (SC-13 outline tuning, SC-14 theme carry) | store spec | .issues/46/spec.md | read live 2026-12-07 |
 | #49 (the variation values + theme path this part consumes — the value table single-sources there) | store spec | .issues/49/spec.md | read live 2026-12-08 |
 | Godot 4.7 skinning docs (type variations; local-override discipline) | official docs | docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html | fetched live 2026-12-07 |

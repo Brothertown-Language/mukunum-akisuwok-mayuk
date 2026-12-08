@@ -151,3 +151,12 @@ spec:
       - class: "gap analysis (the wrapper-reference clearance delivered by the stated scope is exercised by no criterion) + blast radius toward #52's deletion gate"
         finding: "SC-2's tokens match node rows only - a dangling CherokeeHandone ext_resource row (trunk lines 6-10, 246) passes the letter while the part's stop-referencing deliverable fails, surfacing only at #52's deletion gate"
         remediation: "SC-2's criterion and instrument extended: zero wrapper-font references over node rows and ext_resource path rows alike; the same-class ext-id instrument fix applied to the retained-row check (the #50 round-12 class, this artifact's instance)"
+  - round: 12
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9e2e1cbffesHQo6KgcSEREhN)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "cross-reference sufficiency (a location range the cited file refutes)"
+        finding: "the docs row claimed wrapper-font ext_resource rows 6-10; line 8 is the audio/SoundFx.tscn row (wrappers at 6, 7, 9, 10)"
+        remediation: "the row restated to the exact gapped row set with line 8's content named"
