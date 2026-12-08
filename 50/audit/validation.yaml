@@ -247,3 +247,19 @@ plan:
     reviewer: "fresh-context subagent (ses_da910f013ffeE6BfEE6utLfY6d)"
     verdict: PASS
     findings: []
+implementation_re-evaluations:
+  - round: 1
+    date: "2026-12-08"
+    trigger: "implement-card blocker: item 3's SC-3 read-back probe (post-carrier-removal state, in-tree fresh parse) returned the entry TitleLabel at 48 instead of R-3's 128"
+    discovery: "the consumed template's base scene (addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.tscn, TitleLabel block) sets theme_override_font_sizes/font_size = 48 on the TitleLabel itself; a base override row outranks every theme-served size in the engine's precedence (verified: a code-built Label with the Title variation under the same ancestry reads 128 while the scene node reads 48 with the variation row carried; the theme object itself answers Title=128); the trunk's 128 existed only through the entry's instance-override row, which the R-2 carrier-gate removal restored to the template's 48"
+    scoping_analysis:
+      verdict: "targeted-delta"
+      enumerated_consumers:
+        - "R-2 (the menu-titles clause — amended in place with the designed-exception sentence)"
+        - "SC-2 (the carrier-grep instrument — amended: exactly-one expected row)"
+        - "SC-5 (the entry font-class grep — amended: exactly-one expected row)"
+        - "plan item 3 (deliverable + instrument) and plan item 4 (instrument)"
+        - "traceability rows unchanged (R-2→SC-2/SC-3/SC-8 still hold); R-3 and SC-3 unchanged (the amendment enforces them); cost-frame rows unchanged"
+    amendment: "R-2 carries the designed-exception sentence (the entry TitleLabel's theme_override_font_sizes/font_size = 128 rides beside its variation row, the template's internal 48 named as its ground); SC-2 and SC-5 instruments read the one-row exception; plan item 3/4 amended to match. The addon stays untouched per the Not-Included set (the template's base row is read-only evidence)."
+    second_finding: "the ten slot buttons' 96 read-backs were probe-environment-only: the editor's per-path PackedScene resource cache served a pre-fix nested object (CACHE_MODE_IGNORE does not propagate into a scene's nested ext loads; the fresh direct parse carried the variation). The file state is correct; the part-close re-probe runs from a fresh editor process (cold caches) to witness the truth."
+    disposition: "recorded; the cycle continues against the re-evaluated artifacts"
