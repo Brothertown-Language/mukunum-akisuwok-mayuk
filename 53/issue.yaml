@@ -1,6 +1,6 @@
 title: '[SPEC] Test-harness audio — the documented gdUnit runner binds a real audio
   driver under --headless; the main menu focus-move hook silence fixed'
-status: open
+status: closed
 labels:
 - needs-approval
 body: ''
