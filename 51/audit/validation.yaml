@@ -160,3 +160,15 @@ spec:
       - class: "cross-reference sufficiency (a location range the cited file refutes)"
         finding: "the docs row claimed wrapper-font ext_resource rows 6-10; line 8 is the audio/SoundFx.tscn row (wrappers at 6, 7, 9, 10)"
         remediation: "the row restated to the exact gapped row set with line 8's content named"
+  - round: 13
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9df3185ffelDBcGO0Ux3n1V6)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (SC-2's R-4 separator-retention clause unobserved)"
+        finding: "the retained VSeparator empty-geometry rows (lines 44/73/90 binding the scene-local sub_resource at line 17) sat outside SC-2's three instrument steps - a dropped, re-pointed, or altered sub-resource separator row regresses the delivered look with every gate passing"
+        remediation: "an instrument leg added: the three theme_override_styles/separator rows present and the scene-local StyleBoxEmpty sub-resource unchanged"
+      - class: "layout non-conformance (the section-2 enumeration omits one routed exclusion)"
+        finding: "the PlayerHud-StyleBoxFlat.tres deletion deferral lived only in R-4 whose 'scope noting it' clause pointed at the scope section that lacked the bullet"
+        remediation: "the bullet added to the Not Included section with the routing verified against #52's R-1"
