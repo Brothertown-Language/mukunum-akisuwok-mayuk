@@ -1,0 +1,35 @@
+Q of_record_path | res://themes/game_theme.tres
+Q theme_loaded | true
+Q default_font_class | FontFile
+Q default_font_path | res://fonts/cherokee_handone.ttf
+Q default_font_size | 96
+Q default_theme_has | Label/font_size = true
+Q default_theme_has | Label/normal = true
+Q default_theme_has | Button/focus = true
+Q default_theme_has | RichTextLabel/normal_font = true
+Q default_theme_has | RichTextLabel/normal_font_size = true
+Q default_theme_has | RichTextLabel/default_color = true
+Q default_theme_has | Label/outline_size = true
+Q default_theme_has | Label/font_outline_color = true
+Q default_theme_has | Label/font_color = true
+READ HudScore/font_size | 96
+READ HudScore/outline_size | 12
+READ HudScore/font_outline_color | (0.0, 0.0, 0.0, 1.0)
+READ HudScore/default_font | FontFile
+READ HudHeader/font_size | 64
+READ HudHeader/outline_size | 10
+READ HudOverlay/font_size | 128
+READ Title/font_size | 128
+READ Title/styles/normal_class | StyleBoxTexture
+READ Prompt/font_size | 64
+READ Prompt/font_color | (0.2471, 0.2471, 0.2471, 1.0)
+READ Body/font_size | 48
+READ Body/font_color | (0.0, 0.0, 0.0, 1.0)
+READ SlotButton/font_size | 64
+READ Button/styles/focus_class | StyleBoxTexture
+READ RTL/normal_font | FontFile
+READ RTL/normal_font_size | 64
+READ RTL/default_color | (0.0, 0.0, 0.0, 1.0)
+READ plain/default_font_size | 96
+READ plain/default_font | FontFile
+probe_done
