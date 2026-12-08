@@ -109,3 +109,16 @@ spec:
       - class: "cross-reference sufficiency (traceability cell over-claim)"
         finding: "R-4 mapped to SC-3, whose read-back probe observes R-5's values, not R-4's retained content"
         remediation: "R-4 mapped to SC-2 only"
+
+  - round: 8
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabadd9ccffetFqdhq87I3Wjje)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "gap analysis (retained-look state at risk, uninstrumented)"
+        finding: "the VSeparator empty-geometry rows are part of the delivered look but owned by no requirement instrument - dropping them changes separator geometry with every gate passing"
+        remediation: "R-4 names them; SC-2's retained-row gate asserts their presence"
+      - class: "fabricated claims (the layout-comparison frame misstates the trunk)"
+        finding: "the problem statement claimed the rest of the game content follows the template scenes/ layout; none does (all per-subsystem PascalCase dirs)"
+        remediation: "the frame restated: the HUD rides the batch's presentation-surface move like the menus"
