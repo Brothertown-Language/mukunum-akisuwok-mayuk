@@ -167,3 +167,12 @@ spec:
       - class: "fabricated claims (a current-state misstatement of the moved file's content)"
         finding: "R-1 attributed audio rows to the backdrop scene; the file carries exactly one PNG ext_resource and no audio content anywhere - the audio instances live at the shell"
         remediation: "the parenthetical restated: the single PNG row travels; the shell's audio instances named as the outer surface's content"
+  - round: 9
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabd24040ffew6ss2i5erat24a)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (logs/ ownership misstated)"
+        finding: "the log file is the converted donor's 3.x engine log (byte-identical to the donor copy; v3.4.4 header), not a port-runner artifact; the runner lifecycle claim was checkable and false"
+        remediation: "both spots re-grounded: a conversion-carried artifact no rule of this point touches; the retain/exclude/not-migrate disposition itself stands"
