@@ -136,3 +136,6 @@ spec:
       - class: "blast radius / gap analysis (the shared checker surface unowned by the parallel pair)"
         finding: "the umbrella's round-2 validation found scripts/check_p4_presentation.py edited by both #50's and #51's moves while #50's gate file-set excluded *.py - the committed checker ships crashing"
         remediation: "the sequencing serialized (#50 then #51) under the umbrella's R-3; this part's R-6/SC-4 checker sweep extended to the batch's old-path forms (menu rows and router keys included), covering the checker's full update in this part's pass"
+      - class: "internal contradiction (the dependency rows carried the superseded parallel wording)"
+        finding: "the #49 row's 'parallel with #50' and the #50 row's bare status described an ordering the umbrella's serialized R-3 supersedes (umbrella round-3)"
+        remediation: "the status cells re-worded: #49 first; #50 second, immediately before this part; the confirming round follows"

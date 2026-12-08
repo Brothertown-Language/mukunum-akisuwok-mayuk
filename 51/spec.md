@@ -47,10 +47,10 @@
 
 | Reference | Relationship | Status |
 |---|---|---|
-| #49 | Provides the variations and the theme binding target; the probes require the rows live | pending (implement first; parallel with #50) |
+| #49 | Provides the variations and the theme binding target; the probes require the rows live | pending (implement first) |
 | #46 (delivered) | The delivered HUD outline values (10/12/10) and chrome this part carries as theme rows | satisfied |
 | #48 | Umbrella record; ordering | satisfied |
-| #50 | Disjoint code/scene trees; two named seams — the shared `game_theme.tres` vocabulary, and the retained `ui/menus/title-bar-style-box.tres` resource the HUD's Paused label references (retained by both parts' scopes) | pending |
+| #50 | Disjoint code/scene trees; two named seams — the shared `game_theme.tres` vocabulary, and the retained `ui/menus/title-bar-style-box.tres` resource the HUD's Paused label references (retained by both parts' scopes) | pending (implement second, immediately before this part — the serialized batch order; this part's pass carries the shared checker surface's full update) |
 
 ## 6. Traceability
 

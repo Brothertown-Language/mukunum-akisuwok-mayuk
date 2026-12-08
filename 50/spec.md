@@ -57,7 +57,7 @@
 | Reference | Relationship | Status |
 |---|---|---|
 | #49 | Provides the theme of record, the variation rows, and the pinned vocabulary; its `Title`/`Button` rows own the stylebox content; this part's probes require the rows to exist live | pending (implement first) |
-| #51 | Disjoint file trees, two shared seams: the retained `title-bar-style-box.tres` (this part's OptionsMenu ProgressBars + #51's HUD both reference it) and the theme binding re-point — the resource is retained by both parts' scopes | pending (parallel after #49) |
+| #51 | Disjoint file trees, two shared seams: the retained `title-bar-style-box.tres` (this part's OptionsMenu ProgressBars + #51's HUD both reference it) and the theme binding re-point — the resource is retained by both parts' scopes | pending (implement after this part — the serialized batch order; the two seams are unaffected by the ordering) |
 | #43 (delivered) | The takeover flow shape, the wrapper retirement, SceneLoader as the loader; the behavior contract this part preserves | satisfied |
 | #46 (delivered) | The delivered chrome look preserved outside this part's named rows (the theme-owned content replaces the per-node rows by reference, not by appearance change) | satisfied |
 | #48 | Umbrella record; ordering R-3 | satisfied |

@@ -103,3 +103,6 @@ spec:
       - class: "blast radius (the reference gate's file set excluded *.py)"
         finding: "the umbrella's round-2 validation found the checker scripts (.py) outside R-2's sweep file set while scripts/ sits in the game-content universe"
         remediation: "the reference sweep's file set extended to *.py"
+      - class: "internal contradiction (descriptive prose carried the superseded parallel framing)"
+        finding: "the problem statement's 'scattered across parallel parts' and the root-cause's 'for parts running in parallel' described the superseded license (umbrella round-3)"
+        remediation: "the two prose spots re-worded to the serialized order (distribution; the pre-migration dangling-reference rationale); the confirming round follows"

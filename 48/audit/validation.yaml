@@ -17,3 +17,37 @@ spec:
       - class: "incapable instrument (SC-4's range wrong)"
         finding: "the record range {48..51} included the umbrella and excluded #52"
         remediation: "range corrected to {49..52}"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dab8d26d6ffeG9n6bVXCkQZzl7)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "ambiguous criterion (SC-2's theme-path form, two readings)"
+        finding: "the prose claim required the res://-prefixed literal in all four part artifacts while #52's gate carries the bare file-name form; the two readings resolve differently"
+        remediation: "SC-2 restated around the single-sourcing design with the #52 reference form named as sufficient"
+      - class: "blast radius / gap analysis (the shared checker-script seam unowned under the parallel license)"
+        finding: "scripts/check_p4_presentation.py is edited by both #50's and #51's path moves while R-3 licensed the two parts parallel - the committed checker ships with stale rows"
+        remediation: "the batching serialized (#50 then #51); #51's checker sweep extended to the batch's old-path forms; #52's reference sweep file-set extended to *.py (recorded in the parts' records)"
+  - round: 3
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9fbea08ffemyd7h8plbN1iQG)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    recovery_note: "the round-3 dispatch first returned an empty result; re-dispatched agent-owned per the developer's standing correction (upstream deck bug michael-conrad/.opencode#2825)"
+    findings:
+      - class: "internal contradiction / self-containment (the superseded ordering survived the round-2 remediation)"
+        finding: "R-3 and the Approach prose still carried the parallel #50/#51 license (the round-2 edit never landed) while the serialized ordering lived only in the part records"
+        remediation: "R-3 and the Approach rewritten to the serialized chain (#49 -> #50 -> #51 -> #52), naming the shared checker-script seam"
+      - class: "fabricated claims (SC-4's instrument numbers stale)"
+        finding: "the parenthetical asserted #51 r9 and #52 r6 as the records' final zero-finding entries; after the post-PASS revision notes those records' final entries are revision notes pending confirmation rounds"
+        remediation: "the confirmation rounds run first (#50 r11, #51 r11, #52 r8); the parenthetical then states the true final rounds"
+      - class: "cross-reference sufficiency / record hygiene (the umbrella's own loop record unreconciled)"
+        finding: "this validation record lacked its round-2 entry while the loop's state asserted it"
+        remediation: "the round-2 entry appended (this record)"
+      - class: "layout non-conformance (trailing footer line outside the ten-section shape)"
+        finding: "a trailing Parts footer line sat outside the ten numbered sections"
+        remediation: "the footer line deleted"
+      - class: "store-record contradiction (residual parallel status wording in the part records)"
+        finding: "#50's dependency row carried 'parallel after #49' and #51's 'parallel with #50' against the serialized order; #52's prose described 'parallel parts'"
+        remediation: "the status cells and prose re-worded to the serialized order; confirmation rounds follow in each part's record"

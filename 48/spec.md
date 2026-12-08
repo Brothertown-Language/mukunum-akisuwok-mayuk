@@ -6,7 +6,7 @@
 
 **Root Cause / Motivation.** P4 (#33) rebuilt the DynamicFont resources as size-less `FontFile` carriers and kept sizes site-scattered; #43 delivered the template-menu takeover; #46 delivered the theme-carrier default sizing, the HUD outline values, and the backdrop chrome — but the per-role size ladder, the one-resource font scheme, the variation system, and the maaacks-structural conformance did not exist and were not required by those records. The developer's 2026-12-07 session mandated the modern 4.x idiom, display parity via that idiom, naming freedom across all resources and scripts, and maaacks-template structural conformance with restructuring in scope.
 
-**Approach Chosen.** The point decomposes into four part specs, linked as sub-issues of this record: #49 (font consolidation + theme-of-record variation system), #50 (menu-family restructure onto the template layout + site migration), #51 (HUD migration), #52 (assembly verification + font-resource deletion + parity record). Implementation order: #49 first; #50 and #51 in parallel after #49; #52 last. #49 creates the theme system; #50/#51 migrate disjoint file trees onto it; #52 owns the deletions and the assembly instruments, which removes every mid-chain dangling-reference window.
+**Approach Chosen.** The point decomposes into four part specs, linked as sub-issues of this record: #49 (font consolidation + theme-of-record variation system), #50 (menu-family restructure onto the template layout + site migration), #51 (HUD migration), #52 (assembly verification + font-resource deletion + parity record). Implementation order: #49 first, then #50, then #51, then #52 — a serialized chain, not a parallel batch: #50 and #51 share one committed edit surface (the committed checker `scripts/check_p4_presentation.py`, whose registered surface rows both parts' path moves invalidate), which the developer's pre-parallel-work clause covers. #49 creates the theme system; #50/#51 migrate their file trees onto it in the serialized order; #52 owns the deletions and the assembly instruments, which removes every mid-chain dangling-reference window.
 
 **Alternatives Considered & Why Discarded.**
 - *Single-parallel-batch against a paper contract (all four parts dispatched simultaneously)* — discarded: the per-part engine probes must read living theme rows to be evidence, so the theme must exist in the chain before the migration parts run their probes.
@@ -38,7 +38,7 @@
 
 - R-1. This point SHALL decompose into exactly the four linked part specs #49, #50, #51, #52; no part spec duplicates another part's owned file trees.
 - R-2. The shared vocabulary SHALL be pinned once, in #49's spec, and every other part SHALL consume it by reference: the theme path `res://themes/game_theme.tres`; the variation names `Title`, `SlotButton`, `Prompt`, `Body`, `HudHeader`, `HudScore`, `HudOverlay`; the `RichTextLabel` type-row surface; the project setting row `gui/theme/custom`.
-- R-3. The implementation order SHALL be: #49, then #50 and #51 (either order or simultaneous — their file trees are disjoint), then #52. No part's work starts before #49's theme system exists in the chain.
+- R-3. The implementation order SHALL be: #49, then #50, then #51, then #52. #50 and #51 SHALL NOT run in parallel — they share one committed edit surface (`scripts/check_p4_presentation.py`, whose registered surface rows both parts' path moves invalidate; the serialized pass lets #51's sweep carry the checker's full update). No part's work starts before #49's theme system exists in the chain.
 - R-4. Each part's implementation SHALL be carried by a dedicated implementer dispatch, and each part's deliverable SHALL be reviewed by a fresh-context clean-room reviewer before the part is treated as complete — per the dispatch-scope and verify disciplines.
 - R-5. When all parts are complete, the directing agent SHALL run #52's assembly instrument suite and review its results; defects route to new or corrected specs, never to silent repair outside a spec.
 - R-6. Engine-file authoring across all parts SHALL route through the gdmcp-exclusive mandate with `.uid` sidecars tracked in the same change (repo AGENTS.md mandates #31/#46), and all builds/tests SHALL run only through `scripts/run-tests.sh` from the repo root.
@@ -100,9 +100,6 @@ Verification here is store-record inspection (SC-1..SC-4, seconds each) and one 
 ## 10. Completion gate
 
 All of #49's, #50's, #51's, #52's success criteria pass, and #52's assembly instruments executed green, before this point is treated as complete; partial implementation is not permitted. This point closes only after its parts close.
-
----
-Parts: #49, #50, #51, #52.
 
 ---
 
