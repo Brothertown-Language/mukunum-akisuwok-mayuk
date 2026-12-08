@@ -71,6 +71,9 @@
 | #46 delivered spec (SC-13 outline tuning, SC-14 theme carry) | store spec | .issues/46/spec.md | read live 2026-12-07 |
 | #49 (the variation values + theme path this part consumes — the value table single-sources there) | store spec | .issues/49/spec.md | read live 2026-12-08 |
 | Godot 4.7 skinning docs (type variations; local-override discipline) | official docs | docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html | fetched live 2026-12-07 |
+| The checker script's path construction: literal old-path rows and the segment-built resolver (`PROJECT / "ui" / "hud" / "PlayerHud.gd"`) — the segment-form sweep's load-bearing ground | code | mukunum-akisuwok-mayuk/scripts/check_p4_presentation.py (lines 32/33/71 literal; 67 segment) | read live 2026-12-08 |
+| The HUD-local `PlayerHud-StyleBoxFlat.tres` unreferenced-on-trunk sweep (the R-4 deletion-routing ground) | code sweep | repo-wide grep for the file stem across project surfaces (only cache/store rows outside the file) | grep live 2026-12-08 |
+| #50 (the shared style-box seam both parts retain; the ProgressBar fill rows + the HUD's Paused row reference the same resource) | store spec | .issues/50/spec.md | read live 2026-12-08 |
 | Donor HUD (font roles per site: TL/Challenge 64-outlined, Score 96-outlined, Paused 128, instructions 48) | code (read-only sibling) | ../NumbersMaze.godot/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
 
 ## 8. Cost Frame

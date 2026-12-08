@@ -84,3 +84,13 @@ spec:
       - class: "decomposition (SC-6 double-covers SC-2's check)"
         finding: "the retained-row check existed in both SC-2 and SC-6; R-4's verification double-counted"
         remediation: "SC-6 removed; R-4 maps to SC-2 and SC-3"
+
+  - round: 6
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabb5144dffe4H5bcyTGSigzUS)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "cross-reference sufficiency (three load-bearing claims without documentation-source rows)"
+        finding: "the segment-resolver ground, the unreferencedness sweep, and the #50 shared-seam cite all lacked section-7 rows"
+        remediation: "the three rows added with locations and verification methods"
