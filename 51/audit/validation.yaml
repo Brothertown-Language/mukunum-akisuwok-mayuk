@@ -94,3 +94,18 @@ spec:
       - class: "cross-reference sufficiency (three load-bearing claims without documentation-source rows)"
         finding: "the segment-resolver ground, the unreferencedness sweep, and the #50 shared-seam cite all lacked section-7 rows"
         remediation: "the three rows added with locations and verification methods"
+    structural_reevaluation:
+      outcome: "sound"
+      grounds: "the count trigger fired (fifth revision); the examination found the artifact's structure not the defect - the rounds adjudicated distinct, progressively narrower classes (instrument coverage, citation rows, a phantom premise, layout economics, decomposition, cross-reference rows), none recurring; decomposition and seams match the point design; loop resumes in place"
+  - round: 7
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabb16044ffesBFUtqWfZlgec9)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "feasibility / internal contradiction (jointly unsatisfiable checker sweep)"
+        finding: "SC-4's second sweep (token hud, zero rows) is unsatisfiable once the checker carries its swept-to-new-path references - which contain hud; the stated no-rows expectation was also false at write time"
+        remediation: "the sweep re-targeted to the old-path token forms (the ui/hud literal and the ui/hud segment sequence, zero rows), the checker's new-path coverage riding intact"
+      - class: "cross-reference sufficiency (traceability cell over-claim)"
+        finding: "R-4 mapped to SC-3, whose read-back probe observes R-5's values, not R-4's retained content"
+        remediation: "R-4 mapped to SC-2 only"
