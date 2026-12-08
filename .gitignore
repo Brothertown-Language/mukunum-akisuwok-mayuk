@@ -3,3 +3,4 @@
 /.tools/
 # Ephemeral gdUnit4 test-run output (#34) — never tracked in the main repo
 /mukunum-akisuwok-mayuk/reports/
+.issues/

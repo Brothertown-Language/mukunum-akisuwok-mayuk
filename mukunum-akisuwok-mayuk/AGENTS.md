@@ -22,6 +22,16 @@ this repo's 4.7 baseline (port history and phase state:
   route, never ad-hoc binary invocation.
 - **`.uid` sidecars track.** Work that triggers uid generation or change
   commits the `.uid` payload in the same change — never untracked.
+- **Engine-regenerated files track whenever they change.** The regenerating
+  class — files that should be tracked but rewrite as engine sessions run —
+  is enumerated: font glyph-cache rows regenerating inside `.tres` font
+  resources, theme and scene sub-resource id renames on `.tres`/`.tscn`
+  resaves, and tracked `.import` sidecar changes, as the generalization of
+  the `.uid` sidecar mandate above. An engine session that observes any
+  tracked file in a regenerated state dispositions it in that session —
+  committed with its owning work, or reverted deliberately with the ground
+  recorded (never parked, never deferred) — per the root
+  [AGENTS.md](../AGENTS.md) working-tree tracking SOP.
 - **Build/test through the root framework only.** The headless gdUnit4
   runner (`bash scripts/run-tests.sh` from the repo ROOT) is the test
   instrument; its reports land under `reports/report_N/`. Ad-hoc engine
