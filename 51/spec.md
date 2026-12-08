@@ -1,0 +1,92 @@
+# [SPEC] Part 3 — the HUD migrated onto the variation system: template layout, zero per-node font rows, the delivered outline look carried as theme rows
+
+## 1. Intent and Executive Summary
+
+**Problem Statement.** The in-game HUD (`ui/hud/PlayerHud.tscn/.gd`) is the last text surface still riding per-node font rows: nine text sites each carry `theme_override_fonts` + `theme_override_font_sizes` (+ three carrying outline color/size pairs), referencing the per-size wrapper font resources, and the scene binds the predecessor theme by path. Its file layout is donor-shaped (PascalCase scene name, script beside scene at the donor path) outside the template layout the rest of the game content follows, and its styling exists entirely outside the variation system the rest of the presentation moves to.
+
+**Root Cause / Motivation.** The HUD was converted donor-structure-first like the rest of the family; #46 delivered its outline values as per-node overrides (SC-13) and its theme binding (SC-14), both being the correct delivered look in the wrong mechanism. The developer's 2026-12-07 mandate applies uniformly: the variation system owns sizes/outlines/colors, naming and layout are free, no per-node font rows.
+
+**Approach Chosen.** The HUD moves to `scenes/hud/player_hud.tscn/gd` (snake_case files, `class_name PlayerHud` retained, the script colocated), every text node states its variation role — TL and Challenge become `HudHeader`, Score becomes `HudScore`, Paused becomes `HudOverlay`, the five instruction labels become `Body` — every per-node font/size/outline row leaves the scene, and the theme binding re-points to `res://themes/game_theme.tres`. No behavior changes: node names, signals, and the script's contract remain as delivered.
+
+**Alternatives Considered & Why Discarded.**
+- *Leave the HUD's per-node rows and migrate only menus* — discarded: the variation system's value collapses if surfaces keep their per-node overrides; the mandate is uniform.
+- *Keep the donor path `ui/hud/`* — discarded: the donor tree name is 3.x residue; the template layout holds game scenes under `scenes/`, and the restructure is in scope by mandate.
+- *Restore the 3.x outline numbers (3/4/1) as variation values* — discarded: #46's dev-review tuning (10/12/10) is the delivered rendered-match art data; the 3.x resource numbers are renderer-era values.
+
+**Key Design Decisions.** The HUD's outline look lives in the `HudHeader`/`HudScore` variation rows as the values #46 delivered (10/12/10); `HudOverlay` carries size only, matching the Paused node's delivered state (no outline rows on trunk); the five instruction labels merge into `Body` (black 48, identical appearance). Node paths inside the HUD scene stay stable so signal wiring and tests stay valid.
+
+**User Intent / Original Prompt.** Dated 2026-12-07, this session: "we do *NOT* want to cargo cult old code… modern 4.x code practices." / "none of the naming needs to remain the same across all resources and scripts." / "one of the mandates is… structured per maack template recommendations and requirements. restructuring to meet this is in scope." — with the defect statement from "the font sizes don't match between the 3.x donor and the 4.x project."
+
+## 2. Not Included
+
+- HUD behavior/signal contracts and node structure — styling and location only.
+- Font-resource deletions (files stay until #52; this part only stops referencing them).
+- The `PlayerHud`'s theme's predecessor file's deletion (`menu-theme.tres` — #52).
+- In-game capture parity — #52's assembly suite captures the HUD in its game context.
+
+## 3. Requirements
+
+- R-1. The HUD's scene and script SHALL live at `scenes/hud/player_hud.tscn` and `scenes/hud/player_hud.gd` (snake_case, colocated; the `PlayerHud` class declaration retained), with `.uid` sidecars moving in the same change (gdmcp authoring; `scripts/run-tests.sh` the only test route).
+- R-2. The HUD's text nodes SHALL carry zero `theme_override_fonts`, `theme_override_font_sizes`, `theme_override_colors/font_outline_color`, and `theme_override_constants/outline_size` rows: TL and Challenge state `HudHeader`, Score states `HudScore`, Paused states `HudOverlay`, the five instruction labels state `Body`.
+- R-3. The HUD scene's theme binding SHALL re-point to `res://themes/game_theme.tres`.
+- R-4. The rendered HUD look SHALL be preserved outside this part's mechanism change: the effective sizes and outlines the nodes resolve SHALL equal the delivered values (TL 64/outline 10, Score 96/outline 12, Challenge 64/outline 10, Paused 128/no outline, instructions 48/no outline), read back through the engine's lookup under the liveness discipline, with no node-path or signal-wiring changes.
+- R-5. Every reference to the old HUD paths (`ui/hud/PlayerHud`) repo-wide — scripts, scenes, tests, project rows — SHALL sweep to the new path; zero references to the old paths remain repo-wide outside store/history surfaces.
+
+## 4. Success criteria
+
+| ID | Criterion | Class | Instrument |
+|---|---|---|---|
+| SC-1 | The pinned files exist at `scenes/hud/player_hud.tscn/.gd` with sidecars, colocated; `ui/hud/` no longer holds the HUD scene/script tree | structural | `find mukunum-akisuwok-mayuk/scenes/hud -type f` + grep repo-wide for `ui/hud/` over `*.gd|*.tscn|*.cfg` |
+| SC-2 | The migrated scene carries zero per-node font/size/outline rows and states the R-2 variation roles at the named nodes | structural | grep of `scenes/hud/player_hud.tscn` for `theme_override_fonts\|theme_override_font_sizes\|outline_size` (no rows) and for each `theme_type_variation` (rows at TL, Challenge, Score, Paused, Instructions_1..5) |
+| SC-3 | In a live gdmcp session, each text node's effective size and outline read back at the R-4 delivered values through the engine lookup (liveness-consistent) | behavioral | executed editor-script probe listing each node's read-back size/outline; empty output is a failed call |
+| SC-4 | Zero references to the old HUD paths remain repo-wide (outside store/history) | structural | repo-wide grep for `ui/hud/PlayerHud` scoped to `*.gd|*.tscn|*.cfg|project.godot` returning no rows |
+| SC-5 | The committed gdUnit suite runs green on the chain carrying this part | behavioral | `bash scripts/run-tests.sh` from the repo root; zero failing tests in the report |
+
+## 5. Dependencies
+
+| Reference | Relationship | Status |
+|---|---|---|
+| #49 | Provides the variations and the theme binding target; the probes require the rows live | pending (implement first; parallel with #50) |
+| #46 (delivered) | The delivered HUD outline values (10/12/10) and chrome this part carries as theme rows | satisfied |
+| #48 | Umbrella record; ordering | satisfied |
+| #50 | Disjoint file trees — no shared files; only the shared `game_theme.tres` vocabulary | pending |
+
+## 6. Traceability
+
+| Requirement | SC |
+|---|---|
+| R-1 | SC-1 |
+| R-2 | SC-2, SC-3 |
+| R-3 | SC-1 |
+| R-4 | SC-3, SC-5 |
+| R-5 | SC-4 |
+
+## 7. Documentation Sources
+
+| Source | Type | Location | Verification |
+|---|---|---|---|
+| Current trunk HUD (nine per-node text sites; outline rows 52–53, 60–61, 82–83; size rows; donor-path layout) | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
+| #46 delivered spec (SC-13 outline tuning, SC-14 theme carry) | store spec | .issues/46/spec.md | read live 2026-12-07 |
+| #49 (the variation values + theme path this part consumes) | store spec | .issues/{48}/spec.md | pending (part of this filing batch) |
+| Godot 4.7 skinning docs (type variations; local-override discipline) | official docs | docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html | fetched live 2026-12-07 |
+| Donor HUD (font roles per site: TL/Challenge 64-outlined, Score 96-outlined, Paused 128, instructions 48) | code (read-only sibling) | ../NumbersMaze.godot/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
+
+## 8. Cost Frame
+
+The instruments are greps (seconds), one live engine session probe (minutes), and one suite run. Skipping the effective-value probe risks landing the HUD on rows that resolve differently than the delivered look (the exact transposition class already observed on menus); the probe is the cheap guard the delivered look needs.
+
+## 9. Edge Cases
+
+| Condition | Expected behavior | Resolution |
+|---|---|---|
+| The HUD scene's internal node paths change during migration and a signal or test loses its target | Node paths inside the scene stay stable by design; the probe asserts read-backs at the same node paths | R-4's no-node-path-change clause; SC-3 |
+| A reference surface the sweep missed resolves the old path at run time | SC-4's repo-wide grep names it; fixed inside this part before gates close | SC-4 |
+| `HudOverlay`'s delivered state carries no outline while the donor's resource baked one | The delivered look is the art of record; the 1px legacy delta is #52's parity record's accepted-delta row | #52's parity record; out of this part's scope |
+
+## 10. Completion gate
+
+Every success criterion above passes before this part is complete; partial implementation is not permitted.
+
+---
+
+🤖 OpenCode (ollama-cloud/glm-5.3-flash)
