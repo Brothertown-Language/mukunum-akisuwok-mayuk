@@ -81,7 +81,8 @@
 | Godot 4.7 FontVariation (spacing properties exist if ever needed; size not a font property) | official docs | docs.godotengine.org/en/stable/classes/class_fontvariation.html | fetched live 2026-12-07 |
 | Vendored template MainMenuSetup (custom theme via project settings; theming types Button/Label/PanelContainer/ProgressBar/TabContainer/Tree) | vendored doc | addons/maaacks_game_template/docs/MainMenuSetup.md | read live 2026-12-07 |
 | Current trunk font/theme facts: the 11-file typeface inventory (7 + 1 wrappers, 2 `.ttf`, 1 `.import`, the `assets/fonts/` duplicate referenced by zero project files), `project.godot` line 59, the theme's carried families incl. the editor-tool residue list | code | mukunum-akisuwok-mayuk/{fonts,themes,assets/fonts}, project.godot | read live 2026-12-07 |
-| #46 delivered spec: outline values 10/12/10 as delivered rendered-match art data; `HudOverlay` = Paused (128, no outline rows) on trunk | store spec | .issues/46/spec.md | read live 2026-12-07 |
+| #46 delivered spec: the delivered rendered-match outline values (10/12/10) | store spec | .issues/46/spec.md (SC-13's row) | read live 2026-12-07 |
+| Current trunk HUD state: the Paused node carries `theme_override_font_sizes/font_size = 128` with no outline rows; TL/Score/Challenge carry the 10/12/10 outline pairs — the delivered look's primary source | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
 | Donor font resources (the per-size `size=` carriers, spacing values, outlined variants) | code (read-only sibling) | ../NumbersMaze.godot/fonts/*.tres | read live 2026-12-07 |
 
 ## 8. Cost Frame

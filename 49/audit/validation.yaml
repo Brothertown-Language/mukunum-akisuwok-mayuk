@@ -75,3 +75,12 @@ spec:
       - class: "incapable instrument (bundled inventory + integrity prong)"
         finding: "SC-1's third prong (the .ttf parses as the imported resource) rode an existence-only find inventory; a broken import chain passes it identical"
         remediation: "the prong dropped from SC-1; the import chain's integrity guard re-homed to SC-5's live theme load; the stale-sidecar edge-case resolution re-cited"
+  - round: 7
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac0dd34fffeCOGhl2WZbvcxsV)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "cross-reference sufficiency (a load-bearing claim's citation does not support it)"
+        finding: "the HudOverlay-on-trunk fact (128, no outline rows) was cited to the #46 record, whose text neither carries the value nor states the on-trunk standing; the primary source is the trunk scene row"
+        remediation: "the sources row split: #46 retains the 10/12/10 values; the trunk scene file cites the Paused/outline-delivered state primary"
