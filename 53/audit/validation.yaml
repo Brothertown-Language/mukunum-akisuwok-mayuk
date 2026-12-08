@@ -1,0 +1,49 @@
+validation:
+  issue: mukunum-akisuwok-mayuk#53
+  artifact: spec
+  rounds:
+    - round: 1
+      date: "2026-12-08"
+      dispatcher: "work-entry conversion triage (developer dispatch: 'triage #53')"
+      verdict: FAIL
+      findings:
+        - class: cross-reference sufficiency
+          classification: finding
+          detail: >-
+            The Documentation Sources row for headless_diag_frames.log claimed the file carries
+            the A-arm bare-headless floor reads; the file is the single real-driver routed run
+            (real-device list, routed per-frame peak ramp, idle tail). The A/B/C variants were
+            cited only to the ticket body, which the local record's issue.yaml no longer carries
+            (body empty in the local index; the narrative lives on the remote tracker body).
+          remediation: >-
+            The diag-log row now states exactly what the file carries (the real-driver routed run);
+            the A/B/C variants row now names both carriers — the remote tracker body (the executed
+            narrative) and report_133's results.xml (the A-arm instrument output: the 35-case red
+            runner run whose two named audio cases fail at the -80.413582 floor read), verified present.
+        - class: cross-reference sufficiency
+          classification: finding
+          detail: >-
+            The SOP citation named 'mukunum-akisuwok-mayuk/AGENTS.md' (the game project's AGENTS.md,
+            a different file in the spec's path vocabulary); the Test-audio capture and review SOP
+            section lives in the repository-root AGENTS.md.
+          remediation: >-
+            The row now cites the repository-root AGENTS.md with its section location.
+        - class: blast radius
+          classification: finding
+          detail: >-
+            The root AGENTS.md runner bullet carries a known-limitation statement naming this record
+            as the fix's owner ('Known limitation (root-caused, fix ticket #53)'); once R-1 lands the
+            statement no longer describes its subject, and the spec's impact enumeration did not
+            account for that documentation-currency surface.
+          remediation: >-
+            R-5 (update the runner bullet with the change — the repo's same-change documentation
+            mandate) and SC-5 (grep instrument on the root AGENTS.md) added; traceability, cost frame,
+            and the Key Design Decisions preamble updated.
+      outcome: remediated in place
+    - round: 2
+      date: "2026-12-08"
+      dispatcher: "fresh-context validation loop, full-artifact read"
+      verdict: PASS
+      findings: []
+      outcome: >-
+        zero-finding verdict; repo-boundary containment both prongs pass; loop exits clean.
