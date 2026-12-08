@@ -1,0 +1,8 @@
+title: '[SPEC] Working-tree tracking SOP — pull-and-redeploy files tracked at all
+  times; engine-regen files tracked whenever they change'
+status: open
+labels:
+- needs-approval
+body: ''
+created_at: '2026-12-08T22:32:59+00:00'
+updated_at: '2026-12-08T22:32:59+00:00'
