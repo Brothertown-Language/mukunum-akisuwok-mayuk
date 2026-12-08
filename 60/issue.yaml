@@ -1,0 +1,9 @@
+title: '[SPEC] Test-run audio capture by default — the documented runner routes its
+  suite audio through a private null sink and records a per-run WAV for agent review'
+status: open
+labels:
+- needs-approval
+- spec-approved
+body: ''
+created_at: '2026-12-08T23:11:53+00:00'
+updated_at: '2026-12-08T23:11:53+00:00'
