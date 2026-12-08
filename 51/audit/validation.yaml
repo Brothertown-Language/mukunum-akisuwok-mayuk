@@ -178,3 +178,19 @@ spec:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+
+plan:
+  rounds:
+    - round: 1
+      date: "2026-12-08"
+      reviewer: "fresh-context subagent (ses_da7f6f711ffeku81zWTI6sinbS)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "incomplete derivation (the checker's theme-file row unowned)"
+          finding: "the checker's scan_sc4 reads themes/game-theme.tres (a filename the tree does not carry — the delivered theme is themes/game_theme.tres); the item's three enumerated update points left that row untouched, so the item's own gate-green was unreachable and the fix's scope status undecidable"
+          remediation: "item 4's deliverable and RED carry the fourth update (the theme-file row re-pointed to the delivered filename — the checker reads the live trees), the gate-green reachable through the named fix set"
+        - class: "structure non-conformance (line numbers stated in a RED)"
+          finding: "item 2's RED carried scene line numbers ('the cited lines', 'rows at 6, 7, 9, 10') — the RED rule states what fails without line numbers (and the referenced rows cease existing once item 1's commit re-authors the scene)"
+          remediation: "the RED restated fact-first (per-node font rows + wrapper-font ext_resource rows present, zero-row expectation failing) with the line anchors removed"
+      outcome: "remediated in place; loop continues (round 2 next)"
