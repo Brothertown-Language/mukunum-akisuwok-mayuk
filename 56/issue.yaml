@@ -1,0 +1,8 @@
+title: launch.sh default must not spawn an OpenCode client; env-var opt-in + in-session
+  nesting guard
+status: open
+labels:
+- needs-approval
+body: ''
+created_at: '2026-12-08T18:27:28+00:00'
+updated_at: '2026-12-08T18:27:28+00:00'
