@@ -74,3 +74,18 @@ spec:
       - class: "blast radius / traceability (the routed focus-row delta without an acceptance row)"
         finding: "#49 routes the Button focus-row chrome delta here as accepted; the record's delta structure had no chrome-level row, so a capture showing the intended state flags per the artifact's own machinery"
         remediation: "R-4's delta structure extended: per-node delta rows plus the chrome-level accepted row citing #49's record"
+    structural_reevaluation:
+      outcome: "sound"
+      grounds: "the count trigger fired (fifth revision); the examination found the artifact's structure not the defect - rounds adjudicated distinct, progressively narrower classes (inventory counts, routed-deletion omissions, a phantom literal, citation misattributions, capture-set gaps, gate-scope definitions), none recurring; the four-part seams hold; loop resumes in place"
+  - round: 5
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dab983c84ffeL46uH7SAkDzHEh)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (the premise sweep deterministically fails pre-deletion)"
+        finding: "the full-universe premise sweep includes the doomed set's own internal rows (wrapper->data, old theme->wrapper), so it returns nonzero at its stated point; the workable exclusion was unstated"
+        remediation: "the premise instrument re-scoped: the shipped-surface universe minus the doomed set itself"
+      - class: "feasibility (the override gate's template-content inclusion is unownable)"
+        finding: "the override-gate universe included the template base/examples, which carry per-node override rows no batch part owns removing - the criterion set has no satisfying assignment"
+        remediation: "the override-gate scope excludes the vendored addon (its styling rows are consumption surface); the reference gate retains the full universe"
