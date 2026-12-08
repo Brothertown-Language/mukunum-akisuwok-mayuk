@@ -24,7 +24,7 @@
 - Audio-architecture changes (the shell keeps its `SoundFx`/`Music` instance nodes and listener pattern; the template-controller conformance is the umbrella #48's ledger) — a functional redesign sequenced as its own future point.
 - Font-resource deletions (files stay until #52; this part only stops referencing them).
 - HUD surfaces (`ui/hud/` — #51, a disjoint tree sharing the retained `title-bar-style-box.tres` resource and the theme vocabulary).
-- The flow script's behavior contract (#43 R-2's gamepad carry, #43 R-6/R-9's audio/fade lifecycle, both qualified to that record's requirement numbering) — only its path strings and scene references update.
+- The flow script's behavior contract — the gamepad carry and the audio/fade lifecycle its delivered code implements (the #43 takeover's behavior surface, referenced in its record without a requirement-index citation since the delivered code's own contract comments carry their own sidecar numbering) — only its path strings and scene references update.
 - The two style-box content resources (`ui/menus/title-bar-style-box.tres`, `focus-bar-style-box.tres`) — retained (theme + HUD referents); any future move is future scope.
 - Autoloads, `AppConfig`, and the vendored template base content — game-autoload names are a gameplay-corpus surface (the umbrella #48's ledger), and the addon is consumed, not modified.
 - Backdrop PNG art content (`ui/backdrops/*.png`) and `ui/9patch/` — content resources, not scene structure.
@@ -108,9 +108,9 @@ Per-SC verification economics:
 | The committed probe references the deleted `StartMenu` path at run time | The probe's updated route asserts the current flow instead (slot select / framework path); the suite stays green | R-6; SC-4 + SC-6 |
 | A reference surface the R-7 list missed emerges after the move (e.g. an export string in project.godot) | The repo-wide grep gate (SC-4) names it; it is fixed inside this part before its gates close | SC-4's sweep is the completeness instrument |
 | The template's example layer expects the sub-menu scene shape the moved scenes must satisfy (`sub_menu` contract) | The migrated scenes keep their shell ancestry (`GameMenuShell` instances), so the framework's mechanics keep working | SC-6's flow probe exercises open/close both directions |
-| A moved file's uid references resolve against stale importer state | The headless import regenerates cache state; cache is transient engine state, not a source reference | SC-4's exclusion clause; #34's import lifecycle |
+| A moved file's uid references resolve against stale importer state | The headless import regenerates cache state; cache is transient engine state, not a source reference | SC-4's exclusion clause; the import-pass lifecycle (the class #36's record owns — the race it isolates) |
 | The theme's embedded/referenced stylebox content and the retained `.tres` file's content drift | The single-source rule: the theme owns the entry look via #49's rows; the HUD and ProgressBar rows reference the file — divergence shows in #52's captures and is a finding there | Umbrella R-5 routes it; #52's capture gate |
-| `ui/menus/logs/` holds a stale godot.log from a past session | The runner's lifecycle owns it; it does not block the tree migration | Excluded from the gates; not migrated (#34's reports policy) |
+| `ui/menus/logs/` holds a stale godot.log from a past session | The runner's lifecycle owns it and no rule of this spec's dependencies touches it; it does not block the tree migration | Excluded from the gates; not migrated |
 
 ## 10. Completion gate
 

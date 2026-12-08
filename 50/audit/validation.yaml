@@ -128,3 +128,21 @@ spec:
       - class: "fabricated claims (shared-reference set overstated)"
         finding: "the HUD seam bullet said two shared style-box resources; the HUD tree references exactly one (title-bar)"
         remediation: "the bullet restated to the single shared resource"
+    structural_reevaluation:
+      outcome: "sound"
+      grounds: "the count trigger fired (sixth revision); the examination found the artifact's structure not the defect - rounds 1-6 adjudicated distinct, non-recurring classes (dispositions, instrument coverage, textual model corrections, citation misattributions), each narrower than its predecessor; decomposition, seams, and pinned vocabulary match the point design; loop resumes in place"
+  - round: 6
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabe202c5ffeO06bxI1KjpA4Kg)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "cross-reference sufficiency (import lifecycle cited to the wrong record)"
+        finding: "the stale-import edge cited #34 for the import lifecycle; #34's scope is the reports path and its own spec routes the lifecycle to #36"
+        remediation: "re-cited: #36 for the import-pass race class; the exclusion clause retained"
+      - class: "cross-reference sufficiency (logs/ disposition cited a record with no rules for it)"
+        finding: "the ui/menus/logs/ row grounded its exclusion in #34's reports policy, whose ignore rule is path-scoped to reports/ and covers nothing here; the artifact is tracked and owned by the spec's own R-1 carve-out"
+        remediation: "the row stands on the spec's own carve-out and the runner lifecycle, no foreign citation"
+      - class: "cross-reference sufficiency (requirement indices misattributed)"
+        finding: "the flow-script row mapped the gamepad/audio/fade contract to #43's R-2/R-6/R-9; under #43's own numbering R-6 is the fallback route and no R carries the fade (the flow script's sidecar comments use their own numbering)"
+        remediation: "the row states the behavior contract by content; the #43 citation dropped from the index mapping"
