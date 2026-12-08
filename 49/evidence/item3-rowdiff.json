@@ -1,0 +1,35 @@
+{
+  "item": 3,
+  "date": "2026-12-08",
+  "instrument": "session-side python3 row-diff script (ephemeral, not committed; the diff script parses both .tres files: ext/sub/rows, canonicalizes literals, resolves sub-ext chains, compares the (type,row)->value multiset under the consumer rule minus the R-2..R-4 named rows)",
+  "rounds": [
+    {
+      "run": 1,
+      "result": "DIFFERENCES FOUND",
+      "findings": [
+        "RowDifference: ProgressBar styles/bg and styles/fg - the old theme's explicit-null masking rows (serialized '= null') had been materialized into engine-default StyleBoxFlat values by the v1 authoring route (set_* loops whose get_* reads return the engine fallback for null rows). The executed semantics probe (duplicate + remove_type + merge_with, saved and read back) established the faithful route: null-masked rows serialize as '= null'."
+      ],
+      "remediation": "the theme re-authored with the faithful route (duplicate src, remove the 29 residue families, merge_with into a fresh Theme, then the design rows)"
+    },
+    {
+      "run": 2,
+      "result": "DIFFERENCES FOUND",
+      "findings": [
+        "Exclusion-set bug in the diff script itself: RichTextLabel fonts/normal_font (R-4's named row) listed with a wrong kind token; the row is spec-named and correctly present in the new file"
+      ],
+      "remediation": "the diff script's EXCL_ROWS kind token corrected to 'fonts' (script-side, not theme-side)"
+    },
+    {
+      "run": 3,
+      "result": "ZERO DIFFERENCES (multiset sizes 165 = 165; zero only-in-new; zero only-in-old; zero value differences)",
+      "receipt_lines": [
+        "multiset sizes: new= 165  old= 165",
+        "rows only in NEW (violations): 0",
+        "rows only in OLD (violations): 0",
+        "value differences (violations): 0",
+        "VERDICT: ZERO DIFFERENCES"
+      ]
+    }
+  ],
+  "theme_route_note": "v2 route receipt: carried_types=23, save_err=0, types=30; uid persisted uid://fehfkeagche4 across the overwrite; the null-masked rows (ProgressBar bg/fg) serialize preserved"
+}
