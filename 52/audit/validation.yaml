@@ -96,3 +96,10 @@ spec:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+  - round: 7 (revision note, directing agent)
+    date: "2026-12-08"
+    reviewer: "directing-agent revision (umbrella round-2 finding, sweep file set)"
+    findings:
+      - class: "blast radius (the reference gate's file set excluded *.py)"
+        finding: "the umbrella's round-2 validation found the checker scripts (.py) outside R-2's sweep file set while scripts/ sits in the game-content universe"
+        remediation: "the reference sweep's file set extended to *.py"
