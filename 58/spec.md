@@ -22,7 +22,7 @@
 - The `.opencode/` deck — read-only in this repo; deck-level SOP adoption rides the deck's own upstream governance (a separate work order), and this spec's rule is repo-scoped until then.
 - A pre-commit-hook or CI enforcement extension (`.agents/scripts/validate-commit.sh` check row, CI gate) — the SOP's commit-time `git status` review is the rule's mechanical check now; enforcement machinery was not requested and would change the gate surface.
 - Backfilling the two motivating files' historical regen content as separate PRs — the #50 cycle's composition already carried that state tracked (the developer's requirement was applied to that cycle in place; this spec carries the rule forward, not the retroactive PR).
-- Any change to the store's `.issues` pointer handling — pointer currency rides the existing store tooling and the parent's pointer-capture precedent.
+- The `.issues/` issues-data orphan tree — the developer's dated rule (2026-12-08): it is NOT tracked content; its records are carried by the store's own pushed `issues-data` branch, never by parent-tree pointer records. The parent's gitlink rows for it untrack (this change carries the untrack; the parent records no pointer for the mount).
 
 ## 3. Requirements
 
@@ -57,6 +57,7 @@
 |---|---|---|---|
 | The observed dangling regen state and its disposition at PR time | session record | this session's transcript (2026-12-08): the two files' churn diffs; the #50 composition carrying the state tracked | read live 2026-12-08 |
 | The developer's verbatim directives (the provenance anchor) | session record | section 1's User Intent field | quoted verbatim 2026-12-08 |
+| The developer's `.issues` untrack rule (the mount is an issues-data orphan tree, not tracked content) | session record | the 2026-12-08 correction following PR #59's first composition | stated verbatim 2026-12-08; supersedes the pointer-capture precedent this spec's earlier draft cited |
 | The repo's guidance surfaces (the two files the change edits) | code | `AGENTS.md` (root); `mukunum-akisuwok-mayuk/AGENTS.md` | read live 2026-12-08 (the root's sections; the project's authoring-mandate rows) |
 | The engine-regen class's motivating artifacts | code | `mukunum-akisuwok-mayuk/themes/game_theme.tres`, `mukunum-akisuwok-mayuk/fonts/CherokeeHandone-64-outlined.tres` (their observed regen diffs: sub-id renames; `cache/0/50/` glyph rows) | read live 2026-12-08 |
 
@@ -71,6 +72,7 @@
 |---|---|---|
 | A regeneration belongs to another session's delivered work (the motivating case) | The observing session dispositions it: tracked with its own disposition commit, or reverted with the ground recorded — never parked | R-1's duality |
 | A file is gitignored engine-managed cache (`.godot/`) | Outside the rule's object: ignored cache state is transient engine state, not source content | the class enumeration's boundary |
+| The `.issues/` orphan-tree mount advances (store records land on `issues-data`) | Not a tracked-file disposition at all: the mount is not tracked content; the parent carries no pointer for it (the untrack landed with this change) | the developer's dated rule; the SOP's tracked-at-all-times object excludes it |
 | A genuine content correction arrives inside a "regen-looking" churn file | Classified against the enumerated class and its owning work: tracked with that work, not filed away as churn | R-2's class rows are the classification input |
 
 ## 10. Completion gate
