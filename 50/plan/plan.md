@@ -90,10 +90,24 @@ and revertable.
   retained style-box `.tres` files and `logs/`; the backdrop scene's single
   PNG `ext_resource` row traveling intact. The move carries (in the same
   change, so the tree stays loadable) every compile-time or run-time
-  reference whose target moved: the entry's script binding and its three
-  packed-scene `ext_resource` rows (how-to-play/options/credits), the flow
-  script's `SceneLoader.load_scene` SelectGameSlot string, the
-  `menu_swap_fade` self-load string, and `nodes/PackedScenes.gd`'s four
+  reference whose target moved, explicitly including the family scenes'
+  interior rows: each moved scene's own script-binding row re-pointed at its
+  colocated moved script (`menu_shell.tscn`, `slot_select.tscn`,
+  `how_to_play.tscn`, `about_menu.tscn`, `options_menu.tscn`,
+  `menu_swap_fade.tscn`, and `game_slot_button.tscn` — sourced from
+  `nodes/SlotButtonNode.tscn`, whose internal script row re-points to
+  `game_slot_button.gd`); every instance row in the moved scenes (the four
+  sub-scenes plus `StartMenu.tscn` — the shell scene's source is deleted at
+  this item, so `StartMenu.tscn`'s row re-points to the moved
+  `res://scenes/menus/menu_shell/menu_shell.tscn` and the file survives to
+  its own deletion at item 5) naming `res://ui/menus/BaseMenu.tscn`; the
+  shell scene's backdrop instance row (`ui/backdrops/backdrop.tscn` → the
+  moved `scenes/menus/menu_shell/backdrop.tscn`); and the slot scene's
+  packed-scene row (`res://nodes/SlotButtonNode.tscn` → the moved
+  `game_slot_button.tscn`); plus the entry scene's script binding and three
+  packed-scene `ext_resource` rows (how-to-play/options/credits). Off-scene
+  carriage: the flow script's `SceneLoader.load_scene` SelectGameSlot string,
+  the `menu_swap_fade` self-load string, and `nodes/PackedScenes.gd`'s four
   moved-path preload consts (its StartMenu const preloads an existing path
   until item 5 and stays); the theme rows untouched (the re-point is item 2);
   `MAIN_MENU_SCENE` already targets the entry path (no edit).
@@ -108,7 +122,10 @@ and revertable.
   source-vacated finds returning empty, StartMenu excluded — it vacates in
   item 5) plus grep of the entry's `ext_resource` rows, the flow script's
   loader string, and `PackedScenes.gd`'s preload strings for the migrated
-  paths.
+  paths, plus the interior-row leg: grep of every moved scene's
+  `ext_resource` rows for `ui/menus/` and `nodes/SlotButtonNode` literals
+  returning no rows (the stale-reference leg of SC-4 verified at the item
+  that owns the move).
 
 ### Item 2 — theme re-point (SC-5)
 
@@ -199,9 +216,17 @@ and revertable.
   (coupling reason: the branch names the deleted class — separating them
   strands a class reference in the still-present shell script between
   items, an unparseable window); every StartMenu reference swept and updated
-  or removed — `test/P4WiredLoopProbe.gd`'s menu-path list (the retired
-  `res://ui/menus/StartMenu.tscn` row replaced by the migrated slot-select /
-  framework paths per edge case 1), `nodes/PackedScenes.gd`'s `StartMenu`
+  or removed — the full test-suite surface: `test/P4WiredLoopProbe.gd`'s
+  menu-path list (the retired `res://ui/menus/StartMenu.tscn` row replaced
+  by the migrated slot-select / framework paths per edge case 1) and its
+  run-time `load()` sites outside that list (`res://ui/menus/OptionsMenu.tscn`
+  at its slider-persistence rows, `res://ui/menus/SelectGameSlot.tscn` at
+  its save-slot row), plus `test/P5LaunchProbeTest.gd`'s
+  `res://ui/menus/SelectGameSlot.tscn` row and `test/P5MenuAudioProbe.gd`'s
+  `res://ui/menus/BaseMenu.tscn` row — all re-pointed to the migrated paths
+  (`BaseMenu.tscn` → the moved `menu_shell.tscn`; `load()` rows fail at run
+  time only, so they may wait for this sweep and no compile breakage sits
+  between item 1 and here); `nodes/PackedScenes.gd`'s `StartMenu`
   preload const REMOVED (the spec's own resolution: a reference to a deleted
   file cannot be updated, and the const has zero consumers), the flow
   script's contract comments' `StartMenu` token wording (R-6's comment
@@ -223,23 +248,30 @@ and revertable.
 - **Instrument:** SC-4's sweep with the part-close exceptions stated —
   `StartMenu` grep returning no rows over `*.gd|*.tscn|project.godot` in
   the project tree; the probe's updated path list naming the current flow;
-  the `is StartMenu` clause gone from the shell script; and the `.py`
-  sweep showing only the checker's registered rows.
+  zero `ui/menus/` scene-path rows across the `test/` surface (the P4/P5
+  load rows re-pointed); the `is StartMenu` clause gone from the shell
+  script; and the `.py` sweep showing only the checker's registered rows.
 
 ### Item 6 — shell modernization (SC-7)
 
 - **Deliverable:** the moved shell script's `class_name BaseMenu` renamed
   `GameMenuShell`; every `BaseMenu` class reference updated (the family
   scripts' `extends BaseMenu` rows; the scene's script binding already
-  carries the moved path); the 3.x-eroded code deleted — the
+  carries the moved path); the shell scene's root node-name row
+  (`[node name="BaseMenu" ...]`) reworded to a `BaseMenu`-free name — its
+  safety ground: the four sub-menu instances carry their own node names and
+  no script or external row references the root by that name; the 3.x-eroded
+  code deleted — the
   `_find_presenting_main_menu` method and its call site, the shell's
   zero-caller `_nav_to_start_menu` method; `main/Main.gd`'s live method of
   the same name stays (outside this gate's object per the spec).
 - **RED:** grep over the migrated surfaces for `class_name GameMenuShell`
   returns no rows; grep for `BaseMenu\|_find_presenting_main_menu\|
   _nav_to_start_menu\|is StartMenu` over `scenes/menus/` + `ui/menus/`
-  returns the class declaration rows and the method rows.
-- **GREEN:** the rename + deletions + extends updates above, authored via
+  returns the class declaration rows, the shell scene's root node-name row
+  (`name="BaseMenu"`), and the method rows.
+- **GREEN:** the rename + node-name reword + dead-code deletions + extends
+  updates above, authored via
   gdmcp with compile-error review per the mandate.
 - **Tier marks:** no authored test — instrument class: fact checks.
 - **Instrument:** SC-7's full clause set — `class_name GameMenuShell`
