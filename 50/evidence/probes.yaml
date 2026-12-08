@@ -1,0 +1,45 @@
+# Executed probe evidence for issue mukunum-akisuwok-mayuk#50 (2026-12-08)
+# Instrument: gdmcp editor-script / runtime probes in a live 4.7 engine session
+# (launch.sh Xvfb display, pid 2804968-class run; outputs verbatim from the tool responses).
+
+sc3_size_readbacks:
+  date: "2026-12-08"
+  instrument: "editor-script in-tree read-back (get_theme_font_size), CACHE_MODE_IGNORE fresh loads; probe file probe_i3e.json"
+  run: "fresh editor process (cold caches); 24 reads, mismatch=0"
+  nodes:
+    slot buttons (x10): {read: 64, want: 64}
+    "slot_select Select/Erase": {read: 64, want: 64}
+    "how_to_play Exit/Scroll": {read: 64, want: 64}
+    "how_to_play bbcode (RichTextLabel normal_font_size)": {read: 64, want: 64}
+    "about Label (credit, Body)": {read: 48, want: 48}
+    "about Exit/Scroll": {read: 64, want: 64}
+    "options Settings (Title)": {read: 128, want: 128}
+    "options Instructions_1..3": {read: 64, want: 64}
+    "entry TitleLabel (Title + designed override)": {read: 128, want: 128}
+  stylebox_serving:
+    "entry TitleLabel get_theme_stylebox(normal)": "res://ui/menus/title-bar-style-box.tres (the theme's Title row serves the look)"
+    "options Settings get_theme_stylebox(normal)": "res://ui/menus/title-bar-style-box.tres"
+  caveat_recorded: "out-of-tree scratch reads do not resolve the theme chain (theme-owner registration is tree-scoped); the in-tree probe is the liveness-consistent form. A mid-session nested-cache staleness (probe_i3b) produced false 96s on the buttons; resolved by the fresh-process run above."
+
+sc6_flow_probe:
+  date: "2026-12-08"
+  instrument: "gdmcp runtime session (run_project on the migrated entry scene; runtime tree reads; runtime node calls)"
+  transitions:
+    - "main menu opens: the game boots onto res://scenes/menus/main_menu/main_menu.tscn; runtime tree shows the migrated entry (MainMenu + menus structure)"
+    - "a sub-menu opens and closes back: OptionsButton pressed (emit pressed) -> the framework presents the OptionsMenu subtree (99 nodes; the Options family in tree); the framework's own _close_sub_menu route closes it (tree back to 52 nodes, OptionsMenu freed)"
+    - "slot select opens through SceneLoader: NewGameButton pressed -> the runtime root switches to SelectGameSlot (the loader-routed change; the migrated slot_select scene with the ten slot_1..slot_10 instances in tree)"
+  runtime_route: "runtime nodes call (emit pressed / _close_sub_menu); each call result returned success"
+
+suite_runs:
+  baseline:
+    date: "2026-12-08"
+    state: "trunk 4c5442b (pre-item-1)"
+    result: "Overall Summary: 35 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans; Executed suites (10/10); Exit code: 0"
+  part_close:
+    date: "2026-12-08"
+    state: "feature branch tip (post items 1-7)"
+    result: "recorded below after the committed route run"
+
+implementation_blocker_evidence:
+  - "menu_shell.gd audit/validate line-0 'syntax error' flags contradicted by the engine: load() != null, GDScript.reload() == 0, scene open with the script attached succeeds, console carries no parse error; the analyzer's anonymous-temp constructs explain the flag family (44 vendored scripts flagged identically)"
+  - "the wrapper's editor-script compiler rejects save_scene/close_scene-with-args and treats its Variant-inference warnings as errors; the managed property tool + CLI scenes save + FileAccess batches are the working authoring forms"
