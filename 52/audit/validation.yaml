@@ -59,3 +59,18 @@ spec:
       - class: "ambiguous criterion / decomposition (the parity record's row universe unpinned)"
         finding: "per text site unresolved (role vs rendered instance; ten slot buttons one row or ten)"
         remediation: "the universe pinned: one row per migrated text node per the #50/#51 R-2 node enumerations"
+  - round: 4
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dab9d2f45ffev0lBh6ro1pHhdP)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "internal contradiction / traceability (the approach's outline-gate element absent from R-2/SC-2)"
+        finding: "the approach enumerated outline-stylebox rows in the whole-tree gate; R-2/SC-2 carried only the font/size classes - HUD's removed outline classes gated nowhere outside #51's single-scene instrument"
+        remediation: "R-2/SC-2 extended to the HUD outline row classes (font_outline_color + outline_size), the #50-retained ink/fill class named as standing"
+      - class: "gap analysis (the whole-tree contract narrower than its premise and the unenumerated trees ungated)"
+        finding: "R-1's deletion premise and the whole-tree claim covered four trees; wrapper references could dangle from trees no instrument sweeps"
+        remediation: "the gate scope aligned to #49's shipped-surface universe; the deletion premise established by the same full-universe sweep"
+      - class: "blast radius / traceability (the routed focus-row delta without an acceptance row)"
+        finding: "#49 routes the Button focus-row chrome delta here as accepted; the record's delta structure had no chrome-level row, so a capture showing the intended state flags per the artifact's own machinery"
+        remediation: "R-4's delta structure extended: per-node delta rows plus the chrome-level accepted row citing #49's record"
