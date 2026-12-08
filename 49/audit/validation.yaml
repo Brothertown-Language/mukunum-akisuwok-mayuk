@@ -84,3 +84,12 @@ spec:
       - class: "cross-reference sufficiency (a load-bearing claim's citation does not support it)"
         finding: "the HudOverlay-on-trunk fact (128, no outline rows) was cited to the #46 record, whose text neither carries the value nor states the on-trunk standing; the primary source is the trunk scene row"
         remediation: "the sources row split: #46 retains the 10/12/10 values; the trunk scene file cites the Paused/outline-delivered state primary"
+  - round: 8
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac09f37effef4N3AEggLVbJnl)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "cross-reference sufficiency (load-bearing current-state citations without source rows)"
+        finding: "five R-3/R-4 prose citations (title surface, slot button, prompt sites, RTL site, focus-bar referent) lacked documentation-source rows; two referents were unlocatable from the artifact text alone"
+        remediation: "the five rows added to section 7 with their locations and verification dates"

@@ -84,6 +84,12 @@
 | #46 delivered spec: the delivered rendered-match outline values (10/12/10) | store spec | .issues/46/spec.md (SC-13's row) | read live 2026-12-07 |
 | Current trunk HUD state: the Paused node carries `theme_override_font_sizes/font_size = 128` with no outline rows; TL/Score/Challenge carry the 10/12/10 outline pairs — the delivered look's primary source | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
 | Donor font resources (the per-size `size=` carriers, spacing values, outlined variants) | code (read-only sibling) | ../NumbersMaze.godot/fonts/*.tres | read live 2026-12-07 |
+| Current trunk title surface: `main_menu.tscn`'s TitleLabel carries `font_size = 128` + the `title-bar-style-box.tres` `styles/normal` row and no color row; the donor's `StartMenu.tscn` GameTitle analog (font + stylebox only) | code | mukunum-akisuwok-mayuk/scenes/menus/main_menu/main_menu.tscn; ../NumbersMaze.godot/ui/menus/StartMenu.tscn | read live 2026-12-07 (fresh-context reviewer-verified, round 8) |
+| Current trunk slot button: `nodes/SlotButtonNode.tscn`'s button binds `CherokeeHandone-64.tres` with no size override — the slot-screen defect the problem statement anchors | code | mukunum-akisuwok-mayuk/nodes/SlotButtonNode.tscn | read live 2026-12-07 (reviewer-verified, round 8) |
+| Current trunk prompt sites: the Select/Erase labels in `ui/menus/SelectGameSlot.tscn` carry `font_size = 64` + `Color(0.247059, …)` — the Prompt pin's ground | code | mukunum-akisuwok-mayuk/ui/menus/SelectGameSlot.tscn | read live 2026-12-07 (reviewer-verified, round 8) |
+| Current trunk RTL site: `ui/menus/HowToPlay.tscn`'s `bbcode` carries the black `default_color` row (no size override); the donor's HowToPlay carries the 64-size `custom_fonts/normal_font` + black — the R-4 RTL row's ground | code | mukunum-akisuwok-mayuk/ui/menus/HowToPlay.tscn; ../NumbersMaze.godot/ui/menus/HowToPlay.tscn | read live 2026-12-07 (reviewer-verified, round 8) |
+| The focus-bar stylebox referent: `ui/menus/focus-bar-style-box.tres`, applied today as per-node `Button` focus overrides in `main_menu.tscn` — the R-4 `Button` `styles/focus` row's content source | code | mukunum-akisuwok-mayuk/ui/menus/focus-bar-style-box.tres | read live 2026-12-07 (reviewer-verified, round 8) |
+
 
 ## 8. Cost Frame
 
