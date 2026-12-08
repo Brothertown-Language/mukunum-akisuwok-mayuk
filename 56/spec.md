@@ -20,7 +20,7 @@
 
 ## 2. Not Included
 
-- **The launcher's trap scope** — the EXIT/INT/TERM trap continues to own the engine PID only. With the fence in place, the spawn class that produced the 2026-12-08 orphaned tree (an in-session bare run) is removed at its source; the only remaining client spawns are the standalone boots the #9 design serves, whose lifecycle the launcher already bounds by waiting on them. Teaching the trap to kill a launched client is cleanup-layer work this record does not undertake.
+- **The launcher's client-kill machinery** — the trap learns no client PID and the launcher's cleanup never targets a spawned OpenCode client: the standalone boot's client is the launcher's foreground child (the launcher's exit follows its exit, as delivered) and the fenced run spawns no client at all. The 2026-12-08 teardown discovery (the SIGTERM run of this record's cycle: the trap's wrapper kill left the engine and its Xvfb server orphaned-alive — the xvfb-run wrapper does not forward TERM to its children) produced one targeted correction, in scope: the cleanup reaches the engine through the wrapper (the wrapper's direct children — the engine and its Xvfb server — are terminated before the wrapper is), the engine-kill scope unchanged. Teaching the trap to kill any client remains excluded.
 - **`scripts/run-tests.sh`, the gdmcp CLI, the Godot MCP plugin, `docs/godotengine-directory.md`'s contracts** — no engine-rig or tooling change; the launcher's second stage is the object.
 - **New launcher-facing env knobs or flags** — the developer's directive rejects manual knobs; this record introduces none. If a future need names one, it files its own record.
 - **openCode client behavior itself** — the platform's session env is consumed as-is; no client-side change, no new contract with the client.
@@ -29,7 +29,7 @@
 
 - **R-1.** The launcher's bundled OpenCode launch SHALL be fenced on the OpenCode session env: when the launcher's environment carries `OPENCODE_SESSION_ID` or `OPENCODE` (the platform's session markers), the client launch is suppressed at both decision points (the adoption path and the end-of-script path) with a one-line stated reason, and the engine rig proceeds unaffected.
 - **R-2.** Outside an OpenCode session — neither marker present — the launcher's default flow SHALL stand as delivered: engine rig plus the bundled OpenCode client (the #9 co-process boot), with no new launcher-facing env knobs or flags introduced by this change.
-- **R-3.** Every other delivered surface of the launcher SHALL stand unchanged: `--editor-only`/`--no-opencode` handling, argument forwarding within the fenced rules (a fenced run reports its forwarded arguments as unusable rather than launching a client for them), the Xvfb default and `LAUNCH_DISPLAY=live` opt-out, editor adoption, the `:9080` MCP port health-check and report, and `trap cleanup EXIT INT TERM`.
+- **R-3.** Every other delivered surface of the launcher SHALL stand with the record's one targeted correction: `--editor-only`/`--no-opencode` handling, argument forwarding within the fenced rules (a fenced run reports its forwarded arguments as unusable rather than launching a client for them), the Xvfb default and `LAUNCH_DISPLAY=live` opt-out, editor adoption, the `:9080` MCP port health-check and report, and `trap cleanup EXIT INT TERM` — the trap's cleanup amended only to reach the engine through the xvfb-run wrapper (the wrapper's direct children terminated before the wrapper is killed; no client-kill machinery, no new trap surface beyond the child-termination rows).
 
 ## 4. Success criteria
 
@@ -38,7 +38,7 @@
 | SC-1 | A bare `./launch.sh` inside a session boots the engine rig and launches no OpenCode client | behavioral | run `./launch.sh` with the platform's live session markers present (no flags): after the launcher reports the MCP service answering, `ps` over the launcher's process tree shows no `opencode`/`opencode serve` child; the launcher's output carries the fence's stated reason; SIGTERM teardown — the trap fires, no residual Godot or launcher |
 | SC-2 | Outside a session, the bundled launch proceeds as delivered | behavioral | run `./launch.sh` with the session markers unset (env-purified `env -u OPENCODE -u OPENCODE_SESSION_ID`): an `opencode` child of the launcher appears (the client is the launcher's foreground child — assert its presence mid-flight, then tear down) |
 | SC-3 | The fence keys on the platform's markers, not launcher-namespace knobs | structural | grep of `launch.sh` for `OPENCODE_SESSION_ID` and `OPENCODE` (the marker checks, present at the launch gate); grep for the absence of any new launcher-namespace gate variable (no row matching `MAA_LAUNCH` in a gate role) |
-| SC-4 | All pre-existing delivered surfaces stand (R-3) | structural | grep of `launch.sh` for: `--editor-only`/`--no-opencode` handling, `LAUNCH_DISPLAY`, the adoption `pgrep` row, the `:9080` health-check, `trap cleanup EXIT INT TERM` — each present; SC-1's run covers the MCP-service answer on the live path |
+| SC-4 | All pre-existing delivered surfaces stand (R-3) | structural | grep of `launch.sh` for: `--editor-only`/`--no-opencode` handling, `LAUNCH_DISPLAY`, the adoption `pgrep` row, the `:9080` health-check, `trap cleanup EXIT INT TERM` — each present; the trap's cleanup carries the wrapper-child termination rows (the engine reached through the wrapper — no client-kill row); SC-1's run covers the MCP-service answer on the live path |
 
 ## 5. Dependencies
 
@@ -55,7 +55,7 @@
 |---|---|---|
 | R-1 | SC-1, SC-3 | The in-session fence is the record's core statement (the developer's env-check directive); SC-1 observes it on the live path, SC-3 verifies the fence's keyed surface |
 | R-2 | SC-2, SC-3 | The standalone boot preserved and the no-knobs rule (the developer's second directive sentence) — SC-2 runs the unfenced default, SC-3 asserts the knob surface stayed empty |
-| R-3 | SC-4 (and SC-1's MCP-service ride) | The preservation surface — every pre-existing contract listed and grep-verified |
+| R-3 | SC-4, SC-3 (and SC-1's MCP-service ride + teardown clause) | The preservation surface — every pre-existing contract listed and grep-verified, the one targeted correction (the wrapper reach) carried by SC-4's trap rows and SC-1's executed teardown |
 
 Every SC traces to a requirement: SC-1 → R-1, R-3; SC-2 → R-2; SC-3 → R-1, R-2; SC-4 → R-3. No orphans in either direction; both sentences of the developer's directive — the fence mechanism and the no-manual-knobs constraint — carry criteria.
 
@@ -67,6 +67,7 @@ Every SC traces to a requirement: SC-1 → R-1, R-3; SC-2 → R-2; SC-3 → R-1,
 | The OpenCode session environment | runtime data | this session's environment (`printenv`) | live check 2026-12-08 — `OPENCODE=1`, `OPENCODE_SESSION_ID`, `OPENCODE_CLIENT=desktop` present in session children; the marker facts the fence and SC-3 rest on (`OPENCODE_CLIENT` not depended on — it varies by client type) |
 | `AGENTS.md` (root) — Engine tooling section | docs | repository root | read live 2026-12-08 — the launcher bullet routing engine work through `./launch.sh` (the caller shape whose in-session run is the defect) |
 | The 2026-12-08 orphaned-tree observation | executed evidence | this session's record | observed 2026-12-08 — the `launch.sh` → `opencode` → `opencode serve` ×N tree surviving the editor teardown (~64 min at kill) |
+| The 2026-12-08 SIGTERM teardown evidence (the wrapper-indirection discovery) | executed evidence | this record's cycle — the item-2 run: the launcher TERM'd, the xvfb-run wrapper dead, the engine + its Xvfb server orphaned-alive (ppid 1) before the correction; the prior session's orphaned Xvfb `:99` — the same class | observed live 2026-12-08 (this session's runs) — the R-3 amendment's and SC-1's teardown clause's ground |
 
 ## 8. Cost Frame
 
@@ -85,6 +86,8 @@ Every SC traces to a requirement: SC-1 → R-1, R-3; SC-2 → R-2; SC-3 → R-1,
 | `OPENCODE_SESSION_ID` absent but `OPENCODE=1` present | Suppressed (the fallback marker) — a session surface without a session-id env still fences | R-1's fallback: the check is either-marker |
 | A non-OpenCode agent shell (plain CI, desktop launcher, no markers) | The bundled launch proceeds (the unfenced default) — the #9 standalone boot; the fence never touches a markerless environment | R-1's scope is the session markers only |
 | The launcher tears down (trap fires) while the bundled client runs | The engine PID exits (today's trap, unchanged); the client is the launcher's foreground child and the launcher's exit follows its exit — no new trap machinery | Not Included — the trap scope stays; R-1 bounds the fenced class only |
+| The launcher tears down (SIGTERM to the launcher's PID — not a terminal group signal) | The trap's cleanup reaches the engine through the xvfb-run wrapper: the wrapper's direct children (the engine, its Xvfb server) are terminated before the wrapper is — no orphaned editor or server survives the teardown; the client-kill boundary holds (no client PID is ever in the trap's set) | R-3's targeted correction; SC-1's teardown clause; the 2026-12-08 live evidence (the SIGTERM run: wrapper gone, engine + server orphaned-alive before the correction; the prior session's orphaned Xvfb `:99` residue — the same failure class) |
+| A teardown arrives after the wrapper already died (the wrapper crashed mid-boot) | The recorded wrapper PID is dead; the child sweep's guard (the alive check) skips — the delivered contract's limitation stands (the launcher never owned a re-attributable handle); no new machinery | The re-evaluation's reasoned no-amendment verdict on this corner (attribution-unsafe sweeps — engine-by-path matching could kill another session's editor — never enter the trap) |
 
 ## 10. Completion gate
 

@@ -26,3 +26,23 @@ plan:
       findings: []
       outcome: "zero-finding plan verdict; implement stage consumes the plan"
 
+implementation_amendments:
+  - id: A1
+    date: "2026-12-08"
+    stage: "implementation (item 2's executed run)"
+    discovery: "the SIGTERM teardown of the fenced run left the engine and its Xvfb server orphaned-alive (the trap's wrapper kill does not reach the xvfb-run children — a pre-existing delivery form; the prior session's orphaned Xvfb :99 was the same failure class)"
+    re_evaluation: "the spec and plan re-adjudicated in place: R-3's trap freeze excluded client-kill machinery, not the engine's reach through the wrapper — the criterion set (SC-1's teardown clause) was unpassable against the delivered trap; the amendment: R-3's targeted correction (the cleanup terminates the wrapper's direct children before the wrapper), SC-4's instrument extended (the trap rows), the Not-Included bullet re-scoped to its true boundary (client-kill excluded; the engine-reach correction in scope), two edge rows (the corrected path + the wrapper-already-dead corner kept as the delivered limitation, the no-attribution-unsafe-sweep verdict recorded), the docs-source row added, the R-3 traceability ground updated"
+    scoping_verdict:
+      outcome: "targeted-delta"
+      enumerated_consumer_set:
+        - "Not Included (the trap bullet)"
+        - "R-3 (the targeted-correction clause)"
+        - "SC-4 (the trap rows)"
+        - "section 6 (the R-3 ground)"
+        - "section 9 (two edge rows)"
+        - "section 7 (the executed-evidence row)"
+        - "remote body (same-workflow reconciliation)"
+        - "the plan's item 1 deliverable (the cleanup amendment rides the same change surface)"
+      grounds: "enumeration complete; every consumer is a passage restating the touched content; no layout restructuring; targeted-delta. The mid-cycle amendment route is the implement card rule 4's re-evaluation (blocker-first); the verify pass re-reads the whole"
+    plan_note: "the plan's item 1 gains the cleanup amendment in its deliverable; items 2-3's instruments are already the spec's verbatim SC instruments (no instrument change needed)"
+
