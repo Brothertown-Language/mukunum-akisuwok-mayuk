@@ -158,3 +158,12 @@ spec:
       - class: "gap analysis (the two movers' orphan copies owned by no gate anywhere in the chain)"
         finding: "nodes/SlotButtonNode.* and ui/backdrops/backdrop.tscn sources had no disposition (retain/delete) and appear in no deletion set, contradicting the dead-code mandate once their copies exist"
         remediation: "R-1 states the move deletes its sources (sidecars ride); SC-1's gate asserts both sources vacated"
+  - round: 8
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabd610fbffeT4V18YZAo4Dub5)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (a current-state misstatement of the moved file's content)"
+        finding: "R-1 attributed audio rows to the backdrop scene; the file carries exactly one PNG ext_resource and no audio content anywhere - the audio instances live at the shell"
+        remediation: "the parenthetical restated: the single PNG row travels; the shell's audio instances named as the outer surface's content"
