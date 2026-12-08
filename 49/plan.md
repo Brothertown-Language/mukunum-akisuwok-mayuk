@@ -221,7 +221,7 @@ Items 3 and 4 are mutually independent; each still precedes 5.
 |---|---|---|
 | 1 | SC-1 (fonts prong), SC-8 | R-2 (rename), R-7, R-8 |
 | 2 | SC-1 (themes prong), SC-2, SC-3 | R-1, R-2 (default rows), R-3, R-4, R-8 |
-| 3 | SC-6 | R-1(b) (preservation), R-6 (diff instrument's file-state leg) |
+| 3 | SC-6 | R-1(b) (preservation) |
 | 4 | SC-4 | R-5 |
 | 5 | SC-5 | R-6, R-8 (engine route) |
 | 6 | SC-7, SC-8 | R-8 (test route), R-7 (final sweep) |
