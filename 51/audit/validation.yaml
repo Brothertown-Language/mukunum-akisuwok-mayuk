@@ -52,3 +52,19 @@ spec:
       - class: "ambiguous criterion (the instruction labels' per-node ink rows with no stated fate)"
         finding: "the five Instructions labels' theme_override_colors/font_color rows: keep or remove undecidable from the artifact; the Body variation carries the same black so removal preserves the look"
         remediation: "R-2/SC-2 resolved: all theme_override_colors rows leave (the variations own ink); the grep extended"
+
+  - round: 4
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabbd780affeEWNxaaB3KwQ4KS)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "traceability (R-3 mapped to an instrument that cannot verify it)"
+        finding: "the table mapped R-3 to SC-5 whose run-tests instrument observes nothing about the binding row; SC-1 carries the verifying greps and mapped elsewhere"
+        remediation: "R-3 mapped to SC-1 (and SC-5 as behavioral coverage)"
+      - class: "fabricated claims (the 3.x outline triple 3/4/1)"
+        finding: "the alternatives row asserted donor outline numbers 3/4/1; the 128-variant carries no outline row and the 3.x default is 0 - no 1 exists anywhere"
+        remediation: "the alternative's ground restated to the verified donor data"
+      - class: "fabricated claims (the HudOverlay 1px legacy-delta premise)"
+        finding: "the edge row premised a donor-baked 1px outline on Paused; donor and delivered both render none - no delta exists"
+        remediation: "the row replaced with the parity-exact statement; #52's accepted-delta list dropped the phantom row in the same workflow"

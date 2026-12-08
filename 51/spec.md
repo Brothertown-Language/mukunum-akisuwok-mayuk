@@ -11,7 +11,7 @@
 **Alternatives Considered & Why Discarded.**
 - *Leave the HUD's per-node rows and migrate only menus* — discarded: the variation system's value collapses if surfaces keep their per-node overrides; the mandate is uniform.
 - *Keep the donor path `ui/hud/`* — discarded: the donor tree name is 3.x residue; the template layout holds game scenes under `scenes/`, and the restructure is in scope by mandate.
-- *Restore the 3.x outline numbers (3/4/1) as variation values* — discarded: #46's dev-review tuning (10/12/10) is the delivered rendered-match art data; the 3.x resource numbers are renderer-era values.
+- *Restore the 3.x resource outline numbers (3 at size 64, 4 at size 96; the 128 variant carries no outline row and renders none) as variation values* — discarded: #46's dev-review tuning (10/12/10) is the delivered rendered-match art data; the 3.x resource numbers are renderer-era values.
 
 **Key Design Decisions.** The HUD's outline look lives in the `HudHeader`/`HudScore` variation rows as the values #46 delivered (10/12/10); `HudOverlay` carries size only, matching the Paused node's delivered state (no outline rows on trunk); the five instruction labels merge into `Body` (black 48, identical appearance). Node paths inside the HUD scene stay stable so signal wiring and tests stay valid.
 
@@ -59,7 +59,7 @@
 |---|---|
 | R-1 | SC-1 |
 | R-2 | SC-2, SC-3 |
-| R-3 | SC-5 |
+| R-3 | SC-1, SC-5 |
 | R-4 | SC-2, SC-6 |
 | R-5 | SC-3, SC-5 |
 | R-6 | SC-4 |
@@ -83,8 +83,8 @@ The instruments are greps (seconds), one live engine session probe (minutes), an
 | Condition | Expected behavior | Resolution |
 |---|---|---|
 | The HUD scene's internal node paths change during migration and a signal or test loses its target | Node paths inside the scene stay stable by design; the probe asserts read-backs at the same node paths | R-5's no-node-path-change clause; SC-3 |
+| The HudOverlay node's delivered state carries no outline and the donor's 128-variant resource likewise carries no outline row | No donor-vs-delivered outline delta exists for this node; parity is exact | R-5's delivered-value statement; #52's parity record (no accepted-delta row needed for this site) |
 | A reference surface the sweep missed resolves the old path at run time | SC-4's repo-wide grep names it; fixed inside this part before gates close | SC-4 |
-| `HudOverlay`'s delivered state carries no outline while the donor's resource baked one | The delivered look is the art of record; the 1px legacy delta is #52's parity record's accepted-delta row | #52's parity record; out of this part's scope |
 
 ## 10. Completion gate
 
