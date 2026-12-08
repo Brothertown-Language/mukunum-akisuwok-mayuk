@@ -106,3 +106,15 @@ spec:
       - class: "internal contradiction (descriptive prose carried the superseded parallel framing)"
         finding: "the problem statement's 'scattered across parallel parts' and the root-cause's 'for parts running in parallel' described the superseded license (umbrella round-3)"
         remediation: "the two prose spots re-worded to the serialized order (distribution; the pre-migration dangling-reference rationale); the confirming round follows"
+  - round: 8
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9d946b6ffejNW0w1xrl4Gnb3)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "mis-scoped revision / blast radius (a routed remediation recorded as performed that the artifact does not carry)"
+        finding: "the round-7 note claimed the reference sweep's file set extended to *.py; the artifact carries it nowhere (R-2 unchanged, no .py tokens anywhere) - the round-2 turn's edit silently no-opped, the same silent-str.replace no-op class that ate the umbrella's R-3 serialization in its round 2; a naive .py sweep would also self-hit the checker's own grep needles (menu-theme.tres assert-zero strings at lines 6/53/54)"
+        remediation: "the routed extension landed honestly: R-2 carries the *.py leg with the checker scoping (registered scan rows ride #51's sweep object per umbrella R-3; the checker's own assert-zero needles excluded as valid guard content; zero other .py carries the tokens, verified); SC-2's instrument states the file set and scoping; the KDD premise sweep carries the scoping; the docs row cites the needle lines"
+      - class: "mis-scoped revision, same class (the round-4 SC-2 outline-class mirror also silently no-opped)"
+        finding: "the round-4 remediation claimed SC-2 extended to the HUD outline row classes; the artifact still read the pre-round-4 font/size-only form (an over/in wording mismatch defeated the replace)"
+        remediation: "SC-2's criterion extended to the outline classes, aligned with R-2's wording"
