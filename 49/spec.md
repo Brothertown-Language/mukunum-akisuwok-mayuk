@@ -86,7 +86,16 @@
 
 ## 8. Cost Frame
 
-The instruments are file greps and one script-extracted row diff (seconds each), one gdmcp editor-session probe (minutes under the launcher), and one suite run. Skipping the live probe means shipping theme rows no reader has ever resolved — the exact class the liveness discipline exists to prevent. Skipping the preservation diff leaves R-1(b)'s no-silent-change guarantee unverified while every other gate passes. Skipping the consumer-rule sweep leaves residue families in the shipped theme — the state #33's roadmap row already declared not-ported.
+Per-SC verification economics:
+
+- SC-1 (file inventories): acting costs two `find` sweeps (seconds); skipping it risks shipping a tree whose font inventory still carries a dangling rename or an untracked sidecar, and #50/#51 then build on a state that does not exist.
+- SC-2 (pinned-row greps): acting costs one grep pass (seconds); skipping it lets the variation system land absent or mispinned — every downstream part binds names that do not exist.
+- SC-3 (consumer-family sweep): acting costs one per-family grep loop (minutes); skipping it ships the editor-tool residue families #33's roadmap declared not-ported, and the same residue re-tickets later.
+- SC-4 (setting row): acting costs one grep (seconds); skipping it leaves the project theme unbound and every template surface falls to the engine default silently.
+- SC-5 (live probe): acting costs one launcher session and an editor-script run (minutes); skipping it means shipping theme rows no reader has ever resolved — the exact class the liveness discipline exists to prevent.
+- SC-6 (preservation row-diff): acting costs one script-extracted diff (seconds); skipping it leaves the no-silent-change guarantee unverified while every other gate passes — a delivered-look regression ships invisible.
+- SC-7 (suite run): acting costs one `run-tests.sh` cycle (minutes); skipping it lets a theme-level regression into the committed suite pass unobserved.
+- SC-8 (sidecar inventory): acting costs one tracked-file grep (seconds); skipping it strands engine files untracked, a state the repo's own mandate calls a defect.
 
 ## 9. Edge Cases
 
