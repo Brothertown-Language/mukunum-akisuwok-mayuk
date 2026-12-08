@@ -46,6 +46,24 @@ Commands run from the repo root. The Godot project lives in
 `mukunum-akisuwok-mayuk/` — see its own [AGENTS.md](mukunum-akisuwok-mayuk/AGENTS.md)
 for the project's layout, authoring rules, and harness.
 
+## Working-tree tracking (SOP)
+
+- **All files needed for pull and redeploy are tracked at all times.** A
+  tracked file is never left modified-but-uncommitted; a needed file is
+  never left untracked.
+- **Every file change a session observes is dispositioned in that session:**
+  committed with its owning work, or reverted deliberately with the ground
+  recorded. The disposition is never deferred to the developer and never
+  parked as uncommitted residue. "Pre-existing" dirt names a disposition
+  duty at first sighting, not an exemption.
+- **The commit-time `git status` review against the staged set is the
+  rule's standing mechanical check:** the staged set contains exactly the
+  commit's intended files, and the working tree carries no dangling
+  tracked-file state at session end. Engine-regenerated project files are
+  specifically subject to this rule — see the Godot project's
+  [AGENTS.md](mukunum-akisuwok-mayuk/AGENTS.md) regeneration rule for the
+  enumerated class.
+
 - `bash .agents/scripts/validate-assets.sh` — asset naming/format checks
 - `bash .agents/scripts/validate-commit.sh` — staged-commit checks
 - `bash .agents/scripts/validate-push.sh` — protected-branch push checks
