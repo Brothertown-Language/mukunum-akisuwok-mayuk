@@ -20,4 +20,14 @@ spec:
         - "sections 5, 6, 8, 9, 10 (dependency rows, traceability, cost frame, edge rows, completion range)"
         - "section 1 preamble (Key Design Decisions copy-back cite + User Intent retention directives)"
         - "remote body (same-workflow reconciliation)"
-      grounds: "enumeration complete; every consumer is a passage or row restating the touched content; no layout restructuring beyond the touched passages → targeted-delta"
+      grounds: "enumeration complete; every consumer is a passage or row restating the touched content; no layout restructuring beyond the touched passages; targeted-delta"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da80b6a1affejwc80mghdQXuqt)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "gap analysis (boundary conditions the criteria never exercise)"
+        finding: "three stated SHALL clauses had no instrument capable of detecting their violation: R-1's loud-fail-before-start on an unestablishable capture route (only a content grep of a pre-flight row), R-2's failure-path teardown (SC-4's sweep ran only after a green run), R-3's red-run capture completion (SC-2's instrument asserted the green path only)"
+        remediation: "SC-8 added (the unestablishable-route run: loud-fail before the suite, cleanup standing, via the dead-server or missing-tools named forms); SC-9 added (the red-run completion gate via an ephemeral scratch failing probe — never committed, removed by the same instrument, SC-5's diff gate guarding); SC-4's instrument extended with the cleanup-first stale-module leg; traceability, cost frame, edge rows, completion range updated"
+
