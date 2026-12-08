@@ -1,0 +1,22 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabc900fbffetLDiMXua5cC7al)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (SC-4 misses the checker-script surface; a crash path unobserved)"
+        finding: "the old-path sweep covered gd/tscn/cfg but scripts/check_p4_presentation.py carries old HUD paths and reads them at run time - the criterion fails and the checker crashes while the grep reports no rows"
+        remediation: "the sweep's file set extended to *.py; the checker scripts named as in-scope surfaces"
+      - class: "blast radius + factual claim error (the shared stylebox seam unaccounted)"
+        finding: "the HUD Paused label's theme_override_styles/normal row binds the retained title-bar-style-box.tres; the dependency row claimed no shared files and the seam appeared nowhere"
+        remediation: "R-4 added (retained non-font styling state); the dependency row reworded to the two named seams; SC-6 added"
+      - class: "factual mis-citation (the variation-value source row named the umbrella)"
+        finding: "the docs-source row cited .issues/{48}/spec.md for the value table; the values single-source in #49's artifact (the umbrella pins by reference)"
+        remediation: "the row re-cited to .issues/49/spec.md with its own verification"
+      - class: "incapable instrument (SC-2's grep misses font_outline_color)"
+        finding: "the zero-row criterion includes outline colors; the grep pattern lacked the font_outline_color literal - a surviving row passes"
+        remediation: "the literal added to SC-2's pattern"
+      - class: "incapable instrument (SC-1's vacated-source clause uninstrumented)"
+        finding: "the ui/hud-vacated clause had only a content grep; a leftover script carries no ui/hud text"
+        remediation: "a find gate for the vacated tree added; the retained HUD-local .tres existence check paired with it"
