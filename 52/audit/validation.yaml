@@ -1,0 +1,22 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_daba75555ffe4WQl6bR8Czktbf)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims + feasibility (phantom wrapper file, wrong counts)"
+        finding: "the inventory named a 48-outlined wrapper that never existed in the port and counted 9 per-size wrappers; the trunk carries seven per-size (plus the data wrapper = 8 total), matching #49's pinned seven"
+        remediation: "the enumeration and counts restated to the verified file set"
+      - class: "traceability + gap analysis (a routed deletion dropped from the requirement set)"
+        finding: "#49 routes the assets/fonts duplicate's deletion to this part; R-1/SC-1 omitted it"
+        remediation: "R-1/SC-1 extended to the duplicate"
+      - class: "fabricated claims / feasibility (a nonexistent literal path)"
+        finding: "R-1 named a cherokee_handone.ttf.ttf indirection ending that exists nowhere; the real referent is #49's rename"
+        remediation: "the sentence restated around #49's rename plus this part's deletions"
+      - class: "cross-reference sufficiency (import lifecycle misattributed)"
+        finding: "the edge row cited #34 for the import lifecycle; #34 routes it to #36"
+        remediation: "re-cited to #36"
+      - class: "gap analysis / blast radius (options missing from the capture set)"
+        finding: "#46's delivered contract covers six presentation surfaces; the suite named five, leaving the migrated Options surface with no rendered evidence"
+        remediation: "the capture set extended to six surfaces incl. options"
