@@ -6,7 +6,7 @@ spec:
     repo_boundary_containment: "PASS (both prongs verified)"
     findings:
       - class: "cross-reference sufficiency (a claim cites a source the source does not support)"
-        finding: "the copy-back + fresh-number contract was attributed to #34 (the reports-untracking policy, whose Not-Included explicitly excludes run-tests.sh changes and which carries no copy-back content); the contract's store owner is #36 — its R-3 carries the copy-back requirement, its edge case the fresh-number adding, and its gitground is commit b38df53 fix(#36) (git log -S copy_back_reports); the committed 'Preserve the #34 report contract' comment inside scripts/run-tests.sh is the runner's own wording, not the store attribution"
+        finding: "the copy-back + fresh-number contract was attributed to #34 (the reports-untracking policy, whose Not-Included explicitly excludes run-tests.sh changes and which carries no copy-back content); the contract's store owner is #36 — its R-3 carries the copy-back requirement, its edge case the fresh-number adding, and its git ground is commit b38df53 fix(#36) (git log -S copy_back_reports); the committed 'Preserve the #34 report contract' comment inside scripts/run-tests.sh is the runner's own wording, not the store attribution"
         remediation: "every copy-back/fresh-number citation re-anchored to #36 (R-1, R-4, Key Design Decisions, dependencies, docs sources, the red-run edge row); the #34 dependency row reworded to the untracking policy's true role with #36's own dependency-row quote; the #36 dependency row combined (staging + copy-back); the #36 docs-source row added with the b38df53 git ground"
       - class: "developer-directive addition (the queued retention SC, landed in the same revision)"
         finding: "the developer's 2026-12-08 directives landed after the dispatch started: 'add an SC, the pre-run WAV files need to be kept cleaned up when no longer needed for immediate review' clarified by 'per-run WAV files'"
@@ -47,3 +47,21 @@ spec:
     findings: []
     outcome: "zero-finding verdict; loop exits clean; approval gate passed (the developer's work order of 2026-12-08 — 'the work needs to be included' — carries the record's pipeline through the PR boundary); plan stage next"
 
+plan:
+  rounds:
+    - round: 1
+      date: "2026-12-08"
+      reviewer: "fresh-context subagent (ses_da7fc84f0ffeAXVZZwvtFeMOSl)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "internal inconsistency (traceability table vs item bodies)"
+          finding: "the table mapped item 3 to an SC-5 gate leg no item body executed; SC-5's branch-diff gate appeared in no item's or the summary's execution account"
+          remediation: "item 3's deliverable and instrument now carry the SC-5 gate (executed over the record's own diff); SC-5's implementation-side contract mapped to item 1, its gate to item 3 in the table and the summary"
+        - class: "incomplete derivation (the SC-5 gate's anchor and timing unstated on the stacked surface)"
+          finding: "the execution surface stated the stacked single-branch topology while the gate as written (diff vs the branch base tip) flips with timing — at cycle time the branch already carries #56's rows; at the review surface the cumulative diff carries sibling rows including test-file rows the gate clause prohibits"
+          remediation: "the gate's anchor pinned: the record's OWN contribution diff (from the tip recorded at this record's implementation start), never the sibling commits'; at the review surface the gate runs over the #60 issue's squashed per-issue commit; the pin stated in item 3 and the verification summary"
+        - class: "incomplete derivation (the SC-11 kill form unpinned)"
+          finding: "the spec delegated the kill-point form to the plan ('whichever the plan pins'); item 6 stated only 'killed mid-run' — an unpinned fixed-point form can precede any played stream and yield a zero-frame partial WAV (a spurious gate failure)"
+          remediation: "the kill pinned to follow the capture's first nonzero-frames point (the recorder's output file growth observed before the kill), stated in item 6's deliverable and instrument"
+      outcome: "remediated in place; loop continues (round 2 next)"
