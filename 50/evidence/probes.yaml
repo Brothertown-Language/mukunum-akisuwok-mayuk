@@ -43,3 +43,10 @@ suite_runs:
 implementation_blocker_evidence:
   - "menu_shell.gd audit/validate line-0 'syntax error' flags contradicted by the engine: load() != null, GDScript.reload() == 0, scene open with the script attached succeeds, console carries no parse error; the analyzer's anonymous-temp constructs explain the flag family (44 vendored scripts flagged identically)"
   - "the wrapper's editor-script compiler rejects save_scene/close_scene-with-args and treats its Variant-inference warnings as errors; the managed property tool + CLI scenes save + FileAccess batches are the working authoring forms"
+
+part_close_verification:
+  date: "2026-12-08"
+  instrument: "all eight SC instruments re-run over the final tree (one python sweep) plus the committed suite route"
+  suite: "scripts/run-tests.sh at branch tip: Overall Summary 35 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans; suites (10/10); cases (35/35); Exit code: 0"
+  sweep_results: "20/20 instrument legs PASS: SC-1 (tree == R-1 list; both sources vacated), SC-2 (exactly-one designed carrier row; 13 variations; 3 fills/0 normal two-step), SC-3 (24/24 live read-backs at R-3, evidence above), SC-4 (StartMenu zero project tree; moved paths zero over code/scene/project; only scripts/check_p4_presentation.py carries tokens at the repo root — the designed handoff), SC-5 (no menu-theme binds; game_theme in both; zero normal binds entry+options; three exports resolve to migrated paths via the two-step), SC-7 (one class_name GameMenuShell row; zero dead tokens; ui/menus empty of .gd/.tscn), SC-8 (both .tres present; 3 fill rows; doc row migrated)"
+  note: "three sweep legs initially read FAIL on instrument-script artifacts (a stale line number in the expected-literal compare, a wrong scripts/ dir for the .py sweep, and a path-literal check applied where the ext-id two-step mechanism applies); each re-verified PASS with the corrected leg"
