@@ -30,6 +30,7 @@ dieTracker="*res://scripts/dice/DieTracker.tscn"
 consts="*res://scripts/Consts.gd"
 numberAudio="*res://audio/NumberAudio.tscn"
 PackedScenes="*res://nodes/PackedScenes.gd"
+SettingsBootstrap="*res://scripts/SettingsBootstrap.gd"
 
 [debug]
 
@@ -43,7 +44,7 @@ gdscript/warnings/native_method_override=1
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
-window/size/mode=3
+window/size/mode=4
 window/size/window_width_override=1920
 window/size/window_height_override=1080
 window/stretch/mode="canvas_items"
@@ -52,6 +53,10 @@ window/vsync/vsync_mode=0
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg", "res://addons/maaacks_game_template/plugin.cfg", "res://addons/gdUnit4/plugin.cfg")
+
+[gui]
+
+gui/theme/custom="res://themes/menu-theme.tres"
 
 [importer_defaults]
 
@@ -201,6 +206,10 @@ move_to={
 [input_devices]
 
 pointing/emulate_touch_from_mouse=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://addons/maaacks_game_template/base/translations/menus_translations.en.translation", "res://addons/maaacks_game_template/base/translations/menus_translations.fr.translation")
 
 [layer_names]
 

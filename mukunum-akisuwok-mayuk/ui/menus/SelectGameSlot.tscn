@@ -1,156 +1,96 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://brjqlfn3km22j"]
 
 [ext_resource type="PackedScene" path="res://nodes/SlotButtonNode.tscn" id="1"]
-[ext_resource type="Script" path="res://ui/menus/SelectGameSlot.gd" id="2"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-64.tres" id="3"]
-[ext_resource type="PackedScene" path="res://ui/menus/BaseMenu.tscn" id="8"]
+[ext_resource type="Script" uid="uid://kebopm1etnf4" path="res://ui/menus/SelectGameSlot.gd" id="2"]
+[ext_resource type="FontFile" uid="uid://uud7ujo5kgt3" path="res://fonts/CherokeeHandone-64.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://bndxboa5slaw4" path="res://ui/menus/BaseMenu.tscn" id="8"]
 
-[node name="SelectGameSlot" instance=ExtResource("8")]
+[node name="SelectGameSlot" unique_id=711695552 instance=ExtResource("8")]
 script = ExtResource("2")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." index="1"]
+[node name="VBoxContainer" type="VBoxContainer" parent="." index="1" unique_id=2018799260]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="Spacer_1" type="Control" parent="VBoxContainer" index="0"]
-offset_top = 53.0
-offset_right = 1920.0
-offset_bottom = 53.0
+[node name="Spacer_1" type="Control" parent="VBoxContainer" index="0" unique_id=1744610778]
+layout_mode = 2
 size_flags_vertical = 6
 
-[node name="HBoxContainer_1" type="HBoxContainer" parent="VBoxContainer" index="1"]
-offset_top = 111.0
-offset_right = 1920.0
-offset_bottom = 744.0
+[node name="HBoxContainer_1" type="HBoxContainer" parent="VBoxContainer" index="1" unique_id=1086137386]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 6
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="VBoxContainer_left" type="VBoxContainer" parent="VBoxContainer/HBoxContainer_1" index="0"]
-offset_left = 212.0
-offset_right = 745.0
-offset_bottom = 633.0
+[node name="VBoxContainer_left" type="VBoxContainer" parent="VBoxContainer/HBoxContainer_1" index="0" unique_id=84024646]
+layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 6
 theme_override_constants/separation = 32
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="slot_1" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="0" instance=ExtResource("1")]
-offset_left = 0.0
-offset_right = 533.0
-offset_bottom = 101.0
+[node name="slot_1" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="0" unique_id=537451238 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_2" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="1" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 133.0
-offset_right = 533.0
-offset_bottom = 234.0
+[node name="slot_2" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="1" unique_id=112563678 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_3" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="2" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 266.0
-offset_right = 533.0
-offset_bottom = 367.0
+[node name="slot_3" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="2" unique_id=1212007352 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_4" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="3" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 399.0
-offset_right = 533.0
-offset_bottom = 500.0
+[node name="slot_4" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="3" unique_id=1476201922 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_5" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="4" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 532.0
-offset_right = 533.0
-offset_bottom = 633.0
+[node name="slot_5" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_left" index="4" unique_id=320468702 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="VBoxContainer_right" type="VBoxContainer" parent="VBoxContainer/HBoxContainer_1" index="1"]
-offset_left = 1174.0
-offset_right = 1707.0
-offset_bottom = 633.0
+[node name="VBoxContainer_right" type="VBoxContainer" parent="VBoxContainer/HBoxContainer_1" index="1" unique_id=1016344012]
+layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 6
 theme_override_constants/separation = 32
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="slot_6" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="0" instance=ExtResource("1")]
-offset_left = 0.0
-offset_right = 533.0
-offset_bottom = 101.0
+[node name="slot_6" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="0" unique_id=378835654 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_7" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="1" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 133.0
-offset_right = 533.0
-offset_bottom = 234.0
+[node name="slot_7" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="1" unique_id=1322618477 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_8" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="2" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 266.0
-offset_right = 533.0
-offset_bottom = 367.0
+[node name="slot_8" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="2" unique_id=1663535812 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_9" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="3" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 399.0
-offset_right = 533.0
-offset_bottom = 500.0
+[node name="slot_9" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="3" unique_id=1693763152 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="slot_10" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="4" instance=ExtResource("1")]
-offset_left = 0.0
-offset_top = 532.0
-offset_right = 533.0
-offset_bottom = 633.0
+[node name="slot_10" parent="VBoxContainer/HBoxContainer_1/VBoxContainer_right" index="4" unique_id=876893533 instance=ExtResource("1")]
+layout_mode = 2
 
-[node name="Spacer_2" type="Control" parent="VBoxContainer" index="2"]
-offset_top = 802.0
-offset_right = 1920.0
-offset_bottom = 802.0
+[node name="Spacer_2" type="Control" parent="VBoxContainer" index="2" unique_id=1423036390]
+layout_mode = 2
 size_flags_vertical = 6
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="HBoxContainer_2" type="HBoxContainer" parent="VBoxContainer" index="3"]
-offset_top = 879.0
-offset_right = 1920.0
-offset_bottom = 948.0
+[node name="HBoxContainer_2" type="HBoxContainer" parent="VBoxContainer" index="3" unique_id=741596226]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 6
 
-[node name="Select" type="Label" parent="VBoxContainer/HBoxContainer_2" index="0"]
-offset_right = 958.0
-offset_bottom = 69.0
+[node name="Select" type="Label" parent="VBoxContainer/HBoxContainer_2" index="0" unique_id=289955694]
+layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("3")
 theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 64
 text = "[A] Select Slot"
-align = 1
+horizontal_alignment = 1
 
-[node name="Erase" type="Label" parent="VBoxContainer/HBoxContainer_2" index="1"]
-offset_left = 962.0
-offset_right = 1920.0
-offset_bottom = 69.0
+[node name="Erase" type="Label" parent="VBoxContainer/HBoxContainer_2" index="1" unique_id=1154242761]
+layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("3")
 theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 64
 text = "[Y] Erase Slot"
-align = 1
+horizontal_alignment = 1
 
-[node name="Spacer_3" type="Control" parent="VBoxContainer" index="4"]
-offset_top = 1026.0
-offset_right = 1920.0
-offset_bottom = 1026.0
+[node name="Spacer_3" type="Control" parent="VBoxContainer" index="4" unique_id=2080641743]
+layout_mode = 2
 size_flags_vertical = 6
-__meta__ = {
-"_edit_use_anchors_": false
-}

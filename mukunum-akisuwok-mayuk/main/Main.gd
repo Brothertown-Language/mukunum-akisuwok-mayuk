@@ -125,8 +125,9 @@ func resume_level() -> void:
 	playerHud.pauseMenu.visible=false
 
 func _nav_to_start_menu() -> void:
-	# loader-routed game↔menu edges (#43 R-6/R-7): the template main menu is the app's menu
-	SceneLoader.load_scene("res://scenes/menus/main_menu/main_menu.tscn")
+	# loader-routed game↔menu edges (#43 R-6/R-7); the R-15 fade spans the swap
+	MenuSwapFade.fade_to(func() -> void:
+		SceneLoader.load_scene("res://scenes/menus/main_menu/main_menu.tscn"))
 
 func start_level(slot: int, level: int, score: int) -> void:	
 	get_tree().paused=false

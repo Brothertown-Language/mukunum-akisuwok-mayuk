@@ -1,15 +1,36 @@
 [gd_scene format=3 uid="uid://q4base1menu0"]
 
 [ext_resource type="PackedScene" uid="uid://c6k5nnpbypshi" path="res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.tscn" id="1_pss7b"]
-[ext_resource type="Theme" path="res://themes/game-theme.tres" id="2_0jpat"]
 [ext_resource type="Script" uid="uid://c1p81ngbxga7l" path="res://ui/menus/main_menu_game_flow.gd" id="2_gm7d7"]
-[ext_resource type="PackedScene" path="res://ui/menus/HowToPlay.tscn" id="3_x31ro"]
-[ext_resource type="PackedScene" path="res://ui/menus/OptionsMenu.tscn" id="4_0jpat"]
-[ext_resource type="PackedScene" path="res://ui/menus/AboutMenu.tscn" id="5_m0ubd"]
+[ext_resource type="Theme" uid="uid://uln5clc04dsg" path="res://themes/menu-theme.tres" id="2_m0ubd"]
+[ext_resource type="PackedScene" uid="uid://bdcthqvl8kmm1" path="res://ui/menus/HowToPlay.tscn" id="3_x31ro"]
+[ext_resource type="PackedScene" uid="uid://pjwqmje46v7n" path="res://ui/menus/OptionsMenu.tscn" id="4_0jpat"]
+[ext_resource type="PackedScene" uid="uid://qdn1ex4sh8v1" path="res://ui/menus/AboutMenu.tscn" id="5_m0ubd"]
 [ext_resource type="PackedScene" uid="uid://cwt4p3bufkke5" path="res://addons/maaacks_game_template/base/nodes/windows/confirmation_overlaid_window.tscn" id="5_qhsni"]
+[ext_resource type="AudioStream" uid="uid://bnp88ts0xvqgm" path="res://audio/music-startmenu/George_Ellinas_-_Pulse_(George_Ellinas_remix).ogg" id="7_7j6ce"]
+[ext_resource type="Texture2D" uid="uid://01flewx7q66m" path="res://ui/backdrops/background-1.png" id="7_627ab"]
+[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128.tres" id="9_qwqm5"]
+[ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="10_q0yg5"]
+[ext_resource type="StyleBox" uid="uid://bud6jderyuvtk" path="res://ui/menus/focus-bar-style-box.tres" id="11_q0yg5"]
+[ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="13_dc6ug"]
+[ext_resource type="Script" uid="uid://dw8ucu1a5x1m1" path="res://audio/SoundFx.gd" id="14_3nv00"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_88r3n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dc6ug"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3nv00"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8xfgt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7ufuu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ve6m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7fq28"]
 
 [node name="MainMenu" unique_id=869232425 instance=ExtResource("1_pss7b")]
-theme = ExtResource("2_0jpat")
+theme = ExtResource("2_m0ubd")
 script = ExtResource("2_gm7d7")
 how_to_play_packed_scene = ExtResource("3_x31ro")
 level_select_packed_scene = null
@@ -19,34 +40,121 @@ options_packed_scene = ExtResource("4_0jpat")
 credits_packed_scene = ExtResource("5_m0ubd")
 confirm_exit = false
 
-[node name="TitleLabel" parent="MenuContainer/TitleMargin/TitleContainer" parent_id_path=PackedInt32Array(556427956) index="0" unique_id=359406872]
-text = "Mukunum Akisuwok Mayuk"
+[node name="BackgroundMusicPlayer" parent="." index="1" unique_id=1141822549]
+stream = ExtResource("7_7j6ce")
 
-[node name="NewGameButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="0" unique_id=2044537792]
+[node name="BackgroundTextureRect" parent="." index="2" unique_id=1940176448]
+texture = ExtResource("7_627ab")
+stretch_mode = 6
+
+[node name="Wash" type="ColorRect" parent="BackgroundTextureRect" index="0" unique_id=1882769015]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(1, 1, 1, 0.627451)
+
+[node name="TitleMargin" parent="MenuContainer" parent_id_path=PackedInt32Array(396616752) index="0" unique_id=2112060331]
+theme_override_constants/margin_top = 71
+theme_override_constants/margin_bottom = 834
+
+[node name="TitleLabel" parent="MenuContainer/TitleMargin/TitleContainer" parent_id_path=PackedInt32Array(556427956) index="0" unique_id=359406872]
+offset_left = 226.0
+offset_right = -226.0
+offset_bottom = 175.0
+theme_override_fonts/font = ExtResource("9_qwqm5")
+theme_override_font_sizes/font_size = 128
+theme_override_styles/normal = ExtResource("10_q0yg5")
+text = "Cherokee Numbers Maze"
+auto_update = false
+
+[node name="SubTitleMargin" parent="MenuContainer" parent_id_path=PackedInt32Array(396616752) index="1" unique_id=1510335937]
+visible = false
+
+[node name="MenuButtonsMargin" parent="MenuContainer" parent_id_path=PackedInt32Array(396616752) index="2" unique_id=210553886]
+theme_override_constants/margin_top = 355
+theme_override_constants/margin_bottom = 139
+
+[node name="MenuButtonsBoxContainer" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer" parent_id_path=PackedInt32Array(116448484) index="0" unique_id=2017477786]
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+theme_override_constants/separation = 4
+alignment = 0
+
+[node name="NewGameButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="0" unique_id=2044537792]
+custom_minimum_size = Vector2(478, 114)
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_88r3n")
+theme_override_styles/focus = ExtResource("11_q0yg5")
 text = "Play Game"
 
-[node name="ContinueGameButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="1" unique_id=1495566523]
+[node name="ContinueGameButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="1" unique_id=1495566523]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_dc6ug")
+theme_override_styles/focus = ExtResource("11_q0yg5")
 text = "Continue"
 
-[node name="LevelSelectButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="2" unique_id=1348895676]
+[node name="LevelSelectButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="2" unique_id=1348895676]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_3nv00")
+theme_override_styles/focus = ExtResource("11_q0yg5")
 text = "Level Select"
 
-[node name="HowToPlayButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="4" unique_id=1586553591]
+[node name="OptionsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="3" unique_id=1486236076]
+custom_minimum_size = Vector2(351, 114)
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_8xfgt")
+theme_override_styles/focus = ExtResource("11_q0yg5")
+
+[node name="HowToPlayButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="4" unique_id=1586553591]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(535, 114)
 layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7ufuu")
+theme_override_styles/focus = ExtResource("11_q0yg5")
 text = "How to Play"
 
-[node name="CreditsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="5" unique_id=301223169]
+[node name="CreditsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="5" unique_id=301223169]
+custom_minimum_size = Vector2(306, 114)
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4ve6m")
+theme_override_styles/focus = ExtResource("11_q0yg5")
 text = "About"
 
-[node name="ExitButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="6" unique_id=1750454379]
+[node name="ExitButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" index="6" unique_id=1750454379]
+custom_minimum_size = Vector2(231, 114)
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.247059, 0.247059, 0.247059, 1)
+theme_override_colors/font_focus_color = Color(0.74902, 0.74902, 0.74902, 1)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7fq28")
+theme_override_styles/focus = ExtResource("11_q0yg5")
 text = "Quit"
+
+[node name="VersionMargin" parent="." index="4" unique_id=1732528471]
+visible = false
 
 [node name="NewGameConfirmation" parent="." index="5" unique_id=487332143 instance=ExtResource("5_qhsni")]
 unique_name_in_owner = true
@@ -61,5 +169,10 @@ title = "New Game"
 text = "Are you sure you want to start a new game?
 
 All progress in the current game will be lost."
+
+[node name="MenuListener" type="AudioListener2D" parent="." index="7" unique_id=1802243453]
+
+[node name="_SoundFx" type="AudioStreamPlayer2D" parent="." index="8" unique_id=770099264 instance=ExtResource("13_dc6ug")]
+script = ExtResource("14_3nv00")
 
 [connection signal="confirmed" from="NewGameConfirmation" to="." method="_on_new_game_confirmation_confirmed"]

@@ -8,30 +8,34 @@ class_name MainMenuGameFlow
 @export var how_to_play_packed_scene: PackedScene
 
 @onready var how_to_play_button: Button = %HowToPlayButton
+@onready var _sfx: SoundFx = $_SoundFx
 
 func _ready() -> void:
 	# the example layer's _ready shape with the dead-state checks left inert
 	# (R-8: confirm_new_game=false and the buttons hidden and unwired keep
 	# their guards early-returning)
 	super._ready()
+	# the 3.x's boot focus: the source's StartMenu starts focused on Play
+	%NewGameButton.grab_focus()
 	how_to_play_button.pressed.connect(_on_how_to_play_button_pressed)
 	if how_to_play_packed_scene == null:
 		how_to_play_button.hide()
 
 func new_game() -> void:
-	# R-1: the play action routes the game's slot-select surface
-	SceneLoader.load_scene("res://ui/menus/SelectGameSlot.tscn")
+	# R-1: the play action routes the game's slot-select surface; the R-15 fade spans the swap
+	MenuSwapFade.fade_to(func() -> void:
+		SceneLoader.load_scene("res://ui/menus/SelectGameSlot.tscn"))
 
 # the sub-menu opens defer a frame after the prior sub-menu's teardown so a
 # mid-setup controller clone cannot race the freed menu's removal (R-9)
 func _on_options_button_pressed() -> void:
-	_open_sub_menu_deferred(options_packed_scene)
+	MenuSwapFade.fade_to(_open_sub_menu_deferred.bind(options_packed_scene))
 
 func _on_credits_button_pressed() -> void:
-	_open_sub_menu_deferred(credits_packed_scene)
+	MenuSwapFade.fade_to(_open_sub_menu_deferred.bind(credits_packed_scene))
 
 func _on_how_to_play_button_pressed() -> void:
-	_open_sub_menu_deferred(how_to_play_packed_scene)
+	MenuSwapFade.fade_to(_open_sub_menu_deferred.bind(how_to_play_packed_scene))
 
 func _open_sub_menu_deferred(menu: PackedScene) -> void:
 	# R-9: the controller adopts the presented menu's own music player on
@@ -45,3 +49,43 @@ func _open_sub_menu_deferred(menu: PackedScene) -> void:
 	_close_sub_menu()
 	await get_tree().process_frame
 	_open_sub_menu(menu)
+
+func _physics_process(_delta: float) -> void:
+	# the 3.x StartMenu's input semantics on the framework's focus model (R-2's
+	# gamepad carry): the pad navigates the menu and activates the focused entry
+	# (up/down wrap as the source did), and btn_select jumps to Quit and quits
+	# from there — the source's select-to-quit behavior carried
+	var buttons: Array[Button] = [%NewGameButton as Button, %OptionsButton as Button, %HowToPlayButton as Button, %CreditsButton as Button, %ExitButton as Button]
+	var focused := get_viewport().gui_get_focus_owner() as Button
+	if focused == null:
+		buttons[0].grab_focus()
+		focused = buttons[0]
+	var ix := buttons.find(focused)
+	if ix < 0:
+		return
+	if Input.is_action_just_pressed("down"):
+		_r6_move_sfx()
+		ix = posmod(ix + 1, buttons.size())
+	elif Input.is_action_just_pressed("up"):
+		_r6_move_sfx()
+		ix = posmod(ix - 1, buttons.size())
+	elif Input.is_action_just_pressed("btn_select"):
+		if ix + 1 == buttons.size():
+			get_tree().quit()
+			return
+		_r6_move_sfx()
+		ix = buttons.size() - 1
+		buttons[ix].grab_focus()
+		return
+	elif Input.is_action_just_pressed("btn_a"):
+		buttons[ix].pressed.emit()
+		return
+	else:
+		return
+	buttons[ix].grab_focus()
+
+func _r6_move_sfx() -> void:
+	# R-6: the source's move blip on every selection move (the 3.x's
+	# update_buttons() cycle carried the sound through its own model)
+	if _sfx != null:
+		_sfx.effect(Consts.fx.box_moved)

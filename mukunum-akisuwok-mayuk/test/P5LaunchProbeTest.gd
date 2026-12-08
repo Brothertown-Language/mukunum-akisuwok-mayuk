@@ -47,7 +47,7 @@ func test_assembled_launch_menu_start_game_back_to_menu() -> void:
 		if world.get("map") != null:
 			break
 	assert_int(world.slot).is_equal(1)
-	assert_int(world.level).is_equal(1)
+	assert_int(world.level).is_equal(slot_rec.level)
 	assert_object(world.get("map")).is_not_null()
 	assert_bool(main.playerHud.visible).is_true()
 	assert_bool(world.get("map").visible).is_true()
@@ -60,8 +60,12 @@ func test_assembled_launch_menu_start_game_back_to_menu() -> void:
 	# the menu (debug mode keeps the swap suite-safe; _scene_path is the
 	# route's observable) and the session's surfaces clear
 	main.quit_level()
-	await get_tree().process_frame
-	await get_tree().process_frame
+	# the R-15 fade spans the route: the loader observable lands after the
+	# fade's covered midpoint — the probe settles before the same assertion
+	for i in 120:
+		if loader.is_loading_scene("res://scenes/menus/main_menu/main_menu.tscn"):
+			break
+		await get_tree().process_frame
 	assert_bool(loader.is_loading_scene("res://scenes/menus/main_menu/main_menu.tscn")).is_true()
 	assert_bool(main.playerHud.visible).is_false()
 	assert_bool(main.playerHud.pauseMenu.visible).is_false()

@@ -1,22 +1,29 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://bndxboa5slaw4"]
 
-[ext_resource type="Script" path="res://ui/menus/BaseMenu.gd" id="1"]
+[ext_resource type="Script" uid="uid://du8b3uawoms4b" path="res://ui/menus/BaseMenu.gd" id="1"]
+[ext_resource type="Theme" uid="uid://uln5clc04dsg" path="res://themes/menu-theme.tres" id="1_28ea1"]
 [ext_resource type="PackedScene" path="res://ui/backdrops/backdrop.tscn" id="2"]
-[ext_resource type="Theme" path="res://themes/game-theme.tres" id="3"]
 [ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="4"]
 [ext_resource type="PackedScene" path="res://audio/Music.tscn" id="5"]
 
-[node name="BaseMenu" type="Control"]
+[node name="BaseMenu" type="Control" unique_id=1373658872]
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme = ExtResource("3")
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_28ea1")
 script = ExtResource("1")
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="backdrop" parent="." instance=ExtResource("2")]
+[node name="backdrop" parent="." unique_id=821501464 instance=ExtResource("2")]
+layout_mode = 1
+anchors_preset = 15
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="_SoundFx" parent="." instance=ExtResource("4")]
+[node name="_SoundFx" parent="." unique_id=1766634178 instance=ExtResource("4")]
 
-[node name="_Music" parent="." instance=ExtResource("5")]
+[node name="_Music" parent="." unique_id=1929680859 instance=ExtResource("5")]
+
+[node name="MenuListener" type="AudioListener2D" parent="." unique_id=652428436]

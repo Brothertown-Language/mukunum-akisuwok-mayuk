@@ -1,349 +1,275 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://bctjrnrvidtu5"]
 
-[ext_resource type="Script" path="res://ui/hud/PlayerHud.gd" id="1"]
-[ext_resource type="Theme" path="res://themes/game-theme.tres" id="2"]
-[ext_resource type="StyleBox" path="res://ui/menus/title-bar-style-box.tres" id="3"]
+[ext_resource type="Script" uid="uid://bbwf7s24yvnkd" path="res://ui/hud/PlayerHud.gd" id="1"]
+[ext_resource type="Theme" uid="uid://uln5clc04dsg" path="res://themes/menu-theme.tres" id="2_qhbjo"]
+[ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="3"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128-outlined.tres" id="4"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-64-outlined.tres" id="5"]
+[ext_resource type="FontFile" uid="uid://ntcgh4anmpub" path="res://fonts/CherokeeHandone-64-outlined.tres" id="5"]
 [ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="6"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-96-outlined.tres" id="7"]
 [ext_resource type="FontFile" path="res://fonts/CherokeeHandone-48.tres" id="8"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="9"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="10"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="11"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" id="12"]
-[ext_resource type="Texture2D" path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://nyg1q7twm55d" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://05ewu2d0qwhu" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://btb7ke4id08jr" path="res://graphics/on-screen-controls/shadedDark/shadedDark25.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://65y10208ixu7" path="res://graphics/on-screen-controls/shadedDark/shadedDark24.png" id="13"]
 
-[node name="PlayerHud" type="CanvasLayer"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qhbjo"]
+
+[node name="PlayerHud" type="CanvasLayer" unique_id=1372886495]
 script = ExtResource("1")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1384748654]
 visible = false
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="." unique_id=1505174218]
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme = ExtResource("2")
-__meta__ = {
-"_edit_use_anchors_": false
-}
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_qhbjo")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1284391091]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="VSeparator_1" type="VSeparator" parent="Control/VBoxContainer"]
-offset_right = 1920.0
-offset_bottom = 3.0
+[node name="VSeparator_1" type="VSeparator" parent="Control/VBoxContainer" unique_id=1678843492]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_qhbjo")
 
-[node name="Header" type="HBoxContainer" parent="Control/VBoxContainer"]
-offset_top = 7.0
-offset_right = 1920.0
-offset_bottom = 89.0
+[node name="Header" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=2006607712]
+layout_mode = 2
 
-[node name="TL" type="Label" parent="Control/VBoxContainer/Header"]
-offset_top = 10.0
-offset_right = 8.0
-offset_bottom = 72.0
+[node name="TL" type="Label" parent="Control/VBoxContainer/Header" unique_id=991454305]
+layout_mode = 2
 size_flags_horizontal = 2
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 64
 
-[node name="Score" type="Label" parent="Control/VBoxContainer/Header"]
-offset_left = 726.0
-offset_right = 1193.0
-offset_bottom = 82.0
+[node name="Score" type="Label" parent="Control/VBoxContainer/Header" unique_id=67221895]
+layout_mode = 2
 size_flags_horizontal = 6
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
 theme_override_fonts/font = ExtResource("7")
+theme_override_font_sizes/font_size = 96
 text = "000000000"
 
-[node name="Misc" type="Label" parent="Control/VBoxContainer/Header"]
-offset_left = 1912.0
-offset_right = 1920.0
-offset_bottom = 82.0
+[node name="Misc" type="Label" parent="Control/VBoxContainer/Header" unique_id=1155513412]
+layout_mode = 2
 size_flags_horizontal = 10
 
-[node name="VSeparator_2" type="VSeparator" parent="Control/VBoxContainer"]
-offset_top = 93.0
-offset_right = 1920.0
-offset_bottom = 579.0
+[node name="VSeparator_2" type="VSeparator" parent="Control/VBoxContainer" unique_id=157293469]
+layout_mode = 2
 size_flags_vertical = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_qhbjo")
 
-[node name="Footer" type="HBoxContainer" parent="Control/VBoxContainer"]
-offset_top = 1007.0
-offset_right = 1920.0
-offset_bottom = 1069.0
+[node name="Footer" type="HBoxContainer" parent="Control/VBoxContainer" unique_id=1307356204]
+layout_mode = 2
 size_flags_vertical = 10
 
-[node name="Challenge" type="Label" parent="Control/VBoxContainer/Footer"]
-offset_left = 908.0
-offset_right = 1012.0
-offset_bottom = 62.0
+[node name="Challenge" type="Label" parent="Control/VBoxContainer/Footer" unique_id=1062594069]
+layout_mode = 2
 size_flags_horizontal = 6
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 64
 text = "ᏌᏊ"
 
-[node name="VSeparator_3" type="VSeparator" parent="Control/VBoxContainer"]
-offset_top = 1073.0
-offset_right = 1920.0
-offset_bottom = 1076.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
+[node name="VSeparator_3" type="VSeparator" parent="Control/VBoxContainer" unique_id=1616823200]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_qhbjo")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control/VBoxContainer"]
-offset_top = 1080.0
-offset_right = 1920.0
-offset_bottom = 1080.0
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/VBoxContainer" unique_id=28465881]
+layout_mode = 2
 
-[node name="HBox" type="HBoxContainer" parent="Control/VBoxContainer/VBoxContainer"]
+[node name="HBox" type="HBoxContainer" parent="Control/VBoxContainer/VBoxContainer" unique_id=682927499]
 visible = false
-offset_right = 1920.0
-offset_bottom = 80.0
-__meta__ = {
-"_edit_group_": true
-}
+layout_mode = 2
 
-[node name="HSeparator_1" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_right = 81.0
-offset_bottom = 80.0
+[node name="HSeparator_1" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1862315769]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Back Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 85.0
-offset_right = 165.0
-offset_bottom = 80.0
+[node name="Back Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=642275391]
+layout_mode = 2
 size_flags_horizontal = 0
 texture = ExtResource("10")
 flip_h = true
 flip_v = true
 
-[node name="Instructions_1" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 169.0
-offset_top = 10.0
-offset_right = 409.0
-offset_bottom = 69.0
+[node name="Instructions_1" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=2082232613]
+layout_mode = 2
 size_flags_horizontal = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 48
 text = "Pause/Exit"
-valign = 1
+vertical_alignment = 1
 
-[node name="HSeparator_3" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 413.0
-offset_right = 494.0
-offset_bottom = 80.0
+[node name="HSeparator_3" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=132221386]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Up Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 498.0
-offset_right = 578.0
-offset_bottom = 80.0
+[node name="Up Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=187174982]
+layout_mode = 2
 size_flags_horizontal = 4
 texture = ExtResource("9")
 
-[node name="Down Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 582.0
-offset_right = 662.0
-offset_bottom = 80.0
+[node name="Down Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=972458647]
+layout_mode = 2
 size_flags_horizontal = 4
 texture = ExtResource("11")
 
-[node name="Left Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 666.0
-offset_right = 746.0
-offset_bottom = 80.0
+[node name="Left Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=591194701]
+layout_mode = 2
 texture = ExtResource("13")
 flip_v = true
 
-[node name="Right Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 750.0
-offset_right = 830.0
-offset_bottom = 80.0
+[node name="Right Button" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1103963176]
+layout_mode = 2
 texture = ExtResource("12")
 
-[node name="Instructions_2" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 834.0
-offset_top = 10.0
-offset_right = 958.0
-offset_bottom = 69.0
+[node name="Instructions_2" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=532099341]
+layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 48
 text = "Move"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="HSeparator_5" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 962.0
-offset_right = 1043.0
-offset_bottom = 80.0
+[node name="HSeparator_5" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1347194723]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Btn A" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1047.0
-offset_right = 1127.0
-offset_bottom = 80.0
+[node name="Btn A" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=314673533]
+layout_mode = 2
 texture = ExtResource("12")
 
-[node name="Instructions_3" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1131.0
-offset_top = 10.0
-offset_right = 1221.0
-offset_bottom = 69.0
+[node name="Instructions_3" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=942078885]
+layout_mode = 2
 size_flags_horizontal = 8
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 48
 text = "Fire"
-align = 2
-valign = 1
+horizontal_alignment = 2
+vertical_alignment = 1
 
-[node name="HSeparator_6" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1225.0
-offset_right = 1306.0
-offset_bottom = 80.0
+[node name="HSeparator_6" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1836152542]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Btn X" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1310.0
-offset_right = 1390.0
-offset_bottom = 80.0
+[node name="Btn X" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=499268576]
+layout_mode = 2
 texture = ExtResource("12")
 
-[node name="Instructions_4" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1394.0
-offset_top = 10.0
-offset_right = 1546.0
-offset_bottom = 69.0
+[node name="Instructions_4" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=128781184]
+layout_mode = 2
 size_flags_horizontal = 8
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 48
 text = "Pick Up"
-align = 2
-valign = 1
+horizontal_alignment = 2
+vertical_alignment = 1
 
-[node name="HSeparator_8" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1550.0
-offset_right = 1631.0
-offset_bottom = 80.0
+[node name="HSeparator_8" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1070633557]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Btn Y" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1635.0
-offset_right = 1715.0
-offset_bottom = 80.0
+[node name="Btn Y" type="TextureRect" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=92399456]
+layout_mode = 2
 texture = ExtResource("12")
 
-[node name="Instructions_5" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1719.0
-offset_top = 10.0
-offset_right = 1834.0
-offset_bottom = 69.0
+[node name="Instructions_5" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1022148258]
+layout_mode = 2
 size_flags_horizontal = 8
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 48
 text = "Drop"
-align = 2
-valign = 1
+horizontal_alignment = 2
+vertical_alignment = 1
 
-[node name="HSeparator_7" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox"]
-offset_left = 1838.0
-offset_right = 1920.0
-offset_bottom = 80.0
+[node name="HSeparator_7" type="HSeparator" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1038962261]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 
-[node name="Paused" type="Control" parent="Control"]
+[node name="Paused" type="Control" parent="Control" unique_id=1366062116]
 visible = false
+anchors_preset = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="PausedGlass" type="VBoxContainer" parent="Control/Paused"]
+[node name="PausedGlass" type="VBoxContainer" parent="Control/Paused" unique_id=1579713924]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="ColorRect" type="ColorRect" parent="Control/Paused/PausedGlass"]
-offset_right = 1920.0
-offset_bottom = 1080.0
+[node name="ColorRect" type="ColorRect" parent="Control/Paused/PausedGlass" unique_id=1178196796]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 color = Color(1, 1, 1, 0.376471)
 
-[node name="PausedMenu" type="VBoxContainer" parent="Control/Paused"]
+[node name="PausedMenu" type="VBoxContainer" parent="Control/Paused" unique_id=800392048]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-__meta__ = {
-"_edit_use_anchors_": false
-}
 
-[node name="Spacer_1" type="Control" parent="Control/Paused/PausedMenu"]
-offset_right = 1920.0
+[node name="Spacer_1" type="Control" parent="Control/Paused/PausedMenu" unique_id=1074491466]
+layout_mode = 2
 size_flags_vertical = 2
 
-[node name="Paused" type="Label" parent="Control/Paused/PausedMenu"]
-offset_left = 693.0
-offset_top = 150.0
-offset_right = 1227.0
-offset_bottom = 325.0
+[node name="Paused" type="Label" parent="Control/Paused/PausedMenu" unique_id=386361655]
+layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 128
 theme_override_styles/normal = ExtResource("3")
 text = "PAUSED"
 
-[node name="Spacer_2" type="Control" parent="Control/Paused/PausedMenu"]
-offset_top = 329.0
-offset_right = 1920.0
-offset_bottom = 329.0
+[node name="Spacer_2" type="Control" parent="Control/Paused/PausedMenu" unique_id=492215717]
+layout_mode = 2
 size_flags_vertical = 2
 
-[node name="Resume" type="Button" parent="Control/Paused/PausedMenu"]
-offset_left = 767.0
-offset_top = 480.0
-offset_right = 1152.0
-offset_bottom = 594.0
+[node name="Resume" type="Button" parent="Control/Paused/PausedMenu" unique_id=568870638]
+layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 2
 text = "Resume"
 
-[node name="Quit" type="Button" parent="Control/Paused/PausedMenu"]
-offset_left = 844.0
-offset_top = 631.0
-offset_right = 1075.0
-offset_bottom = 745.0
+[node name="Quit" type="Button" parent="Control/Paused/PausedMenu" unique_id=267321643]
+layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 2
 text = "Quit"
 
-[node name="Spacer_3" type="Control" parent="Control/Paused/PausedMenu"]
-offset_top = 782.0
-offset_right = 1920.0
-offset_bottom = 782.0
+[node name="Spacer_3" type="Control" parent="Control/Paused/PausedMenu" unique_id=892894820]
+layout_mode = 2
 size_flags_vertical = 2
 
-[node name="Spacer_4" type="Control" parent="Control/Paused/PausedMenu"]
-offset_top = 933.0
-offset_right = 1920.0
-offset_bottom = 933.0
+[node name="Spacer_4" type="Control" parent="Control/Paused/PausedMenu" unique_id=210732129]
+layout_mode = 2
 size_flags_vertical = 2
 
-[node name="SoundFx" parent="." instance=ExtResource("6")]
+[node name="SoundFx" parent="." unique_id=1355948098 instance=ExtResource("6")]

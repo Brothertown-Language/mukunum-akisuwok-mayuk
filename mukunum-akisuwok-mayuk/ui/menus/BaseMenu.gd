@@ -33,9 +33,11 @@ func _on_main_menu_requested() -> void:
 	# standalone edges route the template main menu
 	var presenting := _find_presenting_main_menu()
 	if presenting != null:
-		presenting._close_sub_menu()
+		MenuSwapFade.fade_to(func() -> void:
+			presenting._close_sub_menu())
 		return
-	SceneLoader.load_scene(MAIN_MENU_SCENE)
+	MenuSwapFade.fade_to(func() -> void:
+		SceneLoader.load_scene(MAIN_MENU_SCENE))
 
 func _find_presenting_main_menu() -> MainMenu:
 	var n: Node = self
@@ -46,7 +48,8 @@ func _find_presenting_main_menu() -> MainMenu:
 	return null
 
 func _nav_to_start_menu() -> void:
-	SceneLoader.load_scene(MAIN_MENU_SCENE)
+	MenuSwapFade.fade_to(func() -> void:
+		SceneLoader.load_scene(MAIN_MENU_SCENE))
 
 func _ready() -> void:
 	screen_size = DisplayServer.screen_get_size()
