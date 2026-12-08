@@ -20,3 +20,22 @@ spec:
       - class: "incapable instrument (SC-1's vacated-source clause uninstrumented)"
         finding: "the ui/hud-vacated clause had only a content grep; a leftover script carries no ui/hud text"
         remediation: "a find gate for the vacated tree added; the retained HUD-local .tres existence check paired with it"
+
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabc588c3ffeMcem5OgRJwchP2)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (a retention premise with no referent)"
+        finding: "the HUD-local StyleBoxFlat resource was claimed to have traveling references; it is unreferenced repo-wide - dead conversion residue"
+        remediation: "R-4/SC-6 restated around the verified fact; the deletion routed to #52's dead-file set"
+      - class: "cross-reference sufficiency (recurring round-1 finding, remediation not landed)"
+        finding: "the variation-value source row still named the umbrella record's file"
+        remediation: "the row re-cited to .issues/49/spec.md with its verification"
+      - class: "self-containment (stale requirement identifiers from the round-1 revision)"
+        finding: "R-4A (never existing), an R-4/R-5 value cite, and an R-4 change-clause cite pointed at wrong anchors"
+        remediation: "the three cites re-anchored (R-4; R-5; R-5)"
+      - class: "traceability + incapable instrument (R-3 falsely traced to SC-1)"
+        finding: "the theme binding re-point - the batch's central mechanism - verified by existence checks only"
+        remediation: "the binding-row grep added to SC-5; the R-3 row re-pointed to SC-5"

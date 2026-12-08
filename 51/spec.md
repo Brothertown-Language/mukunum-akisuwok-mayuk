@@ -29,7 +29,7 @@
 - R-1. The HUD's scene and script SHALL live at `scenes/hud/player_hud.tscn` and `scenes/hud/player_hud.gd` (snake_case, colocated; the `PlayerHud` class declaration retained), with its script's `.uid` sidecar moving in the same change (scene uids ride embedded in the file text; no `.tscn.uid` files exist or are produced) (gdmcp authoring; `scripts/run-tests.sh` the only test route).
 - R-2. The HUD's text nodes SHALL carry zero `theme_override_fonts`, `theme_override_font_sizes`, `theme_override_colors/font_outline_color`, and `theme_override_constants/outline_size` rows: TL and Challenge state `HudHeader`, Score states `HudScore`, Paused states `HudOverlay`, the five instruction labels state `Body`.
 - R-3. The HUD scene's theme binding SHALL re-point to `res://themes/game_theme.tres`.
-- R-4. The HUD's retained non-font styling state SHALL stand: the Paused label's `theme_override_styles/normal` row keeps binding `res://ui/menus/title-bar-style-box.tres` (the delivered panel look — the same retained content resource #50's OptionsMenu ProgressBars reference), and the HUD-local `PlayerHud-StyleBoxFlat.tres` content resource stays in place with its references traveling.
+- R-4. The HUD's retained non-font styling state SHALL stand: the Paused label's `theme_override_styles/normal` row keeps binding `res://ui/menus/title-bar-style-box.tres` (the delivered panel look — the same retained content resource #50's OptionsMenu ProgressBars reference). The HUD-local `PlayerHud-StyleBoxFlat.tres` is unreferenced on trunk (verified repo-wide) — dead conversion residue: its deletion rides #52's dead-file set with this part's scope noting it.
 - R-5. The rendered HUD look SHALL be preserved outside this part's mechanism change: the effective sizes and outlines the nodes resolve SHALL equal the delivered values (TL 64/outline 10, Score 96/outline 12, Challenge 64/outline 10, Paused 128/no outline, instructions 48/no outline), read back through the engine's lookup under the liveness discipline, with no node-path or signal-wiring changes.
 - R-6. Every reference to the old HUD paths (`ui/hud/PlayerHud`) repo-wide — scripts, scenes, tests, project rows — SHALL sweep to the new path; zero references to the old paths remain repo-wide outside store/history surfaces.
 
@@ -38,11 +38,11 @@
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
 | SC-1 | The pinned files exist at `scenes/hud/player_hud.tscn/.gd` (+ the script's `.uid` sidecar; scene uids ride embedded) with `PlayerHud-StyleBoxFlat.tres` retained at its path; the HUD scene/script tree vacates `ui/hud/` | structural | `find mukunum-akisuwok-mayuk/scenes/hud -type f`; `find mukunum-akisuwok-mayuk/ui/hud -name 'PlayerHud.tscn' -o -name 'PlayerHud.gd*'` returning an empty set; `test -e mukunum-akisuwok-mayuk/ui/hud/PlayerHud-StyleBoxFlat.tres` |
-| SC-2 | The migrated scene carries zero per-node font/size/outline rows and states the R-2 variation roles at the named nodes; the R-4A retained rows stand | structural | grep of `scenes/hud/player_hud.tscn` for `theme_override_fonts\|theme_override_font_sizes\|outline_size\|font_outline_color` (no rows); grep for each `theme_type_variation` (rows at TL, Challenge, Score, Paused, Instructions_1..5); grep for the retained `theme_override_styles/normal` row binding `title-bar-style-box.tres` (a row present) |
-| SC-3 | In a live gdmcp session, each text node's effective size and outline read back at the R-4 delivered values through the engine lookup (liveness-consistent) | behavioral | executed editor-script probe listing each node's read-back size/outline; empty output is a failed call |
+| SC-2 | The migrated scene carries zero per-node font/size/outline rows and states the R-2 variation roles at the named nodes; the R-4 retained rows stand | structural | grep of `scenes/hud/player_hud.tscn` for `theme_override_fonts\|theme_override_font_sizes\|outline_size\|font_outline_color` (no rows); grep for each `theme_type_variation` (rows at TL, Challenge, Score, Paused, Instructions_1..5); grep for the retained `theme_override_styles/normal` row binding `title-bar-style-box.tres` (a row present) |
+| SC-3 | In a live gdmcp session, each text node's effective size and outline read back at the R-5 delivered values through the engine lookup (liveness-consistent) | behavioral | executed editor-script probe listing each node's read-back size/outline; empty output is a failed call |
 | SC-4 | Zero references to the old HUD paths remain repo-wide (outside store/history and engine-managed cache), across code, scenes, project rows, configs, and the checker scripts | structural | repo-wide grep (excluding `.godot/`, `reports/`, `.issues/`) for `ui/hud/PlayerHud` over `*.gd|*.tscn|*.py|project.godot` returning no rows; the checker scripts (`scripts/check_p4_presentation.py` among them) update their surfaces in the same change |
 | SC-5 | The committed gdUnit suite runs green on the chain carrying this part | behavioral | `bash scripts/run-tests.sh` from the repo root; zero failing tests in the report |
-| SC-6 | The retained styling state stands: the Paused label's `theme_override_styles/normal` row binds `title-bar-style-box.tres`; the HUD-local `PlayerHud-StyleBoxFlat.tres` exists in place with its references intact | structural | grep of `scenes/hud/player_hud.tscn` for the retained row + its resource path (rows present); the file-existence check on the HUD-local `.tres` |
+| SC-6 | The retained styling state stands: the Paused label's `theme_override_styles/normal` row binds `title-bar-style-box.tres` | structural | grep of `scenes/hud/player_hud.tscn` for the retained row + its resource path (rows present) |
 
 ## 5. Dependencies
 
@@ -59,7 +59,7 @@
 |---|---|
 | R-1 | SC-1 |
 | R-2 | SC-2, SC-3 |
-| R-3 | SC-1 |
+| R-3 | SC-5 |
 | R-4 | SC-2, SC-6 |
 | R-5 | SC-3, SC-5 |
 | R-6 | SC-4 |
@@ -70,7 +70,7 @@
 |---|---|---|---|
 | Current trunk HUD (nine per-node text sites; outline rows 52–53, 60–61, 82–83; size rows; donor-path layout) | code | mukunum-akisuwok-mayuk/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
 | #46 delivered spec (SC-13 outline tuning, SC-14 theme carry) | store spec | .issues/46/spec.md | read live 2026-12-07 |
-| #49 (the variation values + theme path this part consumes) | store spec | .issues/{48}/spec.md | pending (part of this filing batch) |
+| #49 (the variation values + theme path this part consumes — the value table single-sources there) | store spec | .issues/49/spec.md | read live 2026-12-08 |
 | Godot 4.7 skinning docs (type variations; local-override discipline) | official docs | docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html | fetched live 2026-12-07 |
 | Donor HUD (font roles per site: TL/Challenge 64-outlined, Score 96-outlined, Paused 128, instructions 48) | code (read-only sibling) | ../NumbersMaze.godot/ui/hud/PlayerHud.tscn | read live 2026-12-07 |
 
@@ -82,7 +82,7 @@ The instruments are greps (seconds), one live engine session probe (minutes), an
 
 | Condition | Expected behavior | Resolution |
 |---|---|---|
-| The HUD scene's internal node paths change during migration and a signal or test loses its target | Node paths inside the scene stay stable by design; the probe asserts read-backs at the same node paths | R-4's no-node-path-change clause; SC-3 |
+| The HUD scene's internal node paths change during migration and a signal or test loses its target | Node paths inside the scene stay stable by design; the probe asserts read-backs at the same node paths | R-5's no-node-path-change clause; SC-3 |
 | A reference surface the sweep missed resolves the old path at run time | SC-4's repo-wide grep names it; fixed inside this part before gates close | SC-4 |
 | `HudOverlay`'s delivered state carries no outline while the donor's resource baked one | The delivered look is the art of record; the 1px legacy delta is #52's parity record's accepted-delta row | #52's parity record; out of this part's scope |
 
