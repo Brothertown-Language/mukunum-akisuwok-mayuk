@@ -146,3 +146,15 @@ spec:
       - class: "cross-reference sufficiency (requirement indices misattributed)"
         finding: "the flow-script row mapped the gamepad/audio/fade contract to #43's R-2/R-6/R-9; under #43's own numbering R-6 is the fallback route and no R carries the fade (the flow script's sidecar comments use their own numbering)"
         remediation: "the row states the behavior contract by content; the #43 citation dropped from the index mapping"
+  - round: 7
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dabdb74a7ffeDNRGRTx4kGwn21)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "blast radius / traceability (the moved-path gate covers only part of its object)"
+        finding: "R-1/R-4/R-7 carry the reference requirement over three moved path families; SC-4 - the stated completeness instrument - swept only the ui/menus family, so stale interior bindings to nodes/SlotButtonNode or the backdrop scene shipped unobserved"
+        remediation: "SC-4's pattern extended to both extra path families"
+      - class: "gap analysis (the two movers' orphan copies owned by no gate anywhere in the chain)"
+        finding: "nodes/SlotButtonNode.* and ui/backdrops/backdrop.tscn sources had no disposition (retain/delete) and appear in no deletion set, contradicting the dead-code mandate once their copies exist"
+        remediation: "R-1 states the move deletes its sources (sidecars ride); SC-1's gate asserts both sources vacated"
