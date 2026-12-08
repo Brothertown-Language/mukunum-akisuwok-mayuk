@@ -1,1 +1,13 @@
-comments: []
+comments:
+- type: internal
+  body: 'Filed 2026-12-08 under the developer''s cycle directive. Routing delegated
+    to the agent by the developer (add SC to an existing record vs. file a spec —
+    ''add sc or file spec I don''t give a shit''); the delivered-target naming gate
+    keeps delivered #53 out of the amend path (not named by the developer), so this
+    record is filed as its own spec. Included per the developer''s directive (''the
+    work needs to be included'') in the cycle carrying Approved for PR: #56, #51 —
+    the pipeline proceeds through the PR boundary under the work order; #56/#51 remain
+    separately authorized. The requirement''s reading (default-on capture on the documented
+    runner; private sink routing; no display-state gate — the runner opens no display)
+    is stated in the spec''s alternatives and key-decisions.'
+  timestamp: '2026-12-08T23:12:13+00:00'
