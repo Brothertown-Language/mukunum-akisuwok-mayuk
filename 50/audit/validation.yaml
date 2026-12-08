@@ -1,0 +1,25 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dac0029acffePwls0giZd3OxIW)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "feasibility / incapable instrument (SC-4 unpassable within the stated scope)"
+        finding: "SC-4's repo-wide ui/menus/ sweep would hit the HUD scene's retained title-bar-style-box resource reference (a #51 surface), making the gate unpassable without out-of-scope work"
+        remediation: "the gate's object narrowed to scene/script paths; the two style-box .tres resources are retained content resources (theme + HUD referents), never moved or deleted by this part"
+      - class: "blast radius (unenumerated stylebox surface)"
+        finding: "the OptionsMenu's per-node title-bar rows (Settings label + ProgressBar fill) and the HUD's resource reference had no stated disposition"
+        remediation: "dispositions stated explicitly: Settings label's normal row leaves (Title variation owns it); the ProgressBar's fill row is retained as a scene-local widget style; the HUD row is #51's surface"
+      - class: "internal contradiction / ambiguous inventory (SC-1 vs the tree the artifact compels)"
+        finding: "R-1's enumeration omitted the main_menu subtree the emptiness clause compels into scenes/menus/, while SC-1's instrument spanned the whole subtree"
+        remediation: "R-1 pins scenes/menus/main_menu/{main_menu.tscn, main_menu_game_flow.gd}; SC-1's list updated"
+      - class: "instrument-coverage gap (three unobserved components)"
+        finding: "(i) the GameMenuShell rename and _find_presenting_main_menu deletion had no instrument; (ii) the ui/menus emptiness had no file-presence instrument; (iii) the RTL default_color row was outside SC-2's pattern"
+        remediation: "SC-7 added (class rename, method deletion, ui/menus emptiness); SC-2's pattern extended to theme_override_colors"
+      - class: "layout non-conformance (cost frame not per-SC)"
+        finding: "section 8 stated grouped costs with one skipping cost only"
+        remediation: "per-SC economics rewritten, acting and skipping costs per criterion"
+      - class: "layout non-conformance (exclusion without rationale)"
+        finding: "the autoloads bullet carried no rationale line"
+        remediation: "rationale added"

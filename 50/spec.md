@@ -22,17 +22,17 @@
 
 - Audio-architecture changes (the shell keeps its `SoundFx`/`Music` instance nodes and listener pattern this part; the template-controller conformance is the ledger).
 - Font-resource deletions (files stay until #52; this part only stops referencing them).
-- HUD surfaces (`ui/hud/` — #51).
+- HUD surfaces (`ui/hud/` — #51, a disjoint tree sharing only the two retained style-box resources and the theme vocabulary).
 - `scenes/menus/main_menu/main_menu_game_flow.gd`'s behavior contract (R-2's gamepad carry, R-6/R-9's audio/fade lifecycle) — only its path strings and scene references update.
-- Autoloads, `AppConfig`, template base content.
+- Autoloads, `AppConfig`, and the vendored template base content — game-autoload names are a gameplay-corpus surface (the ledger), and the addon is consumed, not modified.
 
 ## 3. Requirements
 
 - R-1. The menu system's scenes and scripts SHALL live at `scenes/menus/<role>/` with colocated snake_case file names and PascalCase `class_name` declarations, replacing the `ui/menus/` code/scene tree: `scenes/menus/slot_select/{slot_select.tscn, slot_select.gd, game_slot_button.tscn, game_slot_button.gd}`, `scenes/menus/how_to_play/{how_to_play.tscn, how_to_play.gd}`, `scenes/menus/about/{about_menu.tscn, about_menu.gd}`, `scenes/menus/options/{options_menu.tscn, options_menu.gd}`, `scenes/menus/menu_shell/{menu_shell.tscn, menu_shell.gd, backdrop.tscn}`, and `scenes/menus/menu_swap_fade.{tscn, gd}`. The `ui/menus/` directory SHALL end this part empty of code and scene files (its `logs/` artifact, if present, follows the runner's own lifecycle) and shall not remain as a script/scene tree.
-- R-2. Every migrated text node SHALL state its style role via the #49 variation vocabulary and SHALL carry no `theme_override_fonts` and no `theme_override_font_sizes` rows: slot buttons (`SlotButton`), the Select/Erase hints and their donor siblings (`Prompt`), menu titles including the template entry's `TitleLabel` node (`Title`), the About credit text (`Body`), and the menu family's `RichTextLabel` body (type rows — its `normal_font` override, size, and default-color rows leave the scene).
+- R-2. Every migrated text node SHALL state its style role via the #49 variation vocabulary and SHALL carry no `theme_override_fonts` and no `theme_override_font_sizes` rows: slot buttons (`SlotButton`), the Select/Erase hints and their donor siblings (`Prompt`), menu titles including the template entry's `TitleLabel` node (`Title`), the About credit text (`Body`), and the menu family's `RichTextLabel` body (type rows — its `normal_font` override, size, and `default_color` rows leave the scene). The migrated scenes' retained non-font styling state is explicit: the `OptionsMenu` ProgressBar's `theme_override_styles/fill` row keeps pointing at `res://ui/menus/title-bar-style-box.tres` (a scene-local widget style over a retained content resource), and the two style-box resources (`title-bar-style-box.tres`, `focus-bar-style-box.tres`) are retained content resources — the theme owns their content for the `Title`/`Button` rows and the HUD (a #51 surface) still references the file; they are neither moved nor deleted by this part.
 - R-3. The transposed and defaulted values SHALL resolve to the donor art program: the slot screen's ten slot buttons render at the `SlotButton` value (64); About's paired sites render 48 (credit text) and 64 (title-adjacent label, donor site order), matching the donor's `custom_fonts` pairing (48-font site → 48; 64-font sites → 64); HowToPlay's Exit renders 64 and its Scroll label 64; every migrated size otherwise matches the donor value it replaced.
-- R-4. The template entry's per-node styling rows SHALL leave `main_menu.tscn`: the title's font/size/`normal`-stylebox overrides (the `Title` variation and its carried `styles/normal` own them) and the per-node `focus`-bar stylebox rows (the theme's `Button` `styles/focus` row owns them); its packed-scene exports (`how_to_play_packed_scene`, `options_packed_scene`, `credits_packed_scene`) and every other reference SHALL point at the migrated paths, and its theme binding SHALL re-point to `res://themes/game_theme.tres`.
-- R-5. The shell's script SHALL shed its 3.x-eroded discovery: the `_find_presenting_main_menu` custom main-menu lookup and the `is StartMenu` special-case SHALL leave (the framework's own sub-menu mechanics own presentation), with the class renamed `GameMenuShell` and every reference updated.
+- R-4. The template entry's per-node styling rows SHALL leave `main_menu.tscn`: the title's font/size/`normal`-stylebox overrides (the `Title` variation owns them — R-4 of #49 carries the stylebox content) and the per-node `focus`-bar stylebox rows (the theme's `Button` `styles/focus` row owns them); the `OptionsMenu`' `Settings` title label's `theme_override_styles/normal` row SHALL also leave (the `Title` variation's stylebox row owns that surface's look, matching its 128 size); its packed-scene exports (`how_to_play_packed_scene`, `options_packed_scene`, `credits_packed_scene`) and every other reference SHALL point at the migrated paths, and its theme binding SHALL re-point to `res://themes/game_theme.tres`.
+- R-5. The shell's script SHALL shed its 3.x-eroded discovery: the `_find_presenting_main_menu` custom main-menu lookup and the `is StartMenu` special-case SHALL leave (the framework's own sub-menu mechanics own presentation), the `class_name BaseMenu` declaration SHALL be renamed `GameMenuShell`, and every `BaseMenu` reference updated.
 - R-6. The retired `StartMenu.tscn`/`StartMenu.gd` (with sidecars) SHALL be deleted, and every reference to it — the committed probe `test/P4WiredLoopProbe.gd` line 82, code comments, and any other surface the sweep finds — SHALL be updated or removed so zero references to the deleted paths remain repo-wide.
 - R-7. Every reference to the migrated paths — `SceneLoader.load_scene` strings in the flow script, `PackedScenes`/`consts`-adjacent lookups, template exports, test/harness references — SHALL be swept and updated; the migrated scenes' `.uid` sidecars move with them in the same change (gdmcp authoring; `scripts/run-tests.sh` the only test route).
 
@@ -40,18 +40,20 @@
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | The pinned target tree exists with exactly the R-1 files, snake_case, colocated; `scene_format` scenes instantiate | structural | `find mukunum-akisuwok-mayuk/scenes/menus -type f` output matches the pinned file list; grep for `PascalCase` scene file names under `scenes/menus/` returns none |
+| SC-1 | The pinned target tree exists with exactly the R-1 files (including the main_menu subtree), snake_case, colocated | structural | `find mukunum-akisuwok-mayuk/scenes/menus -type f` output compared against the R-1 file list |
 | SC-2 | Zero `theme_override_fonts` and zero `theme_override_font_sizes` rows remain in any migrated scene; zero references to the deleted font wrapper resources remain in any migrated scene | structural | grep over `scenes/menus/` for `theme_override_fonts\|theme_override_font_sizes\|CherokeeHandone-` returning no rows |
 | SC-3 | Every migrated node's style role resolves: in a live gdmcp session, the slot button's effective `font_size` = 64, the title = 128, prompts = 64, the About pair = 48/64, the RTL body = 64 — read back through the engine's lookup (liveness-consistent), per R-3 | behavioral | executed editor-script probe listing each node's read-back size; empty output is a failed call |
-| SC-4 | Zero references to `ui/menus/` scene/script paths and to `StartMenu` remain repo-wide (outside store/docs history) — moved paths, probe, comments, packed-scene exports all swept | structural | grep repo-wide for `ui/menus/|StartMenu` scoped to `*.gd|*.tscn|*.cfg|project.godot` returning no rows |
+| SC-4 | Zero references to `ui/menus/` scene/script paths and to `StartMenu` remain repo-wide (outside store/docs history) — moved paths, probe, comments, packed-scene exports all swept; resource-path references to `ui/menus/*.tres` are out of this gate's object (the retained style-box resources) | structural | grep repo-wide for `ui/menus/[^"']*\.(tscn|gd)` and for `StartMenu` over `*.gd|*.tscn|*.cfg|project.godot` returning no rows |
 | SC-5 | The template entry's per-node `normal`/`focus` stylebox rows and font rows are gone; its theme binding and three packed-scene exports point at the R-4 targets | structural | grep of `scenes/menus/main_menu/main_menu.tscn` for `theme_override_styles|theme_override_fonts|title-bar-style-box|focus-bar-style-box|menu-theme` returning no rows; grep for `game_theme` + the three migrated packed-scene paths returning rows |
 | SC-6 | The menu flow runs on the chain: main menu opens, the slot select opens through `SceneLoader`, a sub-menu opens and closes back | behavioral | executed launch probe in a live engine session (the shell's presentation path driven through the framework), output listing the completed transitions; plus `scripts/run-tests.sh` green on the chain including its probe suite |
+| SC-7 | The shell's rename lands: `class_name GameMenuShell` exists, `BaseMenu` and `_find_presenting_main_menu` return zero rows repo-wide (outside store/history); `ui/menus/` holds no `.gd`/`.tscn` files (its `logs/` artifact follows the runner lifecycle) | structural | grep repo-wide for `class_name BaseMenu\|_find_presenting_main_menu` (no rows), for `class_name GameMenuShell` (one row); `find mukunum-akisuwok-mayuk/ui/menus -name '*.gd' -o -name '*.tscn'` returns an empty set |
 
 ## 5. Dependencies
 
 | Reference | Relationship | Status |
 |---|---|---|
-| #49 | Provides the theme of record, the variation rows, and the pinned vocabulary; this part's probes require the rows to exist live | pending (implement first) |
+| #49 | Provides the theme of record, the variation rows, and the pinned vocabulary; its `Title`/`Button` rows own the stylebox content; this part's probes require the rows to exist live | pending (implement first) |
+| #51 | Disjoint file trees, two shared seams: the retained `title-bar-style-box.tres` (this part's OptionsMenu ProgressBar + #51's HUD both reference it) and the theme binding re-point — the resource is retained by both parts' scopes | pending |
 | #43 (delivered) | The takeover flow shape, the wrapper retirement, SceneLoader as the loader | satisfied |
 | #46 (delivered) | The delivered chrome look preserved outside this part's named rows | satisfied |
 | #48 | Umbrella record; ordering R-3 | satisfied |
@@ -64,9 +66,10 @@
 | R-2 | SC-2, SC-3 |
 | R-3 | SC-3 |
 | R-4 | SC-5 |
-| R-5 | SC-1, SC-4 |
+| R-5 | SC-1, SC-4, SC-7 |
 | R-6 | SC-4 |
 | R-7 | SC-4, SC-6 |
+| (retained styling state; R-2) | SC-2, SC-5 |
 
 ## 7. Documentation Sources
 
@@ -80,7 +83,15 @@
 
 ## 8. Cost Frame
 
-The instruments are tree greps (seconds) and one live engine session driving the menu flow (minutes under the launcher). Skipping the live flow probe leaves the migrated layout verified only as text, and the flow's packed-scene retargeting is exactly where silent breakage hides. The About/HowToPlay de-transposition costs nothing extra beyond the variation rows #49 already pins.
+Per-SC verification economics:
+
+- SC-1 (target-tree inventory): acting costs two find/grep sweeps (seconds); skipping it risks a partial move shipping with split-brain structure — scenes half-moved, `ui/menus/` half-occupied — that every later surface inherits.
+- SC-2 (row-removal greps): acting costs a grep pass (seconds); skipping it lets a transposed, defaulted, or duplicated per-node row survive unseen — the exact defect class this part fixes.
+- SC-3 (effective-size read-backs): acting costs one launcher-session probe (minutes); skipping it means sizes verified as text only — the transposition class was invisible until rendered truth was checked.
+- SC-4 (reference sweep): acting costs a repo-wide grep (seconds); skipping it strands a moved-path reference until a run-time error surfaces it.
+- SC-5 (entry per-node rows gone): acting costs one grep (seconds); skipping it leaves the entry's chrome half-migrated — theme rows plus surviving overrides fighting.
+- SC-6 (flow probe + suite): acting costs one engine session plus one suite run (tens of minutes); skipping it leaves the flow's packed-scene retargeting — where silent breakage hides — unverified.
+- SC-7 (shell rename + emptiness): acting costs two greps and one find (seconds); skipping it leaves 3.x-eroded naming in the class hierarchy while files have moved — the residue the mandate dies.
 
 ## 9. Edge Cases
 
