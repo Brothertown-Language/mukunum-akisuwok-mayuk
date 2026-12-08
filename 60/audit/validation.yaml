@@ -30,4 +30,13 @@ spec:
       - class: "gap analysis (boundary conditions the criteria never exercise)"
         finding: "three stated SHALL clauses had no instrument capable of detecting their violation: R-1's loud-fail-before-start on an unestablishable capture route (only a content grep of a pre-flight row), R-2's failure-path teardown (SC-4's sweep ran only after a green run), R-3's red-run capture completion (SC-2's instrument asserted the green path only)"
         remediation: "SC-8 added (the unestablishable-route run: loud-fail before the suite, cleanup standing, via the dead-server or missing-tools named forms); SC-9 added (the red-run completion gate via an ephemeral scratch failing probe — never committed, removed by the same instrument, SC-5's diff gate guarding); SC-4's instrument extended with the cleanup-first stale-module leg; traceability, cost frame, edge rows, completion range updated"
+  - round: 3
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da807aabcffeZm8NqjyuODVMd3)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "gap analysis (boundary conditions the criteria never exercise) — recurring family, new boundary set"
+        finding: "three stated §9 boundary rows had no exercising criterion: the concurrent-run cleanup discrimination (row 3 — a class-glob cleanup passes every serial gate while destroying a concurrent run's route), the recorder's mid-run death (row 4), and the caller-exported PULSE_SINK route ownership (row 6 — a delegation shape passes the serial gates)"
+        remediation: "SC-10 (live-owner discrimination via a seeded live-owner placeholder module), SC-11 (the recorder-death boundary: killed recorder mid-run; suite completes, loud notice, partial WAV, no fixture), SC-12 (route ownership: the child env carries the runner's sink with the caller variable pre-set) added with instruments; R-2's and R-3's texts carry the sharpened clauses (live-owner discrimination, route-ownership override, recorder-death lifecycle); edge rows' resolution columns carry the criteria anchors; traceability, cost frame, completion range updated. The count trigger had not fired (second revision); the loop's rounds adjudicated distinct, narrowing boundary sets."
 
