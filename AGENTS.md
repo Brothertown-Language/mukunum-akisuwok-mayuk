@@ -84,9 +84,57 @@ project; the binary is never invoked ad-hoc over that path):
   (2026-12-07):** stop editor instances when a session's engine work is done —
   per the engine-instance lifecycle section of `docs/godotengine-directory.md`
 - `bash scripts/run-tests.sh` — the committed headless gdUnit4 runner (#3);
-  reports land under `mukunum-akisuwok-mayuk/reports/report_N/`
+  reports land under `mukunum-akisuwok-mayuk/reports/report_N/`. Known
+  limitation (root-caused, fix ticket #53): bare `--headless` binds Godot's
+  Dummy audio driver, under which the #46 audibility probes' bus-peak
+  instrument cannot pass — capture/review of test audio routes per the
+  Test-audio capture SOP below
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
   root (PATH-prefixed), never via system PATH; `--help` lists its surface
+
+### Test-audio capture and review SOP (2026-12-08, the #49/#53 routed-audio cycle)
+
+How a gdUnit run's (or the engine's) audio output is captured to a file for
+review. Facts established with executed probes during #49's baseline
+diagnosis; the fix cycle for the runner's driver binding is #53.
+
+- **The engine runs headless with an explicit real audio driver.** Godot's
+  `--headless` binds the Dummy audio driver, under which bus peaks
+  (`get_bus_peak_volume_left_db`) read the silence floor while streams play —
+  audio assertions are physically incapable of passing there. Adding
+  `--audio-driver PulseAudio` alongside `--headless` selects the real audio
+  server (verified in-engine: the played blip reads −17 dB on its bus); no
+  display is opened and none is needed.
+- **Route the test process to a private sink by env alone.** `PULSE_SINK=<sink>`
+  in the test process's environment routes Godot's output to that sink —
+  no engine code or project setting is involved.
+- **The sink is private and session-bounded.** Create it once per review:
+  `pactl load-module module-null-sink sink_name=gdunit_capture
+  sink_properties="device.description=gdunit-capture-probe"`. Never call
+  `pactl set-default-sink` — the developer's default output is never
+  hijacked, and test audio never reaches it. Unload the module when the
+  review is done (`pactl unload-module <index>`) — no idle fixture survives.
+- **Never the main display.** This route is fully headless: no windows, no
+  `:0`, no `--ignoreHeadlessMode`-windowed engine runs. Test runs of any
+  shape that would open windows run on an Xvfb virtual display instead,
+  never on the developer's main display.
+- **Capture with `pw-record` against the sink's node.** The pulse-protocol
+  monitor (`parec -d <sink>.monitor`) records silence under pipewire-pulse
+  1.6.2 (verified: even a 100%-volume test tone captures zero) — use the
+  pipewire-native capture instead: resolve the sink's graph node id
+  (`pw-dump | grep -A5 gdunit_capture`, node id 121-class row) and
+  `pw-record --target <node-id> /tmp/opencode/<name>.wav`, start before the
+  run and stop after (`kill`).
+- **Calibration at review time.** The monitor path attenuates ~25 dB on the
+  pulse-protocol null sink (a pushed −4.3 dBFS tone records ≈ −29.3 dBFS;
+  exact offset varies by graph). For absolute levels, capture a 200 ms
+  reference tone (`pacat --device <sink>`) at the capture's start and derive
+  the offset from it; relative shape/duration reads directly from the file
+  (16-bit WAV; python wave reads it — snap-sandboxed ffmpeg cannot read
+  /tmp).
+- **Scope discipline.** The rig is session tooling for review evidence;
+  committing any capture script or harness route rides the owning ticket's
+  work (#53 owns `scripts/run-tests.sh`), never an untracked side path.
 
 ### Godot file authoring mandate (#31, 2026-12-03)
 

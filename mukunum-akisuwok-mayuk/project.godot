@@ -56,7 +56,7 @@ enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg", "res://addons/maa
 
 [gui]
 
-gui/theme/custom="res://themes/menu-theme.tres"
+theme/custom="res://themes/game_theme.tres"
 
 [importer_defaults]
 
