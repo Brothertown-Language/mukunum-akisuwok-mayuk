@@ -89,10 +89,12 @@ is one concern, independently verifiable, committable, and revertable.
   carried at its current values (preservation is the change; only R-2..R-4's
   named rows apply their pinned values), with the stylebox sub-resources and
   icons those families reference brought whole.
-- **RED**: `themes/game_theme.tres` does not exist in the tree; the current
-  theme of record `themes/menu-theme.tres` carries no variation of any of
-  the seven R-3 names (the variation system exists nowhere in the tree's
-  theme resources); the project setting still names `themes/menu-theme.tres`.
+- **RED**: `themes/game_theme.tres` does not exist in the tree; the tree's
+  theme of record `menu-theme.tres` carries no type variation, and none of
+  the seven R-3 names resolves as a type row anywhere in the tree's theme
+  content (vendored template example themes exist and are irrelevant — the
+  variation system the spec delivers does not exist at the project's of-record
+  level); the project setting still names `themes/menu-theme.tres`.
 - **GREEN**: the `gdmcp` resource-authoring call producing the complete
   `Theme`; verification is the instrument set below, remediated in place if
   any named pinned value or consumer-rule row is off.
@@ -131,9 +133,9 @@ is one concern, independently verifiable, committable, and revertable.
 - **Deliverable**: `mukunum-akisuwok-mayuk/project.godot`'s
   `gui/theme/custom` row reads `res://themes/game_theme.tres`, written via
   `gdmcp` project-settings tooling against the editor session.
-- **RED**: the row currently reads
-  `gui/theme/custom="res://themes/menu-theme.tres"` (line 59, read live
-  2026-12-08).
+- **RED**: the project's `gui/theme/custom` row still names
+  `themes/menu-theme.tres` — the of-record theme the change replaces
+  (verified live 2026-12-08).
 - **GREEN**: the settings write lands; the exact-row grep verifies it.
 - **Tier marks**: authors no tests — fact-check instrument.
 - **Instrument**: `grep -n 'gui/theme/custom' mukunum-akisuwok-mayuk/project.godot`

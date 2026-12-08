@@ -110,3 +110,15 @@ plan:
       - class: "fabricated claims (current-state assertion failing its own exhaustiveness check)"
         finding: "Item 2's RED grep clause 'any of the seven variation names over the project resolves nothing' false as written - template/plugin text carries unrelated Title/Prompt hits no item removes"
         remediation: "the clause scoped to the tree's theme resources - the current theme of record menu-theme.tres carries none of the seven names"
+  - round: 2
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9a01394ffewjmQCdm2unx5mi)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (current-state assertion failing its own exhaustiveness check, recurring from round 1)"
+        finding: "the re-scoped clause 'the variation system exists nowhere in the tree's theme resources' still overstates - the vendored template's example .tres themes carry type variations"
+        remediation: "the clause scoped to the of-record level - the theme of record carries no type variation, and none of the seven R-3 names resolves as a type row in the tree's theme content"
+      - class: "structure non-conformance (RED field stating a line number and exact code)"
+        finding: "Item 4's RED states 'line 59' and the exact literal - the RED field never states line numbers or exact code"
+        remediation: "the RED rephrased behavior-first (the setting row still names the old theme), provenance date only"
