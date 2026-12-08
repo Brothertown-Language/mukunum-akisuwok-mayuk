@@ -1,6 +1,6 @@
 title: '[SPEC] Conversion defect — DieTracker in-play accounting excludes auto-renamed
   dice (4.x add_child rename)'
-status: open
+status: closed
 labels:
 - needs-approval
 body: ''
