@@ -139,3 +139,15 @@ spec:
       - class: "internal contradiction (the dependency rows carried the superseded parallel wording)"
         finding: "the #49 row's 'parallel with #50' and the #50 row's bare status described an ordering the umbrella's serialized R-3 supersedes (umbrella round-3)"
         remediation: "the status cells re-worded: #49 first; #50 second, immediately before this part; the confirming round follows"
+  - round: 11
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_da9e5aff5ffe1gsq6EkzCKtSK4)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (a load-bearing criterion misstates the binding placement) + incapable instrument (placement unobservable)"
+        finding: "SC-1 said the scene's root theme binding row; on trunk the menu-theme binding sits on the Control child (line 35) and the CanvasLayer root has no theme surface in Godot 4 - the literal reading is unimplementable and the file-level grep observes no node"
+        remediation: "R-3 and SC-1 name the Control-node placement; SC-1's instrument is the two-step ext-id resolution matching the Control's theme row"
+      - class: "gap analysis (the wrapper-reference clearance delivered by the stated scope is exercised by no criterion) + blast radius toward #52's deletion gate"
+        finding: "SC-2's tokens match node rows only - a dangling CherokeeHandone ext_resource row (trunk lines 6-10, 246) passes the letter while the part's stop-referencing deliverable fails, surfacing only at #52's deletion gate"
+        remediation: "SC-2's criterion and instrument extended: zero wrapper-font references over node rows and ext_resource path rows alike; the same-class ext-id instrument fix applied to the retained-row check (the #50 round-12 class, this artifact's instance)"
