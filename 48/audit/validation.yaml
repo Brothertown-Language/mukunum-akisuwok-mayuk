@@ -1,0 +1,19 @@
+spec:
+  - round: 1
+    date: "2026-12-08"
+    reviewer: "fresh-context subagent (ses_dab911ab0ffeTE7uMEH7OgpcnA)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (the typeface-file count carried the number the part loop corrected)"
+        finding: "the umbrella said 14 font-resource files; the verified trunk census is 11 files (8 wrapper tres + 2 ttf + 1 import), matching #49's corrected statement"
+        remediation: "the census restated"
+      - class: "fabricated claims + internal contradiction (the defect census misstated vs the governing part)"
+        finding: "three-sites-transposed / one-defaults-to-96 understated the set: two transposed, two defaulted (slots + RTL), and HowToPlay's Exit omitted"
+        remediation: "the census restated to the corrected enumeration"
+      - class: "ambiguous criterion (SC-2 two readings on vocabulary presence)"
+        finding: "presence in all five vs per-artifact presence resolve differently; #52 consumes by reference and carries no value literals"
+        remediation: "SC-2 rewritten around the single-sourcing design: value table only in #49, consumption-side role rows in #50/#51, theme path in all four"
+      - class: "incapable instrument (SC-4's range wrong)"
+        finding: "the record range {48..51} included the umbrella and excluded #52"
+        remediation: "range corrected to {49..52}"
