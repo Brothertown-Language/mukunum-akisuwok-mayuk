@@ -2,8 +2,8 @@ title: launch.sh default must not spawn an OpenCode client; env-var opt-in + in-
   nesting guard
 status: open
 labels:
-- needs-approval
+- spec-approved
 body: ''
 created_at: '2026-12-08T18:27:28+00:00'
-updated_at: '2026-12-08T18:27:30+00:00'
+updated_at: '2026-12-09T01:28:57+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/56
