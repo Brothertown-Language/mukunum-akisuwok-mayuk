@@ -1,1 +1,14 @@
-comments: []
+comments:
+- type: internal
+  body: 'Triage verdict 2026-12-09 (work-entry conversion): the report converts in
+    place into this governing spec. Evidenced chain: each sub-menu _ready refires
+    menu_music() (menu_shell.gd:38) driving ProjectMusicController.play_stream per
+    open (main/Music.gd), against the controllers node_added adoption of the main
+    menus in-tree autoplaying BackgroundMusicPlayer — per-open blend/adopt churn with
+    the sync play on the deferred-added player producing the console rows (Playback
+    can only happen when a node is inside the scene tree; 7 in the session, 2 on the
+    Options open). The scroll-sound reports #65/#66 are the Fx path — different class,
+    own spec. Freshness gate ran pre-verdict: trunk 912b137 == origin/main (pull clean),
+    no registered submodules, store synced. Verdict grounds (code-cited) live in the
+    converted spec of this record.'
+  timestamp: '2026-12-09T17:12:08+00:00'

@@ -1,1 +1,13 @@
-comments: []
+comments:
+- type: internal
+  body: 'Triage verdict 2026-12-09 (work-entry conversion, one-root-cause): the about
+    requirement (mukunum-akisuwok-mayuk#66) routes into this converted governing spec
+    — both surfaces scroll-sound from the main menu kept live beneath the presentation
+    overlay (maaacks MainMenu._open_sub_menu add_child): the underlay navigator reads
+    the same custom up/down actions the surfaces scroll with and every grab fires
+    the #52 R-6 move blip (focus_entered hook), while the scenes themselves carry
+    no sound path (no sfx() calls, no Button nodes). One root cause, one spec, both
+    surfaces in it. Freshness gate ran pre-verdict: trunk 912b137 == origin/main (pull
+    clean), no registered submodules, store synced. Verdict grounds (code-cited) live
+    in the converted spec of this record.'
+  timestamp: '2026-12-09T17:12:08+00:00'
