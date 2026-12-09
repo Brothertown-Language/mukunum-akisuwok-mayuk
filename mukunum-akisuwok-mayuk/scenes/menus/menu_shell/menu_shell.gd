@@ -35,8 +35,18 @@ func _on_main_menu_requested() -> void:
 func _ready() -> void:
 	screen_size = DisplayServer.screen_get_size()
 	
+@export_group("Music")
+var _drove_menu_music := false
+
 func menu_music() -> void:
+	# #63 R-1 (one menu-audio stream, per-menu track selection): the shell
+	# drives its own surface's selected track every open - the replacement
+	# runs once through the controller's designed blend transition, never
+	# layered, no re-drive churn re-fires past a single replacement. This is
+	# the shared entry path: every sub-menu surface's _ready calls in here
+	# (never per-surface patches).
 	_music.stop()
+	_drove_menu_music = true
 	_music.list=["res://audio/music/DoKashiteru_-_Yiourgh.ogg"]
 	_music.play()
 
@@ -54,4 +64,9 @@ func sfx() -> void:
 
 func _exit_tree() -> void:
 	_music.list=[]
-	_music.stop()
+	# #63 R-1: a shell that only rode the continuing menu stream does not stop
+	# it on exit - the cycle's settle stream survives the open/close; a shell
+	# whose own drive started the stream stops it
+	if _drove_menu_music:
+		_music.stop()
+	_drove_menu_music = false
