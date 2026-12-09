@@ -98,7 +98,15 @@ project; the binary is never invoked ad-hoc over that path):
   (`XVFB_RES=1920x1080` / `1280x720`) — 1080p is the design baseline
   (the 3.x game was developed against 1080p), 4K/720p check the scaling
   behavior around it; `LAUNCH_DISPLAY=live`
-  opts into the caller's display when live display is needed. **Cleanup rule
+  opts into the caller's display. **Display-selection discipline (dev-review
+  directive 2026-12-09):** every test, verification, capture, and diagnosis
+  run the agent executes plays on Xvfb — never the live display, whatever the
+  speed or convenience reading; `LAUNCH_DISPLAY=live` is reserved for
+  developer-facing review runs the developer asks for. When unsure which
+  display a run belongs on: if the run's audience is an instrument or the
+  agent (screenshots, SC captures, suite boot probes, runtime reads), Xvfb;
+  if the run's audience is the developer reviewing the app in person, live.
+  **Cleanup rule
   (2026-12-07):** stop editor instances when a session's engine work is done —
   per the engine-instance lifecycle section of `docs/godotengine-directory.md`
 - `bash scripts/run-tests.sh` — the committed headless gdUnit4 runner (#3);

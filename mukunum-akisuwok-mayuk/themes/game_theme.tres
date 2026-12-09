@@ -6,8 +6,16 @@
 [ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="4_xwr0k"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_raex7"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w723r"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
 
 [sub_resource type="StyleBoxTexture" id="4"]
 content_margin_left = 24.0
@@ -22,6 +30,10 @@ texture_margin_bottom = 16.0
 region_rect = Rect2(0, 0, 128, 128)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ddn3"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
 
 [sub_resource type="Image" id="Image_x88xt"]
 data = {
