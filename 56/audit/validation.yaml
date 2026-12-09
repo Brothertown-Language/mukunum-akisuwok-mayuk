@@ -58,5 +58,10 @@ implementation:
           finding: "SC-1's ps-tree sweep and post-correction teardown legs were executed in-session (the second fenced run's tree observation and clean sweep) but the evidence root carried only the run logs — the named instrument outputs were not in the store"
           remediation: "the fenced run re-executed with the sweeps in-file: item2-sc1-tree-sweep.txt (launcher tree: zero opencode children, the reason line), the teardown sweep (no launcher/engine/Xvfb), the run log — filed under .issues/56/evidence/"
       outcome: "remediated (fresh re-review round 2)"
-
-
+    - round: 2
+      date: "2026-12-08"
+      reviewer: "fresh-context subagent (ses_da7a067f1ffezeKPdxONU6cf1T)"
+      verdict: PASS — the SC-1 receipts-filed remediation verified; the wrapper-reach correction observed on the live path
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings: []
+      outcome: "zero-finding verify verdict; the verify pass closes; the PR boundary follows"
