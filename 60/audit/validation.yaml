@@ -72,3 +72,17 @@ plan:
       repo_boundary_containment: "PASS (both prongs verified)"
       findings: []
       outcome: "zero-finding plan verdict; implement stage consumes the plan"
+
+implementation:
+  rounds:
+    - round: 1
+      date: "2026-12-08"
+      reviewer: "fresh-context subagent (ses_da7b3620dffeVfrwRslRukjj63)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "receipts-fidelity (instrument legs executed in-session but not filed as receipts)"
+          finding: "SC-3/SC-4/SC-8/SC-9/SC-10/SC-11/SC-12's named observation legs (pw-dump mid-flight capture, /proc environ, post-run module sweeps, the SC-8 exit/report-count legs, the SC-10 placeholder persistence, SC-9's sweeps, SC-11's sweeps, SC-12's child-env-vs-caller-var) were executed in-session but the evidence root carried runner stdout logs only; one evidence file (run-g) was an uncited stray"
+          remediation: "the named legs re-executed with their outputs captured in-file: run-j (SC-3 pw-dump node row, the gdUnit child's PULSE_SINK=the runner's own sink against the caller-pre-set variable, the stale-cleanup and live-owner-persistence post-run sweeps), run-k (SC-9's red gate with the sweeps + the post-removal scratch sweep), run-l (SC-11's in-datapoint INT kill, the notice, the partial WAV frames, the sweeps), run-m (SC-8's true exit 1, the zero suite-start rows, the no-new-report check, the sweeps) — filed under .issues/60/evidence/; run-g retained as an uncited plain green run (no summary cites it)"
+      outcome: "remediated (fresh re-review round 2)"
+

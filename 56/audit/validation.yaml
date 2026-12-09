@@ -46,3 +46,17 @@ implementation_amendments:
       grounds: "enumeration complete; every consumer is a passage restating the touched content; no layout restructuring; targeted-delta. The mid-cycle amendment route is the implement card rule 4's re-evaluation (blocker-first); the verify pass re-reads the whole"
     plan_note: "the plan's item 1 gains the cleanup amendment in its deliverable; items 2-3's instruments are already the spec's verbatim SC instruments (no instrument change needed)"
 
+implementation:
+  rounds:
+    - round: 1
+      date: "2026-12-08"
+      reviewer: "fresh-context subagent (ses_da7b3620dffeVfrwRslRukjj63)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "receipts-fidelity (an instrument leg executed but not filed as a receipt)"
+          finding: "SC-1's ps-tree sweep and post-correction teardown legs were executed in-session (the second fenced run's tree observation and clean sweep) but the evidence root carried only the run logs — the named instrument outputs were not in the store"
+          remediation: "the fenced run re-executed with the sweeps in-file: item2-sc1-tree-sweep.txt (launcher tree: zero opencode children, the reason line), the teardown sweep (no launcher/engine/Xvfb), the run log — filed under .issues/56/evidence/"
+      outcome: "remediated (fresh re-review round 2)"
+
+
