@@ -8,3 +8,16 @@ spec:
       - class: "cross-reference sufficiency (with the fabricated-claims current-state flavor)"
         finding: "the Root Cause parenthetical attributed the underlay blip's carrier to the shell's `_SoundFx` (menu_shell.gd sfx()); the actual carrier of the scroll blip is the main-menu flow's own `$_SoundFx` node (main_menu_game_flow.gd `_sfx` handle, `_r6_move_sfx()`), the shell's `_SoundFx` belonging to the scrolled surfaces the spec itself says emit nothing — the parenthetical was also self-contradictory with that sentence"
         remediation: "the parenthetical restated to the flow's own `$_SoundFx` carrier (its `_sfx` handle and `_r6_move_sfx()` route, the sole UI sound layer the flow's hooks drive); the Documentation Sources chain row split into the carrier row (main_menu_game_flow.gd + main_menu.tscn placement) and the chain-shape demonstration row (menu_shell.gd sfx()/SoundFx.gd)"
+  - round: 2
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da42ea200ffeH5R08VrAsjxgAM)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified — one edit-target file in this repo; the maaacks addon files are read context only; filing home is this repo's store)"
+    findings:
+      - class: "cross-reference sufficiency (fabricated-claims current-state flavor)"
+        finding: "the §1 conversion-provenance sentence described the about record (mukunum-akisuwok-mayuk#66) as closed while its verified store/tracker state was open — the routing-supersession closure the issues card ties to the route was not yet in force at validation time (the spec asserted a record state and grounding that did not exist)"
+        remediation: "the triage workflow's own routing closure executed (local record: labels bug/superseded, routing-verdict comment, phase record, close duplicate-of 65; remote twin: superseded label, routing notice, duplicate close) — the provenance sentence's claim is now factually accurate at the artifact's stand"
+      - class: "cross-reference sufficiency (§7 mandatory-content gap)"
+        finding: "the §2 exclusion's load-bearing options-surface claim (update_buttons()/inc_value() sfx() calls — the designed move sound) carried no Documentation Sources row; the claim's source file was absent from the table despite bearing the exclusion's designed-not-defect classification"
+        remediation: "a §7 source row added for the options-surface claim (scenes/menus/options/options_menu.gd, inc_value/update_buttons, read + grep on trunk 912b137, 2026-12-09)"
+
