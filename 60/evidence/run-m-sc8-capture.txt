@@ -1,0 +1,14 @@
+=== [capture] SC-8 unestablishable-route run ===
+--- the runner's true exit code: 1 (expect nonzero)
+--- the stated reason rows:
+Connection failure: Connection refused
+Error: the audio-capture route failed to establish (the private sink 'gdunit_capture_3145291' could not be created) — failing loudly before the suite starts (issue #60).
+--- suite-start rows (expect 0):
+0
+--- report count unchanged check: dirs before=109 (the runner touches none; the count state is pre-run's) — no new report dir named report_154:
+ls: cannot access 'mukunum-akisuwok-mayuk/reports/report_154': No such file or directory
+--- module sweep:
+0 gdunit rows
+--- pw-record processes: 2
+--- corrective re-sweep (the 2-count was the capture shell's own transient match; the state at correction: no pw-record exists):
+1

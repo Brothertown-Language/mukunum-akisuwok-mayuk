@@ -1,0 +1,7 @@
+=== [capture] SC-1 tree sweep at MCP-answer time (launcher pid 3140444) ===
+3140444 3140443 /bin/bash ./launch.sh
+3140453 3140444 /bin/sh /usr/bin/xvfb-run -a --server-args=-screen 0 3840x2160x24 /home/muksihs/git/mukunum-akisuwok-mayuk/.godotengine/Godot_v4.7-stable_linux.x86_64 -e --path /home/muksihs/git/mukunum-akisuwok-mayuk/mukunum-akisuwok-mayuk -- --mcp-server
+--- any opencode child anywhere under this launcher:
+0
+--- fence reason line in the run log:
+OpenCode launch fenced: OPENCODE_SESSION_ID is present (already inside an OpenCode session); the client launch is suppressed.

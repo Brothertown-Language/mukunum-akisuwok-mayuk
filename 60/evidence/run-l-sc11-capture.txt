@@ -1,0 +1,12 @@
+=== [capture] SC-11 recorder-death run (runner pid 3144528) ===
+--- the capture was live at kill-time: 1105964 bytes (recorder 3144541)
+--- recorder killed (INT) mid-run
+--- the runner's loud notice:
+WARNING: the audio recorder died mid-run (exit 1) — the WAV is partial; the review knows the capture's extent: /tmp/maa-test-audio-capture.3144528.wav.
+--- the suite completed: Run tests ends with 0
+--- the partial WAV delivered:
+  report_153/audio_capture.wav frames: 277504
+--- module rows of the runner's class (expect 0):
+0
+--- pw-record processes alive:
+0

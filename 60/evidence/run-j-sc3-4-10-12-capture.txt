@@ -1,0 +1,23 @@
+=== [capture] pre-seeds ===
+536870916	module-null-sink	sink_name=gdunit_capture_3142075 sink_properties=device.description=gd-liveowner	
+536870917	module-null-sink	sink_name=gdunit_capture_404040 sink_properties=device.description=gd-stale	
+=== [capture] the runner's route line:
+audio-capture: sink 'gdunit_capture_3142077' (module 536870917, node 150) -> recording /tmp/maa-test-audio-capture.3142077.wav
+=== [capture] mid-flight (runtest pid 3142186) ===
+--- pw-dump row for the runner's sink gdunit_capture_3142077:
+node id 150
+--- the gdUnit descendant's environ (runtest 3142186):
+PULSE_SINK=gdunit_capture_3142077
+--- the caller's pre-set variable was: not_the_runners_sink
+=== [capture] post-run sweeps ===
+--- module rows of the gdunit class:
+536870916	module-null-sink	sink_name=gdunit_capture_3142075 sink_properties=device.description=gd-liveowner	
+--- live-owner gdunit_capture_3142075 persisted count=
+1
+--- stale dead-pid gdunit_capture_404040 count=
+0
+--- runner sink gdunit_capture_3142077 count=
+0
+--- pw-record processes alive:
+0
+--- exit: Run tests ends with 0

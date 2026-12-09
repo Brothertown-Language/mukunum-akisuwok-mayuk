@@ -1,0 +1,19 @@
+=== [capture] SC-9 red run (runner pid 3143451) ===
+--- exit line: Run tests ends with 100
+--- report_152 results:
+  tests=36 failures=1 errors=0
+  FAIL: test_scratch_defect_is_red
+--- the WAV delivered with the red report:
+  frames: 1145856
+--- per-run WAV set after the run (finding rows):
+mukunum-akisuwok-mayuk/reports/report_152/audio_capture.wav
+--- pw-record processes alive:
+0
+--- the scratch probe removed:
+mukunum-akisuwok-mayuk/test/zz_scratch_red_probe.gd
+--- git status (no scratch rows, test/ clean):
+1
+--- POST-REMOVAL sweep (after the instrument's rm):
+ls: cannot access 'mukunum-akisuwok-mayuk/test/zz_scratch_red_probe.*': No such file or directory
+--- git status empty:
+0
