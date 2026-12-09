@@ -31,6 +31,22 @@ func _ready() -> void:
 	how_to_play_button.pressed.connect(_on_how_to_play_button_pressed)
 	if how_to_play_packed_scene == null:
 		how_to_play_button.hide()
+	# #63 R-1 (per-menu track selection): after a sub-menu close the
+	# underneath surface's own track resumes through the controller's
+	# adoption entry
+	sub_menu_closed.connect(_on_sub_menu_closed)
+
+# the close-side restore: after the sub-menu's exit-tree stop has already run
+# (the R-9 frame deferral pattern), the main menu's own music player - kept
+# alive through the sub-menu's drive - plays again through the controller
+func _on_sub_menu_closed() -> void:
+	var bg: AudioStreamPlayer = get_node_or_null("BackgroundMusicPlayer")
+	var pc: Node = get_node("/root/ProjectMusicController")
+	if bg == null or pc == null:
+		return
+	await get_tree().process_frame
+	if bg.is_inside_tree() and not bg.playing:
+		pc.play_stream_player(bg)
 
 func new_game() -> void:
 	# R-1: the play action routes the game's slot-select surface; the R-15 fade spans the swap

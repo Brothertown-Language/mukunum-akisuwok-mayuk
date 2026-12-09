@@ -82,8 +82,24 @@ func _fade_out_and_free() -> void:
 		await(tween.finished)
 	stream_player.queue_free()
 
+## #63 R-2 (one menu-audio stream): the shared path plays no stream player
+## that is outside the scene tree. A playback trigger on a not-yet-in-tree
+## player (a play_stream-driven blend targeting the deferred-added player)
+## rides that player's tree entry instead of firing into the not-in-tree
+## silence; an in-tree player plays immediately as before.
+func _play_when_in_tree(player : AudioStreamPlayer, playback_position : float = 0.0) -> void:
+	# the trigger plays only the player it was registered for (the tracked
+	# target can be reassigned between registration and the tree entry)
+	if player.is_inside_tree():
+		if music_stream_player == player:
+			play(playback_position)
+		return
+	player.tree_entered.connect(func() -> void:
+		if music_stream_player == player:
+			play(playback_position), CONNECT_ONE_SHOT)
+
 func _play_and_fade_in() -> void:
-	play()
+	_play_when_in_tree(music_stream_player)
 	fade_in( fade_in_duration )
 
 func _is_matching_stream(stream_player : AudioStreamPlayer) -> bool:
@@ -102,14 +118,31 @@ func _blend_and_remove_stream_player(stream_player : AudioStreamPlayer) -> void:
 	var old_stream_player = music_stream_player
 	music_stream_player = stream_player
 	music_stream_player.bus = blend_audio_bus
-	play(playback_position)
-	old_stream_player.stop()
-	old_stream_player.queue_free()
+	_play_when_in_tree(music_stream_player, playback_position)
+	_retire_replaced_player(old_stream_player)
 	_connect_stream_on_tree_exiting(music_stream_player)
+
+## #63 R-1 (per-menu track selection): a scene-owned adopted player is its
+## scene's own node - the replacement stops and keeps it (volume restored)
+## instead of freeing it, so the underneath surface's track survives the
+## sub-menu's open; controller-created players free as before.
+func _retire_replaced_player(old_stream_player : AudioStreamPlayer) -> void:
+	if old_stream_player == null or not is_instance_valid(old_stream_player):
+		return
+	old_stream_player.stop()
+	if old_stream_player.owner != null:
+		old_stream_player.bus = audio_bus
+		old_stream_player.volume_db = old_stream_player.get_meta("kept_volume_db", 0.0)
+		return
+	old_stream_player.queue_free()
 
 func _blend_and_connect_stream_player(stream_player : AudioStreamPlayer) -> void:
 	stream_player.bus = blend_audio_bus
-	_fade_out_and_free()
+	if music_stream_player != null and is_instance_valid(music_stream_player) and music_stream_player.owner != null:
+		music_stream_player.set_meta("kept_volume_db", music_stream_player.volume_db)
+		_retire_replaced_player(music_stream_player)
+	else:
+		_fade_out_and_free()
 	music_stream_player = stream_player
 	_play_and_fade_in()
 	_connect_stream_on_tree_exiting(music_stream_player)
@@ -137,7 +170,6 @@ func get_stream_player(audio_stream : AudioStream) -> AudioStreamPlayer:
 
 func play_stream(audio_stream : AudioStream) -> AudioStreamPlayer:
 	var stream_player := get_stream_player(audio_stream)
-	stream_player.play.call_deferred()
 	play_stream_player( stream_player )
 	return stream_player
 
