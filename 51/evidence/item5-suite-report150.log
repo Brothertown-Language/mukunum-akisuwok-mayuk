@@ -1,0 +1,1905 @@
+audio-capture: sink 'gdunit_capture_3122273' (module 536870917, node 152) -> recording /tmp/maa-test-audio-capture.3122273.wav
+test-runner: isolated copy at /tmp/maa-test-stage.DvvuTA/project
+ERROR: The remote port number must be between 1 and 65535 (inclusive).
+   at: connect_to_host (core/io/stream_peer_tcp.cpp:69)
+ERROR: Remote Debugger: Unable to connect to host '127.0.0.1:0'.
+   at: create_tcp (core/debugger/remote_debugger_peer.cpp:247)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SettingsBootstrap: master=25 music=35 fx=100 applied
+[2J[H[38;2;233;150;122m
+--------------------------------------------------------------------------------------------------
+GdUnit4 Comandline Tool
+--------------------------------------------------------------------------------------------------[0m
+[38;2;0;191;255mDisabled fail fast![0m
+[38;2;218;165;32m
+Headless mode is ignored by option '--ignoreHeadlessMode'"
+
+Please note that tests that use UI interaction do not work correctly in headless mode.
+Godot 'InputEvents' are not transported by the Godot engine in headless mode and therefore
+have no effect in the test!
+[0m
+Scanning for test suites in: res://test
+[38;2;100;149;237mInstalling GdUnit4 session system hooks.[0m
+[38;2;100;149;237mSession hook 'GdUnitHtmlTestReporter' installed.[0m
+[38;2;100;149;237mSession hook 'GdUnitXMLTestReporter' installed.[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/GameLoopTest.gd[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_die_spawns_through_the_real_flow_with_texture_sized_collider[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_die_spawns_through_the_real_flow_with_texture_sized_collider (res://test/GameLoopTest.gd:97)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@11 of ItemsGroup
+die:_exit_tree: @RigidBody2D@9 of ItemsGroup
+die:_exit_tree: @RigidBody2D@7 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_die_spawns_through_the_real_flow_with_texture_sized_collider[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 304ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_simulated_pickup_attaches_a_carried_die[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_simulated_pickup_attaches_a_carried_die (res://test/GameLoopTest.gd:110)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@21 of ItemsGroup
+die:_exit_tree: @RigidBody2D@19 of ItemsGroup
+die:_exit_tree: @RigidBody2D@17 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_simulated_pickup_attaches_a_carried_die[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 501ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_keeps_the_player_spin_locked[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_wall_contact_keeps_the_player_spin_locked (res://test/GameLoopTest.gd:150)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@32 of ItemsGroup
+die:_exit_tree: @RigidBody2D@31 of ItemsGroup
+die:_exit_tree: @RigidBody2D@29 of ItemsGroup
+die:_exit_tree: @RigidBody2D@27 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_keeps_the_player_spin_locked[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 296ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_steering_sites_point_toward_their_waypoints[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+EnemySparklingFireball new path received 1
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_steering_sites_point_toward_their_waypoints (res://test/GameLoopTest.gd:197)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@41 of ItemsGroup
+die:_exit_tree: @RigidBody2D@39 of ItemsGroup
+die:_exit_tree: @RigidBody2D@37 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_steering_sites_point_toward_their_waypoints[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 468ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_fireball_chain_advances_challenge_and_score[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_fireball_chain_advances_challenge_and_score (res://test/GameLoopTest.gd:218)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@48 of ItemsGroup
+die:_exit_tree: @RigidBody2D@46 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_fireball_chain_advances_challenge_and_score[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 2s 552ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_contact_signal_handlers_receive_the_4x_payload_in_live_traffic[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_contact_signal_handlers_receive_the_4x_payload_in_live_traffic[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 344ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_exit_portal_advance_saves_the_slot_and_loads_the_next_level[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_exit_portal_advance_saves_the_slot_and_loads_the_next_level (res://test/GameLoopTest.gd:289)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+floor portal body = Player
+player_in_portal
+DIAG portal: file=user:///0.json exists=true content={"level":2,"lives":5,"score":0,"slot":0}
+ world_level=2 next_levels=[1] score=0
+Load level: 2
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 73
+Challenges: [5, 6, 3, 7, 4, 6, 7, 1, 5, 7, 1, 2, 6, 3]
+(704.0, 448.0): @RigidBody2D@66:<RigidBody2D#329269645794>
+die:_exit_tree: @RigidBody2D@68 of ItemsGroup
+die:_exit_tree: @RigidBody2D@66 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@76 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_exit_portal_advance_saves_the_slot_and_loads_the_next_level[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 585ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_live_level_teardown_with_dice_in_play_completes_clean[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/LoopWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_world (res://test/GameLoopTest.gd:40)
+       [2] test_live_level_teardown_with_dice_in_play_completes_clean (res://test/GameLoopTest.gd:335)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: @RigidBody2D@86 of ItemsGroup
+die:_exit_tree: @RigidBody2D@84 of ItemsGroup
+die:_exit_tree: @RigidBody2D@82 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/GameLoopTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_live_level_teardown_with_dice_in_play_completes_clean[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 316ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 8 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 7s 387ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/DieFaceTest.gd[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_d20_face_assigns_texture_sized_shape_and_modulate[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+die:_exit_tree: DieNode of root
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_d20_face_assigns_texture_sized_shape_and_modulate[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 4ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_teardown_completes_without_texture_load[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Resource file not found: res://graphics/dice/d0.png (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] test_face_zero_teardown_completes_without_texture_load (res://test/DieFaceTest.gd:37)
+       [1] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [2] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [3] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [4] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [16] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [17] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_teardown_completes_without_texture_load[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 6ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_reassignment_completes_through_die_teardown[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/DieFaceTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_face_zero_reassignment_completes_through_die_teardown[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 6ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 29ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/CollisionBodyProbeTest.gd[0m
+  [38;2;250;235;215mres://test/CollisionBodyProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_collision_body_identity_probe[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CollisionBodyProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_collision_body_identity_probe[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 792ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 1 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 802ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/ProjectLoadTest.gd[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_project_load[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_project_load[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_exists[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_exists[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_loads_as_packed_scene[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/ProjectLoadTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_scene_loads_as_packed_scene[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 31ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 50ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_autoloads_register_in_declaration_order[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_autoloads_register_in_declaration_order[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_game_autoloads_boot_live[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/AutoloadRegistrationProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_game_autoloads_boot_live[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 2 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 14ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m
+  [38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_sfx_chain_audible_through_shared_listener[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_sfx_chain_audible_through_shared_listener[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 98ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_focus_move_hook_blips[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_main_menu_focus_move_hook_blips[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 118ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_boot_settings_setters_reach_buses[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P5MenuAudioProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_boot_settings_setters_reach_buses[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 229ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/LevelSpineTest.gd[0m
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_painted_inventory_matches_the_recorded_mapping[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+map size: 15 x 8
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:211)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_painted_inventory_matches_the_recorded_mapping (res://test/LevelSpineTest.gd:66)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:212)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_painted_inventory_matches_the_recorded_mapping (res://test/LevelSpineTest.gd:66)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] _boot_spine (res://test/LevelSpineTest.gd:21)
+       [9] test_painted_inventory_matches_the_recorded_mapping (res://test/LevelSpineTest.gd:66)
+       [10] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [11] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [12] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [13] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [14] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [15] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [16] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [17] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [18] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@112 of ItemsGroup
+die:_exit_tree: @RigidBody2D@114 of ItemsGroup
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_painted_inventory_matches_the_recorded_mapping[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 23ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_reports_against_the_layer[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+map size: 15 x 8
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:211)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_wall_contact_reports_against_the_layer (res://test/LevelSpineTest.gd:81)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:212)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_wall_contact_reports_against_the_layer (res://test/LevelSpineTest.gd:81)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] _boot_spine (res://test/LevelSpineTest.gd:21)
+       [8] test_wall_contact_reports_against_the_layer (res://test/LevelSpineTest.gd:81)
+       [9] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [10] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [18] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [19] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [20] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [21] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [22] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [23] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [24] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [25] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@119 of ItemsGroup
+die:_exit_tree: @RigidBody2D@121 of ItemsGroup
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_wall_contact_reports_against_the_layer[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 360ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_world_positions_are_cell_centers[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+map size: 15 x 8
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:211)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_portal_world_positions_are_cell_centers (res://test/LevelSpineTest.gd:118)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] generate (res://levels/LevelMap.gd:212)
+         [1] _boot_spine (res://test/LevelSpineTest.gd:21)
+         [2] test_portal_world_positions_are_cell_centers (res://test/LevelSpineTest.gd:118)
+         [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+         [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+         [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+         [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+         [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+         [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+         [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+         [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+         [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+         [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+         [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+         [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] _boot_spine (res://test/LevelSpineTest.gd:21)
+       [8] test_portal_world_positions_are_cell_centers (res://test/LevelSpineTest.gd:118)
+       [9] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [10] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [18] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [19] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [20] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [21] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [22] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [23] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [24] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [25] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+die:_exit_tree: DieNode of ItemsGroup
+die:_exit_tree: @RigidBody2D@128 of ItemsGroup
+die:_exit_tree: @RigidBody2D@130 of ItemsGroup
+  [38;2;250;235;215mres://test/LevelSpineTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_world_positions_are_cell_centers[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 8ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 3 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 403ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/P5LaunchProbeTest.gd[0m
+  [38;2;250;235;215mres://test/P5LaunchProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_assembled_launch_menu_start_game_back_to_menu[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [8] _ready (res://scenes/menus/slot_select/slot_select.gd:21)
+       [9] test_assembled_launch_menu_start_game_back_to_menu (res://test/P5LaunchProbeTest.gd:30)
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 2, 59
+Load level: 2
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 63
+Challenges: [5, 6, 3, 7, 4, 6, 7, 1, 5, 7, 1, 2, 6, 3]
+Challenge: ᎯᏍᎩ [5]
+die:_exit_tree: @RigidBody2D@156 of ItemsGroup
+die:_exit_tree: @RigidBody2D@154 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P5LaunchProbeTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_assembled_launch_menu_start_game_back_to_menu[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 568ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 1 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 578ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_close_back_path_reaches_pressed_state[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 1, 0
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@182 of ItemsGroup
+die:_exit_tree: @RigidBody2D@180 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_close_back_path_reaches_pressed_state[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 288ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_music_cycling_rides_project_music_controller[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] test_music_cycling_rides_project_music_controller (res://test/P4WiredLoopProbe.gd:41)
+       [8] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [9] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [10] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [11] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [12] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [13] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [14] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [15] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [16] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [17] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [18] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [19] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [20] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [21] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [22] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [23] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [24] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] test_music_cycling_rides_project_music_controller (res://test/P4WiredLoopProbe.gd:51)
+       [8] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [9] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [10] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [11] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [12] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [13] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [14] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [15] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [16] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [17] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [18] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [19] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [20] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [21] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [22] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [23] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [24] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_music_cycling_rides_project_music_controller[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 18ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_play_session_reaches_game_through_loader[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 1, 0
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@194 of ItemsGroup
+die:_exit_tree: @RigidBody2D@192 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_play_session_reaches_game_through_loader[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 283ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_menu_family_standalone_renders_headless[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [8] _ready (res://scenes/menus/slot_select/slot_select.gd:21)
+       [9] test_menu_family_standalone_renders_headless (res://test/P4WiredLoopProbe.gd:88)
+       [10] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [11] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [12] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [13] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [14] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [15] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [16] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [17] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [18] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [19] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [20] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [21] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [22] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [23] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [24] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [25] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [26] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/options/options_menu.gd:32)
+       [8] test_menu_family_standalone_renders_headless (res://test/P4WiredLoopProbe.gd:88)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/how_to_play/how_to_play.gd:16)
+       [8] test_menu_family_standalone_renders_headless (res://test/P4WiredLoopProbe.gd:88)
+
+[center][b]--- HOW TO PLAY ---[/b][/center]
+
+[center]Collect dice together by picking them up[/center]
+[center]then dropping them into piles equal in[/center]
+[center]value to the challenge and then shooting[/center]
+[center]a fireball into the pile to explode them.[/center]
+
+[center]Your progress is autosaved to the slot[/center]
+[center]you selected everytime a level is completed.[/center]
+
+[center]Navigate by using the left stick or DPAD.[/center]
+[center](Arrow keys on a keyboard).[/center]
+
+[center]Pickup dice by pressing [img=60]res://text/imgs/shadedDark38.png[/img].[/center]
+[center]('D' on a keyboard).[/center]
+
+[center]You may carry up to four dice at one time.[/center]
+
+[center]Drop dice by pressing [img=60]res://text/imgs/shadedDark39.png[/img].[/center]
+[center]('S' on a keyboard).[/center]
+
+[center]Shoot fireballs by pressing [img=60]res://text/imgs/shadedDark36.png[/img].[/center]
+[center]('F' or 'SPACE' on a keyboard).[/center]
+
+[center]Pause or quit a level by pressing [img=60]res://text/imgs/shadedDark45-double-flipped.png[/img] or [img=120]res://text/imgs/shadedDark43.png[/img].[/center]
+[center]('ESC' on a keyboard).[/center]
+
+[center]You can't use the onscreen keyboard on a mobile device![/center]
+
+
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/about/about_menu.gd:14)
+       [8] test_menu_family_standalone_renders_headless (res://test/P4WiredLoopProbe.gd:88)
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_menu_family_standalone_renders_headless[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 161ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_options_menu_sliders_persist_through_game_settings[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/options/options_menu.gd:32)
+       [8] test_options_menu_sliders_persist_through_game_settings (res://test/P4WiredLoopProbe.gd:109)
+       [9] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [10] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [18] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [19] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [20] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [21] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [22] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [23] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [24] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [25] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/options/options_menu.gd:32)
+       [8] test_options_menu_sliders_persist_through_game_settings (res://test/P4WiredLoopProbe.gd:120)
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_options_menu_sliders_persist_through_game_settings[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 54ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_save_slot_selection_feeds_the_play_session[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/slot_select/slot_select.gd:21)
+       [8] test_save_slot_selection_feeds_the_play_session (res://test/P4WiredLoopProbe.gd:139)
+       [9] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [10] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [18] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [19] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [20] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [21] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [22] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [23] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [24] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [25] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 3, 1, 0
+Load level: 1
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 42
+Challenges: [1, 2, 1, 3, 2, 3, 4, 3, 5, 4, 1, 5, 2, 6]
+Challenge: ᏌᏊ [1]
+die:_exit_tree: @RigidBody2D@216 of ItemsGroup
+die:_exit_tree: @RigidBody2D@214 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/P4WiredLoopProbe.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_save_slot_selection_feeds_the_play_session[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 303ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 6 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 1s 124ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;0;206;209mRun Test Suite: [0m[38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers (res://test/CorridorTraversalTest.gd:124)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+Load level: 16
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+map size: 15 x 8
+die:_exit_tree: @RigidBody2D@225 of ItemsGroup
+die:_exit_tree: @RigidBody2D@223 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 297ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_dice_spawn_at_portals_and_the_tracker_accounting_observes_them[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them (res://test/CorridorTraversalTest.gd:162)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 16
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+die:_exit_tree: @RigidBody2D@237 of ItemsGroup
+die:_exit_tree: @RigidBody2D@236 of ItemsGroup
+die:_exit_tree: @RigidBody2D@235 of ItemsGroup
+die:_exit_tree: @RigidBody2D@233 of ItemsGroup
+die:_exit_tree: @RigidBody2D@231 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_dice_spawn_at_portals_and_the_tracker_accounting_observes_them[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 336ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_dice_chain_completes_and_advances_the_corridor_challenge[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_portal_dice_chain_completes_and_advances_the_corridor_challenge (res://test/CorridorTraversalTest.gd:198)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 16
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+die:_exit_tree: @RigidBody2D@245 of ItemsGroup
+die:_exit_tree: @RigidBody2D@243 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_portal_dice_chain_completes_and_advances_the_corridor_challenge[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 2s 537ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_challenges_wrap_branch_resolves_wrapped_levels_deterministically[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+=== Challenge wrap! New range: 156-170
+=== Challenge wrap! New range: 156-170
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_challenges_wrap_branch_resolves_wrapped_levels_deterministically[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 4ms[0m
+[38;2;128;128;128m[0m
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap[0m[38;2;34;139;34m STARTED[0m[38;2;128;128;128m[0m
+ERROR: Node not found: "LevelMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:12)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "Player" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:13)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/TileMap" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:14)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+ERROR: Node not found: "LevelMap/Music" (relative to "/root/CorridorWorld").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://main/World.gd:15)
+       [1] _boot_corridor (res://test/CorridorTraversalTest.gd:46)
+       [2] test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap (res://test/CorridorTraversalTest.gd:276)
+       [3] _execute_test_case (res://addons/gdUnit4/src/core/_TestCase.gd:79)
+       [4] execute (res://addons/gdUnit4/src/core/_TestCase.gd:40)
+       [5] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleTestStage.gd:10)
+       [6] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [7] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:17)
+       [8] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [9] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:25)
+       [10] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [11] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestSuiteExecutionStage.gd:35)
+       [12] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [13] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseExecutionStage.gd:33)
+       [14] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [15] _execute (res://addons/gdUnit4/src/core/execution/stages/single/GdUnitTestCaseSingleExecutionStage.gd:28)
+       [16] execute (res://addons/gdUnit4/src/core/execution/stages/IGdUnitExecutionStage.gd:19)
+       [17] _execute (res://addons/gdUnit4/src/core/execution/stages/GdUnitTestCaseAfterStage.gd:26)
+       [18] gc (res://addons/gdUnit4/src/core/execution/GdUnitExecutionContext.gd:298)
+       [19] gc (res://addons/gdUnit4/src/core/execution/GdUnitMemoryObserver.gd:129)
+Load level: 16
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] generate (res://levels/LevelMap.gd:218)
+       [7] __load_level1 (res://main/World.gd:81)
+Challenge total: 199
+Challenges: [10, 18, 12, 13, 14, 19, 11, 13, 14, 20, 12, 14, 21, 8]
+die:_exit_tree: @RigidBody2D@272 of ItemsGroup
+die:_exit_tree: @RigidBody2D@270 of ItemsGroup
+die:_exit_tree: @RigidBody2D@268 of ItemsGroup
+die:_exit_tree: @RigidBody2D@266 of ItemsGroup
+die:_exit_tree: @RigidBody2D@264 of ItemsGroup
+die:_exit_tree: @RigidBody2D@262 of ItemsGroup
+die:_exit_tree: @RigidBody2D@260 of ItemsGroup
+die:_exit_tree: DieNode of ItemsGroup
+  [38;2;250;235;215mres://test/CorridorTraversalTest.gd[0m[38;2;128;128;128m > [0m[38;2;250;235;215mtest_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 690ms[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mStatistics:[0m[38;2;128;128;128m 5 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m[38;2;34;139;34m PASSED[0m[38;2;100;149;237m 3s 881ms[0m
+[38;2;128;128;128m[0m
+[38;2;128;128;128m[0m
+[38;2;30;144;255mOverall Summary:[0m[38;2;255;255;255m 35 test cases | 0 errors | 0 failures | 0 flaky | 0 skipped | 0 orphans |[0m
+[38;2;233;150;122mExecuted test suites: (10/10)[0m
+[38;2;233;150;122mExecuted test cases : (35/35)[0m
+[38;2;233;150;122mTotal execution time: 15s 497ms[0m
+[38;2;255;255;255m [0m[38;2;100;149;237mOpen XML Report at: file:///tmp/maa-test-stage.DvvuTA/project/reports/report_1/results.xml[0m
+[38;2;100;149;237mOpen HTML Report at: file:///tmp/maa-test-stage.DvvuTA/project/reports/report_1/index.html[0m
+[38;2;233;150;122mExit code: 0[0m
+Run dispose test resources
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+WARNING: 4906 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+ERROR: 9 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+Run tests ends with 0
+audio-capture: WAV delivered at reports/report_150/audio_capture.wav
+Run tests ends with 0
