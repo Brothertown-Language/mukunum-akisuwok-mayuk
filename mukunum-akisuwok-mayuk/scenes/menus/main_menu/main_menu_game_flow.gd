@@ -110,7 +110,11 @@ func _physics_process(_delta: float) -> void:
 var _r6_move_hooks: Array[Button] = []
 
 func _r6_move_sfx() -> void:
-	# the source's move blip — R-6 carried it on every selection move, #53
-	# R-4 carries it on the focus change the move produces (same chain)
+	# #65: while a sub-menu is presented, the underlay's navigated grabs
+	# (the scroll's up/down actions re-focusing the hidden menu entries)
+	# carry no sound - the scrolled surfaces stay silent; the presented
+	# main menu's own move sound (R-6/#53 R-4) persists through the gate
+	if sub_menu != null:
+		return
 	if _sfx != null:
 		_sfx.effect(Consts.fx.box_moved)
