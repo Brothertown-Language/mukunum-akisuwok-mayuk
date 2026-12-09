@@ -145,3 +145,816 @@ ERROR: Playback can only happen when a node is inside the scene tree
 Challenge total: 63
 Challenges: [5, 6, 3, 7, 4, 6, 7, 1, 5, 7, 1, 2, 6, 3]
 Challenge: ᎯᏍᎩ [5]
+SCRIPT ERROR: Parse Error: Expected expression after "[".
+          at: GDScript::reload (gdscript://-9223367527390690116.gd:48)
+          GDScript backtrace (most recent call first):
+              [0] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3471)
+              [1] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [2] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [3] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [4] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:61)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:61)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:61)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:61)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:61)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:61)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+ERROR: Cannot get path of node as it is not in a scene tree.
+   at: get_path (scene/main/node.cpp:2431)
+   GDScript backtrace (most recent call first):
+       [0] execute (gdscript://-9223367493836271334.gd:47)
+       [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+       [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+       [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+       [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+       [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has_theme_constant' in base 'Theme'.
+          at: execute (gdscript://-9223367493836271334.gd:68)
+          GDScript backtrace (most recent call first):
+              [0] execute (gdscript://-9223367493836271334.gd:68)
+              [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+              [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+xkbcommon: ERROR: [XKB-685] /home/muksihs/.XCompose:606:37: unexpected token
+WARNING: Failed to create wd.xic as the input method or its xim server may not have started yet.
+     at: _create_xic (platform/linuxbsd/x11/display_server_x11.cpp:6347)
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090
+
+SettingsBootstrap: master=25 music=35 fx=100 applied
+ERROR: Node not found: "SubTitleContainer/SubTitleLabel" (relative to "/root/MainMenu").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] _handle_evaluate_expression (res://addons/godot_mcp/runtime/mcp_runtime_probe.gd:386)
+       [1] _capture_mcp_message (res://addons/godot_mcp/runtime/mcp_runtime_probe.gd:81)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [8] _ready (res://scenes/menus/options/options_menu.gd:32)
+       [9] _open_sub_menu (res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd:65)
+       [10] _open_sub_menu_deferred (res://scenes/menus/main_menu/main_menu_game_flow.gd:62)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/about/about_menu.gd:14)
+       [8] _open_sub_menu (res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd:65)
+       [9] _open_sub_menu_deferred (res://scenes/menus/main_menu/main_menu_game_flow.gd:62)
+ERROR: Node not found: "AboutMenu/VBoxContainer/ScrollContainer/VBoxContainer/Label" (relative to "/root/MainMenu").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] _handle_evaluate_expression (res://addons/godot_mcp/runtime/mcp_runtime_probe.gd:386)
+       [1] _capture_mcp_message (res://addons/godot_mcp/runtime/mcp_runtime_probe.gd:81)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/how_to_play/how_to_play.gd:16)
+       [8] _open_sub_menu (res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd:65)
+       [9] _open_sub_menu_deferred (res://scenes/menus/main_menu/main_menu_game_flow.gd:62)
+
+[center][b]--- HOW TO PLAY ---[/b][/center]
+
+[center]Collect dice together by picking them up[/center]
+[center]then dropping them into piles equal in[/center]
+[center]value to the challenge and then shooting[/center]
+[center]a fireball into the pile to explode them.[/center]
+
+[center]Your progress is autosaved to the slot[/center]
+[center]you selected everytime a level is completed.[/center]
+
+[center]Navigate by using the left stick or DPAD.[/center]
+[center](Arrow keys on a keyboard).[/center]
+
+[center]Pickup dice by pressing [img=60]res://text/imgs/shadedDark38.png[/img].[/center]
+[center]('D' on a keyboard).[/center]
+
+[center]You may carry up to four dice at one time.[/center]
+
+[center]Drop dice by pressing [img=60]res://text/imgs/shadedDark39.png[/img].[/center]
+[center]('S' on a keyboard).[/center]
+
+[center]Shoot fireballs by pressing [img=60]res://text/imgs/shadedDark36.png[/img].[/center]
+[center]('F' or 'SPACE' on a keyboard).[/center]
+
+[center]Pause or quit a level by pressing [img=60]res://text/imgs/shadedDark45-double-flipped.png[/img] or [img=120]res://text/imgs/shadedDark43.png[/img].[/center]
+[center]('ESC' on a keyboard).[/center]
+
+[center]You can't use the onscreen keyboard on a mobile device![/center]
+
+
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/slot_select/slot_select.gd:21)
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 2, 59
+Load level: 2
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 63
+Challenges: [5, 6, 3, 7, 4, 6, 7, 1, 5, 7, 1, 2, 6, 3]
+Challenge: ᎯᏍᎩ [5]
+SCRIPT ERROR: Invalid call. Nonexistent function 'has_theme_constant' in base 'Theme'.
+          at: execute (gdscript://-9223365788482583306.gd:23)
+          GDScript backtrace (most recent call first):
+              [0] execute (gdscript://-9223365788482583306.gd:23)
+              [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+              [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has_theme_constant' in base 'Theme'.
+          at: execute (gdscript://-9223365761689369399.gd:23)
+          GDScript backtrace (most recent call first):
+              [0] execute (gdscript://-9223365761689369399.gd:23)
+              [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+              [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has_theme_constant' in base 'Theme'.
+          at: execute (gdscript://-9223365728940243765.gd:22)
+          GDScript backtrace (most recent call first):
+              [0] execute (gdscript://-9223365728940243765.gd:22)
+              [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+              [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has_theme_constant' in base 'Theme'.
+          at: execute (gdscript://-9223365704445510041.gd:22)
+          GDScript backtrace (most recent call first):
+              [0] execute (gdscript://-9223365704445510041.gd:22)
+              [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+              [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+SCRIPT ERROR: Invalid call. Nonexistent function 'has_theme_constant' in base 'Theme'.
+          at: execute (gdscript://-9223365644701842241.gd:22)
+          GDScript backtrace (most recent call first):
+              [0] execute (gdscript://-9223365644701842241.gd:22)
+              [1] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3484)
+              [2] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [3] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [4] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [5] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "n" variable because the value doesn't have a set type.
+          at: GDScript::reload (gdscript://-9223365617858296495.gd:21)
+          GDScript backtrace (most recent call first):
+              [0] _tool_execute_editor_script (res://addons/godot_mcp/tools/debug_tools_native.gd:3471)
+              [1] execute (res://addons/godot_mcp/native_mcp/tool_executor.gd:45)
+              [2] _execute (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:102)
+              [3] handle_request (res://addons/godot_mcp/native_mcp/cli_api_handler.gd:69)
+              [4] _handle_cli_request_on_main (res://addons/godot_mcp/native_mcp/mcp_http_server.gd:45)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+xkbcommon: ERROR: [XKB-685] /home/muksihs/.XCompose:606:37: unexpected token
+WARNING: Failed to create wd.xic as the input method or its xim server may not have started yet.
+     at: _create_xic (platform/linuxbsd/x11/display_server_x11.cpp:6347)
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090
+
+SettingsBootstrap: master=25 music=35 fx=100 applied
