@@ -4,9 +4,11 @@ status: closed
 labels: []
 body: ''
 created_at: '2026-12-08T03:56:23+00:00'
-updated_at: '2026-12-09T06:08:36+00:00'
+updated_at: '2026-12-09T06:08:37+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/52
-phase: 'implementation complete, verify PASS (round 4, zero findings) - PR #62 filed
-  (feature/52-assembly-parity); merge is the human gate'
+phase: 'closed — PR #62 merged 2026-12-09 (5d57014): the 11 dead files deleted, the
+  whole-tree gates green, the 7+2 captures + 1080p/720p/4K route-verified sessions,
+  the parity record executed (32 rows), the suite green twice (reports 155/156); verify
+  PASS round 4, zero findings'
 closed_at: '2026-12-09T06:08:36+00:00'
 close_reason: completed
