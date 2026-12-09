@@ -1,13 +1,9 @@
 [gd_scene format=3 uid="uid://bctjrnrvidtu5"]
 
-[ext_resource type="Script" uid="uid://bbwf7s24yvnkd" path="res://ui/hud/PlayerHud.gd" id="1"]
-[ext_resource type="Theme" uid="uid://uln5clc04dsg" path="res://themes/menu-theme.tres" id="2_qhbjo"]
+[ext_resource type="Script" uid="uid://bbwf7s24yvnkd" path="res://scenes/hud/player_hud.gd" id="1"]
+[ext_resource type="Theme" uid="uid://fehfkeagche4" path="res://themes/game_theme.tres" id="2_qhbjo"]
 [ext_resource type="StyleBox" uid="uid://c63uibj0ppomx" path="res://ui/menus/title-bar-style-box.tres" id="3"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-128-outlined.tres" id="4"]
-[ext_resource type="FontFile" uid="uid://ntcgh4anmpub" path="res://fonts/CherokeeHandone-64-outlined.tres" id="5"]
 [ext_resource type="PackedScene" path="res://audio/SoundFx.tscn" id="6"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-96-outlined.tres" id="7"]
-[ext_resource type="FontFile" path="res://fonts/CherokeeHandone-48.tres" id="8"]
 [ext_resource type="Texture2D" uid="uid://nyg1q7twm55d" path="res://graphics/on-screen-controls/shadedDark/shadedDark26.png" id="9"]
 [ext_resource type="Texture2D" uid="uid://05ewu2d0qwhu" path="res://graphics/on-screen-controls/shadedDark/shadedDark45.png" id="10"]
 [ext_resource type="Texture2D" uid="uid://cnpnduime1j5h" path="res://graphics/on-screen-controls/shadedDark/shadedDark27.png" id="11"]
@@ -47,20 +43,14 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_qhbjo")
 layout_mode = 2
 
 [node name="TL" type="Label" parent="Control/VBoxContainer/Header" unique_id=991454305]
+theme_type_variation = "HudHeader"
 layout_mode = 2
 size_flags_horizontal = 2
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 64
 
 [node name="Score" type="Label" parent="Control/VBoxContainer/Header" unique_id=67221895]
+theme_type_variation = "HudScore"
 layout_mode = 2
 size_flags_horizontal = 6
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 12
-theme_override_fonts/font = ExtResource("7")
-theme_override_font_sizes/font_size = 96
 text = "000000000"
 
 [node name="Misc" type="Label" parent="Control/VBoxContainer/Header" unique_id=1155513412]
@@ -77,12 +67,9 @@ layout_mode = 2
 size_flags_vertical = 10
 
 [node name="Challenge" type="Label" parent="Control/VBoxContainer/Footer" unique_id=1062594069]
+theme_type_variation = "HudHeader"
 layout_mode = 2
 size_flags_horizontal = 6
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("5")
-theme_override_font_sizes/font_size = 64
 text = "ᏌᏊ"
 
 [node name="VSeparator_3" type="VSeparator" parent="Control/VBoxContainer" unique_id=1616823200]
@@ -109,11 +96,9 @@ flip_h = true
 flip_v = true
 
 [node name="Instructions_1" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=2082232613]
+theme_type_variation = "Body"
 layout_mode = 2
 size_flags_horizontal = 0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8")
-theme_override_font_sizes/font_size = 48
 text = "Pause/Exit"
 vertical_alignment = 1
 
@@ -142,11 +127,9 @@ layout_mode = 2
 texture = ExtResource("12")
 
 [node name="Instructions_2" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=532099341]
+theme_type_variation = "Body"
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8")
-theme_override_font_sizes/font_size = 48
 text = "Move"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -161,11 +144,9 @@ layout_mode = 2
 texture = ExtResource("12")
 
 [node name="Instructions_3" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=942078885]
+theme_type_variation = "Body"
 layout_mode = 2
 size_flags_horizontal = 8
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8")
-theme_override_font_sizes/font_size = 48
 text = "Fire"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -180,11 +161,9 @@ layout_mode = 2
 texture = ExtResource("12")
 
 [node name="Instructions_4" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=128781184]
+theme_type_variation = "Body"
 layout_mode = 2
 size_flags_horizontal = 8
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8")
-theme_override_font_sizes/font_size = 48
 text = "Pick Up"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -199,11 +178,9 @@ layout_mode = 2
 texture = ExtResource("12")
 
 [node name="Instructions_5" type="Label" parent="Control/VBoxContainer/VBoxContainer/HBox" unique_id=1022148258]
+theme_type_variation = "Body"
 layout_mode = 2
 size_flags_horizontal = 8
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8")
-theme_override_font_sizes/font_size = 48
 text = "Drop"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -240,11 +217,10 @@ layout_mode = 2
 size_flags_vertical = 2
 
 [node name="Paused" type="Label" parent="Control/Paused/PausedMenu" unique_id=386361655]
+theme_type_variation = "HudOverlay"
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
-theme_override_fonts/font = ExtResource("4")
-theme_override_font_sizes/font_size = 128
 theme_override_styles/normal = ExtResource("3")
 text = "PAUSED"
 
