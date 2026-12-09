@@ -49,3 +49,14 @@ Verdicts: SC-1 EQUAL, SC-2 EQUAL (rendered line box, zero pixel delta; runtime r
 
 - Committed gdUnit suite via `bash scripts/run-tests.sh`: 35/35 test cases passed, 0 errors, 0 failures, 0 flaky, exit 0 (report report_157).
 - The gdUnit runs used the runner's own committed audio rig (its per-run private sink + `PULSE_SINK` + `pw-record` → report_157/audio_capture.wav); the campaign sink was untouched by runner runs.
+
+## Post-filing verification session (2026-12-09, Xvfb) — the blank-boot sighting triage
+
+The developer's live dev-review sighting ("app starts up with only the backdrop visible and is otherwise blank") triaged as a harness-invocation error, not an app defect and outside the PR's subject:
+
+- The boot that produced it ran `scenes/menus/menu_shell/menu_shell.tscn` — the shell is the menus' chrome host (backdrop + audio only, empty by construction when booted alone) — because `gdmcp run_project` without `scene_path` plays the editor's *current-scene tab* (`.godot/editor/editor_layout.cfg`: `current_scene="...menu_shell.tscn"`), not the project main scene.
+- Reproduced identically on Xvfb (the editor again passed `--scene ...menu_shell.tscn`; shell, 4 children, no MainMenu, stable across 8s) — not live-display-specific.
+- The delivered boot (main scene `main_menu.tscn`) verified on Xvfb fully rendered: `/root/MainMenu` with title, subtitles, all seven menu entries, and both confirmation panels (`boot-main-scene-verification.png`).
+- Engine sessions henceforth boot the app with `scene_path="res://scenes/menus/main_menu/main_menu.tscn"` explicitly.
+- The Xvfb verification session's audio followed the mandate (campaign sink id 7523, recorder on live-graph node 162, leg (a)/(b) verified); its WAV (293 s) dispositioned as a lossless 180 s excerpt (`audio_capture_session-xvfb-verify-excerpt-180s.flac`).
+- SOP update rides this branch (AGENTS.md): the display-selection discipline — agent test/verification/capture/diagnosis runs on Xvfb, live reserved for developer-facing review runs.
