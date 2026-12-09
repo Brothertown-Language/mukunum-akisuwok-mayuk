@@ -1,0 +1,20 @@
+Starting Godot editor (display: xvfb)...
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090
+
+xkbcommon: ERROR: [XKB-685] /home/muksihs/.XCompose:606:37: unexpected token
+WARNING: Failed to create wd.xic as the input method or its xim server may not have started yet.
+     at: _create_xic (platform/linuxbsd/x11/display_server_x11.cpp:6347)
+Godot MCP service reachable at http://127.0.0.1:9080 (editor pid 3377177).
+Godot MCP server running (PID 3377177).
+OpenCode launch fenced: OPENCODE_SESSION_ID is present (already inside an OpenCode session); the client launch is suppressed.
+GdUnit4 TCP Server:	Successfully started checked port: 31002
+No GdUnit4Net found.
+Loading GdUnit4 Plugin success
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+xkbcommon: ERROR: [XKB-685] /home/muksihs/.XCompose:606:37: unexpected token
+WARNING: Failed to create wd.xic as the input method or its xim server may not have started yet.
+     at: _create_xic (platform/linuxbsd/x11/display_server_x11.cpp:6347)
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090
+
+SettingsBootstrap: master=25 music=35 fx=100 applied
