@@ -145,3 +145,19 @@ spec:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+  - round: 12
+    date: "2026-12-09"
+    reviewer: "directing-agent revision (plan-stage gate conflict, the designed TitleLabel carrier row)"
+    revision_scoping:
+      verdict: "targeted-delta"
+      consumers:
+        - "R-2 (the touched requirement's override-gate clause; revised)"
+        - "SC-2 (the touched criterion row; revised)"
+        - "section 1 KDD's gate-scope sentence naming the override-gate shorthand (harmonized in delta)"
+        - "section 8 cost frame SC-2 row (consumer verified accurate under the exactly-one form; untouched)"
+        - "section 6 traceability R-2|SC-2 row (mapping unchanged, verified; untouched)"
+    findings:
+      - class: "feasibility + internal contradiction (cross-record seam: jointly unsatisfiable whole-tree gate vs #50's designed carrier row)"
+        finding: "R-2/SC-2 gated a zero theme_override_font_sizes class over game-owned .tscn while #50's R-2 designed instance-override row (the entry TitleLabel font_size 128 against the consumed base scene's own 48-carrier) is a point deliverable and the delivered trunk carries exactly that one row (verified live 2026-12-08, scenes/menus/main_menu/main_menu.tscn) - the gate as written fails the chain the point itself delivered"
+        remediation: "R-2 restated: the font-carrier and outline classes gate zero, the size-carrier class gates exactly-one at the designed site; SC-2's criterion and instrument carry the exactly-one leg (the designed row's sole site asserted, no secondary carrier row); the KDD's quoted shorthand harmonized to the unquoted gate names"
+    outcome: "revised in place; confirming fresh-context round next"
