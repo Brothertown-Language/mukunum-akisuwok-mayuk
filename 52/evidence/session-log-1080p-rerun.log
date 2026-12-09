@@ -1,0 +1,127 @@
+Starting Godot editor (display: xvfb)...
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090
+
+xkbcommon: ERROR: [XKB-685] /home/muksihs/.XCompose:606:37: unexpected token
+WARNING: Failed to create wd.xic as the input method or its xim server may not have started yet.
+     at: _create_xic (platform/linuxbsd/x11/display_server_x11.cpp:6347)
+Godot MCP service reachable at http://127.0.0.1:9080 (editor pid 3436112).
+Godot MCP server running (PID 3436112).
+OpenCode launch fenced: OPENCODE_SESSION_ID is present (already inside an OpenCode session); the client launch is suppressed.
+GdUnit4 TCP Server:	Successfully started checked port: 31002
+No GdUnit4Net found.
+Loading GdUnit4 Plugin success
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+xkbcommon: ERROR: [XKB-685] /home/muksihs/.XCompose:606:37: unexpected token
+WARNING: Failed to create wd.xic as the input method or its xim server may not have started yet.
+     at: _create_xic (platform/linuxbsd/x11/display_server_x11.cpp:6347)
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090
+
+SettingsBootstrap: master=25 music=35 fx=100 applied
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [8] _ready (res://scenes/menus/options/options_menu.gd:32)
+       [9] _open_sub_menu (res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd:65)
+       [10] _open_sub_menu_deferred (res://scenes/menus/main_menu/main_menu_game_flow.gd:62)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/how_to_play/how_to_play.gd:16)
+       [8] _open_sub_menu (res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd:65)
+       [9] _open_sub_menu_deferred (res://scenes/menus/main_menu/main_menu_game_flow.gd:62)
+
+[center][b]--- HOW TO PLAY ---[/b][/center]
+
+[center]Collect dice together by picking them up[/center]
+[center]then dropping them into piles equal in[/center]
+[center]value to the challenge and then shooting[/center]
+[center]a fireball into the pile to explode them.[/center]
+
+[center]Your progress is autosaved to the slot[/center]
+[center]you selected everytime a level is completed.[/center]
+
+[center]Navigate by using the left stick or DPAD.[/center]
+[center](Arrow keys on a keyboard).[/center]
+
+[center]Pickup dice by pressing [img=60]res://text/imgs/shadedDark38.png[/img].[/center]
+[center]('D' on a keyboard).[/center]
+
+[center]You may carry up to four dice at one time.[/center]
+
+[center]Drop dice by pressing [img=60]res://text/imgs/shadedDark39.png[/img].[/center]
+[center]('S' on a keyboard).[/center]
+
+[center]Shoot fireballs by pressing [img=60]res://text/imgs/shadedDark36.png[/img].[/center]
+[center]('F' or 'SPACE' on a keyboard).[/center]
+
+[center]Pause or quit a level by pressing [img=60]res://text/imgs/shadedDark45-double-flipped.png[/img] or [img=120]res://text/imgs/shadedDark43.png[/img].[/center]
+[center]('ESC' on a keyboard).[/center]
+
+[center]You can't use the onscreen keyboard on a mobile device![/center]
+
+
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/about/about_menu.gd:14)
+       [8] _open_sub_menu (res://addons/maaacks_game_template/base/nodes/menus/main_menu/main_menu.gd:65)
+       [9] _open_sub_menu_deferred (res://scenes/menus/main_menu/main_menu_game_flow.gd:62)
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:74)
+       [1] _blend_and_remove_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:105)
+       [2] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:122)
+       [3] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [4] _play_track (res://main/Music.gd:27)
+       [5] play (res://main/Music.gd:21)
+       [6] menu_music (res://scenes/menus/menu_shell/menu_shell.gd:41)
+       [7] _ready (res://scenes/menus/slot_select/slot_select.gd:21)
+ 
+=== PLATFORM: GenericDevice [Linux]
+--- TV: false
+ 
+Physic iterations/second: 60
+ 
+Added/updated 2 joypad mappings.
+Start Level: 1, 2, 59
+Load level: 2
+map size: 15 x 8
+ERROR: Playback can only happen when a node is inside the scene tree
+   at: play_basic (scene/audio/audio_stream_player_internal.cpp:145)
+   GDScript backtrace (most recent call first):
+       [0] play (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:72)
+       [1] _play_and_fade_in (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:86)
+       [2] _blend_and_connect_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:114)
+       [3] play_stream_player (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:124)
+       [4] play_stream (res://addons/maaacks_game_template/base/nodes/autoloads/music_controller/music_controller.gd:141)
+       [5] _play_track (res://main/Music.gd:27)
+       [6] play (res://main/Music.gd:21)
+       [7] generate (res://levels/LevelMap.gd:218)
+       [8] __load_level1 (res://main/World.gd:81)
+Challenge total: 63
+Challenges: [5, 6, 3, 7, 4, 6, 7, 1, 5, 7, 1, 2, 6, 3]
+Challenge: ᎯᏍᎩ [5]

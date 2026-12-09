@@ -1,0 +1,21 @@
+# the 1080p baseline session's server evidence (captured during the session, 2026-12-09; the route-verified suite re-execution)
+## the Xvfb process:
+Xvfb :99 -screen 0 1920x1080x24 -nolisten tcp -auth /tmp/xvfb-run.kNSFa3/Xauthority 
+## the display dimensions:
+  dimensions:    1920x1080 pixels (488x274 millimeters)
+## the editor process (3436112) environ routing:
+PULSE_SINK=gdunit_capture
+## the running game window: xwininfo root children:
+     2 children:
+     0x600002 "Mukunum Akisuwok Mayuk (DEBUG)": ("Godot_Engine" "Mukunum Akisuwok Mayuk")  1920x1003+0+0  +0+0
+     0x200002 "menu_shell.tscn - Mukunum Akisuwok Mayuk - Godot Engine": ("Godot_Editor" "Godot")  1152x648+384+216  +384+216
+
+## the mid-session route verification (captured while the game ran, before the drive cycle):
+## the sink's state:
+	Name: gdunit_capture
+## the routed streams:
+		target.object = "gdunit_capture"
+		target.object = "gdunit_capture"
+## the route verification rows after the drive cycle (captured while the game ran):
+		target.object = "gdunit_capture"
+		target.object = "gdunit_capture"
