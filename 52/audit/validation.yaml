@@ -202,3 +202,16 @@ spec:
     findings: []
     round_14_scoping_verdict: confirmed
     outcome: "zero-finding spec verdict on the revised artifact; the plan stage consumes the spec"
+
+plan:
+  rounds:
+    - round: 1
+      date: "2026-12-09"
+      reviewer: "fresh-context subagent (ses_da6f159d1ffeXRJ37hM1MEHMzp)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "incomplete derivation (factual error in item 1's RED, the doomed-file count)"
+          finding: "item 1's RED said the find returns ten doomed files beside the kept pair; the live tree carries eight doomed files under fonts/ (seven per-size wrappers + the data wrapper) beside the two kept files - the find's total output is ten, the count mislabeled as the doomed count"
+          remediation: "the RED restated: eight doomed files beside the kept font pair"
+      outcome: "remediated in place; re-validating (round 2 next)"
