@@ -217,6 +217,14 @@ spec:
         finding: "R-3's pause-mechanics parenthetical named PlayerHud.gd — the pre-#51 path form the #51 delivery vacated; the live script is scenes/hud/player_hud.gd (verified live: ui/hud holds only the doomed stylebox, the script's hide-only behavior rides scenes/hud/player_hud.gd)"
         remediation: "the parenthetical names the live script path; no other passage carries the old-form token (verified by sweep over the artifact)"
     outcome: "revised in place; confirming fresh-context round next"
+  - round: 17
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da6e890abffeWCQ51NTnMoWB1X)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs verified)"
+    round_16_scoping_verdict: confirmed
+    findings: []
+    outcome: "zero-finding spec verdict; the plan stage's round-3 re-validation consumes the spec"
 
 plan:
   rounds:
