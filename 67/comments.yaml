@@ -1,1 +1,13 @@
-comments: []
+comments:
+- type: internal
+  body: 'Triage verdict 2026-12-09 (work-entry conversion, one-root-cause): this report''s
+    requirement routes into mukunum-akisuwok-mayuk#64''s converted governing spec
+    — both surfaces are Button nodes on the same game_theme.tres state-stylebox rows
+    (disabled/hover/pressed margin-0 vs normal/focus 24/16) driven by the same disabled-sweep
+    navigation (options_menu.gd / slot_select.gd update_buttons()); one root cause,
+    one spec. Freshness gate ran pre-verdict (trunk 5d57014 ff-pull clean, no registered
+    submodules, store synced). Closure: routing-supersession — the routing target
+    is open and its promotion path (its R-2 + SC-2) covers this record''s fix and
+    verification instrument. Sighting: the 2026-12-09 dev-review session (filed 06:31
+    UTC, observed on trunk 5d57014).'
+  timestamp: '2026-12-09T14:52:51+00:00'
