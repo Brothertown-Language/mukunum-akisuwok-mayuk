@@ -70,6 +70,30 @@ sessions stop at each verification cycle's end (the verify/validation reviewers'
 and a Vulkan surface alive, hold stale in-editor buffers, and leak ObjectDB resources at teardown
 (the leak warnings any unclean stop witnesses).
 
+## Developer-review app run SOP (2026-12-09, witnessed false starts)
+
+A developer-facing game run never spawns the app through `launch.sh`'s client
+machinery and never unfences the OpenCode session guard (`OPENCODE_SESSION_ID`
+/ `OPENCODE=1`) — the launcher's client is the OpenCode chat client, and
+OpenCode never starts inside an OpenCode session. The game app runs through
+the gdmcp route, as the editor's own play session:
+
+1. **The editor on the developer's display** — `LAUNCH_DISPLAY=live
+   ./launch.sh`. An agent-run invocation is correctly fence-suppressed on the
+   client spawn (the fence never suppresses the editor); the "Godot MCP
+   service reachable" line means the editor is up, and the launcher process
+   stays up serving it.
+2. **The app through gdmcp** —
+   `.tools/gdmcp/bin/gdmcp tool-call run_project --args-json '{"allow_window": true, "scene_path": "res://scenes/menus/main_menu/main_menu.tscn"}'`.
+   - `allow_window: true` is required — the plugin's window gate (Vibe Coding
+     mode) blocks the play window without it.
+   - `scene_path` is stated explicitly, never omitted: the omitted-scene run
+     plays the editor's currently open scene, not the project main scene
+     (witnessed 2026-12-09: an omitted-scene run booted
+     `res://scenes/menus/menu_shell/menu_shell.tscn`).
+3. **Stop at the review's end** — `gdmcp tool-call stop_project --args-json
+   '{"allow_window": true}'`, then the editor per the lifecycle SOP above.
+
 ## godot_mcp plugin security configuration
 
 The vendored `godot_mcp` plugin (Godot MCP Native v1.0.8, #9) carries these `[mcp]` settings in [`mukunum-akisuwok-mayuk/addons/godot_mcp/plugin.cfg`](../mukunum-akisuwok-mayuk/addons/godot_mcp/plugin.cfg), shipped upstream in that release:

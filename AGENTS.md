@@ -98,7 +98,13 @@ project; the binary is never invoked ad-hoc over that path):
   (`XVFB_RES=1920x1080` / `1280x720`) — 1080p is the design baseline
   (the 3.x game was developed against 1080p), 4K/720p check the scaling
   behavior around it; `LAUNCH_DISPLAY=live`
-  opts into the caller's display. **Display-selection discipline (dev-review
+  opts into the caller's display. **The launcher starts the editor only —
+  it never runs the game app for a developer review:** the app run rides
+  the gdmcp route through the editor's play session
+  ([docs/godotengine-directory.md](docs/godotengine-directory.md),
+  the developer-review app run SOP), and the OpenCode session fence is
+  never disabled (an agent-launched launcher is correctly client-fenced by
+  design; the fenced client is OpenCode, never the game). **Display-selection discipline (dev-review
   directive 2026-12-09):** every test, verification, capture, and diagnosis
   run the agent executes plays on Xvfb — never the live display, whatever the
   speed or convenience reading; `LAUNCH_DISPLAY=live` is reserved for
