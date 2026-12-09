@@ -116,12 +116,37 @@ project; the binary is never invoked ad-hoc over that path):
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
   root (PATH-prefixed), never via system PATH; `--help` lists its surface
 
-### Test-audio capture and review SOP (2026-12-08, the #49/#53 routed-audio cycle)
+### Test-audio capture and review SOP (2026-12-08, the #49/#53 routed-audio cycle; the capture mandate 2026-12-09 — developer directive)
 
-How audio output is captured to a file for review. Suite runs capture their
+How audio output is captured to a file for review. **The capture itself is
+mandatory, never a review-conditional step (developer directive,
+2026-12-09): every Xvfb-hosted engine session this repo's agent runs — the
+launcher, the gdmcp probes, the capture suites, any session that drives the
+engine under a virtual display — routes its audio to the private sink
+(`PULSE_SINK`) and records the session's WAV with `pw-record` against the
+sink's node, started before the engine work and stopped after it; an
+Xvfb-hosted session whose engine audio carries no live or completed capture
+record is out of discipline. The session's WAV dispositions with that
+session's evidence (a store record's evidence root when the session works a
+record; the runner's report dir for runner runs).** **The route's
+three-legged verification (developer directive, 2026-12-09, after the
+witnessed leak) — the route's existence is verified at three points of
+every session carrying it, and the verification stores with that session's
+evidence (a session server-evidence record): (a) BEFORE the launch — the
+sink exists (`pactl list sinks` / the live graph resolve) and the
+recorder's `--target` id resolves from the live graph at record time (the
+node id is never reused from memory: it changes at each re-creation);
+(b) DURING the engine's work — the running game's stream carries
+`target.object = <the private sink>` (`pactl list sink-inputs`); (c) the
+before/during rows store into the session's server-evidence record. The
+witnessed failure shape (2026-12-09, the #52 assembly session): a
+`PULSE_SINK` naming a missing sink silently degrades the engine to the
+default output — the audio plays to the developer's desktop while the
+recorder's dead `--target` falls back to capturing the default monitor — a
+capture without a route, leak-shaped; no session launches against an
+unverified sink name.** Suite runs capture their
 own audio by default through the runner's rig (#60: the private per-run null
-sink + `PULSE_SINK` + `pw-record`, the WAV landing in the run's report dir) —
-the manual rig below is the route for ENGINE/LAUNCHER SESSIONS (the launcher,
+sink + `PULSE_SINK` + `pw-record`, the WAV landing in the run's report dir) — the manual rig below is the route for ENGINE/LAUNCHER SESSIONS (the launcher,
 gdmcp probes), not for runner runs; the runner owns its suite's audio route.
 Facts established with executed probes during #49's baseline
 diagnosis; the fix cycle for the runner's driver binding is #53.
@@ -136,12 +161,17 @@ diagnosis; the fix cycle for the runner's driver binding is #53.
 - **Route the test process to a private sink by env alone.** `PULSE_SINK=<sink>`
   in the test process's environment routes Godot's output to that sink —
   no engine code or project setting is involved.
-- **The sink is private and session-bounded.** Create it once per review:
+- **The sink is private and campaign-bounded.** The sink persists across a
+  work campaign — created before the campaign's first session, unloaded only
+  when the campaign's engine work is done (`pactl unload-module <index>`) —
+  no idle fixture survives. A premature unload between the sessions of an
+  unfinished campaign turns every later session's route into the dead-name
+  fallback shape the mandate paragraph records (the second witnessed
+  failure, 2026-12-09). Create it once per campaign:
   `pactl load-module module-null-sink sink_name=gdunit_capture
   sink_properties="device.description=gdunit-capture-probe"`. Never call
   `pactl set-default-sink` — the developer's default output is never
-  hijacked, and test audio never reaches it. Unload the module when the
-  review is done (`pactl unload-module <index>`) — no idle fixture survives.
+  hijacked, and test audio never reaches it.
 - **Never the main display.** This route is fully headless: no windows, no
   `:0`, no `--ignoreHeadlessMode`-windowed engine runs. Test runs of any
   shape that would open windows run on an Xvfb virtual display instead,
@@ -160,8 +190,10 @@ diagnosis; the fix cycle for the runner's driver binding is #53.
   the offset from it; relative shape/duration reads directly from the file
   (16-bit WAV; python wave reads it — snap-sandboxed ffmpeg cannot read
   /tmp).
-- **Scope discipline.** The manual rig is session tooling for review
-  evidence; the runner's own route is committed (issue #60 owns
+- **Scope discipline.** The manual rig is the mandatory per-session audio
+  route for Xvfb-hosted engine/launcher sessions (per the capture mandate
+  at this section's head — never a review-conditional step); the runner's
+  own route is committed (issue #60 owns
   `scripts/run-tests.sh`'s rig — runner runs need no manual step), and any
   new harness-side capture route beyond it rides the owning ticket's work,
   never an untracked side path. The #53 known-limitation framing is gone
