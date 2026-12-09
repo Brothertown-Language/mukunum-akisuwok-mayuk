@@ -21,3 +21,8 @@ comments:
     verified fully rendered on Xvfb (boot-main-scene-verification.png). Engine sessions
     pass scene_path explicitly for app boots'
   timestamp: '2026-12-09T16:34:22+00:00'
+- type: internal
+  body: 'triage note 2026-12-09: dev-review blank-boot sighting was a harness-invocation
+    error (run_project playing the editor''s current-scene tab menu_shell.tscn instead
+    of the main scene), not an app defect'
+  timestamp: '2026-12-09T16:34:57+00:00'
