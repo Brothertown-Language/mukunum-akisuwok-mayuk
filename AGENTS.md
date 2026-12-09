@@ -116,12 +116,21 @@ project; the binary is never invoked ad-hoc over that path):
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
   root (PATH-prefixed), never via system PATH; `--help` lists its surface
 
-### Test-audio capture and review SOP (2026-12-08, the #49/#53 routed-audio cycle)
+### Test-audio capture and review SOP (2026-12-08, the #49/#53 routed-audio cycle; the capture mandate 2026-12-09 — developer directive)
 
-How audio output is captured to a file for review. Suite runs capture their
+How audio output is captured to a file for review. **The capture itself is
+mandatory, never a review-conditional step (developer directive,
+2026-12-09): every Xvfb-hosted engine session this repo's agent runs — the
+launcher, the gdmcp probes, the capture suites, any session that drives the
+engine under a virtual display — routes its audio to the private sink
+(`PULSE_SINK`) and records the session's WAV with `pw-record` against the
+sink's node, started before the engine work and stopped after it; an
+Xvfb-hosted session whose engine audio carries no live or completed capture
+record is out of discipline. The session's WAV dispositions with that
+session's evidence (a store record's evidence root when the session works a
+record; the runner's report dir for runner runs).** Suite runs capture their
 own audio by default through the runner's rig (#60: the private per-run null
-sink + `PULSE_SINK` + `pw-record`, the WAV landing in the run's report dir) —
-the manual rig below is the route for ENGINE/LAUNCHER SESSIONS (the launcher,
+sink + `PULSE_SINK` + `pw-record`, the WAV landing in the run's report dir) — the manual rig below is the route for ENGINE/LAUNCHER SESSIONS (the launcher,
 gdmcp probes), not for runner runs; the runner owns its suite's audio route.
 Facts established with executed probes during #49's baseline
 diagnosis; the fix cycle for the runner's driver binding is #53.
@@ -160,8 +169,10 @@ diagnosis; the fix cycle for the runner's driver binding is #53.
   the offset from it; relative shape/duration reads directly from the file
   (16-bit WAV; python wave reads it — snap-sandboxed ffmpeg cannot read
   /tmp).
-- **Scope discipline.** The manual rig is session tooling for review
-  evidence; the runner's own route is committed (issue #60 owns
+- **Scope discipline.** The manual rig is the mandatory per-session audio
+  route for Xvfb-hosted engine/launcher sessions (per the capture mandate
+  at this section's head — never a review-conditional step); the runner's
+  own route is committed (issue #60 owns
   `scripts/run-tests.sh`'s rig — runner runs need no manual step), and any
   new harness-side capture route beyond it rides the owning ticket's work,
   never an untracked side path. The #53 known-limitation framing is gone
