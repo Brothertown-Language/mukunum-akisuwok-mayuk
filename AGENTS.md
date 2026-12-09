@@ -106,15 +106,24 @@ project; the binary is never invoked ad-hoc over that path):
   invocation carries `--audio-driver PulseAudio` alongside `--headless`
   (#53), so every suite run binds a real audio driver while staying fully
   headless — the #46 audibility probes' bus-peak instrument reads real
-  peaks on every run; capture/review of test audio routes per the
-  Test-audio capture SOP below
+  peaks on every run. Runner runs capture their audio by default (#60): the
+  rig routes the test process through a private per-run null sink
+  (`PULSE_SINK` in the gdUnit child's environment) and records it with
+  `pw-record` into the run's report dir (`reports/report_N/audio_capture.wav`
+  — at most one per-run WAV exists; each new run cleans the prior runs').
+  Never a manual rig step for a runner run; engine/launcher sessions route
+  per the Test-audio capture SOP below.
 - `.tools/gdmcp/bin/gdmcp` — the gdmcp CLI (#8/#9); invoke from the repo
   root (PATH-prefixed), never via system PATH; `--help` lists its surface
 
 ### Test-audio capture and review SOP (2026-12-08, the #49/#53 routed-audio cycle)
 
-How a gdUnit run's (or the engine's) audio output is captured to a file for
-review. Facts established with executed probes during #49's baseline
+How audio output is captured to a file for review. Suite runs capture their
+own audio by default through the runner's rig (#60: the private per-run null
+sink + `PULSE_SINK` + `pw-record`, the WAV landing in the run's report dir) —
+the manual rig below is the route for ENGINE/LAUNCHER SESSIONS (the launcher,
+gdmcp probes), not for runner runs; the runner owns its suite's audio route.
+Facts established with executed probes during #49's baseline
 diagnosis; the fix cycle for the runner's driver binding is #53.
 
 - **The engine runs headless with an explicit real audio driver.** Godot's
@@ -151,9 +160,13 @@ diagnosis; the fix cycle for the runner's driver binding is #53.
   the offset from it; relative shape/duration reads directly from the file
   (16-bit WAV; python wave reads it — snap-sandboxed ffmpeg cannot read
   /tmp).
-- **Scope discipline.** The rig is session tooling for review evidence;
-  committing any capture script or harness route rides the owning ticket's
-  work (#53 owns `scripts/run-tests.sh`), never an untracked side path.
+- **Scope discipline.** The manual rig is session tooling for review
+  evidence; the runner's own route is committed (issue #60 owns
+  `scripts/run-tests.sh`'s rig — runner runs need no manual step), and any
+  new harness-side capture route beyond it rides the owning ticket's work,
+  never an untracked side path. The #53 known-limitation framing is gone
+  from this file: that record's fix landed and the runner bullet above
+  describes the current state.
 
 ### Godot file authoring mandate (#31, 2026-12-03)
 
