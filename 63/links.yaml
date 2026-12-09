@@ -2,5 +2,5 @@ links: []
 pull_requests:
 - pr: mukunum-akisuwok-mayuk#69
   head: feature/63-one-menu-audio-stream
-  state: open (body updated 2026-12-09, revised arm 875e29b)
+  state: MERGED 2026-12-09 (merge commit e4d365a)
   filed: '2026-12-09'

@@ -1,14 +1,22 @@
 comments:
 - type: internal
-  body: 'Triage verdict 2026-12-09 (work-entry conversion): the report converts in
-    place into this governing spec. Evidenced chain: each sub-menu _ready refires
-    menu_music() (menu_shell.gd:38) driving ProjectMusicController.play_stream per
-    open (main/Music.gd), against the controllers node_added adoption of the main
-    menus in-tree autoplaying BackgroundMusicPlayer — per-open blend/adopt churn with
-    the sync play on the deferred-added player producing the console rows (Playback
-    can only happen when a node is inside the scene tree; 7 in the session, 2 on the
-    Options open). The scroll-sound reports #65/#66 are the Fx path — different class,
-    own spec. Freshness gate ran pre-verdict: trunk 912b137 == origin/main (pull clean),
-    no registered submodules, store synced. Verdict grounds (code-cited) live in the
-    converted spec of this record.'
+  body: "Triage verdict 2026-12-09 (work-entry conversion): the report converts in\
+    \ place into this governing spec. Evidenced chain: each sub-menu _ready refires\
+    \ menu_music() (menu_shell.gd:38) driving ProjectMusicController.play_stream per\
+    \ open (main/Music.gd), against the controllers node_added adoption of the main\
+    \ menus in-tree autoplaying BackgroundMusicPlayer \u2014 per-open blend/adopt\
+    \ churn with the sync play on the deferred-added player producing the console\
+    \ rows (Playback can only happen when a node is inside the scene tree; 7 in the\
+    \ session, 2 on the Options open). The scroll-sound reports #65/#66 are the Fx\
+    \ path \u2014 different class, own spec. Freshness gate ran pre-verdict: trunk\
+    \ 912b137 == origin/main (pull clean), no registered submodules, store synced.\
+    \ Verdict grounds (code-cited) live in the converted spec of this record."
   timestamp: '2026-12-09T17:12:08+00:00'
+- type: internal
+  body: 'Delivered 2026-12-09: PR mukunum-akisuwok-mayuk#69 merged into main (e4d365a,
+    human merge). Both SCs verified green through the committed runner (36/36, zero
+    failures; cycle sequence zero not-in-tree rows, settle exactly one playing stream
+    with per-menu track identity), fresh-context verify PASS (zero findings), live
+    dev-review session clean. Remote tracker auto-closed by the PR closing keyword
+    (verified via API; local record synced to match - not closed again).'
+  timestamp: '2026-12-09T18:33:00+00:00'

@@ -1,11 +1,10 @@
 title: '[SPEC] One menu-audio stream at a time (sub-menu opens never stack menu-music
   instances; options)'
-status: open
-labels:
-- needs-approval
+status: closed
+labels: []
 body: ''
 created_at: '2026-12-09T06:30:54+00:00'
 updated_at: '2026-12-09T17:11:58+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/63
-phase: spec-stage 2026-12-09 — work-entry conversion at triage; awaiting developer
-  approval
+phase: "delivered 2026-12-09 \u2014 PR mukunum-akisuwok-mayuk#69 merged into main\
+  \ (e4d365a); closure verified via GitHub API"
