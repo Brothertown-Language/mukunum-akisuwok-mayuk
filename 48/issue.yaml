@@ -4,9 +4,10 @@ status: closed
 labels: []
 body: ''
 created_at: '2026-12-08T03:55:59+00:00'
-updated_at: '2026-12-09T06:08:39+00:00'
+updated_at: '2026-12-09T06:08:40+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/48
-phase: 'all four parts delivered (#49 #50 #51 closed; #52''s assembly executed, verify
-  PASS) - completes at PR #62''s human merge'
+phase: 'closed — all four parts delivered: #49 (PR #54), #50 (PR #57), #51 (PR #61),
+  #52 (PR #62 merged 5d57014); the point''s assembly suite executed green; the presentation
+  point complete'
 closed_at: '2026-12-09T06:08:39+00:00'
 close_reason: completed
