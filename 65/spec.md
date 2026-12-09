@@ -15,7 +15,8 @@ template main menu — `MainMenu._open_sub_menu` instantiates the sub-menu and
 `_open_sub_menu`, ~lines 63-70). The main menu keeps processing under the
 overlay: its `focus_entered → _r6_move_sfx` hooks are wired on all five
 menu-entry buttons (`scenes/menus/main_menu/main_menu_game_flow.gd`,
-`_ready` and `#52`'s R-6 wiring), and its `_physics_process` focus navigator
+`_ready` and the #46 record's R-6 wiring, re-formed on the focus change by
+the #53 record's R-4), and its `_physics_process` focus navigator
 reads the same custom `up`/`down` actions the two surfaces scroll with. Every
 scroll press therefore also advances the underlay's navigator, which
 `grab_focus()`es the next main-menu button — and each grab fires the R-6
@@ -44,7 +45,8 @@ The surfaces' scenes are not patched.
   sound is the underlay's. Per-surface patches fragment one mechanism across
   N surfaces and leave the underlay still firing invisible grabs with sound.
 - Disconnecting the R-6 move hooks outright — rejected: removes the designed
-  main-menu move sound the #52 record deliberately delivered; the defect is
+  main-menu move sound the #46 record deliberately delivered (its R-6, with
+  #53's R-4 re-form on the focus change); the defect is
   the sound's firing context (under a sub-menu), not its existence.
 - Suspending the main menu's navigation processing while a sub-menu is up —
   rejected: changes the framework's navigation behavior (focus movement state
@@ -114,7 +116,7 @@ manual checks.
 | `scenes/menus/main_menu/main_menu_game_flow.gd` (the flow owning the navigator and the R-6 hooks) | The deliverable edits this file's sound layer | satisfied — on trunk at `912b137` |
 | The maaacks sub-menu presentation (`addons/…/main_menu/main_menu.gd`, `_open_sub_menu` overlay `add_child`) | The mechanism's context the gate keys on (the flow's sub-menu state) | satisfied — template component, read-verified |
 | The committed headless gdUnit runner (`scripts/run-tests.sh`, PulseAudio binding #53, audio capture #60) | The SC instruments run through it | satisfied — committed and exercised by #46/#53/#60 |
-| #52's R-6 move-sound record | R-3 preserves its delivered behavior | satisfied — delivered (PR-era #52 cycle) |
+| #46's R-6 move-sound record (re-formed on the focus change by #53's R-4) | R-3 preserves its delivered behavior | satisfied — delivered (commit `bc96323`, PR #47, 2026-12-08; re-formed `8054160`) |
 
 ## 6. Traceability
 
@@ -145,7 +147,7 @@ manual checks.
   surfaces with no detection at merge.
 - SC-3: acting — rides the same runner session (one extra assert block);
   skipping — the fix can silently strip the designed main-menu move sound
-  (the #52 R-6 regression class regressing) undetected.
+  (the #46 R-6 regression class regressing) undetected.
 
 ## 9. Edge Cases
 
