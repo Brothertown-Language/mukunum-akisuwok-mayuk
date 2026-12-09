@@ -1,1 +1,12 @@
-comments: []
+comments:
+- type: internal
+  body: 'Triage verdict 2026-12-09 (routing-supersession closure): this report routes
+    into mukunum-akisuwok-mayuk#65 (converted governing spec, scroll-silence) — the
+    about surfaces scroll sound is the same underlay navigator blip chain as how-to-plays
+    (same custom up/down actions, same #52 R-6 focus hooks through the flows $_SoundFx,
+    scenes carry no sound path); the governing spec records the about surface as R-2/SC-2.
+    One root cause, one spec. Freshness gate ran pre-verdict (trunk 912b137 == origin/main,
+    no registered submodules, store synced). Sighting: the 2026-12-09 dev-review session
+    (filed 06:30 UTC, observed on trunk 5d57014). This triage was developer-directed:
+    triage #66 #65 #63.'
+  timestamp: '2026-12-09T17:24:31+00:00'
