@@ -260,3 +260,18 @@ plan:
       repo_boundary_containment: "PASS (both prongs verified)"
       findings: []
       outcome: "zero-finding plan verdict; the implement stage consumes the plan"
+
+implementation:
+  rounds:
+    - round: 1
+      date: "2026-12-09"
+      reviewer: "fresh-context subagent (ses_da6c00be7ffezqoAYWVfczwIYn)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified; the diff shape exactly the 11 deletions + the AGENTS.md mandate)"
+      findings:
+        - class: "fabricated claims (a false self-description in the SC-3 evidence record: the presence-leg session logs' size binding)"
+          finding: "item3-capture-suite.md claimed each session log names its Xvfb server size; the launcher's stdout never prints the resolution (no size token in any stored log; the 720p/4K logs are boot stubs) - the presence legs' size attribution rested on the record's narrative rather than the instrument it cited"
+      adjudicated_not_findings:
+        - "the byte-identical presence frames (SHA-256 identical across sizes) - the disclosed window-mechanics account, grounded in project.godot's mode-4 + overrides + canvas_items, explains and predicts it"
+        - "the report_155 WAV absence - the runner's committed cleanup deletes prior-run WAVs at start; lifecycle-consistent"
+      outcome: "remediation in progress: the two presence sessions re-executed with a dedicated server-evidence instrument (the Xvfb cmdline + xdpyinfo dimensions + the editor environ + the game-window geometry captured during each session); the record's binding sentence rewritten to the instruments that hold; re-review next"
