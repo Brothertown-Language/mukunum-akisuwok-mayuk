@@ -18,7 +18,40 @@
 # under an Xvfb virtual display by default (agent sessions need a headless-
 # class display, not the desktop's); opts into the caller's live display with
 # LAUNCH_DISPLAY=live. The MCP port health-check and reporting are unchanged.
+#
+# Session fence (#56): the bundled OpenCode launch is suppressed when the
+# launcher's own environment carries the platform's OpenCode session markers
+# (OPENCODE_SESSION_ID primary, OPENCODE=1 fallback) — a launcher run from
+# inside an agent session must not nest an OpenCode client under itself (the
+# 2026-12-08 observed defect: a bare in-session run stood up an opencode
+# serve tree that outlived the editor it served). Outside a session — neither
+# marker present — the bundled launch proceeds exactly as delivered: the #9
+# standalone boot (engine rig plus the OpenCode client). No launcher-facing
+# knobs or flags are introduced; the flags loop above is unchanged. The
+# launcher's cleanup scope (the engine PID, the trap) is unchanged: the
+# suppressed client spawn is the failure class removed at its source.
 set -u
+
+# The fence, evaluated by both bundled-launch decision points (the adoption
+# path below and the end-of-script path): returns 0 when the launch is
+# fenced (it has printed the reason), 1 when the bundled launch proceeds.
+opencode_fenced() {
+	if [ -n "${OPENCODE_SESSION_ID:-}" ]; then
+		echo "OpenCode launch fenced: OPENCODE_SESSION_ID is present (already inside an OpenCode session); the client launch is suppressed." >&2
+		if [ "${#FORWARD_ARGS[@]}" -gt 0 ]; then
+			echo "Forwarded arguments are unusable without the client: ${FORWARD_ARGS[*]}" >&2
+		fi
+		return 0
+	fi
+	if [ "${OPENCODE:-}" = "1" ]; then
+		echo "OpenCode launch fenced: OPENCODE=1 is present (already inside an OpenCode session); the client launch is suppressed." >&2
+		if [ "${#FORWARD_ARGS[@]}" -gt 0 ]; then
+			echo "Forwarded arguments are unusable without the client: ${FORWARD_ARGS[*]}" >&2
+		fi
+		return 0
+	fi
+	return 1
+}
 
 EDITOR_ONLY=0
 FORWARD_ARGS=()
@@ -45,7 +78,17 @@ fi
 GODOT_PID=""
 cleanup() {
 	local was_set="${GODOT_PID}"
+	local child
 	if [ -n "$was_set" ] && kill -0 "$was_set" 2>/dev/null; then
+		# the wrapper-reach correction (#56, 2026-12-08 discovery): the
+		# xvfb-run wrapper does not forward TERM to its children — the
+		# engine and its Xvfb server are terminated directly (the wrapper's
+		# own child set, captured while alive) before the wrapper is
+		# killed. Client-kill machinery stays out: this set is the
+		# wrapper's children only, never a launched client.
+		for child in $(pgrep -P "$was_set"); do
+			kill "$child" 2>/dev/null
+		done
 		kill "$was_set" 2>/dev/null
 		wait "$was_set" 2>/dev/null
 	fi
@@ -56,6 +99,9 @@ RUNNING_PID="$(pgrep -f -- "--path $PROJECT_DIR" | head -1)"
 if [ -n "$RUNNING_PID" ]; then
 	echo "Godot editor already running for this project (pid $RUNNING_PID); not starting a second engine."
 	if [ "$EDITOR_ONLY" -eq 0 ]; then
+		if opencode_fenced; then
+			exit 0
+		fi
 		opencode "${FORWARD_ARGS[@]}"
 	fi
 	exit 0
@@ -115,5 +161,13 @@ if [ "$EDITOR_ONLY" -eq 1 ]; then
 	exit $?
 fi
 
-echo "Godot MCP server running (PID $GODOT_PID). Starting OpenCode..."
+echo "Godot MCP server running (PID $GODOT_PID)."
+if opencode_fenced; then
+	# The fenced run holds the same engine-lifetime line the editor-only mode
+	# holds (the launcher stays up serving the engine; Ctrl-C/SIGTERM is the
+	# teardown): the rig proceeds, the client does not spawn.
+	wait "$GODOT_PID"
+	exit $?
+fi
+echo "Starting OpenCode..."
 opencode "${FORWARD_ARGS[@]}"
