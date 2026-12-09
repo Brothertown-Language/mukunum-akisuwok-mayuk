@@ -1,14 +1,30 @@
 spec:
-  - round: 1
-    date: "2026-12-09"
-    reviewer: "fresh-context subagent (ses_da41fc2d6ffeC6DneiHxyN6Wyr)"
-    verdict: PASS
-    repo_boundary_containment: "PASS (both prongs verified proactively — every requirement-relevant path, including the vendored maaacks addon tree, sits inside this one repository; filing home is its store)"
-    findings: []
+- round: 1
+  date: '2026-12-09'
+  reviewer: fresh-context subagent (ses_da41fc2d6ffeC6DneiHxyN6Wyr)
+  verdict: PASS
+  repo_boundary_containment: "PASS (both prongs verified proactively \u2014 every\
+    \ requirement-relevant path, including the vendored maaacks addon tree, sits inside\
+    \ this one repository; filing home is its store)"
+  findings: []
 plan:
-  - round: 1
-    date: "2026-12-09"
-    reviewer: "fresh-context subagent (ses_da414c33affelzZeEAllh3tyG5)"
-    verdict: PASS
-    findings: []
-    notes: "Code claims verified against trunk 912b137 (menu_music re-drive, controller call chain, run-tests.sh, test/ conventions); the adaptive diagnosis clause judged spec-derived boundedness (the spec's §1 residual-mechanism clause), not an escape hatch."
+- round: 1
+  date: '2026-12-09'
+  reviewer: fresh-context subagent (ses_da414c33affelzZeEAllh3tyG5)
+  verdict: PASS
+  findings: []
+  notes: "Code claims verified against trunk 912b137 (menu_music re-drive, controller\
+    \ call chain, run-tests.sh, test/ conventions); the adaptive diagnosis clause\
+    \ judged spec-derived boundedness (the spec's \xA71 residual-mechanism clause),\
+    \ not an escape hatch."
+- round: 2
+  date: '2026-12-09'
+  reviewer: developer review feedback on delivered PR mukunum-akisuwok-mayuk#69 (live
+    run)
+  verdict: FAIL
+  findings:
+  - The delivered item-2 arm collapsed all menus onto one continuing track - the 3.x
+    original selects different music per menu; item 2 re-derived onto the spec's "replaced
+    at most once" arm with per-menu track selection preserved and a close-side restore
+    through the flow handoff
+  notes: remediation in progress on the open scope branch
