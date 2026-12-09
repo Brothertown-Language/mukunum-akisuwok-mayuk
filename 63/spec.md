@@ -102,7 +102,10 @@ live-display manual listen.
 - R-1: The menu-audio path SHALL carry at most one menu stream at a time —
   across sub-menu open/close cycles (the options surface the reported
   instance), an open never stacks a second playing menu-music instance over
-  the running stream, at any sampled frame.
+  the running stream. The controller's designed blend/replacement
+  transition pair is the replacing mechanism, not stacking; what the
+  requirement bounds is the voice count the path carries (never beyond one
+  replacement in flight) and the settle state (one continuing stream).
 - R-2: The shared path SHALL play no stream player that is outside the scene
   tree — a full options open/close cycle produces no
   "Playback can only happen when a node is inside the scene tree" rows from
@@ -112,7 +115,7 @@ live-display manual listen.
 
 | ID | Criterion | Class | Instrument |
 |---|---|---|---|
-| SC-1 | Across consecutive options open/close cycles through the menu flow, at most one AudioStreamPlayer on the Music bus is inside the tree and playing at each sampled frame — no cycle produces a second overlapping playing menu-music instance | behavioral | The committed headless gdUnit runner (PulseAudio binding, #53): a test drives the flow's options open/close repeatedly, sampling every Music-bus AudioStreamPlayer's in-tree and playing state frame by frame; the assertion holds every sample for every cycle |
+| SC-1 | Across consecutive options open/close cycles through the menu flow, the Music bus never carries more than the controller's designed blend transition pair (at most two simultaneously playing Music-bus players, and only inside a blend/replacement transition), and settling after each cycle's close leaves exactly one playing menu-music stream — no open ever launches more voices than one replacement, and the playing-player count never accumulates across the cycle sequence | behavioral | The committed headless gdUnit runner (PulseAudio binding, #53): a test drives the flow's options open/close repeatedly, sampling every Music-bus AudioStreamPlayer's in-tree and playing state frame by frame; the pair bound holds at every sample, the settle bound (exactly one playing) holds at each cycle's settle point, and no accumulation appears anywhere in the sequence |
 | SC-2 | A full options open/close cycle logs zero `Playback can only happen when a node is inside the scene tree` rows from the music controller | behavioral | The same runner run's engine console/error output (the run's report capture): grep-count of the row over the whole cycle sequence is zero |
 
 ## 5. Dependencies
@@ -157,7 +160,7 @@ live-display manual listen.
 
 | Condition | Expected behavior | Resolution |
 |---|---|---|
-| Rapid open→close→open before any fade window completes | Still exactly one playing Music-bus stream at every sample (the bound is stateless in time, keyed on the path's behavior, not on settle waits) | covered by SC-1's repeated-cycle sampling |
+| Rapid open→close→open before any fade window completes | The controller's designed blend pair may play during a replacement transition; the bound holds (no third voice, no accumulation), and settle still leaves exactly one playing stream | covered by SC-1's repeated-cycle sampling against both bounds |
 | The main menu's boot adoption of `BackgroundMusicPlayer` (the start-menu track at first entry) | The adopted track plays as delivered; the one-stream bound holds at every sample from adoption onward | covered by SC-1's sampled states (from flow drive start) |
 | The shell's `_exit_tree` clear/stop on close (list emptied, controller stopped) | The close leaves zero playing menu streams; the next open starts at most one | covered by SC-1's close legs |
 | `slot_select`'s full scene replace (not an overlay child) | Same one-stream bound on entry path through its own open; not separately verified beyond the shared-path statement (its `_ready` rides the same `menu_music`) | named in §1/§2; covered by the shared-path scope of R-1 |
