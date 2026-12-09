@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites id="2026-12-09" name="report_1" tests="39" failures="0" skipped="0" flaky="0" time="0.000">
+	<testsuite id="0" name="GameLoopTest" package="test" timestamp="2026-12-09T18:53:55" hostname="localhost" tests="8" failures="0" errors="0" skipped="0" flaky="0" time="7.381">
+		<testcase name="test_die_spawns_through_the_real_flow_with_texture_sized_collider" classname="GameLoopTest" time="0.309">
+		</testcase>
+		<testcase name="test_simulated_pickup_attaches_a_carried_die" classname="GameLoopTest" time="0.495">
+		</testcase>
+		<testcase name="test_wall_contact_keeps_the_player_spin_locked" classname="GameLoopTest" time="1.289">
+		</testcase>
+		<testcase name="test_steering_sites_point_toward_their_waypoints" classname="GameLoopTest" time="1.468">
+		</testcase>
+		<testcase name="test_fireball_chain_advances_challenge_and_score" classname="GameLoopTest" time="2.552">
+		</testcase>
+		<testcase name="test_contact_signal_handlers_receive_the_4x_payload_in_live_traffic" classname="GameLoopTest" time="0.350">
+		</testcase>
+		<testcase name="test_exit_portal_advance_saves_the_slot_and_loads_the_next_level" classname="GameLoopTest" time="0.579">
+		</testcase>
+		<testcase name="test_live_level_teardown_with_dice_in_play_completes_clean" classname="GameLoopTest" time="0.316">
+		</testcase>
+	</testsuite>
+	<testsuite id="1" name="DieFaceTest" package="test" timestamp="2026-12-09T18:54:03" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" flaky="0" time="0.028">
+		<testcase name="test_d20_face_assigns_texture_sized_shape_and_modulate" classname="DieFaceTest" time="0.003">
+		</testcase>
+		<testcase name="test_face_zero_teardown_completes_without_texture_load" classname="DieFaceTest" time="0.006">
+		</testcase>
+		<testcase name="test_face_zero_reassignment_completes_through_die_teardown" classname="DieFaceTest" time="0.006">
+		</testcase>
+	</testsuite>
+	<testsuite id="2" name="CollisionBodyProbeTest" package="test" timestamp="2026-12-09T18:54:03" hostname="localhost" tests="1" failures="0" errors="0" skipped="0" flaky="0" time="1.810">
+		<testcase name="test_collision_body_identity_probe" classname="CollisionBodyProbeTest" time="1.798">
+		</testcase>
+	</testsuite>
+	<testsuite id="3" name="ProjectLoadTest" package="test" timestamp="2026-12-09T18:54:05" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" flaky="0" time="0.052">
+		<testcase name="test_project_load" classname="ProjectLoadTest" time="0.003">
+		</testcase>
+		<testcase name="test_main_menu_scene_exists" classname="ProjectLoadTest" time="0.003">
+		</testcase>
+		<testcase name="test_main_menu_scene_loads_as_packed_scene" classname="ProjectLoadTest" time="0.032">
+		</testcase>
+	</testsuite>
+	<testsuite id="4" name="SubMenuScrollSilentTest" package="test" timestamp="2026-12-09T18:54:05" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" flaky="0" time="12.441">
+		<testcase name="test_how_to_play_scroll_is_silent" classname="SubMenuScrollSilentTest" time="2.801">
+		</testcase>
+		<testcase name="test_about_scroll_is_silent" classname="SubMenuScrollSilentTest" time="2.886">
+		</testcase>
+		<testcase name="test_main_menu_move_sound_persists" classname="SubMenuScrollSilentTest" time="6.745">
+		</testcase>
+	</testsuite>
+	<testsuite id="5" name="MenuAudioOneStreamTest" package="test" timestamp="2026-12-09T18:54:17" hostname="localhost" tests="1" failures="0" errors="0" skipped="0" flaky="0" time="5.011">
+		<testcase name="test_options_open_close_cycles_carry_one_stream" classname="MenuAudioOneStreamTest" time="5.001">
+		</testcase>
+	</testsuite>
+	<testsuite id="6" name="AutoloadRegistrationProbe" package="test" timestamp="2026-12-09T18:54:22" hostname="localhost" tests="2" failures="0" errors="0" skipped="0" flaky="0" time="0.019">
+		<testcase name="test_autoloads_register_in_declaration_order" classname="AutoloadRegistrationProbe" time="0.004">
+		</testcase>
+		<testcase name="test_game_autoloads_boot_live" classname="AutoloadRegistrationProbe" time="0.003">
+		</testcase>
+	</testsuite>
+	<testsuite id="7" name="P5MenuAudioProbe" package="test" timestamp="2026-12-09T18:54:22" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" flaky="0" time="0.225">
+		<testcase name="test_sfx_chain_audible_through_shared_listener" classname="P5MenuAudioProbe" time="0.098">
+		</testcase>
+		<testcase name="test_main_menu_focus_move_hook_blips" classname="P5MenuAudioProbe" time="0.114">
+		</testcase>
+		<testcase name="test_boot_settings_setters_reach_buses" classname="P5MenuAudioProbe" time="0.004">
+		</testcase>
+	</testsuite>
+	<testsuite id="8" name="LevelSpineTest" package="test" timestamp="2026-12-09T18:54:22" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" flaky="0" time="0.393">
+		<testcase name="test_painted_inventory_matches_the_recorded_mapping" classname="LevelSpineTest" time="0.023">
+		</testcase>
+		<testcase name="test_wall_contact_reports_against_the_layer" classname="LevelSpineTest" time="0.347">
+		</testcase>
+		<testcase name="test_portal_world_positions_are_cell_centers" classname="LevelSpineTest" time="0.010">
+		</testcase>
+	</testsuite>
+	<testsuite id="9" name="P5LaunchProbeTest" package="test" timestamp="2026-12-09T18:54:23" hostname="localhost" tests="1" failures="0" errors="0" skipped="0" flaky="0" time="0.565">
+		<testcase name="test_assembled_launch_menu_start_game_back_to_menu" classname="P5LaunchProbeTest" time="0.553">
+		</testcase>
+	</testsuite>
+	<testsuite id="10" name="P4WiredLoopProbe" package="test" timestamp="2026-12-09T18:54:23" hostname="localhost" tests="6" failures="0" errors="0" skipped="0" flaky="0" time="1.093">
+		<testcase name="test_close_back_path_reaches_pressed_state" classname="P4WiredLoopProbe" time="0.288">
+		</testcase>
+		<testcase name="test_music_cycling_rides_project_music_controller" classname="P4WiredLoopProbe" time="0.017">
+		</testcase>
+		<testcase name="test_play_session_reaches_game_through_loader" classname="P4WiredLoopProbe" time="0.282">
+		</testcase>
+		<testcase name="test_menu_family_standalone_renders_headless" classname="P4WiredLoopProbe" time="0.139">
+		</testcase>
+		<testcase name="test_options_menu_sliders_persist_through_game_settings" classname="P4WiredLoopProbe" time="0.054">
+		</testcase>
+		<testcase name="test_save_slot_selection_feeds_the_play_session" classname="P4WiredLoopProbe" time="0.295">
+		</testcase>
+	</testsuite>
+	<testsuite id="11" name="CorridorTraversalTest" package="test" timestamp="2026-12-09T18:54:24" hostname="localhost" tests="5" failures="0" errors="0" skipped="0" flaky="0" time="3.882">
+		<testcase name="test_seeded_generation_runs_the_corridor_and_the_portal_walk_lands_at_cell_centers" classname="CorridorTraversalTest" time="0.305">
+		</testcase>
+		<testcase name="test_dice_spawn_at_portals_and_the_tracker_accounting_observes_them" classname="CorridorTraversalTest" time="0.334">
+		</testcase>
+		<testcase name="test_portal_dice_chain_completes_and_advances_the_corridor_challenge" classname="CorridorTraversalTest" time="2.529">
+		</testcase>
+		<testcase name="test_challenges_wrap_branch_resolves_wrapped_levels_deterministically" classname="CorridorTraversalTest" time="0.006">
+		</testcase>
+		<testcase name="test_player_carry_cap_growl_boundary_holds_at_and_beyond_the_cap" classname="CorridorTraversalTest" time="0.689">
+		</testcase>
+	</testsuite>
+</testsuites>
