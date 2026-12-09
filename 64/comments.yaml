@@ -11,3 +11,13 @@ comments:
     error, non-actionable as app work; future engine sessions always pass scene_path=main_menu.tscn
     for app boot'
   timestamp: '2026-12-09T16:34:01+00:00'
+- type: internal
+  body: '2026-12-09 dev-review sighting (in-chat): the app started blank (backdrop
+    only). Triage: harness-invocation error, not an app defect and outside the PR''s
+    subject — the misboot ran the editor''s current-scene tab (menu_shell.tscn, a
+    chrome-only host scene) because gdmcp run_project without scene_path plays the
+    editor current scene, not the project main scene. Reproduced off the live display
+    on Xvfb (not display-specific); the delivered main-scene boot (main_menu.tscn)
+    verified fully rendered on Xvfb (boot-main-scene-verification.png). Engine sessions
+    pass scene_path explicitly for app boots'
+  timestamp: '2026-12-09T16:34:22+00:00'
