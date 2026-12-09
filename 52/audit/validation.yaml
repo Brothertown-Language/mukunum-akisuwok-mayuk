@@ -284,4 +284,15 @@ implementation:
         - class: "fabricated claims (the remediated record's 1080p route claim: a storage claim the stored instruments refute)"
           finding: "the rewritten item3 record claimed the 1080p session's route verification was 'recorded in this session's console trail' and the preamble claimed 'both legs stored in the session's server-evidence files' - the 1080p session had no server-evidence file and its stored log carries no route rows (the round-1-adjacent leg: the same fabricated-claims class, one leg over)"
         - class: "adjudicated not-findings this round: the presence-frame byte identity (the disclosed window-mechanics account, grounded in project.godot); the report_155 WAV lifecycle (the runner's committed cleanup); the post-suite docs commit outside the suite's read surface"
-      outcome: "remediation executed: the full 1080p suite session re-executed with the server-evidence instrument (session-server-evidence-1080p.txt: the before-launch + mid-session + after-drive-cycle route rows; session-log-1080p-rerun.log; the WAV 180.4s the re-run's routed capture); all seven 1080p frames re-captured in the verified session; the original probe-trail log preserved and cited for the parity reads; the record's route-verification table rewritten to the instruments that hold; re-review next"
+      outcome: "remediation executed: the full 1080p suite session re-executed with the server-evidence instrument (session-server-evidence-1080p.txt: the before-launch + mid-session + after-drive-cycle route rows; session-log-1080p-rerun.log; the WAV the re-run's routed capture); all seven 1080p frames re-captured in the verified session; the original probe-trail log preserved and cited for the parity reads; the record's route-verification table rewritten to the instruments that hold; re-review next"
+    - round: 3
+      date: "2026-12-09"
+      reviewer: "fresh-context subagent (ses_da6aa2890ffeMf9AgQrcl6uNTd)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "fabricated claims (the three WAV rows' RMS range annotations, numbers vs the named instruments)"
+          finding: "the route-verification table's three WAV rows carried RMS ranges quoted from partial sampled profiles, not full recomputations - no window sweep reproduces any claimed (min,max) pair (the reviewer's measured full profiles: 108.4-357.4 / 80.5-317.0 / 48.1-299.6); the durations and provenance legs held"
+      adjudicated_not_findings:
+        - "the frame byte identity, the report_155 WAV lifecycle, the 720p row's 'sink RUNNING' descriptor and 'before-launch' wording, and the parity record's API-note breadth (each carried, grounded in prior adjudications or the churn rule)"
+      outcome: "remediation: the full per-second RMS profiles computed and stored (audio-profiles.txt: 108-357 / 81-317 / 48-300 at the 1-second window) and the three rows restated to the stored instrument's values; re-review next"
