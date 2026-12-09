@@ -19,7 +19,9 @@ menu-entry buttons (`scenes/menus/main_menu/main_menu_game_flow.gd`,
 reads the same custom `up`/`down` actions the two surfaces scroll with. Every
 scroll press therefore also advances the underlay's navigator, which
 `grab_focus()`es the next main-menu button — and each grab fires the R-6
-move blip (`Consts.fx.box_moved` through the shell's `_SoundFx`). The rolled
+move blip (`Consts.fx.box_moved` through the main menu scene's own
+`$_SoundFx` node — `main_menu_game_flow.gd`'s `_sfx`, the sole UI sound
+layer the flow's hooks drive). The rolled
 sub-menu scenes themselves emit nothing: `about_menu.gd`, `how_to_play.gd`
 contain no `sfx()` calls and their scenes carry no Button nodes. The sound
 source is the underlying main menu's sound layer, not the scrolled surfaces —
@@ -130,7 +132,8 @@ manual checks.
 | R-6 move hooks on the five menu-entry buttons | code | `scenes/menus/main_menu/main_menu_game_flow.gd`, `_ready` + `_r6_move_sfx` | read, trunk `912b137`, 2026-12-09 |
 | The underlay's navigator reading the same `up`/`down` custom actions | code | `scenes/menus/main_menu/main_menu_game_flow.gd`, `_physics_process` | read, trunk `912b137`, 2026-12-09 |
 | The scrolled surfaces emit nothing (no `sfx()` calls, no Button nodes) | code | `scenes/menus/about/about_menu.gd`, `scenes/menus/how_to_play/how_to_play.gd`, their `.tscn` files | read + grep, trunk `912b137`, 2026-12-09 |
-| The move blip's chain (`Consts.fx.box_moved` through `_SoundFx`) | code | `scenes/menus/menu_shell/menu_shell.gd`, `sfx()`; `audio/SoundFx.gd` | read, trunk `912b137`, 2026-12-09 |
+| The underlay blip's carrier (the flow's own `_SoundFx`, `$_SoundFx` under the flow scene root) | code | `scenes/menus/main_menu/main_menu_game_flow.gd` (`_sfx` handle, `_r6_move_sfx`), `scenes/menus/main_menu/main_menu.tscn` (`_SoundFx` node placement) | read, trunk `912b137`, 2026-12-09 |
+| The chain shape's demonstration (same `effect()` route, delivered on the shell) | code | `scenes/menus/menu_shell/menu_shell.gd`, `sfx()`; `audio/SoundFx.gd` | read, trunk `912b137`, 2026-12-09 |
 | The session observation (sounds on scroll, both surfaces) | session evidence | 2026-12-09 live dev-review session, reported 06:30-06:32 UTC filing | the filed records #65/#66 |
 
 ## 8. Cost Frame
