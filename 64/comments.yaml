@@ -1,1 +1,13 @@
-comments: []
+comments:
+- type: internal
+  body: '2026-12-09 dev-review sighting (in-chat, this session): the app started blank
+    (backdrop only). Triage: not an app defect and not the PR''s subject — the boot
+    that produced it ran scenes/menus/menu_shell/menu_shell.tscn (the shell hosts
+    only backdrop/audio chrome; empty by construction) because gdmcp run_project with
+    no scene_path runs the editor''s current-scene tab (.godot/editor/editor_layout.cfg
+    current_scene=menu_shell.tscn), not the project main scene. Identical blank reproduced
+    on Xvfb — not live-display-specific. Delivered boot (main scene main_menu.tscn)
+    verified fully rendered on Xvfb (boot-main-scene-verification.png). Verdict: harness-invocation
+    error, non-actionable as app work; future engine sessions always pass scene_path=main_menu.tscn
+    for app boot'
+  timestamp: '2026-12-09T16:34:01+00:00'
