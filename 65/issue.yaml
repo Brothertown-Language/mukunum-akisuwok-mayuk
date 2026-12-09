@@ -1,13 +1,15 @@
 title: '[SPEC] Sub-menu scroll stays silent (no UI sounds from scroll on the about
   and how-to-play surfaces)'
 status: closed
-labels: []
+labels:
+- bug
+- delivered
 body: ''
 created_at: '2026-12-09T06:30:57+00:00'
-updated_at: '2026-12-09T19:06:59+00:00'
+updated_at: '2026-12-09T19:07:01+00:00'
 remote_url: https://github.com/Brothertown-Language/mukunum-akisuwok-mayuk/issues/65
-phase: 'spec-stage 2026-12-09 — work-entry conversion at triage; governs the #65+#66
-  scroll-sound class (absorbs mukunum-akisuwok-mayuk#66 at routing); awaiting developer
-  approval'
+phase: 'delivered 2026-12-09 — PR #70 merged (5e5f860, main); the #65+#66 scroll-sound
+  class delivered through the _r6_move_sfx sub_menu gate; SC instruments and evidence
+  committed in the store'
 closed_at: '2026-12-09T19:06:59+00:00'
 close_reason: completed
