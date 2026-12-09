@@ -202,6 +202,21 @@ spec:
     findings: []
     round_14_scoping_verdict: confirmed
     outcome: "zero-finding spec verdict on the revised artifact; the plan stage consumes the spec"
+  - round: 16
+    date: "2026-12-09"
+    reviewer: "directing-agent revision (plan-round-2 stale-token finding, the pre-#51 path form in R-3)"
+    revision_scoping:
+      verdict: "targeted-delta"
+      consumers:
+        - "R-3 (the touched parenthetical; revised — the pause mechanics sentence's script path form)"
+        - "SC-3 (consumer verified: the criterion and instrument name no script path; substance unchanged; untouched)"
+        - "section 8 cost frame SC-3 row (consumer verified: no script path; accurate; untouched)"
+        - "section 6 traceability R-3|SC-3 row (mapping unchanged; untouched)"
+    findings:
+      - class: "fabricated claims (a stale current-state file name: the pre-#51 path form)"
+        finding: "R-3's pause-mechanics parenthetical named PlayerHud.gd — the pre-#51 path form the #51 delivery vacated; the live script is scenes/hud/player_hud.gd (verified live: ui/hud holds only the doomed stylebox, the script's hide-only behavior rides scenes/hud/player_hud.gd)"
+        remediation: "the parenthetical names the live script path; no other passage carries the old-form token (verified by sweep over the artifact)"
+    outcome: "revised in place; confirming fresh-context round next"
 
 plan:
   rounds:
@@ -214,4 +229,19 @@ plan:
         - class: "incomplete derivation (factual error in item 1's RED, the doomed-file count)"
           finding: "item 1's RED said the find returns ten doomed files beside the kept pair; the live tree carries eight doomed files under fonts/ (seven per-size wrappers + the data wrapper) beside the two kept files - the find's total output is ten, the count mislabeled as the doomed count"
           remediation: "the RED restated: eight doomed files beside the kept font pair"
-      outcome: "remediated in place; re-validating (round 2 next)"
+    - round: 2
+      date: "2026-12-09"
+      reviewer: "fresh-context subagent (ses_da6ee5441ffeFkfcJLKKz7yA7j)"
+      verdict: FAIL
+      repo_boundary_containment: "PASS (both prongs verified)"
+      findings:
+        - class: "incomplete derivation (factual error in item 2's RED, the plural zero-legs attributions)"
+          finding: "item 2's RED attributed the doomed-set internal-row hits to both reference zero-legs; only the CherokeeHandone- leg hits them - the menu-theme.tres content token is carried by no doomed file and the leg holds pre-deletion (caught only by the checker's excluded needles)"
+          remediation: "the RED restated to the true leg attributions (the CherokeeHandone- leg hits; the menu-theme leg is the dangling-reference catch, stable across the deletions)"
+        - class: "fabricated claims (a stale file name in the plan's mechanism sentence)"
+          finding: "the paused-capture mechanism sentence cited the pre-#51 path form PlayerHud.gd (the live script is scenes/hud/player_hud.gd - verified live)"
+          remediation: "item 3's deliverable names the live script path; the spec-side token repaired under spec round 16"
+        - class: "mis-scoped revision / blast radius (item 5's RED enumerated an untouched surface)"
+          finding: "the theme binding is named in the deleted-import-surface enumeration while it is the kept file's #49-delivered re-point, untouched by the deletions (project.godot carries zero doomed tokens; the bound theme's resolution chain references only kept files)"
+          remediation: "the enumeration dropped the theme binding; the import/regeneration at-risk state carries the true surfaces"
+      outcome: "remediated in place; re-validating (round 3 next)"
