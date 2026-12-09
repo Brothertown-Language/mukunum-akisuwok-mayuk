@@ -1,0 +1,5 @@
+focus-bar-style-box.tres vs 5d57014: diff exit 0 (0 = zero content delta)
+Button/styles/normal row old vs new: IDENTICAL
+Button/styles/focus row old vs new: IDENTICAL
+normal stylebox sub_resource block (id="4") old vs new: IDENTICAL
+full-file diff: only the three Button bare state sub_resource blocks gained margin rows (+12 lines; none of the delivered referents touched)
