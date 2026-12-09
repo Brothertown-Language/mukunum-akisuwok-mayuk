@@ -1,0 +1,10 @@
+spec:
+  - round: 1
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da43416c9ffenGIk6T4QmNYO7e)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified proactively — requirements touch only this repo's files; the maaacks addon file is a read context, not an edit target; filing home is that repo's store)"
+    findings:
+      - class: "cross-reference sufficiency (with the fabricated-claims current-state flavor)"
+        finding: "the Root Cause parenthetical attributed the underlay blip's carrier to the shell's `_SoundFx` (menu_shell.gd sfx()); the actual carrier of the scroll blip is the main-menu flow's own `$_SoundFx` node (main_menu_game_flow.gd `_sfx` handle, `_r6_move_sfx()`), the shell's `_SoundFx` belonging to the scrolled surfaces the spec itself says emit nothing — the parenthetical was also self-contradictory with that sentence"
+        remediation: "the parenthetical restated to the flow's own `$_SoundFx` carrier (its `_sfx` handle and `_r6_move_sfx()` route, the sole UI sound layer the flow's hooks drive); the Documentation Sources chain row split into the carrier row (main_menu_game_flow.gd + main_menu.tscn placement) and the chain-shape demonstration row (menu_shell.gd sfx()/SoundFx.gd)"
