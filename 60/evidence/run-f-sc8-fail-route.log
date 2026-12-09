@@ -1,0 +1,2 @@
+Connection failure: Connection refused
+Error: the audio-capture route failed to establish (the private sink 'gdunit_capture_3089706' could not be created) — failing loudly before the suite starts (issue #60).
