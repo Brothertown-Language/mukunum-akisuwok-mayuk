@@ -134,7 +134,8 @@ manual checks.
 | The scrolled surfaces emit nothing (no `sfx()` calls, no Button nodes) | code | `scenes/menus/about/about_menu.gd`, `scenes/menus/how_to_play/how_to_play.gd`, their `.tscn` files | read + grep, trunk `912b137`, 2026-12-09 |
 | The underlay blip's carrier (the flow's own `_SoundFx`, `$_SoundFx` under the flow scene root) | code | `scenes/menus/main_menu/main_menu_game_flow.gd` (`_sfx` handle, `_r6_move_sfx`), `scenes/menus/main_menu/main_menu.tscn` (`_SoundFx` node placement) | read, trunk `912b137`, 2026-12-09 |
 | The chain shape's demonstration (same `effect()` route, delivered on the shell) | code | `scenes/menus/menu_shell/menu_shell.gd`, `sfx()`; `audio/SoundFx.gd` | read, trunk `912b137`, 2026-12-09 |
-| The session observation (sounds on scroll, both surfaces) | session evidence | 2026-12-09 live dev-review session, reported 06:30-06:32 UTC filing | the filed records #65/#66 |
+| The options surface's own navigation sound (the 3.x-carried designed move sound, excluded in §2: `inc_value()`, `update_buttons()` `sfx()` calls) | code | `scenes/menus/options/options_menu.gd` (`inc_value`, `update_buttons`) | read + grep, trunk `912b137`, 2026-12-09 |
+| Session observation (sounds on scroll, both surfaces) | session evidence | 2026-12-09 live dev-review session, reported 06:30-06:32 UTC filing | the filed records #65/#66 |
 
 ## 8. Cost Frame
 
