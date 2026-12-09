@@ -1,0 +1,34 @@
+spec:
+  - round: 1
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da4b2dea8ffe3IIfmxBBEf2cag)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified — requirements touch only mukunum-akisuwok-mayuk/ files; filing home is that repo's store)"
+    findings:
+      - class: "gap analysis (unchanged behavior at risk with no preserving criterion)"
+        finding: "the delivered-look invariant (the #49/#52 accepted normal/focus rendering preserved) was stated in Approach/Design Decisions/Not Included but no criterion or instrument verified it; SC-1/SC-2 measure state-equality only and pass under any equalization direction, including ones that change the delivered normal/focus rendering"
+        remediation: "R-3 added (the delivered normal/focus row content persists content-preserved as delivered on trunk 5d57014) with SC-3, a content-preservation structural instrument against the git-pinned delivered passage; the Approach's equalization direction pinned to the bare-margin state rows; the completion gate extended to SC-3"
+  - round: 2
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da4adaf43ffeOKDuBwfhdOH2p8)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (SC-3's diff could not observe the referenced resource's file content)"
+        finding: "R-3 claimed preservation of the referenced stylebox resources including the focus-bar file the focus look lives in, but SC-3's instrument diffed only the theme file's passage — a content change or resave regeneration of ui/menus/focus-bar-style-box.tres would violate R-3 while SC-3 passed"
+        remediation: "SC-3's criterion and instrument extended per file: the theme-file rows diff AND the full-content diff of ui/menus/focus-bar-style-box.tres against its 5d57014 state, engine-regenerated resaves counting as content deltas; the SC-3 cost frame row extended to the per-file pair"
+  - round: 3
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da4a67ca4ffemfyMklFm7pomsV)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (current-state assertion contradicted by the code it describes)"
+        finding: "the Edge Cases all-ten-slots-disabled row claimed the state renders pre-transition in _ready() and that an SC-2 capture sets it up — the delivered code contradicts it: update_buttons() in _ready() enables exactly one slot before any frame renders, so the all-disabled state never renders and no SC-2 capture exercises it"
+        remediation: "the row restated to the delivered flow — the all-disabled state exists only as the stored .tscn default, never renders (the window closes pre-render), and no separate instrument exercises it"
+  - round: 4
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da4a222b2ffed8vAk7nEHkQayI)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings: []
