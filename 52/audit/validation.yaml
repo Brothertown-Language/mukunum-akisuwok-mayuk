@@ -161,3 +161,36 @@ spec:
         finding: "R-2/SC-2 gated a zero theme_override_font_sizes class over game-owned .tscn while #50's R-2 designed instance-override row (the entry TitleLabel font_size 128 against the consumed base scene's own 48-carrier) is a point deliverable and the delivered trunk carries exactly that one row (verified live 2026-12-08, scenes/menus/main_menu/main_menu.tscn) - the gate as written fails the chain the point itself delivered"
         remediation: "R-2 restated: the font-carrier and outline classes gate zero, the size-carrier class gates exactly-one at the designed site; SC-2's criterion and instrument carry the exactly-one leg (the designed row's sole site asserted, no secondary carrier row); the KDD's quoted shorthand harmonized to the unquoted gate names"
     outcome: "revised in place; confirming fresh-context round next"
+  - round: 13
+    date: "2026-12-09"
+    reviewer: "fresh-context subagent (ses_da6fa9306ffe0XTzVyCse2MKpo)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "mis-scoped revision, shape (a) — a stale reference to the superseded literal in a passage outside the delta"
+        finding: "section 1 Approach Chosen still required zero per-node font/size/outline-stylebox rows in game-owned surfaces - the superseded blanket-zero form while the revised R-2/SC-2 gate exactly-one (the live tree: exactly one theme_override_font_sizes row, the designed TitleLabel carrier)"
+        remediation: "the Approach sentence carries the R-2 form in the round-14 delta"
+      - class: "mis-scoped revision, shape (b) — a within-artifact consumer missing from the enumerated consumer set"
+        finding: "section 1 Problem Statement's display-contract element 'the whole tree carrying zero per-node font overrides' predates the revised exactly-one gate - a consumer of the touched content not enumerated in round 12"
+        remediation: "the Problem Statement element carries the R-2 definition in the round-14 delta"
+    adjudicated_not_findings:
+      - "the docs-source row's checker-needle line locator (states lines 6/53/54, the current file reads 6/60/61) — the scoping identifies the guard content by literal, the row's factual substance live-true, no requirement reads those line numbers"
+  - round: 14
+    date: "2026-12-09"
+    reviewer: "directing-agent revision (round-13 mis-scoping findings, the two section-1 summaries)"
+    revision_scoping:
+      verdict: "targeted-delta"
+      note: "round 12's consumer enumeration completed per the round-13 findings; verdict unchanged (no layout restructuring)"
+      consumers:
+        - "R-2 (the touched requirement's override-gate clause; revised round 12)"
+        - "SC-2 (the touched criterion row; revised round 12)"
+        - "section 1 KDD's gate-scope sentence naming the override-gate shorthand (harmonized round 12)"
+        - "section 1 Problem Statement's display-contract element (completed by this delta)"
+        - "section 1 Approach Chosen's whole-tree-gate sentence (completed by this delta)"
+        - "section 8 cost frame SC-2 row (consumer verified accurate under the exactly-one form; untouched)"
+        - "section 6 traceability R-2|SC-2 row (mapping unchanged, verified; untouched)"
+    findings:
+      - class: "mis-scoped revision remediation (the round-13 findings' both shapes, same delta)"
+        finding: "the two section-1 summaries carried the superseded blanket-zero framing the round-12 delta missed"
+        remediation: "Problem Statement's contract element points at R-2's per-node-override end state (the sanctioned TitleLabel carrier standing); Approach's gate summary carries the R-2 form; no second zero-override literal survives (verified by sweep)"
+    outcome: "revised in place; confirming fresh-context round next"
