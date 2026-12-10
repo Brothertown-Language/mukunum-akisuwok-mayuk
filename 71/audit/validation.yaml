@@ -191,3 +191,9 @@ spec:
           reject the alternative; 4.8-stable verified as current upstream stable (release page + tag census); the
           delta described as real, documented, and scoped — carried by the research card and absorbed by this
           spec's pin bump, reference sweep, and post-flight remediation survey.
+  - round: 8
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9dde7a5dffeCILw9hQUntWmz5)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs verified; reviewer's own instrument exercise — SC-6's sweep over the tracked tree decidable, every hit disposible through the four buckets; all five AGENTS.md statement rows, the card citations, the runner surfaces, and both-direction traceability verified)"
+    findings: []
