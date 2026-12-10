@@ -86,3 +86,53 @@ spec:
           never a sweep target), and R-4's further-surface clause restated to repo-owned surfaces only, with the
           instrument's exception classes governing the sweep's adjudication — the two instructions now agree: the
           sweep flags, the class dismisses, and excluded content stays as-is.
+    structural_reevaluation:
+      triggered_by: "the count trigger — this remediation is the artifact's fifth revision (rounds 1-4 each remediated findings)"
+      outcome: "Sound"
+      grounds: >-
+        Examined at minimum: repo boundaries (single repo — every requirement path under
+        Brothertown-Language/mukunum-akisuwok-mayuk); separation of concerns (all five rounds' findings landed in
+        two SCs' instrument precision, never in the artifact's shape); atomic decomposition (R-1..R-9 / SC-1..SC-14
+        remain single-criterion); fatness (proportionate to the three named work stages — upgrade, sweep, survey);
+        intent wording/reachability (the intent statement and criteria set have not churned — each round's defects
+        were instrument-observation gaps, remediated in place). Verdict: the artifact's structure stands; the loop
+        resumes on the unchanged-shape artifact.
+  - round: 5
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9dec8ef4ffe3Q4sePQn5I9B3y)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (SC-6 exception set vs its own bare-form hits — app-source annotation)"
+        finding: >-
+          The bare-4.7 form hit mukunum-akisuwok-mayuk/main/Main.gd line 83 (an app-code comment: "the 4.7 Key enum
+          drops the name") — not a stale pin statement, covered by no enumerated exception class, outside R-4's
+          surfaces and Not Included's exclusions — making "non-excepted hits fail" un-passable without an
+          unlicensed app-code edit.
+        remediation: >-
+          SC-6's instrument rewritten to an explicit four-bucket disposal: swept exclusions (text-only rule —
+          binary media excluded by file type; the Not Included exclusions never sweep targets), enumerated
+          exception classes, the non-statement adjudication (a hit that is not an engine-version/pin statement as
+          current fact — e.g. a code comment's historical annotation — disposed with its recorded ground), and the
+          stale-statement FAIL; pass = every hit disposed, none failing.
+      - class: "incapable instrument (SC-6 pattern set vs vendored binary assets)"
+        finding: >-
+          The exhaustive tracked-file sweep also matched vendored media binaries (explosion 3.png,
+          George_Ellinas_-_Pulse...mp3 carry bare-4.7 byte sequences) — outside the addon-content exception,
+          unstateable, and tool-dependent in detection (GNU grep lists binary matches, ripgrep skips them) — no
+          decidable pass state either way.
+        remediation: >-
+          The sweep's target-set rule made text-only: binary media excluded by file type (never pattern-greppable,
+          never version-editable), and the Not Included exclusions named as never sweep targets
+          (mukunum-akisuwok-mayuk/addons/, media/asset binaries, .tools/).
+      - class: "incapable instrument (SC-5's first leg — the runner discards the import-pass console)"
+        finding: >-
+          SC-5 bound the isolated-copy import pass's ERROR-class output to "the captured suite-run console", but
+          the committed runner silences that pass entirely (run-tests.sh line 165: --import --path . > /dev/null
+          2>&1) and surfaces only its exit status — the instrument could not observe the console content the
+          criterion named; the boot-console leg observes a different pass than the criterion's named object.
+        remediation: >-
+          SC-5's criterion and instrument restated honestly: leg one is the import pass's EXIT STATUS (the
+          runner's decidable surface — the exit state plus its loud "headless import pass failed" failure line);
+          leg two is the live editor boot's console on the working tree; R-3's import-clean clause names both
+          observation surfaces; the remote body's SC-5 row reconciled.
