@@ -40,3 +40,30 @@ spec:
           verification greps, and each research-card-mapped topic doc's per-item delta grep; R-5 gained the concrete
           touching-mapping source (the store research card naming the audio/ui/rendering/animation candidates,
           refined at implementation) so the per-topic clause's observability is per-item, not presence-generic.
+  - round: 3
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9df66b94ffecXLTmLYm8GULW6)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "incapable instrument (SC-6 — the bare-4.7 statement shape)"
+        finding: >-
+          SC-6's six-enumerated-form pattern set could not observe the bare-4.7 statement shape the tracked tree
+          verifiably contains (witness: scripts/check_engine_reference.py line 18's docstring row "the doc states the
+          engine version it documents (4.7)" — matching none of the six forms, absent from R-4's enumerated rows, and
+          invisible to SC-9's token-plus-exit read), so a repo-wide stale version statement could survive every stated
+          check while the criterion ("no stale pin statement outside the exception classes") passed.
+        remediation: >-
+          SC-6's instrument extended with the bare-4.7 form (a 4.7 that is not part of a 4.7.x/4.7.n version string),
+          every bare-form hit flowing through the same exception-class adjudication (dated lineage and point-release
+          rows, migration-guide-history URL rows, dated citation rows, delivered-ticket titles); R-4's
+          historical-references parenthetical aligned to the same exception-class set.
+      - class: "cross-reference sufficiency (fabricated-claims shape — the cost frame)"
+        finding: >-
+          The SC-1/SC-2 cost frame row stated "(a ~140-150 MB download)" while the artifact's own cited verification
+          carries the real zip size — 66,987,858 bytes (~67 MB, the research card and the section-7 Linux editor zip
+          row); ~140 MB is the extracted binary's on-disk size class (measured 144,186,224 bytes for the current
+          .godotengine binary; the directory doc's table states ~140 MB) — the economics statement misstated the
+          download against the spec's own source.
+        remediation: >-
+          The cost frame row restated: "(a ~67 MB zip download; the extracted editor binary lands ~140 MB on disk)".
