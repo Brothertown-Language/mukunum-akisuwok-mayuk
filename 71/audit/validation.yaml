@@ -1,0 +1,21 @@
+spec:
+  - round: 1
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9dfe0df7ffeT5d0xtiFoco3dw)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope containment: requirements touch only this repo's files, resolved via the session path routing; home containment: filed at .issues/71/, record open, remote_url resolves to the same repo's tracker #71)"
+    findings:
+      - class: "blast radius (incomplete documentation sweep enumeration)"
+        finding: >-
+          R-4's enumerated sweep set and SC-6/SC-7/SC-3's instruments named only the root/project/docs/scripts AGENTS.md
+          rows, missing the tracked .godotengine/AGENTS.md — the vendored-binary home's guidance file stating the pin
+          (lines 3-4: vendored Godot 4.7-stable binary, Godot_v4.7-stable_linux.x86_64) and the tri-point row; a
+          surviving stale pin statement there would pass every enumerated-set instrument unchecked while R-4 was
+          violated.
+        remediation: >-
+          .godotengine/AGENTS.md added to R-4's enumerated set; SC-6's instrument converted to an exhaustive tracked-file
+          sweep (git ls-files, no directory subset) with the exception-class adjudication, so the enumeration cannot go
+          silently stale again; SC-7's positive-side set is the R-4 enumeration plus any surface the SC-6 exhaustive
+          sweep names at implementation time, and SC-3's stale-side instrument likewise sweeps all tracked files with
+          adjudication. The authoring session's own exhaustive git ls-files grep confirmed .godotengine/AGENTS.md was
+          the only missed surface among all tracked pattern hits.
