@@ -19,3 +19,24 @@ spec:
           sweep names at implementation time, and SC-3's stale-side instrument likewise sweeps all tracked files with
           adjudication. The authoring session's own exhaustive git ls-files grep confirmed .godotengine/AGENTS.md was
           the only missed surface among all tracked pattern hits.
+  - round: 2
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9dfa5c8fffe0z4xadfVrNY08F)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified; independent git ls-files sweeps confirmed the round-1 remediation's exhaustiveness claim)"
+    findings:
+      - class: "incapable instrument (SC-8)"
+        finding: >-
+          SC-8's instrument grepped for URL citations, Last-verified rows, and header targets only, but three
+          named VERSION.md sub-deliverables carry none of those markers — the 4.8 lineage-table row, the updated
+          post-cutoff/knowledge-gap window statement, and the updated point-release/current-stable rows — and the
+          SC-9 structural check reads only each doc's first 10 header lines, so the same sub-deliverables could
+          stay stale while every stated instrument passed; the per-topic affected-sections clause of R-5 was
+          likewise observable only through presence greps rather than the content the delta names.
+        remediation: >-
+          SC-8's criterion and instrument rewritten to per-item, fact-decidable greps over each sub-deliverable:
+          the 4.8 lineage-table row, the header-block current-stable 4.8 form, the Point-releases line's
+          delivered-lineage restatement, the knowledge-gap window's 4.8 span, the two delta sections' URL-plus-dated
+          verification greps, and each research-card-mapped topic doc's per-item delta grep; R-5 gained the concrete
+          touching-mapping source (the store research card naming the audio/ui/rendering/animation candidates,
+          refined at implementation) so the per-topic clause's observability is per-item, not presence-generic.
