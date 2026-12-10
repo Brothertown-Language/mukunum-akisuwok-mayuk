@@ -115,4 +115,30 @@ gaps:
     No gdUnit4 release claims 4.8-stable support (only the 4.8-rc2 CI row); the runner's 4.8 suite run must witness
     the vendored addon's behavior live.
 
+repo_surface_mapping:
+  derived: "2026-12-10, mapped from this card's findings above; each target is the module doc whose subsystem carries the item's API surface (docs/engine-reference/modules/*) — strengths stated honestly"
+  audio.md: >-
+    STRONG — the Audio findings' whole sweep: _get_stream_name deprecated (GH-120242), stream data-length accessors
+    removed in favor of vector size (GH-118870), AudioStreamMP3::clear_data() removed (GH-120944), Limiter dropped
+    from the effect list (GH-120271), AudioDriverPulseAudio fixes (GH-120352, GH-125333) land in modules/audio.md
+    (deprecated-apis rows + breaking-changes rows).
+  ui.md: >-
+    STRONG — SpinBox prefix/suffix deprecated for the Format property (GH-103998), theme sound items +
+    Control.play_theme_sound() (GH-111455/GH-123867), BaseButton Click Margin constant (GH-116763),
+    Slider/ScrollBar/FoldableContainer icon-size items (GH-119490/GH-119990/GH-120141), ItemList/ScrollContainer
+    scroll-margin items (GH-121480/GH-121913), theme-file rounding + ThemeDB-sourced defaults (GH-115070/GH-123725)
+    land in modules/ui.md.
+  animation.md: >-
+    STRONG — BoneSpreader3D renamed BoneSpaceAdjuster3D (GH-122888) and AnimationNodeBlendSpace2D property triangles
+    removed (GH-121318) land in modules/animation.md.
+  rendering.md: >-
+    MODERATE — depth-buffer resolution change (GH-124378) is the strongest rendering-relevant item; the
+    multi-bounce-occlusion and gui auto-focus defaults are new-project-only (existing projects keep stored
+    settings), so their topic impact may be a note, not a content change.
+  input.md: >-
+    WEAK — the joypad-unfocused-input default is new-project-only (GH-120399); candidate only, likely a note.
+  version_rows: >-
+    Every topic doc's header version statement, Last-verified row, and README/VERSION pin rows sweep regardless of
+    delta touch (the check script's structural gate).
+
 🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
