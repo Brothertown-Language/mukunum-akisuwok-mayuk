@@ -1,0 +1,118 @@
+topic: Godot 4.8-stable upgrade facts and the 4.7→4.8 delta relevant to this repo (engine pin bump + docs sweep candidate)
+date: "2026-12-10"
+trigger: >-
+  authoring of the Godot 4.8-stable environment-upgrade spec (this store, engine-pin bump + documentation sweep
+  + post-flight remediation survey) — the delta facts the reference tree's broken-changes/deprecated-apis sweeps
+  and the post-flight static scan derive from (upstream sources, never training data)
+verified_against: >-
+  https://github.com/godotengine/godot/releases/tag/4.8-stable (REST release object + 34-asset list + full editor-zip
+  download with local hash recompute), https://godotengine.org/releases/4.8/ (fetched, title "Godot 4.8 Release /
+  Putting all the pieces together!"), https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html
+  ("Upgrading from Godot 4.7 to Godot 4.8", fetched in full; path confirmed via the Migrating index),
+  https://raw.githubusercontent.com/godotengine/godot/4.8-stable/CHANGELOG.md (fetched, 2119 lines, "## 4.8 - 2026-12-10"),
+  GitHub-MCP-Native releases/README/release notes + issue listing through #79 (research sub-agent ses_d9e04a00fffcSELesRcO474HwA)
+
+findings:
+  - fact: >-
+      Godot 4.8-stable released 2026-12-10 (tag 4.8-stable, commit 6b1d9928daae3867beddb1110a99468b4b09cf34, published
+      19:16:23Z); release notes https://godotengine.org/releases/4.8/ ; curated changelog
+      https://github.com/godotengine/godot/blob/4.8-stable/CHANGELOG.md . Maintenance releases 4.7.1 (2026-07-14) and
+      4.7.2 (2026-08-18) sit between 4.7.0 and 4.8.0 (tag census via ls-remote: exactly 4.7-stable, 4.7.1-stable,
+      4.7.2-stable, 4.8-stable; no other 4.7.*/4.8 pre-release tags).
+    confidence: high
+    source: https://github.com/godotengine/godot/releases/tag/4.8-stable ; https://godotengine.org/releases/4.8/
+  - fact: >-
+      Linux editor asset Godot_v4.8-stable_linux.x86_64.zip (66,987,858 bytes); sha256
+      df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893 — declared in the GitHub API asset digest field
+      and recomputed from the full download (match); sha512 in SHA512-SUMS.txt likewise match. No per-asset .sha256
+      sidecar ships for the editor zip (only the source tarball carries one).
+    confidence: high
+    source: https://github.com/godotengine/godot/releases/tag/4.8-stable
+  - fact: >-
+      4.7→4.8 GDScript-incompatible items (migration guide): Image.compress/compress_from_channels parameter
+      astc_format renamed profile (GH-115003, GDScript ❌); ScriptEditor inheritance PanelContainer → EditorDock
+      (GH-113051); GDScriptTextDocument never-implemented stubs codeLens/colorPresentation/foldingRange removed
+      (GH-114533); AnimationNodeBlendSpace2D property triangles removed (GH-121318, GDScript ✔ / C# ❌);
+      DisplayServer.orientation_changed param int → DisplayServer.SensorOrientation (GDScript ✔, C# ❌, GH-121895).
+      Widening-only optional-param additions: DisplayServer.get_display_cutouts/get_display_safe_area,
+      Image.generate_mipmaps, RenderingDevice.texture_create_shared_from_slice, Skeleton3D.reset_bone_pose(+_s),
+      OpenXRSpatialEntityExtension.create_spatial_context.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html
+  - fact: >-
+      4.7→4.8 behavior changes (migration guide + changelog): GDScript now disallows a script inheriting from its own
+      inner class (GH-121171); ClassDB.can_instantiate no longer considers global class script names — use
+      ProjectSettings.get_global_class_list (GH-123379); undocumented Node3D._enter_world/_exit_world callbacks removed
+      — use NOTIFICATION_ENTER_WORLD/EXIT_WORLD (GH-111504); GDExtension classes may not shadow superclass members
+      (GH-122751); Array 'method' parameter renamed 'callable' in many Array methods (GH-121426); String.format
+      nested-Array usage deprecated (GH-86929); OS.RenderingDriver enum deprecated (GH-121465); audio streams removed
+      data-length accessors in favor of vector size (GH-118870) with AudioStreamMP3.clear_data() removed (GH-120944),
+      _get_stream_name deprecated (GH-120242), Limiter dropped from the effect list (GH-120271); SpinBox prefix/suffix
+      deprecated in favor of a Format property (GH-103998); editor main screens are now docks and
+      EditorInterface.get_editor_main_screen is deprecated (GH-113051); depth buffer resolves after the transparent
+      pass only when access_resolved_depth is true (GH-124378); BoneSpreader3D renamed BoneSpaceAdjuster3D
+      (GH-122888); Script::is_valid renamed is_script_valid (GH-120978).
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html
+  - fact: >-
+      Theme items: NO theme-item rename is stated by the migration guide and every theme line in the 4.8 changelog
+      section is additive or a fix (theme sound items + Control.play_theme_sound, BaseButton Click Margin constant,
+      Slider/ScrollBar/FoldableContainer icon size items, ItemList/ScrollContainer scroll-margin items, ThemeDB
+      sourced defaults, rounding in theme files) — a stated-absence record, not a positive listing: the repo's
+      current Button font_*_color-class 4.x theme rows have no stated rename.
+    confidence: high (stated-absence)
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html
+  - fact: >-
+      Headless/audio/CLI: NO CLI flag changes stated in the migration guide or changelog (the editor's
+      --headless and --audio-driver surface unchanged); changelog carries only fixes — headless-mode detection
+      (GH-121403), AudioDriverPulseAudio mutex unlock (GH-120352), PulseAudio input-latency reduction (GH-125333).
+      Display scaling: new ui_toggle_fullscreen default action (Alt+Enter) behind a new project setting
+      (GH-39708); the embedded game view becomes the DEFAULT only for newly created projects (GH-120736) —
+      existing projects keep their stored preference; no DPI/scaling default-value change stated.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html
+  - fact: >-
+      project/config and resources: no config_version/features-string change stated anywhere in the 4.8 changelog
+      section or migration guide (grep-checked); .uid sidecars carry no format change (sole item: a UID cache
+      copy fix during scan, GH-123024). But text resources (.tscn/.tres) now write Object variants with
+      newline-separated properties (GH-92102) — editor-resaved files churn as whole-object rewrites, and 4.8 offers
+      its Project Upgrade Tool from the Project Manager explicitly to avoid unexpected version-control changes
+      (GH-119466). Consequence for this repo: first 4.8 editor sessions resave bigger diffs; tracked-file
+      dispositions ride the project AGENTS.md regeneration rule.
+    confidence: high
+    source: https://github.com/godotengine/godot/blob/4.8-stable/CHANGELOG.md ; https://godotengine.org/releases/4.8/
+  - fact: >-
+      gdmcp (Godot-MCP-Native): v1.0.8 (published 2026-07-26) is the newest release and no surface (README badge "Godot
+      4.x", requirements "Godot Engine 4.x (recommended 4.5 or higher)", release notes, issues through #79, commits
+      through 2026-08-03) states 4.8 support; no release names a minimum gdmcp version supporting 4.8. The
+      migration guide's main-screens-are-now-docks change (GH-113051) is the stated engine change bearing on editor
+      plugins; whether the MCP dock is affected is stated nowhere.
+    confidence: high for the statements; open question on actual 4.8 behavior
+    source: https://github.com/yurineko73/Godot-MCP-Native/releases
+  - fact: >-
+      gdUnit4: upstream has moved (canonical: godot-gdunit-labs/gdUnit4; mike schulze's repo redirects); newest
+      release V6.2.3 (2026-11-01); NO release states Godot 4.8-stable compatibility as of 2026-12-10 — closest
+      evidence is upstream CI's 4.8-rc2 matrix row (PR #1564 merged 2026-12-09; live ci-pr.yml matrix: 4.7/4.7.2
+      stable + 4.8 rc2 include).
+    confidence: high for the statements; open question on actual 4.8-stable behavior
+    source: https://github.com/godot-gdunit-labs/gdUnit4/releases
+  - fact: >-
+      Changed defaults apply to NEWLY-CREATED projects only (the migration guide states this): Balloon auto-focus
+      strategy, joypad input ignored on unfocused windows, multi-bounce-occlusion rendering enabled — existing
+      projects keep their stored settings; the repo's project files are unaffected unless an implementer adopts a
+      new default deliberately.
+    confidence: high
+    source: https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html
+
+gaps:
+  - >-
+    No upstream surface states the config_version/features migration for 4.8 (changelog-wide grep of the 4.8 section
+    and the migration guide: zero hits); the repo's tri-point convention carries the features-row update itself.
+  - >-
+    No surface states whether gdmcp v1.0.8 runs against a 4.8 editor, or which release would; v1.0.8 predates 4.8 by
+    ~4.5 months and upstream has been quiet since 2026-08-03 — R-7's connection probe must witness this live.
+  - >-
+    No gdUnit4 release claims 4.8-stable support (only the 4.8-rc2 CI row); the runner's 4.8 suite run must witness
+    the vendored addon's behavior live.
+
+🤖 Co-authored with AI: OpenCode (ollama-cloud/glm-5.3-flash)
