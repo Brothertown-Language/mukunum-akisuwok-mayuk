@@ -67,3 +67,22 @@ spec:
           download against the spec's own source.
         remediation: >-
           The cost frame row restated: "(a ~67 MB zip download; the extracted editor binary lands ~140 MB on disk)".
+  - round: 4
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9df01fb1ffe8j1M1L9Ik2eAm7)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified; reviewer's own exhaustive git ls-files sweep over 2758 tracked files confirmed the SC-6 pattern coverage and adjudicated the mp3 and Main.gd:83 hits through the spec's own scope words)"
+    findings:
+      - class: "internal contradiction (ambiguous adjudication in SC-6 vs the Not Included exclusion)"
+        finding: >-
+          SC-6's exhaustive tracked-file sweep with a closed five-class exception list hit
+          mukunum-akisuwok-mayuk/addons/maaacks_game_template/README.md line 2 ("For Godot 4.7 (4.3+ compatible)")
+          — bare-4.7, tracked, covered by no enumerated class — while the spec's Not Included section excludes
+          exactly that content and directs it stays as-is; the artifact gave two unreconcilable instructions on one
+          surface (edit excluded content to pass SC-6, or leave it per Not Included and fail SC-6), resolving
+          neither.
+        remediation: >-
+          SC-6's exception classes gained the vendored upstream addon content class (the Not Included exclusion —
+          never a sweep target), and R-4's further-surface clause restated to repo-owned surfaces only, with the
+          instrument's exception classes governing the sweep's adjudication — the two instructions now agree: the
+          sweep flags, the class dismisses, and excluded content stays as-is.
