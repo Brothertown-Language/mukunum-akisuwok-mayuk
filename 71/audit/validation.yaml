@@ -136,3 +136,31 @@ spec:
           runner's decidable surface — the exit state plus its loud "headless import pass failed" failure line);
           leg two is the live editor boot's console on the working tree; R-3's import-clean clause names both
           observation surfaces; the remote body's SC-5 row reconciled.
+    structural_reevaluation:
+      triggered_by: "the count trigger — standing condition after the fifth revision; re-examined at the sixth"
+      outcome: "Sound"
+      grounds: >-
+        Re-examined at the six factors: repo boundaries unchanged (single repo); concerns separable (the sixth
+        round's finding was a citation-attribution mismatch between R-5/SC-8 and the research card's carried
+        content — remediated by recording the derivation into the card and restating the citation, never a shape
+        change); decomposition and fatness unchanged and proportionate; intent wording/reachability untouched.
+        Verdict: Sound — the loop resumes on the unchanged-shape artifact.
+  - round: 6
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9de72ff4ffeGgej8YEodWtvX6)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "fabricated claims (cross-reference sufficiency — the R-5/SC-8 mapping citation)"
+        finding: >-
+          R-5 asserted the touching-mapping derives from "the store's research card for this work (which names the
+          audio, ui, rendering, and animation candidates)" and SC-8 keyed its topic-doc branch on
+          "each research-card-mapped topic doc" — but the cited card carried only the raw delta facts and nowhere
+          named topic-doc mapping candidates, so the spec attributed post-implementation derivation content to a
+          source that did not carry it.
+        remediation: >-
+          The card gained the repo_surface_mapping record (the derivation recorded with its grounds and honestly
+          stated strengths — audio/ui/animation STRONG, rendering MODERATE, input WEAK, plus the every-doc version
+          sweep), and the spec restated both consumers to what the card carries (R-5 and SC-8 now cite the card's
+          repo_surface_mapping record; a Documentation Sources row added for the card); the remote body's R-5
+          bullet reconciled.
