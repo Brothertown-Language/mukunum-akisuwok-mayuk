@@ -164,3 +164,30 @@ spec:
           sweep), and the spec restated both consumers to what the card carries (R-5 and SC-8 now cite the card's
           repo_surface_mapping record; a Documentation Sources row added for the card); the remote body's R-5
           bullet reconciled.
+    structural_reevaluation:
+      triggered_by: "the count trigger — standing condition after the fifth revision; re-examined at the seventh"
+      outcome: "Sound"
+      grounds: >-
+        Re-examined at the six factors: boundaries unchanged; the seventh round's finding was a single
+        over-asserted characterization clause in the Alternatives section (unsupported by the cited sources) — a
+        citation-wording remediation, never a shape change; decomposition, fatness, and intent untouched. Verdict:
+        Sound — the loop resumes on the unchanged-shape artifact.
+  - round: 7
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9de2d188ffenjBr6BDU2X7zwP)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified); SC-6's instrument exercised over the tree by the reviewer (~56 explicit + ~140 bare-form hits all mechanically disposable through the four buckets)"
+    findings:
+      - class: "cross-reference sufficiency (fabricated-claims shape — the Alternatives compatibility characterization)"
+        finding: >-
+          The Stay-on-4.7.x alternative asserted "4.8-stable is a compatibility-preserving feature release ...
+          (verified live 2026-12-10)" while the spec's own cited record carries the opposite facts — the research
+          card's GDScript-incompatible rename list (astc_format→profile, ScriptEditor EditorDock, inner-class
+          restriction, Node3D._enter_world/_exit_world removal) and the spec's own R-5/R-8(e) mandate scanning for
+          4.8-removed/renamed API surface; the verified part (existence, date, current-stable) was not what the
+          compatibility clause asserted.
+        remediation: >-
+          The clause restated to what the record supports: the directive and the pin's own stability definition
+          reject the alternative; 4.8-stable verified as current upstream stable (release page + tag census); the
+          delta described as real, documented, and scoped — carried by the research card and absorbed by this
+          spec's pin bump, reference sweep, and post-flight remediation survey.
