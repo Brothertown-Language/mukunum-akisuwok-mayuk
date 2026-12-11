@@ -1,0 +1,7 @@
+date: 2026-12-11T00:43:15Z UTC
+branch: feature/71-godot-4.8-upgrade @ 4f59a4f
+
+executed: bash scripts/provision-godot.sh  (exit 0)
+godot: provisioned at .godotengine/Godot_v4.8-stable_linux.x86_64
+
+binary --version: 4.8.stable.official.6b1d9928d
