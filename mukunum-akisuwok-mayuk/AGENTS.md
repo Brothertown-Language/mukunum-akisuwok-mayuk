@@ -6,10 +6,10 @@ gdmcp authoring mandate) govern here.
 
 ## What this is
 
-The Godot 4.7+ game project — the port of the NumbersMaze's 3.x project onto
-this repo's 4.7 baseline (port history and phase state:
+The Godot 4.8+ game project — the port of the NumbersMaze's 3.x project onto
+this repo's 4.8 baseline (port history and phase state:
 [../docs/migration/roadmap.md](../docs/migration/roadmap.md)).
-`project.godot`: `config_version=5`, features `("4.7")`, main scene
+`project.godot`: `config_version=5`, features `("4.8")`, main scene
 `scenes/menus/main_menu/main_menu.tscn`, autoload `MCPRuntimeProbe`
 (the MCP runtime probe the harness expects).
 

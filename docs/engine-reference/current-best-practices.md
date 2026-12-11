@@ -1,6 +1,6 @@
 # Godot — Current Best Practices
 
-**Documented version: Godot 4.7+** | Last verified: 2026-12-05
+**Documented version: Godot 4.8+** | Last verified: 2026-12-11 (no 4.8 delta items named for this surface — the stated facts are 4.8-stable currency)
 
 Practices that are **new or changed** since agent training data (~4.3).
 This supplements (not replaces) the agent's built-in knowledge. Original

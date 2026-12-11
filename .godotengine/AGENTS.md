@@ -1,7 +1,7 @@
 # AGENTS.md — `.godotengine/` (vendored engine binary home)
 
-This directory holds the vendored Godot 4.7-stable binary
-(`Godot_v4.7-stable_linux.x86_64`). Nothing here is hand-configured.
+This directory holds the vendored Godot 4.8-stable binary
+(`Godot_v4.8-stable_linux.x86_64`). Nothing here is hand-configured.
 
 - **Provisioning is idempotent and scripted**: `bash
   scripts/provision-godot.sh` (repo root) installs/repairs this home — a

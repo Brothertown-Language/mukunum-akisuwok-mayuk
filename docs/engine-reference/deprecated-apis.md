@@ -1,10 +1,12 @@
 # Godot — Deprecated APIs
 
-**Documented version: Godot 4.7+** | Last verified: 2026-12-05
+**Documented version: Godot 4.8+** | Last verified: 2026-12-11
 
 If an agent suggests any API in the "Deprecated" column, it MUST be replaced
 with the "Use Instead" column. Original curation citing upstream sources —
-each 4.7-era entry names its upstream citation.
+each 4.7-era entry names its upstream citation; the 4.8 entries cite the
+[4.7→4.8 migration guide](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html)
+(verified live 2026-12-10).
 
 ## Nodes & Classes
 
@@ -32,6 +34,11 @@ each 4.7-era entry names its upstream citation.
 | `AudioEffectSpectrumAnalyzer.tap_back_pos` | (no replacement) | 4.7 | Property removed (GH-114355). |
 | `Object.is_class("...")` with a String literal | StringName comparison (`is_class(&"Name")` semantics) | 4.7 | Parameter type widened to `StringName` (GH-118582). |
 | `TabContainer.all_tabs_in_front` | (no effect) | 4.7 | Property is now useless (GH-118623). |
+| `AudioStreamMP3._get_stream_name` / stream `_get_stream_name` overrides | Stream `resource_name` / the stream's own name property | 4.8 | Deprecated (GH-120242). |
+| `SpinBox.prefix` / `SpinBox.suffix` | The SpinBox `Format` property | 4.8 | Deprecated in favor of the format property (GH-103998). |
+| `EditorInterface.get_editor_main_screen` | Dock-based editor surface (`EditorDock`) | 4.8 | Editor main screens are now docks (GH-113051). |
+| `OS.RenderingDriver` enum | The driver-name StringNames / the drivers' current API | 4.8 | Deprecated (GH-121465). |
+| `String.format` with a nested Array argument | Flat format arrays or explicit per-element formatting | 4.8 | Nested-Array usage deprecated (GH-86929). |
 
 ## GDExtension (C++ extension API)
 

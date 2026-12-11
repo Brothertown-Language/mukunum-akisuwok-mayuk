@@ -1,21 +1,21 @@
-# Godot 3.x→4.7+ conversion — migration roadmap
+# Godot 3.x→4.8+ conversion — migration roadmap
 
 The Cherokee Numbers Maze port's **design of record**: the conversion from the
 Godot 3.x source (`NumbersMaze.godot`, read-only sibling; its files are inputs,
-never edits) to Godot 4.7+ code inside `mukunum-akisuwok-mayuk/`, decomposed
+never edits) to Godot 4.8+ code inside `mukunum-akisuwok-mayuk/`, decomposed
 into spec'ed phases so no session swallows the corpus. Tickets own
 authorization and completion; this document designs the sequence. Companion
 derived views: the issue store's own `.issues/` records and the root
 `ROADMAP.md` staged-work ladder.
 
-Evidence base: the live-verified 4.7 API dossier — research card
+Evidence base: the live-verified 4.7 API dossier (historical, delivered at the port's 4.7 generation) — research card
 `godot-3to4-migration-20261202.yaml` in the issue store's `research-cards/`
 (on the repo's `issues-data` store branch; docs stable line = Godot 4.7;
 verified 2026-12-02) — and the 3.x corpus inventory behind port ticket #11.
 
 ## Target state
 
-The game runs as 4.7+ code in `mukunum-akisuwok-mayuk/` on the maaacks template
+The game runs as 4.8+ code in `mukunum-akisuwok-mayuk/` on the maaacks template
 scaffold: a GDScript 2.x corpus with zero 1.x-only surface; the level map
 riding `TileMapLayer` over a rebuilt 4.x TileSet; physics bodies with current
 4.x semantics (no removed `MODE_*`, current contact-signal shapes); menus, HUD
@@ -46,11 +46,11 @@ cycle.
 | P2 | level spine — TileSet rebuild + TileMapLayer migration | #27 (delivered 2026-12-03, PR #29) |
 | P3 | physics + gameplay core loop | #30 (delivered 2026-12-03) |
 | P4 | presentation + template wiring | #33 (delivered 2026-12-04, PR #35) |
-| P5 | harness completion + parity regression | #40 (selected 2026-12-06) |
+| P5 | harness completion + parity regression | #40 (delivered — PR #42 merged 2026-12-06) |
 
 Downstream dependencies recorded by the port's own dependency table: #4
 (baseline + template autoload layer), #3 (gdUnit4 harness surface), #8
-(vendored 4.7-stable binary + CLI), #18 (game-folder naming default — P1's
+(vendored 4.8-stable binary + CLI), #18 (game-folder naming default — P1's
 landing locations inherit its contract).
 
 ### P0 — migration roadmap document (this deliverable)
@@ -163,7 +163,7 @@ rides these surfaces unchanged (the probe's route pin was aligned in #43).
 on current classes: `TileMapLayer` (the `TileMap` deprecation banner is the
 witnessed encounter — ticketed as [BITROT] #23), `max_contacts_reported`,
 current signal signatures, `FontFile`. Deprecated-surface renames ride the
-phase that touches them; where 4.7 still ships a deprecated class, the corpus
+phase that touches them; where 4.8 still ships a deprecated class, the corpus
 never uses it. Every phase spec (P1–P5) carries this mandate as a requirement.
 
 ## Template ownership map
@@ -216,7 +216,11 @@ Markers re-derive from the store on every loop transition (`scripts/check_migrat
 | P2 | delivered | #27 | 2026-12-03 |
 | P3 | delivered | #30 | 2026-12-03 |
 | P4 | delivered | #33 | 2026-12-04 |
-| P5 | selected | #40 | 2026-12-06 |
+| P5 | delivered | #40 | 2026-12-06 |
+
+(Marker derivations cite the merged PRs: P1 #26, P2 #29, P3 #32, P4 #35,
+P5 #42; P0's delivery predates that PR-series record — see the store's
+#24 record.)
 
 ## Updating this roadmap
 

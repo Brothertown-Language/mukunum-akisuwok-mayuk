@@ -8,11 +8,11 @@ flag; this file orients the set and the conventions.
 
 | Script | What it checks/does |
 |---|---|
-| `check_engine_reference.py` | SC instruments for the `docs/engine-reference/` deliverable — entrypoint links (incl. fragments), topic-doc presence, per-doc 4.7+ version statements, prose-under-outline (fence-aware, subtree-scoped stub detection) |
+| `check_engine_reference.py` | SC instruments for the `docs/engine-reference/` deliverable — entrypoint links (incl. fragments), topic-doc presence, per-doc 4.8+ version statements, prose-under-outline (fence-aware, subtree-scoped stub detection) |
 | `check_migration_doc.py` | SC instruments for the conversion roadmap deliverable (`docs/migration/roadmap.md` + root ROADMAP cross-check) |
 | `check_p1_spine.py` | SC instruments for the P1 conversion spine (census compare, porcelain baseline, settings/input-map/format/residue/autoload modes) |
 | `check_p4_presentation.py` | SC instruments for the P4 presentation point |
-| `provision-godot.sh` | idempotent provisioning of the vendored 4.7-stable binary (`.godotengine/`) and the `gdmcp` CLI (`.tools/gdmcp/`) |
+| `provision-godot.sh` | idempotent provisioning of the vendored 4.8-stable binary (`.godotengine/`) and the `gdmcp` CLI (`.tools/gdmcp/`) |
 | `run-tests.sh` | the committed headless gdUnit4 runner — isolated-copy import + suite, reports to `mukunum-akisuwok-mayuk/reports/report_N/` |
 
 ## Conventions (keep them on new instruments)

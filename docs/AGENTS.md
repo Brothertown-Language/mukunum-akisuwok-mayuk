@@ -8,14 +8,14 @@ it governs this tree's surfaces and adds nothing beyond them.
 
 | Surface | What it is | How agents use it |
 |---|---|---|
-| `engine-reference/` | The curated Godot 4.7+ engine reference (#15): entrypoint `README.md`, plus `VERSION.md`, `breaking-changes.md`, `deprecated-apis.md`, `current-best-practices.md`, and `modules/` (8 subsystem notes) | Read the entrypoint README first; consult before suggesting or writing any engine API; edit per the working rules below |
-| `godotengine-directory.md` | The engine provisioning contract: the vendored 4.7-stable binary, the `gdmcp` CLI, and the tri-point version rule | Read before any engine-version, provisioning, or tooling-path work |
-| `migration/roadmap.md` | The 3.x→4.7+ conversion ladder's evergreen record (P1–P5 phase graph, its delivered points and residue) | Consult for porting history, phase sequencing, and the rolling workflow contract |
+| `engine-reference/` | The curated Godot 4.8+ engine reference (#15): entrypoint `README.md`, plus `VERSION.md`, `breaking-changes.md`, `deprecated-apis.md`, `current-best-practices.md`, and `modules/` (8 subsystem notes) | Read the entrypoint README first; consult before suggesting or writing any engine API; edit per the working rules below |
+| `godotengine-directory.md` | The engine provisioning contract: the vendored 4.8-stable binary, the `gdmcp` CLI, and the tri-point version rule | Read before any engine-version, provisioning, or tooling-path work |
+| `migration/roadmap.md` | The 3.x→4.8+ conversion ladder's evergreen record (P1–P5 phase graph, its delivered points and residue) | Consult for porting history, phase sequencing, and the rolling workflow contract |
 
 ## Reference working rules (`engine-reference/`)
 
 - Edits keep the reference's discipline: every topic doc states its
-  engine-version target (4.7+) in its header block, carries a "Last
+  engine-version target (4.8+) in its header block, carries a "Last
   verified" date, keeps `modules/*.md` under 150 lines, and cites the
   upstream source for anything an agent should re-verify — never strip a
   citation to fit a rewrite.

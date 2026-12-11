@@ -1,13 +1,41 @@
 # Godot — Breaking Changes
 
-**Documented version: Godot 4.7+** | Last verified: 2026-12-05
+**Documented version: Godot 4.8+** | Last verified: 2026-12-11
 
 Changes between Godot versions, focused on post-cutoff changes (4.4+).
 Tables organize by version transition; risk reflects how silently an upgrade
-can change behavior. Primary citation for the 4.7 rows: the official
-[4.6→4.7 migration guide](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html).
+can change behavior. Primary citations for the 4.8 rows: the official
+[4.7→4.8 migration guide](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html)
+and the [4.8-stable CHANGELOG](https://github.com/godotengine/godot/blob/4.8-stable/CHANGELOG.md)
+— both fetched and verified 2026-12-10.
 Entry provenance (upstream pull requests) is cited inline — original
 curation, not copied text.
+
+## 4.7 → 4.8 (December 2026 — MEDIUM RISK for this repo)
+
+| Subsystem | Change | Details |
+|-----------|--------|---------|
+| GDScript | `Image.compress` / `compress_from_channels` parameter `astc_format` renamed `profile` | Signature rename — code passing the parameter by name or positionally after other named params must update (GH-115003, GDScript ❌) |
+| GDScript | Many `Array` methods rename their `method` parameter to `callable` | Named-argument callers update (GH-121426) |
+| GDScript | A script can no longer inherit from its own inner class | Compiler-enforced (GH-121171) |
+| Nodes | `Node3D._enter_world` / `_exit_world` undocumented virtual callbacks removed | Use `NOTIFICATION_ENTER_WORLD` / `NOTIFICATION_EXIT_WORLD` (GH-111504) |
+| Core | `ClassDB.can_instantiate` no longer considers global class script names | Use `ProjectSettings.get_global_class_list` (GH-123379) |
+| Audio | Audio-stream data-length accessors removed in favor of vector size | `AudioStreamMP3.clear_data()` removed too (GH-118870, GH-120944) — audio code reading buffered-data length reworks to the vector API |
+| Audio | `Limiter` dropped from the effect list | Effect-chain setups referencing it rework (GH-120271); see `deprecated-apis.md` for the 4.8 deprecation rows |
+| Editor | Main screens are now docks | `EditorInterface.get_editor_main_screen` deprecated (GH-113051); editor-plugin layout reworks |
+| Rendering | Depth buffer resolves after the transparent pass only when `access_resolved_depth` is true | Behavior change (GH-124378) |
+
+Changed defaults in 4.8 apply to **newly created projects only** (the
+migration guide states this; existing projects keep their stored settings):
+balloon auto-focus strategy, joypad input ignored on unfocused windows,
+multi-bounce-occlusion rendering enabled. This repo's project files are
+unaffected unless a new default is adopted deliberately.
+
+Serialization churn (relevant to tracked-file discipline): text resources
+(.tscn/.tres) now write Object variants with newline-separated properties
+(GH-92102) — the first 4.8 editor sessions resave bigger diffs; the 4.8
+Project Upgrade Tool exists in the Project Manager to normalize version-control
+changes (GH-119466).
 
 ## 4.6 → 4.7 (June 2026 — HIGH RISK)
 

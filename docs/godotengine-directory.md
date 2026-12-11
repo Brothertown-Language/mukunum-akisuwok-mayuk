@@ -6,30 +6,30 @@ Provisioned by [`scripts/provision-godot.sh`](../scripts/provision-godot.sh) —
 
 | File | Size (approx) | Description |
 |------|---------------|-------------|
-| `.godotengine/Godot_v4.7-stable_linux.x86_64` | ~140 MB | Linux editor binary executable |
+| `.godotengine/Godot_v4.8-stable_linux.x86_64` | ~140 MB | Linux editor binary executable |
 
-Download source (pinned): `https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_linux.x86_64.zip` — verified live 2026-12-01 (HTTP 200).
+Download source (pinned): `https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip` — verified live 2026-12-11 (the #71 upgrade's executed run downloaded the asset, sha256 `df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893` recompute-verified from the full download, 2026-12-10, per the research card).
 
 ### Version pinning
 
-The project is pinned to **Godot 4.7-stable**, a tri-point rule — any one surface drifting is visible against the other two:
+The project is pinned to **Godot 4.8-stable**, a tri-point rule — any one surface drifting is visible against the other two:
 
-1. Binary filename encodes the version: `Godot_v4.7-stable_*`
-2. The engine project's `project.godot` declares target features: `config/features = ["4.7"]` (the project lands under #4/#9's `my-game/`)
+1. Binary filename encodes the version: `Godot_v4.8-stable_*`
+2. The engine project's `project.godot` declares target features: `config/features = ["4.8"]`
 3. This doc (update this file when the pin moves)
 
-The provisioning script refuses anything that does not report 4.7-stable (`--version` must start `4.7.stable`).
+The provisioning script refuses anything that does not report 4.8-stable (`--version` must start `4.8.stable`).
 
 ### Updating the binary
 
 1. Download the new binary from [godotengine.org/download](https://godotengine.org/download)
 2. Update the pinned version in `scripts/provision-godot.sh` (`GODOT_VER`, filename, URL) and this doc's tables
 3. Update any scripts that reference the binary path if the filename changes
-4. Compatibility retest — run the launcher (#9) and the test harness (#3) against the new version; some APIs may change between versions
+4. Compatibility retest — run the launcher (#9) and the test harness (#3) against the new version; some APIs may change between versions (the 4.7→4.8 bump's retest evidence: the #71 record's baseline 4.7 suite run and the 4.8 import/boot/suite runs)
 
 ### Failure path
 
-A failed download exits nonzero, names the URL and the manual step (download the zip manually, extract `Godot_v4.7-stable_linux.x86_64`, place it at `.godotengine/Godot_v4.7-stable_linux.x86_64`, `chmod +x`), and never leaves a half-extracted artifact (temp-dir extract + atomic rename into place).
+A failed download exits nonzero, names the URL and the manual step (download the zip manually, extract `Godot_v4.8-stable_linux.x86_64`, place it at `.godotengine/Godot_v4.8-stable_linux.x86_64`, `chmod +x`), and never leaves a half-extracted artifact (temp-dir extract + atomic rename into place).
 
 ## gdmcp CLI (Godot MCP Native companion)
 

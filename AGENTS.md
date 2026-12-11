@@ -80,13 +80,13 @@ owns the full contract (gdmcp-primary developer ruling, 2026-11-30 — the
 `gdmcp` CLI is the agent's **primary interaction path** with the Godot
 project; the binary is never invoked ad-hoc over that path):
 
-- `docs/engine-reference/` — the curated Godot 4.7+ engine reference (#15):
+- `docs/engine-reference/` — the curated Godot 4.8+ engine reference (#15):
   consult it before suggesting or writing any engine API — entrypoint: its
   README; version pin: `docs/engine-reference/VERSION.md`; deprecated API
   lookups: `docs/engine-reference/deprecated-apis.md`; validate its links
   after changes: `python3 scripts/check_engine_reference.py`
 - `bash scripts/provision-godot.sh` — idempotent provisioning of the vendored
-  Godot 4.7-stable binary (`.godotengine/`) and the `gdmcp` CLI
+  Godot 4.8-stable binary (`.godotengine/`) and the `gdmcp` CLI
   (`.tools/gdmcp/bin/gdmcp`); run on any fresh clone before engine work
 - `./launch.sh` — the engine launcher (#9): starts the Godot editor against
   `mukunum-akisuwok-mayuk/` for the `godot_mcp` plugin that `gdmcp` connects to

@@ -1,8 +1,14 @@
 # Godot Animation — Quick Reference
 
-**Engine: Godot 4.7+** | Last verified: 2026-12-05
+**Engine: Godot 4.8+** | Last verified: 2026-12-11
 
 ## What Changed Since ~4.3 (Agent Cutoff)
+
+### 4.8 Changes
+- **`AnimationNodeBlendSpace2D` property `triangles` removed** (GH-121318)
+  — code reading/writing the triangles property reworks to the blend-space
+  editing API
+- **`BoneSpreader3D` renamed `BoneSpaceAdjuster3D`** (GH-122888)
 
 ### 4.7 Changes
 - **`Animation.length`** metadata float → double (C# recompile required, GH-116394)

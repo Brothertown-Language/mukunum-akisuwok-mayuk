@@ -1,8 +1,20 @@
 # Godot Audio — Quick Reference
 
-**Engine: Godot 4.7+** | Last verified: 2026-12-05
+**Engine: Godot 4.8+** | Last verified: 2026-12-11
 
 ## What Changed Since ~4.3 (Agent Cutoff)
+
+### 4.8 Changes
+- **Audio-stream data accessors reworked** — the data-length accessors are
+  removed in favor of vector size; `AudioStreamMP3.clear_data()` removed
+  (GH-118870, GH-120944); `_get_stream_name` deprecated (GH-120242) —
+  audio code reading buffered-data length reworks to the vector API
+- **`Limiter` dropped from the effect list** (GH-120271) — effect-chain
+  setups referencing it rework
+- PulseAudio driver fixes: mutex unlock (GH-120352) and input-latency
+  reduction (GH-125333); no CLI/audio-driver flag changes (the
+  `--audio-driver PulseAudio` route is unchanged — verified against the
+  migration guide + changelog, 2026-12-10)
 
 ### 4.7 Changes
 - **`AudioStreamPlayer.area_mask` default 1 → 0** — the highest-impact silent

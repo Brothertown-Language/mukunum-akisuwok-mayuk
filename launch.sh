@@ -64,7 +64,7 @@ done
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$SCRIPT_DIR/mukunum-akisuwok-mayuk"
-GODOT_BIN="$SCRIPT_DIR/.godotengine/Godot_v4.7-stable_linux.x86_64"
+GODOT_BIN="$SCRIPT_DIR/.godotengine/Godot_v4.8-stable_linux.x86_64"
 
 if [ ! -d "$PROJECT_DIR" ]; then
 	echo "Error: game project not found at '$PROJECT_DIR' (issue #4's baseline). Provision it first." >&2
