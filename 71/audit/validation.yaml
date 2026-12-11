@@ -197,3 +197,63 @@ spec:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified; reviewer's own instrument exercise — SC-6's sweep over the tracked tree decidable, every hit disposible through the four buckets; all five AGENTS.md statement rows, the card citations, the runner surfaces, and both-direction traceability verified)"
     findings: []
+
+plan:
+  - round: 1
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9d779dd6ffeUzW2Npb0s0DJY5)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "escape hatch (alternative features-row authoring route inconsistent with spec R-3/SC-4)"
+        finding: >-
+          Item 4's Instrument licensed an editor-boot re-save as an alternative authoring route for the
+          features row ("either route is recorded with its receipt") — under that route no gdmcp tool call exists,
+          so SC-4's own instrument fails on the licensed route, and the item's deliverable becomes evadable
+          (boot first, never route the edit through gdmcp).
+        remediation: >-
+          Item 4's GREEN and Instrument name the gdmcp route as the mandatory authoring step; any row churn the
+          4.8 boot later produces rides the project AGENTS.md regeneration rule as a disposition, never an
+          authoring route.
+  - round: 2
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9d76b0aaffemZSoz6U5IEh7rC)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "internal inconsistency (ordering note misnumbers the survey item)"
+        finding: >-
+          The Items preamble's pre-bump ordering note and the Verification summary cited "Item 13's leg (a)"
+          — the survey item carrying legs (a)-(e) is Item 12; Item 13 is ticketing and has no legs. The note is
+          the plan's most load-bearing sequencing constraint (Item 1's precondition).
+        remediation: >-
+          The preamble note and the Verification summary restated to Item 12's leg (a).
+      - class: "internal inconsistency (Item 6's GREEN asserts states unreachable at Item 6, contradicting its own RED)"
+        finding: >-
+          Item 6's GREEN claimed the structural check passes over the swept tree and check_migration_doc.py passes
+          over roadmap docs while its own RED records the mid-sweep failing state — the pass runs belongs to
+          Item 9; Item 6's verifiable deliverable is the token change alone.
+        remediation: >-
+          Item 6's RED/GREEN/Instrument confined to the token change (the token state and the recorded
+          failing-check state as RED evidence); the pass runs stated solely as Item 9's verification; the
+          traceability note states the SC-9/SC-10 fold into Items 6/9 unambiguously.
+  - round: 3
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9d75c387ffePS0v34UDlMEH3H)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings:
+      - class: "internal inconsistency (Verification summary omits Item 6's verification)"
+        finding: >-
+          Item 6's Tier marks state fact-check (read) instruments and its RED a recorded failing-check state, but
+          the Verification summary's fact-checks and recorded-outputs lines both omit Item 6 — the summary fails
+          to partition all 13 items.
+        remediation: >-
+          Item 6 added to the fact-checks line (its token/header reads) and its recorded failing-check RED state
+          accounted in the recorded-outputs line.
+  - round: 4
+    date: "2026-12-10"
+    reviewer: "fresh-context subagent (ses_d9d752a9effesu0H3nwi4UThYU)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs verified)"
+    findings: []
