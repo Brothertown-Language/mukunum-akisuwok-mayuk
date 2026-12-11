@@ -25,3 +25,13 @@ ZERO FINDINGS — zero detected problems across all surfaces; the zero-findings 
 - gdmcp v1.0.8 runs against the 4.8 editor end to end in this session: doctor, editor-script execution, run_project play session, runtime tree reads — the Edge Case's witnessed-incompatibility route is NOT triggered (no upgrade of the gdmcp/plugin needed; its pin stays v1.0.8).
 - gdUnit4's vendored addon runs its full suite green on the 4.8 binary (12/12, 39/39) — the runner surface witnessed working; no gdUnit4 bump needed.
 - No CLI-flag change: --headless and --audio-driver routes unchanged at 4.8 (runner + boot both ran as before).
+## WAV disposition note (2026-12-11, the large-file repair)
+
+The session WAV carried in this evidence tree is the store-synced snapshot
+(72.7 MB, captured at the sync moment mid-recording; the recorder's output
+continued growing to ~174 MB locally afterward). The local full-length file
+was discarded during the push repair — the GitHub 100 MB pre-receive limit
+rejected the store push carrying the grown blob — and the tracked snapshot
+was restored to its already-pushed state. The route's three-legged
+verification (audio-route-verification.txt) is the record's audibility
+witness; the snapshot is the retained capture.
