@@ -1,0 +1,5 @@
+# Xvfb engine session — audio route verification (Item 10 boot / Item 4 editor session); 00:47:10Z UTC
+leg (a) BEFORE launch: sink 'gdunit_capture' present (module-null-sink, module idx 536870916); recorder pw-record --target 165 resolved from live pw-dump at record time (never reused from memory)
+MIS-ROUTE WITNESSED AND REPAIRED: the first launch omitted PULSE_SINK — the editor stream landed on the desktop sink (#67) while the recorder ran; session stopped, WAV deleted (leak-shaped capture), relaunch under PULSE_SINK=gdunit_capture
+leg (b) DURING engine work: 'pactl list sink-inputs' — Godot Engine Editor stream bound to Sink 10309 == gdunit_capture (target verified)
+session WAV: mukunum-akisuwok-mayuk (repo).issues/71/evidence/session-editor-4.8.wav (recorder running for the session's engine work)
