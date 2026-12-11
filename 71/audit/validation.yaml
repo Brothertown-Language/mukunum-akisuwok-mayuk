@@ -257,3 +257,29 @@ plan:
     verdict: PASS
     repo_boundary_containment: "PASS (both prongs verified)"
     findings: []
+implementation:
+  - round: 1
+    date: "2026-12-11"
+    kind: "record-only re-evaluation pass (implement card rule 4, no reviewer dispatch — the items' own executed instruments are the evidence)"
+    record: >-
+      All 13 plan items executed in daisy-chain order on
+      feature/71-godot-4.8-upgrade (7 commits). Executed instruments:
+      baseline 4.7 suite run retained pre-bump (report_179, 39/39 green);
+      provisioning produced the healthy 4.8-stable binary
+      (--version 4.8.stable.official.6b1d9928d); features row authored
+      through the gdmcp route (receipt with non-empty output, err=0);
+      reference delta content checked by per-item greps (item5-ref-delta.md);
+      both structural checks exit 0 over the final tree; the 4.8 suite run
+      39/39 green with clean import pass (report_181); boot + gdmcp play leg
+      witnessed the app running with zero project-source runtime errors; the
+      static scan's candidate sweep produced zero verified hits (each hit
+      class cleared with grounds). Survey disposition: ZERO FINDINGS (KDD-5)
+      recorded at evidence/survey-disposition.md, no remediation tickets
+      (SC-14's zero-findings branch). Witnessed and repaired in-session: the
+      launcher mis-route (PULSE_SINK omitted on the first launch — the editor
+      stream landed on the desktop sink; the leak-shaped WAV deleted, the
+      relaunch routed and three-leg-verified); the gdmcp tool-call shape
+      diagnosis (compile failures from probe scripts; the executing batch's
+      receipts non-empty per the #46 ruling); the pre-existing P5
+      marker/store divergence (out-of-scope for #71's version sweep, failing
+      on trunk state — repaired against delivered ticket truth PR #42).
