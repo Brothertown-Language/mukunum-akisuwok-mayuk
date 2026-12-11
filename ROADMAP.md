@@ -2,7 +2,7 @@
 
 The Modern Mohegan numbers maze. This document is the project's roadmap — a derived, evergreen view of the issue store (`.issues/`): where the project has been, what comes next and in what order, and what's deliberately not spec'd yet. Change the store first; this document follows.
 
-**Where this is headed:** the maze runs on Godot 4.7+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, this roadmap itself, the game project's template baseline, the engine launcher, and the headless test harness; what remains is the conversion ladder — port the 3.x maze code onto that base until the core loop runs verified, staged as P1–P5 on `docs/migration/roadmap.md` (P1 delivered — PR #26; P2 delivered — PR #29; P3 delivered — PR #32; P4 delivered — PR #35; P5 selected — #40, 2026-12-06; design of record #24) — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
+**Where this is headed:** the maze runs on Godot 4.8+. The delivered groundwork already covers governance, the agent tooling, the reproducible engine binary, this roadmap itself, the game project's template baseline, the engine launcher, and the headless test harness; what remains is the conversion ladder — port the 3.x maze code onto that base until the core loop runs verified, staged as P1–P5 on `docs/migration/roadmap.md` (P1 delivered — PR #26; P2 delivered — PR #29; P3 delivered — PR #32; P4 delivered — PR #35; P5 delivered — PR #42, 2026-12-06; design of record #24) — with the curated engine facts and the asset pipeline feeding every step, and language-content work staged behind the founding record's content gates after that.
 
 ## Delivered
 
@@ -26,7 +26,7 @@ Closed tickets — their work no longer gates anything:
 | 15 | Curated Godot engine reference (part of #5) | closed (PR #39 merged 2026-12-05) |
 | 18 | Game-folder naming default — rename my-game to the game's name across this repo's surfaces | closed (deliverable landed as PR #19; closed 2026-12-06) |
 
-The founding governance record is in place; the game-studio agent layer (roles, skill cards, validators) is installed; any fresh clone provisions the vendored Godot 4.7-stable binary and the `gdmcp` CLI with one idempotent script; the roadmap — this document — is itself delivered; and the #2 environment umbrella was closed by developer instruction (its coordination content lives in the delivered #8 record and environment doc, and #9's own record — its history stays in the store).
+The founding governance record is in place; the game-studio agent layer (roles, skill cards, validators) is installed; any fresh clone provisions the vendored Godot 4.8-stable binary and the `gdmcp` CLI with one idempotent script; the roadmap — this document — is itself delivered; and the #2 environment umbrella was closed by developer instruction (its coordination content lives in the delivered #8 record and environment doc, and #9's own record — its history stays in the store).
 
 ## Pending — next in sequence
 

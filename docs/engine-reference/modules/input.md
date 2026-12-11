@@ -1,8 +1,18 @@
 # Godot Input — Quick Reference
 
-**Engine: Godot 4.7+** | Last verified: 2026-12-05
+**Engine: Godot 4.8+** | Last verified: 2026-12-11
 
 ## What Changed Since ~4.3 (Agent Cutoff)
+
+### 4.8 Changes
+- New-project-only default (no impact on this repo's stored settings):
+  joypad input ignored on unfocused windows (the migration guide states
+  changed defaults apply to newly created projects only; verified 2026-12-10)
+- `DisplayServer.orientation_changed` parameter becomes
+  `DisplayServer.SensorOrientation` (GDScript-source compatible, GH-121895);
+  a new `ui_toggle_fullscreen` default action (Alt+Enter) ships behind a new
+  project setting (GH-39708) — the 4.8 migration guide otherwise carries no
+  input-map breaking entries
 
 ### 4.7 Changes
 - **Keyboard/mouse events no longer report device ID 0** — compare against

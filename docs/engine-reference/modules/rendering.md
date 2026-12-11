@@ -1,8 +1,17 @@
 # Godot Rendering — Quick Reference
 
-**Engine: Godot 4.7+** | Last verified: 2026-12-05
+**Engine: Godot 4.8+** | Last verified: 2026-12-11
 
 ## What Changed Since ~4.3 (Agent Cutoff)
+
+### 4.8 Changes
+- **Depth buffer resolves after the transparent pass only when
+  `access_resolved_depth` is true** (GH-124378) — depth-read effect chains
+  re-check the access flag
+- New-project-only defaults (no impact on this repo's stored settings):
+  multi-bounce-occlusion rendering enabled (the migration guide states
+  changed defaults apply to newly created projects only, verified
+  2026-12-10)
 
 ### 4.7 Changes
 - **HDR output**: `display/window/hdr/request_hdr_output` (+

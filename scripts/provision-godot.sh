@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# provision-godot.sh — idempotent provisioning of the vendored Godot 4.7-stable
+# provision-godot.sh — idempotent provisioning of the vendored Godot 4.8-stable
 # editor binary (.godotengine/) and the gdmcp CLI (.tools/gdmcp/bin/).
 # Spec: issue #8 (Brothertown-Language/mukunum-akisuwok-mayuk).
 # Behavior: same-version artifact present and healthy -> no change;
@@ -10,8 +10,8 @@ REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-# --- Godot 4.7-stable editor binary -----------------------------------------
-GODOT_VER="4.7-stable"
+# --- Godot 4.8-stable editor binary -----------------------------------------
+GODOT_VER="4.8-stable"
 GODOT_BIN="Godot_v${GODOT_VER}_linux.x86_64"
 GODOT_URL="https://github.com/godotengine/godot/releases/download/${GODOT_VER}/${GODOT_BIN}.zip"
 GODOT_DIR="${REPO_ROOT}/.godotengine"
@@ -19,7 +19,7 @@ GODOT_EXE="${GODOT_DIR}/${GODOT_BIN}"
 
 provision_godot() {
   if [ -f "$GODOT_EXE" ]; then
-    if "$GODOT_EXE" --version 2>/dev/null | grep -qE '^4\.7\.stable(\.|$)'; then
+    if "$GODOT_EXE" --version 2>/dev/null | grep -qE '^4\.8\.stable(\.|$)'; then
       echo "godot: present at ${GODOT_VER} (${GODOT_EXE})"
       return 0
     fi

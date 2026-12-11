@@ -15,7 +15,7 @@ Success-criteria instrument (spec: docs engine-reference ticket's SC-1 in
        (animation, audio, input, navigation, networking, physics, rendering,
        ui).
     3. per-topic engine-version-target statement: the doc states the engine
-       version it documents (4.7) within its header block (first ten
+       version it documents (4.8) within its header block (first ten
        non-blank lines).
     4. prose present under every outlined area: between consecutive ATX
        headings, at least one non-blank line of content (a stub section —
@@ -57,7 +57,7 @@ MODULE_DOCS = [
     "rendering.md",
     "ui.md",
 ]
-VERSION_TOKEN = "4.7"
+VERSION_TOKEN = "4.8"
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$", re.MULTILINE)
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)\s]+)\)")
 HEADING_BLOCK_LINES = 10

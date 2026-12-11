@@ -1,7 +1,7 @@
 # Godot Engine Reference
 
 Curated, version-pinned Godot facts for this repository, last verified
-2026-12-05 against current official documentation. This reference exists
+2026-12-11 against current official documentation (the 4.8-stable source set). This reference exists
 because **agent/LLM knowledge has a training-data cutoff** and Godot ships
 updates that introduce breaking API changes, new features, and deprecated
 patterns. Without these files, agents working in this repository will suggest
@@ -15,10 +15,10 @@ This repository targets **one engine only**:
 
 | Field | Value |
 |-------|-------|
-| **Engine** | Godot 4.7+ |
-| **Binary pin** | `4.7-stable` (`official.5b4e0cb` — see `../docs/godotengine-directory.md`) |
+| **Engine** | Godot 4.8+ |
+| **Binary pin** | `4.8-stable` (`official.6b1d9928d` — see `../docs/godotengine-directory.md`) |
 | **Docs version statement** | every topic file states the version it documents at its top |
-| **Reference target** | what changed since model training data (~Godot 4.3), through 4.7 |
+| **Reference target** | what changed since model training data (~Godot 4.3), through 4.8 |
 
 ## Structure
 

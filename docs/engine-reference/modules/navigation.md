@@ -1,6 +1,6 @@
 # Godot Navigation — Quick Reference
 
-**Engine: Godot 4.7+** | Last verified: 2026-12-05
+**Engine: Godot 4.8+** | Last verified: 2026-12-11 — no 4.8 delta items named for this surface (the stated facts are 4.8-stable currency; the sweep's check instrument confirms)
 
 ## What Changed Since ~4.3 (Agent Cutoff)
 

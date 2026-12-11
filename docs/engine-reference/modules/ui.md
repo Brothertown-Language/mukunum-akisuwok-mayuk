@@ -1,8 +1,22 @@
 # Godot UI — Quick Reference
 
-**Engine: Godot 4.7+** | Last verified: 2026-12-05
+**Engine: Godot 4.8+** | Last verified: 2026-12-11
 
 ## What Changed Since ~4.3 (Agent Cutoff)
+
+### 4.8 Changes
+- **`SpinBox.prefix`/`suffix` deprecated** in favor of the SpinBox `Format`
+  property (GH-103998)
+- **Theme sound items land** — theme sound rows + `Control.play_theme_sound()`
+  (GH-111455/GH-123867); theme files round values and source defaults from
+  ThemeDB (GH-115070/GH-123725)
+- Additive theme rows: BaseButton click-margin constant
+  (GH-116763); Slider/ScrollBar/FoldableContainer icon-size items
+  (GH-119490/GH-119990/GH-120141); ItemList/ScrollContainer scroll-margin
+  items (GH-121480/GH-121913)
+- **No theme-item rename is stated** by the 4.8 migration guide or changelog
+  — the project's `Button` `font_*_color`-class 4.x rows have no stated
+  rename (verified stated-absence, 2026-12-10)
 
 ### 4.7 Changes
 - **`RichTextLabel` image sizing**: `add_image()`/`update_image()` width and

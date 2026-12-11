@@ -1,6 +1,6 @@
 #!/bin/bash
 # scripts/run-tests.sh — headless gdUnit4 runner entry (issue #3, R-2).
-# Drives the vendored 4.7-stable Godot binary through the vendored gdUnit4
+# Drives the vendored 4.8-stable Godot binary through the vendored gdUnit4
 # addon's runtest.sh against the project's test suite. Exit code: 0 = all
 # pass, nonzero = any failure. Reports land under
 # mukunum-akisuwok-mayuk/reports/report_N/ (results.xml + HTML).
@@ -28,7 +28,7 @@
 set -u
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-GODOT_BIN="${SCRIPT_DIR}/../.godotengine/Godot_v4.7-stable_linux.x86_64"
+GODOT_BIN="${SCRIPT_DIR}/../.godotengine/Godot_v4.8-stable_linux.x86_64"
 PROJECT_DIR="${SCRIPT_DIR}/../mukunum-akisuwok-mayuk"
 
 if [ ! -x "$GODOT_BIN" ]; then
