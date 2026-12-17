@@ -1,0 +1,12 @@
+[gd_resource type="FontVariation" format=3 uid="uid://74546ip8mb4"]
+
+[ext_resource type="FontFile" uid="uid://ciyglis2em64k" path="res://fonts/ShantellSans-Normal-Medium.otf" id="1_lvma8"]
+[ext_resource type="FontFile" uid="uid://b6fxanjut6lw4" path="res://fonts/cherokee_handone.ttf" id="2_1o24t"]
+[ext_resource type="FontFile" uid="uid://bybgk28rr4eci" path="res://fonts/Andika-Medium.ttf" id="3_6ioxy"]
+
+[resource]
+resource_name = "app_font_flow64"
+fallbacks = Array[Font]([ExtResource("2_1o24t"), ExtResource("3_6ioxy")])
+base_font = ExtResource("1_lvma8")
+spacing_top = -24
+spacing_bottom = -12

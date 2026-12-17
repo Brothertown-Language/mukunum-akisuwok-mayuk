@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://2hd6aj1hyrv3"]
+
+[ext_resource type="Theme" uid="uid://fehfkeagche4" path="res://themes/game_theme.tres" id="1_c1v7h"]
+
+[node name="FontFixture" type="Control" unique_id=871099086]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("1_c1v7h")
+
+[node name="Rows" type="VBoxContainer" parent="." unique_id=1220964173]
+layout_mode = 0
+
+[node name="Title" type="Label" parent="Rows" unique_id=1653947804]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 84
+text = "Mukunumsh Akisuwôkansh Máyuk [šč]"
+horizontal_alignment = 1
+
+[node name="SlotButton" type="Label" parent="Rows" unique_id=1085850954]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 42
+text = "Mukunumsh Akisuwôkansh Máyuk [šč]"
+horizontal_alignment = 1
+
+[node name="Prompt" type="Label" parent="Rows" unique_id=68331858]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 42
+text = "náyuwáyu tátupi kusawasu- kipunumuwôk [šč]"
+horizontal_alignment = 1
+
+[node name="Body" type="Label" parent="Rows" unique_id=1368666576]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 32
+text = "náyuwáyu tátupi kusawasu- kipunumuwôk [šč]"
+horizontal_alignment = 1
+
+[node name="HudHeader" type="Label" parent="Rows" unique_id=1150560490]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 42
+text = "Mukunumsh Akisuwôkansh Máyuk [šč]"
+horizontal_alignment = 1
+
+[node name="HudScore" type="Label" parent="Rows" unique_id=880760778]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 62
+text = "Mukunumsh Akisuwôkansh Máyuk [šč]"
+horizontal_alignment = 1
+
+[node name="HudOverlay" type="Label" parent="Rows" unique_id=118152122]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 84
+text = "Mukunumsh Akisuwôkansh Máyuk [šč]"
+horizontal_alignment = 1
+
+[node name="RichTextLabel" type="Label" parent="Rows" unique_id=255402252]
+layout_mode = 2
+theme = ExtResource("1_c1v7h")
+theme_override_font_sizes/font_size = 42
+text = "náyuwáyu tátupi kusawasu- kipunumuwôk [šč]"
+horizontal_alignment = 1
