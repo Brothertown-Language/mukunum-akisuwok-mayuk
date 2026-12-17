@@ -1,0 +1,61 @@
+spec:
+  - round: 1
+    date: "2026-12-17"
+    reviewer: "fresh-context subagent (ses_d7d3ba4c1ffeB6T3gnNEgui1p5)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (scope containment: requirements touch only this repo's files — theme, fonts, test rig, launcher; home containment: filed at .issues/73/, remote_url resolves to the same repo's tracker #73; the only cross-repo item, snea-phonetics#274, is an excluded non-requirement context row)"
+    findings:
+      - class: "internal contradiction / negative-space (preservation)"
+        finding: >-
+          line 47's behavior-space negation-enumeration paragraph mislabeled the preservation rows: role-vocabulary
+          preservation is carried by R-6, Cherokee-rendering preservation by R-5, and R-7's own preservation subject
+          (gameplay scripts, scenes, audio pipeline untouched) was mislabeled as role vocabulary; R-5 was omitted entirely
+          from the paragraph while its class (Cherokee syllabary rendering through the chain) is a risk the change puts
+          at risk per its own R-5 text.
+        remediation: >-
+          paragraph rewritten in place — must-not-happen rows R-8/R-9/R-10, preservation rows R-5 (Cherokee rendering
+          through the chain), R-6 (#49 role vocabulary), R-7 (gameplay scripts, scenes, spoken-audio pipeline untouched),
+          and SC-6 (existing suite behavior preserved).
+      - class: "traceability (requirement-to-SC direction)"
+        finding: >-
+          R-10 carries two mandates — the no-overflow/clipping clause and the SHALL-NOT-alter-gamplay-layouts-audio
+          clause — but its trace row named only SC-5, an instrument that cannot observe the code-path clause's failure
+          (SC-7 is its observer), leaving part of R-10's requirement untraced.
+        remediation: >-
+          "R-10 trace row extended to SC-5 (overflow/clipping at the SOP sizes) and SC-7 (the gameplay/layout/audio-path clauses)."
+      - class: "traceability / gap analysis (under-instrumented quantifier)"
+        finding: >-
+          R-8's quantifier "any theme role size" was not fully instrumented: SC-4 observed only Title and Prompt sizes,
+          and SC-5's captures named no roles, so Body, HudScore, HudOverlay, and SlotButton sizes were resolved by no
+          criterion — a stated requirement clause without full observation.
+        remediation: >-
+          SC-4's instrument now loops every role size in the #49 vocabulary (Title, SlotButton, Prompt, Body, HudHeader,
+          HudScore, HudOverlay, RichTextLabel row) for the notdef query; SC-5's criterion and instrument now enumerate
+          one capture per distinct font-size/outline combination (128 Title/HudOverlay, 96 HudScore, 64 SlotButton/Prompt/
+          HudHeader, 48 Body) across the SOP display set.
+  - round: 2
+    date: "2026-12-17"
+    reviewer: "fresh-context subagent (ses_d7d32da27ffdiSEc4XbbwbiT2g)"
+    verdict: FAIL
+    repo_boundary_containment: "PASS (both prongs verified; cross-repo items excluded as non-requirement context/read-only sources)"
+    prior_round_verification: >-
+      the three round-1 remediations verified resolved — the preservation paragraph, the R-10 dual trace row, and the
+      R-8 role-size instruments; no carry-over finding re-badged as new.
+    findings:
+      - class: "traceability both directions / orphan SC row"
+        finding: >-
+          SC-6 (the default gdUnit4 suite runs green post-change) appeared in no traceability row — every R-row mapped
+          to other SCs, leaving an orphan criterion in the requirement-to-SC direction while the Requirements section's
+          negation-enumeration paragraph already named SC-6 as the preservation row under R-7 — the table was missing
+          the R-7↔SC-6 mapping.
+        remediation: >-
+          R-7's trace row extended to SC-7, SC-6 — the paragraph-to-table mapping now agrees, and no SC is an orphan.
+  - round: 3
+    date: "2026-12-17"
+    reviewer: "fresh-context subagent (ses_d7d2c3ea4ffeDyU61Yp7cjG1iG)"
+    verdict: PASS
+    repo_boundary_containment: "PASS (both prongs verified)"
+    prior_round_verification: >-
+      rounds 1-2 findings genuinely remediated (line-47 labels, R-10 dual row, R-8 all-eight-size instrument, SC-6
+      traced under R-7); no re-badging of an adjudicated class observed.
+    findings: none
