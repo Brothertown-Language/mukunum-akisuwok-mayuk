@@ -1,0 +1,99 @@
+topic: Handwritten font candidates for the Cherokee→SNEA transition — Costa-composability gate + IPA-gap ranking (Shantell Sans primary, Andika companion)
+date: "2026-12-17"
+trigger: >-
+  developer question during the Cherokee→SNEA language-content transition (chat 2026-12-16/17): whether
+  handwritten-style fonts exist that fit the Costa and IPA orthographies better than the snea-phonetics typeface
+  of record carries (snea-phonetics#274: Roman Charis SIL / Sans Andika / Typewriter DejaVu Sans Mono plus the
+  canonical-IPA-codepoint mandate) — those print-surface faces do not match this game's handwritten aesthetic.
+  Developer constraints added during research: candidate gate = Costa alphabet fully composable regardless of
+  IPA gaps; š U+0161 and č U+010D are Costa/Goddard letters (developer-supplied)
+verified_against: >-
+  Fielding & Costa 2006 Modern Mohegan Dictionary born-digital PDF from org repo Brothertown-Language/algonquian-library
+  @6f4e10af7ab5e1b07b6d8d180e0cdca77c979a12 docs/research/sources/mohegan-dictionary.pdf (2026-12-10 main; .issues/1's
+  corpus-mirror pointer `snea-grammar/corpus/` resolves through a submodule pinning older commit 53c837e that predates
+  the file — the sibling dir's pre-extracts were used and cross-checked) — the dictionary's own Pronunciation Guide +
+  full-text codepoint census; per-candidate real cmap reads + harfbuzz decomposition shaping checks + rendered preview
+  sheets (/tmp/opencode/font-previews/, 18 files; tooling gate.json / gatecheck.py / hbcheck3.py under /tmp/opencode);
+  independent visual QA pass over the sheets (image-QA sub-agent ses_d7d720b5cffeshb1BwlM7mtb7G); font-candidate
+  research dispatch ses_d7d9bd72dffeOljrmW9bTlvRP4 is the findings session of record
+
+findings:
+  - fact: >-
+      Costa alphabet inventory pinned from the dictionary's own Pronunciation Guide ("Guide to Using the Dictionary")
+      + full-text codepoint census: 15 single letters a i o u / c h k m n p q s t w y (q = kw-class, no l), digraph
+      sh; á U+00E1 (length) and ô U+00F4 (nasal) named as the guide's two unique characters; â U+00E2 corpus-observed
+      rare (4×: sâp kuhpâk makáyuw nahakânônak) though not listed in the guide; ’ U+2019 word-internal disambiguator
+      (366×) with U+0027 in mixed use (139×); stem hyphen U+002D (948×). The born-digital text carries ZERO combining
+      marks — á/ô occur precomposed only; no macron, ogonek, í, or ə appears anywhere in it.
+    confidence: high
+    source: mohegan-dictionary.pdf Pronunciation Guide + corpus census (algonquian-library @6f4e10a)
+  - fact: >-
+      š U+0161 and č U+010D are required Costa/Goddard letters per developer-supplied instruction (2026-12-17);
+      0× in the born-digital dictionary text, where the alphabet's ch-class is spelled c. Provenance class recorded
+      as developer-supplied; other háček-family letters seen in evidence are observations, not requirements.
+    confidence: n/a (requirement, not derivation)
+    source: developer statement, session 2026-12-17
+  - fact: >-
+      Candidate gate (developer rule): a font is a candidate iff the Costa alphabet is fully composable in it —
+      every inventory member renderable either precomposed or as base+combining-mark (U+0300–036F; Godot shapes via
+      HarfBuzz, GPOS mark arrays preferred); IPA-Extensions coverage is a secondary differentiator, never a gate.
+    confidence: high
+    source: developer statements, session 2026-12-17
+  - fact: >-
+      13 handwritten-class families PASS the gate, every cell via precomposed glyphs (full Latin-1 + Latin Ext-A
+      háček rows): Shantell Sans 1.011, SIL Andika 7.000 (Regular + Medium), Andika 6.101 (Google-Fonts copy),
+      Caveat 2.000, Comic Neue 2.003, Patrick Hand 1.003, Kalam 2.001, Gloria Hallelujah, Architects Daughter,
+      Waiting for the Sunrise, Itim / Sriracha / Mali 1.000, Miama Nueva 1.0 (CTAN), Junicode 2.220 (Debian).
+      Decomposed routes (a+0301, o+0302, a+0302, s+030C, c+030C) also shape correctly in every passer.
+      FAILs: Delius, Sue Ellen Francisco, Gochi Hand, Mekanus ADF, Breip, DKG Handwriting, Femkeklaver, Ottilie,
+      Nanum Pen Script, Rufscript, Frederika2016 — none carries U+030C either, so the composed route fails too.
+    confidence: high (per-file cmap + hb reads)
+    source: /tmp/opencode/gate.json ; gatecheck.py ; hbcheck3.py
+  - fact: >-
+      The current repo font CherokeeHandone FAILS the gate on the game's own contracted title: á â ô š č render
+      tofu; .issues/1 R-3's `Mukunumsh Akisuwôkansh Máyuk` shows `Akisuw▯kansh M▯…`. Its cmap is printable ASCII +
+      85 Cherokee syllabary glyphs only, import has fallbacks=[] with allow_system_fallback=true, so today's accented
+      text survives only through OS font substitution at uncontrolled style. The font file choice was never selected
+      by #49 — that ticket only consolidated the donor font.
+    confidence: high
+    source: grid sheet costa-gate-grid.png ; .issues/1/spec.md R-3 ; 49/spec.md
+  - fact: >-
+      IPA coverage across passers (secondary axis): zero-gap in both test classes only Andika 7.000 (IPA Extensions
+      96/96, modifier letters 47/47, combining 106, real GPOS mark arrays). Handwriting class tops out at ə + two
+      stress marks (Mali / Itim / Sriracha carry ə ˈ ˌ, GPOS marks present) — every handwritten passer fails
+      ɛ ɔ ɡ ɚ ʃ ː ʰ ʷ ˀ. Single-face IPA-complete coverage is therefore impossible within the game's aesthetic
+      class; Andika-as-companion is structurally required if phonetic surfaces need full coverage. Shantell Sans
+      carries ə (1/96) and none of the six stress/length marks; its sheet's æ/ŋ renders are Latin-block letters
+      (U+00E6/U+014B), not IPA Extensions.
+    confidence: high (tested codepoints)
+    source: gate.json IPA/modifier scans + per-candidate sheets
+  - fact: >-
+      Aesthetic ranking vs the CherokeeHandone baseline (visual QA over rendered sheets):
+      Shantell Sans closest DNA (rounded marker hand-print, gentle per-glyph bounce, warm late-child/teen register;
+      widest advances of all tested faces — layout budget needed), then Patrick Hand and Itim (neat classroom tier;
+      neither has GPOS), then Comic Neue (most tidy/typeset; weakest combining behavior: two base+mark failures),
+      then Mali (thin monoline schoolbook, best at 72–128px, thin unobtrusive tofu); Caveat = adult quick-pen
+      register with the most intrusive tofu boxes; Kalam = teen/adult brush; Miama Nueva and Junicode register-mismatched
+      for a children's game. No diacritic clipping or baseline collisions in any passer's Costa rows.
+    confidence: medium-high (rendered-evidence read)
+    source: /tmp/opencode/font-previews/*.png via image-QA sub-agent
+  - fact: >-
+      Recommendation recorded (developer pick pending): UI-primary Shantell Sans 1.011 + Andika 7.000 Medium as
+      IPA/gap companion wired through FontFile.fallbacks on the primary — the swap is a theme-level change under
+      #49's one-font-resource design (default_font + role variations), CherokeeHandone stays bound until Cherokee
+      content migrates. Alternative single-face-first: Mali (or Itim/Sriracha) accepting bounded IPA gaps or a later
+      third face. Licensing/provenance: Shantell Sans and Andika 7.000 from upstream releases (Google Fonts / SIL,
+      OFL — file + license text bundled, version-pinned; Debian's fonts-sil-andika/charis lag at 6.200-1, matching
+      the #274 vendored pin, upstream 7.000 supersedes) — Comic Neue is the only apt-packaged gate-passer
+      (fonts-comic-neue 2.51-4build1). TeX-family handwriting faces (augie aurical brushscr calligra miama schulschriften)
+      verified present in texlive-fonts-extra but are 8-bit LaTeX/T1 or narrow-coverage faces unsuitable as Unicode
+      Godot imports.
+    confidence: high for facts; the pick itself awaits the developer
+    source: session research + apt-cache live reads
+  - fact: >-
+      Evidence state: all shaping evidence is Pillow+Raqm/hb — NO Godot runtime shaping is verified (engine-side
+      FontFile import, fallbacks chain behavior, theme default_font swap, 48–128px display behavior remain
+      implementation-cycle instruments). Known sheet artifacts (not font defects): Mali omitted from the grid view
+      while its own sheet is clean; wide-set fonts' inventory lines clipped at the grid's right margin.
+    confidence: high
+    source: session record
