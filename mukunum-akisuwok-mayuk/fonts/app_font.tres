@@ -1,0 +1,10 @@
+[gd_resource type="FontVariation" format=3 uid="uid://cl7k1oxf1fqcl"]
+
+[ext_resource type="FontFile" uid="uid://ciyglis2em64k" path="res://fonts/ShantellSans-Normal-Medium.otf" id="1_o1m7g"]
+[ext_resource type="FontFile" uid="uid://b6fxanjut6lw4" path="res://fonts/cherokee_handone.ttf" id="2_wnf82"]
+[ext_resource type="FontFile" uid="uid://bybgk28rr4eci" path="res://fonts/Andika-Medium.ttf" id="3_ug3lm"]
+
+[resource]
+resource_name = "AppFont"
+fallbacks = Array[Font]([ExtResource("2_wnf82"), ExtResource("3_ug3lm")])
+base_font = ExtResource("1_o1m7g")
